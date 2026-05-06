@@ -1,0 +1,382 @@
+@extends('layout.frontend')
+
+@section('title', 'Produk Polo Shirt Custom & Bordir Premium - Zipzap Corporation')
+@section('meta_description',
+    'Bikin polo shirt custom partai besar dengan proses produksi cepat, jaminan tepat waktu, dan
+    kualitas bordir premium. Jaminan garansi 100% dari Zipzap Corporation.')
+
+    @push('css')
+        <!-- Swiper.js CSS -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+        <style>
+            .bg-dots-pattern {
+                background-image: radial-gradient(rgba(0, 0, 0, 0.05) 1.5px, transparent 1.5px);
+                background-size: 24px 24px;
+            }
+
+            .hexagon-shape {
+                clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+            }
+
+            .pricing-card:hover {
+                transform: translateY(-10px);
+            }
+
+            /* Hero Collage Styles */
+            .collage-container {
+                position: relative;
+                height: 420px;
+                width: 100%;
+            }
+
+            .collage-img {
+                position: absolute;
+                border-radius: 2rem;
+                overflow: hidden;
+                border: 4px solid white;
+                box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+                transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            }
+
+            .collage-img:hover {
+                transform: scale(1.05) translateY(-10px);
+                z-index: 50;
+            }
+
+            .img-1 {
+                width: 60%;
+                height: 70%;
+                top: 0;
+                left: 0;
+                z-index: 20;
+            }
+
+            .img-2 {
+                width: 55%;
+                height: 65%;
+                bottom: 0;
+                right: 0;
+                z-index: 10;
+            }
+
+            .img-3 {
+                width: 45%;
+                height: 55%;
+                top: 15%;
+                right: 15%;
+                z-index: 30;
+            }
+
+            /* Color Overlay for "Cut-out" feel */
+            .img-overlay {
+                position: absolute;
+                inset: 0;
+                background: linear-gradient(180deg, transparent 60%, rgba(239, 68, 68, 0.1));
+                pointer-events: none;
+            }
+
+        </style>
+    @endpush
+
+@section('content')
+
+
+    <!-- Section 1: Hero Style -->
+    <section class="relative bg-white pt-32 pb-24 overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/3 h-full bg-slate-50/50 -skew-x-12 translate-x-1/2"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="lg:grid lg:grid-cols-12 lg:gap-16 items-center">
+                <div class="lg:col-span-7">
+                    <div
+                    class="inline-flex items-center px-4 py-1.5 rounded-full bg-red-50 text-zipzap-red font-semibold text-sm mb-6 border border-red-100">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5 mr-2">
+                        <path fill-rule="evenodd" d="M8.603 3.799A4.49 4.49 0 0 1 12 2.25c1.357 0 2.573.6 3.397 1.549a4.49 4.49 0 0 1 3.498 1.307 4.491 4.491 0 0 1 1.307 3.497A4.49 4.49 0 0 1 21.75 12a4.49 4.49 0 0 1-1.549 3.397 4.491 4.491 0 0 1-1.307 3.498 4.491 4.491 0 0 1-3.497 1.307A4.49 4.49 0 0 1 12 21.75a4.49 4.49 0 0 1-3.397-1.549 4.49 4.49 0 0 1-3.498-1.307 4.491 4.491 0 0 1-1.307-3.497A4.49 4.49 0 0 1 2.25 12c0-1.357.6-2.573 1.549-3.397a4.49 4.49 0 0 1 1.307-3.498 4.49 4.49 0 0 1 3.498-1.307Zm7.007 6.387a.75.75 0 1 0-1.22-.872l-3.236 4.53L9.53 12.22a.75.75 0 0 0-1.06 1.06l2.25 2.25a.75.75 0 0 0 1.14-.094l3.75-5.25Z" clip-rule="evenodd" />
+                    </svg>
+                    Vendor Seragam Perusahaan
+                </div>
+                    <h1
+                        class="text-4xl sm:text-6xl font-black text-slate-900 leading-[1.1] mb-8 uppercase tracking-tighter">
+                        Produksi {{ $category->name }} <br>
+                        <span class="text-zipzap-red">Cepat & Eksklusif</span>
+                    </h1>
+                    <p class="text-slate-500 text-lg mb-10 max-w-xl leading-relaxed">
+                        Tingkatkan citra profesional tim Anda dengan polo shirt berkualitas. Kami spesialis produksi polo
+                        shirt partai besar dengan pilihan bahan Lacoste terbaik dan bordir presisi.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 mb-12">
+                        <div class="flex items-start gap-3">
+                            <div class="mt-1 bg-red-100 text-zipzap-red p-1 rounded-lg">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                        d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-sm">Produksi Tepat Waktu</h4>
+                                <p class="text-xs text-slate-400">Jaminan deadline terpenuhi</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="mt-1 bg-red-100 text-zipzap-red p-1 rounded-lg">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                        d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-sm">Bahan Lacoste Premium</h4>
+                                <p class="text-xs text-slate-400">Adem dan tidak mudah melar</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="mt-1 bg-red-100 text-zipzap-red p-1 rounded-lg">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                        d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-sm">Gratis Sampel</h4>
+                                <p class="text-xs text-slate-400">Khusus order partai besar</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="mt-1 bg-red-100 text-zipzap-red p-1 rounded-lg">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                        d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-sm">Garansi 100%</h4>
+                                <p class="text-xs text-slate-400">Salah cetak kami ganti</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-6">
+                        <div class="flex flex-wrap gap-4 items-center">
+                            <a href="#contact"
+                                class="bg-zipzap-red text-white px-8 py-4 rounded-2xl font-black text-sm uppercase tracking-widest hover:bg-red-700 transition-all shadow-xl shadow-red-200">
+                                Warna Kain
+                            </a>
+                            <a href="#contact"
+                                class="bg-white text-slate-900 border-2 border-slate-900 px-8 py-4 rounded-2xl font-black text-sm uppercase tracking-widest hover:bg-slate-900 hover:text-white transition-all shadow-xl">
+                                Size Chart
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:col-span-5 mt-16 lg:mt-0">
+                    <div class="collage-container">
+                        <div class="absolute -top-10 -right-10 w-64 h-64 bg-red-100 rounded-full blur-3xl opacity-50 -z-10">
+                        </div>
+                        <div class="collage-img img-1">
+                            <img src="{{ asset('storage/site-assets/produk-polo1.jpeg') }}" class="w-full h-full object-cover"
+                                alt="Produksi Polo Shirt Custom Zipzap">
+                            <div class="img-overlay"></div>
+                        </div>
+                        <div class="collage-img img-2">
+                            <img src="{{ asset('storage/site-assets/produk-polo3.jpeg') }}" class="w-full h-full object-cover"
+                                alt="Polo Shirt Bahan Lacoste Premium">
+                            <div class="img-overlay"></div>
+                        </div>
+                        <div class="collage-img img-3">
+                            <img src="{{ asset('storage/site-assets/produk-polo2.jpeg') }}" class="w-full h-full object-cover"
+                                alt="Bordir Polo Shirt Presisi">
+                            <div class="img-overlay"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: How Zipzap Supports Your Needs -->
+    <section class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-2xl sm:text-4xl font-black text-center mb-16 uppercase">
+                Bagaimana <span class="text-zipzap-red">Zipzap</span> Mendukung Kebutuhan Anda
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Left Support -->
+                <div class="space-y-6">
+                    <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
+                        <img src="{{ asset('storage/site-assets/blog-kapasitas-besar.jpeg') }}" class="w-full aspect-video object-cover"
+                            alt="Support Zipzap">
+                    </div>
+                    <div class="text-center md:text-left px-4">
+                        <h3 class="text-xl sm:text-2xl font-bold text-zipzap-red mb-4">Produksi lebih efisien dan cepat
+                            Partai Besar</h3>
+                        <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                            Dapatkan harga spesial dan prioritas produksi bikin polo shirt dengan pemesanan diatas 100 pcs.
+                            Tersedia pilihan bahan Lacoste CVC & Pique berkualitas tinggi dengan jaminan harga terbaik.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Support -->
+                <div class="space-y-6">
+                    <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
+                        <img src="{{ asset('storage/site-assets/blog-pengerjaan-cepat.jpeg') }}" class="w-full aspect-video object-cover"
+                            alt="Production Zipzap">
+                    </div>
+                    <div class="text-center md:text-left px-4">
+                        <h3 class="text-xl sm:text-2xl font-bold text-zipzap-red mb-4">Pengerjaan Polo Shirt Cepat &
+                            Berkualitas</h3>
+                        <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                            Jangan
+                                khawatir, produksi yang cepat diimbangi dengan ketepatan hasil produksi. Bila kurang yakin, kami memberikan garansi jika hasil tidak sesuai
+                            dengan sampel yang disetujui.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Gallery -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h1 class="text-base text-zipzap-red font-semibold tracking-wide uppercase">Galeri Produk</h1>
+                <h2 class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+                    Produk {{ $category->name }} Pilihan
+                </h2>
+                <div class="mt-4 max-w-2xl mx-auto">
+                    <div class="h-1 w-20 bg-zipzap-red mx-auto rounded-full"></div>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                @foreach ($products as $item)
+                    <a href="{{ route('product.show', [$category->slug, $item->slug]) }}"
+                        class="group relative bg-slate-50 rounded-[2.5rem] overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 border border-slate-100 block">
+                        <div class="aspect-[4/5] overflow-hidden">
+                            @if($item->image)
+                                <img src="{{ asset('storage/' . $item->image) }}"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                                    alt="{{ $item->title }}">
+                            @else
+                                <div class="w-full h-full bg-slate-100 flex items-center justify-center text-slate-300">
+                                    <svg class="w-12 h-12" fill="currentColor" viewBox="0 0 24 24"><path d="M19 13H5v-2h14v2z"/></svg>
+                                </div>
+                            @endif
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+                            <h4
+                                class="text-white text-xl font-bold mb-2 translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                                {{ $item->title }}</h4>
+                            <p
+                                class="text-slate-200 text-sm translate-y-4 group-hover:translate-y-0 transition-transform duration-500 delay-75">
+                                {{ $item->short_description }}</p>
+                        </div>
+                    </a>
+                @endforeach
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+
+    <section class="py-24 bg-slate-50 relative overflow-hidden" x-data="{ activeTab: 'polo' }">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h1 class="text-base text-zipzap-red font-semibold tracking-wide uppercase">Pilihan Harga</h1>
+                <h2 class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+                    Daftar Harga Layanan Kami
+                </h2>
+                <div class="mt-4 max-w-2xl mx-auto">
+                    <div class="h-1 w-20 bg-zipzap-red mx-auto rounded-full"></div>
+                </div>
+            </div>
+
+            @include('components.section.pricing-polo')
+
+        </div>
+    </section>
+
+
+    
+
+    <!-- Section 5: Best Printing Choices -->
+    <section class="py-24 bg-white" x-data="{
+        activePrinting: 0,
+        printings: [
+            { id: 0, name: 'Bordir Komputer', img: 'sablon-bordir.jpeg', desc: 'Bordir Komputer menggunakan mesin Jepang, sehingga menghasilkan desain presisi, rapi, and benang yang kuat.' },
+            { id: 1, name: 'Sablon Rubber', img: 'sablon-rubber.jpeg', desc: 'Sablon Rubber merupakan teknik sablon manual dengan jenis tinta dari campuran air and karet. Sablon ini perawatannya mudah, bahkan kita bisa menyetrikanya langsung diatas permukaan sablon.' },
+            { id: 2, name: 'Sablon DTF', img: 'sablon-dtf.jpeg', desc: 'Sablon Direct to Fabric (DTF) merupakan teknik sablon yang mampu mencetak desain model foto and gradasi abstrak.' },
+            ]
+    }">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h1 class="text-base text-zipzap-red font-semibold tracking-wide uppercase">Jenis Sablon</h1>
+                <h2 class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+                    Pilihan Sablon Terbaik
+                </h2>
+                <div class="mt-4 max-w-2xl mx-auto">
+                    <div class="h-1 w-20 bg-zipzap-red mx-auto rounded-full"></div>
+                </div>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-16 items-start">
+                <!-- Left: Interactive List -->
+                <div class="space-y-1">
+                    <template x-for="item in printings" :key="item.id">
+                        <div class="border-b border-slate-100 last:border-0">
+                            <button @click="activePrinting = activePrinting === item.id ? null : item.id"
+                                class="w-full text-left py-4 flex items-center justify-between group transition-all"
+                                :class="activePrinting === item.id ? 'text-zipzap-red' : 'text-slate-900 hover:text-zipzap-red'">
+                                <div class="flex items-center gap-4">
+                                    <span class="text-xl font-bold transition-all"
+                                        :class="activePrinting === item.id ? 'opacity-100' :
+                                            'opacity-0 translate-x-[-10px] group-hover:opacity-50 group-hover:translate-x-0'">+</span>
+                                    <span class="text-lg font-black transition-all"
+                                        :class="activePrinting === item.id ? 'scale-105' : ''" x-text="item.name"></span>
+                                </div>
+                            </button>
+                            <div x-show="activePrinting === item.id" x-collapse class="overflow-hidden">
+                                <p class="pb-6 pl-10 text-slate-500 leading-relaxed text-sm max-w-md" x-text="item.desc">
+                                </p>
+                            </div>
+                        </div>
+                    </template>
+                </div>
+
+                <!-- Right: Dynamic Image Display -->
+                <div class="relative">
+                    <div class="sticky top-32">
+                        <div
+                            class="relative rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white aspect-[4/3] bg-slate-50">
+                            <template x-for="item in printings" :key="item.id">
+                                <div x-show="activePrinting === item.id"
+                                    x-transition:enter="transition ease-out duration-500"
+                                    x-transition:enter-start="opacity-0 scale-95"
+                                    x-transition:enter-end="opacity-100 scale-100"
+                                    x-transition:leave="transition ease-in duration-300"
+                                    x-transition:leave-start="opacity-100 scale-100"
+                                    x-transition:leave-end="opacity-0 scale-95" class="absolute inset-0">
+                                    <img :src="'{{ asset('storage/site-assets') }}/' + item.img" class="w-full h-full object-cover"
+                                        :alt="item.name">
+                                </div>
+                            </template>
+                        </div>
+
+                        <!-- Mini Indicators -->
+                        <div class="mt-8 flex justify-center gap-2">
+                            <template x-for="item in printings" :key="item.id">
+                                <div class="h-1.5 rounded-full transition-all duration-300"
+                                    :class="activePrinting === item.id ? 'w-8 bg-zipzap-red' : 'w-2 bg-slate-200'"></div>
+                            </template>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    @include('components.section.trusted-by', ['hideFloatingCard' => true])
+    @include('components.section.contact-cs2')
+
+@endsection

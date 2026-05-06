@@ -1,0 +1,219 @@
+<?php
+
+use App\Http\Controllers\ProfileController;
+use App\Http\Controllers\Admin\UserController;
+use App\Http\Controllers\Admin\BlogController as AdminBlogController;
+use App\Http\Controllers\Admin\CareerController as AdminCareerController;
+use App\Http\Controllers\BlogController;
+use App\Http\Controllers\CareerController;
+use App\Http\Controllers\Admin\ProductController as AdminProductController;
+use App\Http\Controllers\ProductController;
+use App\Http\Controllers\HomeController;
+use Illuminate\Support\Facades\Route;
+
+Route::get('/', [HomeController::class, 'index']);
+
+Route::get('/about', function () {
+    return view('frontend.about-us.about-us');
+});
+
+Route::get('/blog', [BlogController::class, 'index'])->name('blog.index');
+
+Route::get('/blog/{slug}', [BlogController::class, 'show'])->name('blog.detail');
+
+Route::get('/career', [CareerController::class, 'index'])->name('career.index');
+Route::get('/career/{slug}', [CareerController::class, 'show'])->name('career.show');
+
+
+
+
+
+Route::middleware('auth')->group(function () {
+    Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
+    Route::patch('/profile', [ProfileController::class, 'update'])->name('profile.update');
+    Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
+});
+
+Route::post('/leads', [\App\Http\Controllers\LeadController::class, 'store'])->name('leads.store');
+
+// Admin Panel Routes
+Route::middleware(['auth', 'verified'])->prefix('admin')->group(function () {
+    Route::get('/dashboard', function () {
+        $stats = [
+            'total_blog' => \App\Models\Blog::count(),
+            'total_career' => \App\Models\Career::count(),
+            'total_gallery' => \App\Models\HomeGallery::count(),
+            'total_products' => \App\Models\FeaturedProduct::count(),
+            'total_leads' => \App\Models\Lead::count(),
+            'online_now' => \App\Models\Visitor::where('updated_at', '>=', now()->subMinutes(5))->count(),
+            'today_visitors' => \App\Models\Visitor::whereDate('created_at', today())->count(),
+            'top_countries' => \App\Models\Visitor::whereDate('created_at', today())
+                ->whereNotNull('country')
+                ->select('country', 'country_code', \Illuminate\Support\Facades\DB::raw('count(*) as total'))
+                ->groupBy('country', 'country_code')
+                ->orderByDesc('total')
+                ->take(5)
+                ->get(),
+            'top_pages' => \App\Models\Visitor::whereDate('created_at', today())
+                ->select('path', \Illuminate\Support\Facades\DB::raw('count(*) as total'))
+                ->groupBy('path')
+                ->orderByDesc('total')
+                ->take(5)
+                ->get(),
+            'device_stats' => [
+                'mobile' => \App\Models\Visitor::whereDate('created_at', today())
+                    ->where(function($q) {
+                        $q->where('user_agent', 'like', '%Mobile%')
+                          ->orWhere('user_agent', 'like', '%Android%')
+                          ->orWhere('user_agent', 'like', '%iPhone%');
+                    })->count(),
+                'total' => \App\Models\Visitor::whereDate('created_at', today())->count(),
+            ],
+            'weekly_trend' => \App\Models\Visitor::where('created_at', '>=', now()->subDays(6))
+                ->select(\Illuminate\Support\Facades\DB::raw("DATE(created_at) as date"), \Illuminate\Support\Facades\DB::raw('count(*) as total'))
+                ->groupBy('date')
+                ->orderBy('date')
+                ->get()
+                ->pluck('total', 'date')
+                ->toArray(),
+        ];
+        $recentBlogs = \App\Models\Blog::latest('created_at')->take(5)->get();
+        $recentLeads = \App\Models\Lead::latest('created_at')->take(5)->get();
+        return view('admin.dashboard.index', compact('stats', 'recentBlogs', 'recentLeads'));
+    })->name('admin.dashboard');
+
+    Route::get('/home', [\App\Http\Controllers\Admin\LandingController::class, 'index'])->name('admin.home');
+    Route::post('/home/settings', [\App\Http\Controllers\Admin\LandingController::class, 'updateSettings'])->name('admin.home.settings.update');
+    Route::post('/home/featured-categories', [\App\Http\Controllers\Admin\LandingController::class, 'updateFeaturedCategories'])->name('admin.home.categories.update');
+
+    Route::post('/product/upload', [AdminProductController::class, 'upload'])->name('admin.product.upload');
+    Route::resource('products', AdminProductController::class)->names([
+        'index' => 'admin.product.index',
+        'create' => 'admin.product.create',
+        'store' => 'admin.product.store',
+        'edit' => 'admin.product.edit',
+        'update' => 'admin.product.update',
+        'destroy' => 'admin.product.destroy',
+    ]);
+
+    Route::post('/blog/upload', [AdminBlogController::class, 'upload'])->name('admin.blog.upload');
+    Route::resource('blog', AdminBlogController::class)->names([
+        'index' => 'admin.blog.index',
+        'create' => 'admin.blog.create',
+        'store' => 'admin.blog.store',
+        'edit' => 'admin.blog.edit',
+        'update' => 'admin.blog.update',
+        'destroy' => 'admin.blog.destroy',
+    ]);
+
+    Route::post('/career/upload', [AdminCareerController::class, 'upload'])->name('admin.career.upload');
+    Route::resource('career', AdminCareerController::class)->except(['show'])->names([
+        'index' => 'admin.career.index',
+        'create' => 'admin.career.create',
+        'store' => 'admin.career.store',
+        'edit' => 'admin.career.edit',
+        'update' => 'admin.career.update',
+        'destroy' => 'admin.career.destroy',
+    ]);
+
+    Route::resource('users', UserController::class)->names([
+        'index' => 'admin.users.index',
+        'create' => 'admin.users.create',
+        'store' => 'admin.users.store',
+        'edit' => 'admin.users.edit',
+        'update' => 'admin.users.update',
+        'destroy' => 'admin.users.destroy',
+    ]);
+
+    Route::resource('clients', \App\Http\Controllers\Admin\ClientController::class)->names('admin.clients');
+    Route::resource('features', \App\Http\Controllers\Admin\FeatureController::class)->names('admin.features');
+    Route::resource('home-galleries', \App\Http\Controllers\Admin\HomeGalleryController::class)->names('admin.home-galleries');
+    Route::resource('faqs', \App\Http\Controllers\Admin\FaqController::class)->names('admin.faqs');
+    Route::resource('testimonials', \App\Http\Controllers\Admin\TestimonialController::class)->names('admin.testimonials');
+    Route::get('leads', function (\Illuminate\Http\Request $request) {
+        $query = \App\Models\Lead::latest();
+        if ($request->filled('search')) {
+            $s = $request->search;
+            $query->where(function ($q) use ($s) {
+                $q->where('name', 'like', "%{$s}%")
+                  ->orWhere('institution', 'like', "%{$s}%")
+                  ->orWhere('whatsapp', 'like', "%{$s}%")
+                  ->orWhere('email', 'like', "%{$s}%");
+            });
+        }
+        $leads = $query->paginate(20)->withQueryString();
+        return view('admin.leads.index', compact('leads'));
+    })->name('admin.leads.index');
+    Route::delete('featured-products/{featuredProduct}/image/{index}', [\App\Http\Controllers\Admin\FeaturedProductController::class, 'deleteImage'])->name('admin.featured-products.deleteImage');
+    Route::resource('featured-products', \App\Http\Controllers\Admin\FeaturedProductController::class)->names('admin.featured-products');
+});
+
+require __DIR__ . '/auth.php';
+
+// Marketing Landing Pages (SEO Optimized)
+use App\Http\Controllers\MarketingLandingController;
+Route::name('landing.')->group(function () {
+    Route::get('/konveksi-kaos-jakarta', [MarketingLandingController::class, 'kaos'])->name('kaos');
+    Route::get('/konveksi-polo-jakarta', [MarketingLandingController::class, 'polo'])->name('polo');
+});
+
+// Temporary Route to clear cache on shared hosting
+Route::get('/clear-config', function() {
+    \Illuminate\Support\Facades\Artisan::call('config:clear');
+    \Illuminate\Support\Facades\Artisan::call('cache:clear');
+    \Illuminate\Support\Facades\Artisan::call('view:clear');
+    \Illuminate\Support\Facades\Artisan::call('model:prune', ['--model' => [\App\Models\Visitor::class]]);
+    return "All cache cleared and old visitor data pruned successfully!";
+});
+
+// Temporary Route to Update Database in Hosting (Safe for shared hosting)
+Route::get('/update-db', function() {
+    try {
+        \Illuminate\Support\Facades\Artisan::call('migrate', ['--force' => true]);
+        return "Database berhasil diupdate/migrasi!";
+    } catch (\Exception $e) {
+        return "Gagal update database: " . $e->getMessage();
+    }
+});
+
+// Debug Routes
+Route::get('/clear-view', function() {
+    \Illuminate\Support\Facades\Artisan::call('view:clear');
+    return "View cache cleared!";
+});
+
+Route::get('/debug-time', function() {
+    return [
+        'server_time' => now()->toDateTimeString(),
+        'timezone' => config('app.timezone'),
+        'timestamp' => time(),
+    ];
+});
+
+Route::get('/debug-blog/{slug}', function($slug) {
+    try {
+        $blog = \App\Models\Blog::with('author')->where('slug', $slug)->first();
+        if (!$blog) return "Blog not found: " . $slug;
+        
+        return [
+            'id' => $blog->id,
+            'title' => $blog->title,
+            'published_at' => $blog->published_at?->toDateTimeString(),
+            'now' => now()->toDateTimeString(),
+            'is_published' => $blog->published_at <= now(),
+            'author' => $blog->author?->name ?? 'NULL',
+            'tags_type' => gettype($blog->tags),
+            'tags' => $blog->tags,
+        ];
+    } catch (\Exception $e) {
+        return "Error: " . $e->getMessage() . "\n" . $e->getTraceAsString();
+    }
+});
+
+// Dynamic Product Routes (Placed at the bottom to avoid route conflicts)
+Route::get('/{category}', [ProductController::class, 'index'])
+    ->whereIn('category', ['kaos', 'polo-shirt', 'kemeja'])
+    ->name('product.index');
+Route::get('/{category}/{slug}', [ProductController::class, 'show'])
+    ->whereIn('category', ['kaos', 'polo-shirt', 'kemeja'])
+    ->name('product.show');
