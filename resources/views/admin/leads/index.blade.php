@@ -22,19 +22,23 @@
         </button>
         <button @click="filter = 'company_profile'" :class="filter === 'company_profile' ? 'bg-blue-600 text-white shadow-lg' : 'text-slate-500 hover:bg-slate-50'"
             class="px-5 py-2.5 rounded-xl text-xs font-black uppercase tracking-widest transition-all">
-            Company Profile
+            Company Profile <span class="ml-1 opacity-60">({{ $leads->where('source', 'company_profile')->count() }})</span>
         </button>
         <button @click="filter = 'proposal'" :class="filter === 'proposal' ? 'bg-purple-600 text-white shadow-lg' : 'text-slate-500 hover:bg-slate-50'"
             class="px-5 py-2.5 rounded-xl text-xs font-black uppercase tracking-widest transition-all">
-            Proposal
+            Proposal <span class="ml-1 opacity-60">({{ $leads->where('source', 'proposal')->count() }})</span>
         </button>
-        <button @click="filter = 'contact_form'" :class="filter === 'contact_form' ? 'bg-zipzap-red text-white shadow-lg' : 'text-slate-500 hover:bg-slate-50'"
+        <button @click="filter = 'contact_form'" :class="filter === 'contact_form' ? 'bg-red-600 text-white shadow-lg' : 'text-slate-500 hover:bg-slate-50'"
             class="px-5 py-2.5 rounded-xl text-xs font-black uppercase tracking-widest transition-all">
-            Contact Form
+            Contact Form <span class="ml-1 opacity-60">({{ $leads->where('source', 'contact_form')->count() }})</span>
         </button>
-        <button @click="filter = 'contact_form_ads'" :class="filter === 'contact_form_ads' ? 'bg-zipzap-red text-white shadow-lg' : 'text-slate-500 hover:bg-slate-50'"
+        <button @click="filter = 'ads_kaos'" :class="filter === 'ads_kaos' ? 'bg-red-600 text-white shadow-lg' : 'text-slate-500 hover:bg-slate-50'"
             class="px-5 py-2.5 rounded-xl text-xs font-black uppercase tracking-widest transition-all">
-            Contact Form Ads
+            Ads Kaos <span class="ml-1 opacity-60">({{ $leads->where('source', 'ads_kaos')->count() }})</span>
+        </button>
+        <button @click="filter = 'ads_polo'" :class="filter === 'ads_polo' ? 'bg-red-600 text-white shadow-lg' : 'text-slate-500 hover:bg-slate-50'"
+            class="px-5 py-2.5 rounded-xl text-xs font-black uppercase tracking-widest transition-all">
+            Ads Polo <span class="ml-1 opacity-60">({{ $leads->where('source', 'ads_polo')->count() }})</span>
         </button>
     </div>
 
@@ -75,8 +79,12 @@
                                 <span class="inline-flex items-center px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest bg-blue-50 text-blue-600">Company Profile</span>
                             @elseif($lead->source === 'proposal')
                                 <span class="inline-flex items-center px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest bg-purple-50 text-purple-600">Proposal</span>
+                            @elseif($lead->source === 'ads_polo')
+                                <span class="inline-flex items-center px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest bg-red-50 text-zipzap-red">Ads Polo</span>
+                            @elseif($lead->source === 'ads_kaos')
+                                <span class="inline-flex items-center px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest bg-red-50 text-zipzap-red">Ads Kaos</span>
                             @elseif($lead->source === 'contact_form_ads')
-                                <span class="inline-flex items-center px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest bg-red-50 text-zipzap-red">Contact Form Ads</span>
+                                <span class="inline-flex items-center px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest bg-red-50 text-zipzap-red">Ads Form</span>
                             @else
                                 <span class="inline-flex items-center px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest bg-red-50 text-zipzap-red">Contact Form</span>
                             @endif

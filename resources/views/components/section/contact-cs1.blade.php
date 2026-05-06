@@ -98,7 +98,7 @@
                                         name: this.nama,
                                         institution: this.perusahaan,
                                         whatsapp: this.whatsapp,
-                                        source: 'contact_form_ads',
+                                        source: 'contact_form',
                                         metadata: {
                                             wilayah: this.wilayah,
                                             jenis_order: this.jenisOrder,
@@ -148,7 +148,9 @@
                             <!-- WhatsApp Number -->
                             <div class="space-y-1">
                                 <label for="contact_whatsapp" class="text-[11px] font-bold text-slate-900 uppercase tracking-wider ml-1">Nomor WhatsApp</label>
-                                <input id="contact_whatsapp" type="tel" x-model="whatsapp" placeholder="Contoh: 08123456789" required
+                                <input id="contact_whatsapp" type="tel" x-model="whatsapp" 
+                                    @input="whatsapp = whatsapp.replace(/[^0-9]/g, '')"
+                                    placeholder="Contoh: 08123456789" required
                                     class="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-2.5 outline-none focus:border-zipzap-red focus:bg-white placeholder:text-slate-400 transition-all text-sm">
                             </div>
 

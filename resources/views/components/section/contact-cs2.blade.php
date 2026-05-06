@@ -74,6 +74,7 @@
                     <form x-data="{
                         nama: '',
                         perusahaan: '',
+                        whatsapp: '',
                         wilayah: '',
                         jenisOrder: '',
                         jumlahPcs: '',
@@ -96,7 +97,8 @@
                                     body: JSON.stringify({
                                         name: this.nama,
                                         institution: this.perusahaan,
-                                        source: 'contact_form_ads',
+                                        whatsapp: this.whatsapp,
+                                        source: 'contact_form',
                                         metadata: {
                                             wilayah: this.wilayah,
                                             jenis_order: this.jenisOrder,
@@ -107,7 +109,7 @@
                                 });
 
                                 if (response.ok) {
-                                    const phone = '{{ $settings['whatsapp'] ?? '628562785299' }}';
+                                    const phone = '{{ $settings['whatsapp'] ?? '6282136949734' }}';
                                     const kebutuhanMsg = this.kebutuhanProduksi ? `\n\nDetail Kebutuhan Produksi:\n${this.kebutuhanProduksi}` : '';
                                     const text = `Halo tim Zipzap!\n\nPerkenalkan saya *${this.nama}* dari *${this.perusahaan}*, wilayah *${this.wilayah}*.\nSaya tertarik untuk order *${this.jenisOrder}* dengan jumlah *${this.jumlahPcs}*.${kebutuhanMsg}\n\nTerima kasih.`;
                                     
@@ -116,6 +118,7 @@
                                     // Reset form before redirect
                                     this.nama = '';
                                     this.perusahaan = '';
+                                    this.whatsapp = '';
                                     this.wilayah = '';
                                     this.jenisOrder = '';
                                     this.jumlahPcs = '';
@@ -136,30 +139,39 @@
                         
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                             <!-- Full Width Name -->
-                            <div class="space-y-1 sm:col-span-2">
-                                <label for="contact_nama_2" class="text-[11px] font-bold text-slate-900 uppercase tracking-wider ml-1">Nama Lengkap</label>
-                                <input id="contact_nama_2" type="text" x-model="nama" placeholder="" required
+                            <div class="space-y-1">
+                                <label for="contact_nama" class="text-[11px] font-bold text-slate-900 uppercase tracking-wider ml-1">Nama Lengkap</label>
+                                <input id="contact_nama" type="text" x-model="nama" placeholder="" required
+                                    class="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-2.5 outline-none focus:border-zipzap-red focus:bg-white placeholder:text-slate-400 transition-all text-sm">
+                            </div>
+
+                            <!-- WhatsApp Number -->
+                            <div class="space-y-1">
+                                <label for="contact_whatsapp" class="text-[11px] font-bold text-slate-900 uppercase tracking-wider ml-1">Nomor WhatsApp</label>
+                                <input id="contact_whatsapp" type="tel" x-model="whatsapp" 
+                                    @input="whatsapp = whatsapp.replace(/[^0-9]/g, '')"
+                                    placeholder="Contoh: 08123456789" required
                                     class="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-2.5 outline-none focus:border-zipzap-red focus:bg-white placeholder:text-slate-400 transition-all text-sm">
                             </div>
 
                             <!-- Company and Location (sejajar) -->
                             <div class="space-y-1">
-                                <label for="contact_perusahaan_2" class="text-[11px] font-bold text-slate-900 uppercase tracking-wider ml-1">Perusahaan / Instansi</label>
-                                <input id="contact_perusahaan_2" type="text" x-model="perusahaan" placeholder="" required
+                                <label for="contact_perusahaan" class="text-[11px] font-bold text-slate-900 uppercase tracking-wider ml-1">Perusahaan / Instansi</label>
+                                <input id="contact_perusahaan" type="text" x-model="perusahaan" placeholder="" required
                                     class="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-2.5 outline-none focus:border-zipzap-red focus:bg-white placeholder:text-slate-400 transition-all text-sm">
                             </div>
 
                             <div class="space-y-1">
-                                <label for="contact_wilayah_2" class="text-[11px] font-bold text-slate-900 uppercase tracking-wider ml-1">Wilayah / Kota</label>
-                                <input id="contact_wilayah_2" type="text" x-model="wilayah" placeholder="" required
+                                <label for="contact_wilayah" class="text-[11px] font-bold text-slate-900 uppercase tracking-wider ml-1">Wilayah / Kota</label>
+                                <input id="contact_wilayah" type="text" x-model="wilayah" placeholder="" required
                                     class="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-2.5 outline-none focus:border-zipzap-red focus:bg-white placeholder:text-slate-400 transition-all text-sm">
                             </div>
 
                             <!-- Jenis Order and Jumlah Pcs (sejajar) -->
                             <div class="space-y-1">
-                                <label for="contact_jenis_order_2" class="text-[11px] font-bold text-slate-900 uppercase tracking-wider ml-1">Jenis Order</label>
+                                <label for="contact_jenis_order" class="text-[11px] font-bold text-slate-900 uppercase tracking-wider ml-1">Jenis Order</label>
                                 <div class="relative">
-                                    <select id="contact_jenis_order_2" x-model="jenisOrder" required
+                                    <select id="contact_jenis_order" x-model="jenisOrder" required
                                         class="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-2.5 outline-none focus:border-zipzap-red focus:bg-white appearance-none transition-all text-sm"
                                         style="background-image: none;">
                                         <option value="" disabled selected>Pilih Jenis Order</option>
@@ -174,9 +186,9 @@
                             </div>
 
                             <div class="space-y-1">
-                                <label for="contact_jumlah_pcs_2" class="text-[11px] font-bold text-slate-900 uppercase tracking-wider ml-1">Jumlah Pesanan (Pcs)</label>
+                                <label for="contact_jumlah_pcs" class="text-[11px] font-bold text-slate-900 uppercase tracking-wider ml-1">Jumlah Pesanan (Pcs)</label>
                                 <div class="relative">
-                                    <select id="contact_jumlah_pcs_2" x-model="jumlahPcs" required
+                                    <select id="contact_jumlah_pcs" x-model="jumlahPcs" required
                                         class="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-2.5 outline-none focus:border-zipzap-red focus:bg-white appearance-none transition-all text-sm"
                                         style="background-image: none;">
                                         <option value="" disabled selected>Pilih Jumlah Pcs</option>
@@ -194,8 +206,8 @@
                         </div>
 
                         <div class="space-y-1">
-                            <label for="contact_kebutuhan_2" class="text-[11px] font-bold text-slate-900 uppercase tracking-wider ml-1">Kebutuhan Produksi</label>
-                            <textarea id="contact_kebutuhan_2" x-model="kebutuhanProduksi" placeholder="" rows="2"
+                            <label for="contact_kebutuhan" class="text-[11px] font-bold text-slate-900 uppercase tracking-wider ml-1">Kebutuhan Produksi</label>
+                            <textarea id="contact_kebutuhan" x-model="kebutuhanProduksi" placeholder="" rows="2"
                                 class="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-2.5 outline-none focus:border-zipzap-red focus:bg-white placeholder:text-slate-400 transition-all resize-none text-sm"></textarea>
                         </div>
 

@@ -294,6 +294,12 @@
                                     <span class="text-[9px] font-black text-blue-600 bg-blue-50 px-2 py-1 rounded-lg uppercase">Compro</span>
                                 @elseif($lead->source === 'proposal')
                                     <span class="text-[9px] font-black text-purple-600 bg-purple-50 px-2 py-1 rounded-lg uppercase">Proposal</span>
+                                @elseif($lead->source === 'ads_polo')
+                                    <span class="text-[9px] font-black text-red-600 bg-red-50 px-2 py-1 rounded-lg uppercase">Ads Polo</span>
+                                @elseif($lead->source === 'ads_kaos')
+                                    <span class="text-[9px] font-black text-red-600 bg-red-50 px-2 py-1 rounded-lg uppercase">Ads Kaos</span>
+                                @elseif($lead->source === 'contact_form_ads')
+                                    <span class="text-[9px] font-black text-red-600 bg-red-50 px-2 py-1 rounded-lg uppercase">Ads Form</span>
                                 @else
                                     <span class="text-[9px] font-black text-red-600 bg-red-50 px-2 py-1 rounded-lg uppercase">Contact</span>
                                 @endif

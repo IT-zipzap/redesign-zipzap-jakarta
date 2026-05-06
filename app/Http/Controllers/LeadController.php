@@ -9,9 +9,13 @@ class LeadController extends Controller
 {
     public function store(Request $request)
     {
+        \Log::info('Incoming Lead Request:', $request->all());
+
         $request->validate([
             'name' => 'required|string|max:255',
-            'source' => 'required|in:company_profile,proposal,contact_form,contact_form_ads',
+            'whatsapp' => 'required|string|regex:/^[0-9]+$/|min:5|max:15',
+            'institution' => 'nullable|string|max:255',
+            'source' => 'required|in:company_profile,proposal,contact_form,contact_form_ads,ads_polo,ads_kaos',
         ]);
 
         $lead = Lead::create([

@@ -1023,7 +1023,7 @@
     </section>
 
     <!-- 8. Form Section  -->
-    @include('components.section.contact-cs1')
+    @include('components.section.contact-ads-kaos')
 
 
     <!-- 9. Testimonials (Stand-alone from components/section/testimonials.blade.php) -->
@@ -1870,5 +1870,17 @@
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function(e) { e.preventDefault(); const target = document.querySelector(this.getAttribute('href')); if (target) { target.scrollIntoView({ behavior: 'smooth' }); } });
         });
+    </script>
+@endpush
+
+@push('meta_scripts')
+    <!-- Google Ads Campaign: Kaos -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17824863186"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'AW-17824863186');
     </script>
 @endpush
