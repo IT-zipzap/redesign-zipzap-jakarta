@@ -124,7 +124,12 @@
                                     this.jumlahPcs = '';
                                     this.kebutuhanProduksi = '';
 
-                                    window.location.href = url;
+                                    // Trigger Google Ads Conversion if code is installed
+                                    if (typeof gtag_report_conversion === 'function') {
+                                        gtag_report_conversion(url);
+                                    } else {
+                                        window.location.href = url;
+                                    }
                                 } else {
                                     alert('Maaf, terjadi kesalahan. Silakan coba lagi.');
                                 }

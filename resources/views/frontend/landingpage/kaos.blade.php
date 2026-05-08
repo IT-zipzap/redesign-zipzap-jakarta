@@ -1875,12 +1875,43 @@
 
 @push('meta_scripts')
     <!-- Google Ads Campaign: Kaos -->
+    
+    <!-- 1. KODE DASAR GOOGLE ADS (Global Site Tag) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17824863186"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
-
         gtag('config', 'AW-17824863186');
+
+        // [STATUS: AKTIF] Pelacakan Otomatis saat pengunjung masuk ke halaman
+        gtag('event', 'conversion', {
+            'send_to': 'AW-17824863186',
+        });
+    </script>
+
+    <!-- 2. PELACAK TOMBOL WHATSAPP (METODE KLIK) - STATUS: SIAP DIGUNAKAN -->
+    <!-- (Jika ingin beralih ke pelacakan klik, cukup ganti 'PASTE_ID_DI_SINI' dengan ID dari Google Ads) -->
+    <script>
+    function gtag_report_conversion(url) {
+        var callback = function () {
+            if (typeof(url) != 'undefined') {
+                window.location = url;
+            }
+        };
+        
+        /* Ganti placeholder di bawah ini untuk mengaktifkan pelacakan klik */
+        const clickID = 'PASTE_ID_KLIK_DI_SINI'; 
+
+        if (clickID !== 'PASTE_ID_KLIK_DI_SINI') {
+            gtag('event', 'conversion', {
+                'send_to': clickID,
+                'event_callback': callback
+            });
+        } else {
+            callback(); // Langsung buka WA jika ID belum diisi
+        }
+        return false;
+    }
     </script>
 @endpush
