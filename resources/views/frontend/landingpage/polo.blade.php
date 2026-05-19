@@ -3,6 +3,26 @@
 @section('title', 'Konveksi Polo Jakarta - Vendor Polo Shirt Custom Premium | Zipzap')
 @section('meta_description', 'Cari vendor konveksi polo Jakarta untuk seragam kantor? Zipzap menyediakan polo shirt custom berkualitas premium dengan pengerjaan cepat & garansi 100%. Pesan sekarang!')
 
+@push('meta')
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MCRMKCKN');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18170723094"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-18170723094');
+</script>
+@endpush
+
 @push('preloads')
     <link rel="preload" as="image" href="{{ asset('storage/site-assets/section-polo.webp') }}" fetchpriority="high">
 @endpush
@@ -69,6 +89,11 @@
 @endpush
 
 @section('content')
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MCRMKCKN"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
     <!-- 1. Navbar -->
     <div class="fixed top-4 inset-x-0 z-50 flex justify-center pointer-events-none transition-all duration-300"
         x-data="{ open: false }" @click.away="open = false">
@@ -1833,50 +1858,4 @@
     </script>
 @endpush
 
-@push('meta_scripts')
-    <!-- Google Ads Campaign: Polo -->
-    
-    <!-- 1. KODE DASAR GOOGLE ADS (Global Site Tag) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-716271965"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'AW-716271965');
 
-        // [STATUS: AKTIF] Pelacakan Otomatis saat pengunjung masuk ke halaman
-        gtag('event', 'conversion', {
-            'send_to': 'AW-716271965/fMkzCMGXg6kcEN3ixdUC',
-            'value': 1.0,
-            'currency': 'IDR'
-        });
-        gtag('event', 'conversion', {
-            'send_to': 'AW-716271965/PUSjCN3SwLEBEN3ixdUC'
-        });
-    </script>
-
-    <!-- 2. PELACAK TOMBOL WHATSAPP (METODE KLIK) - STATUS: SIAP DIGUNAKAN -->
-    <!-- (Jika ingin beralih ke pelacakan klik, cukup ganti 'PASTE_ID_DI_SINI' dengan ID dari Google Ads) -->
-    <script>
-    function gtag_report_conversion(url) {
-        var callback = function () {
-            if (typeof(url) != 'undefined') {
-                window.location = url;
-            }
-        };
-        
-        /* Ganti placeholder di bawah ini untuk mengaktifkan pelacakan klik */
-        const clickID = 'PASTE_ID_KLIK_DI_SINI'; 
-
-        if (clickID !== 'PASTE_ID_KLIK_DI_SINI') {
-            gtag('event', 'conversion', {
-                'send_to': clickID,
-                'event_callback': callback
-            });
-        } else {
-            callback(); // Langsung buka WA jika ID belum diisi
-        }
-        return false;
-    }
-    </script>
-@endpush
