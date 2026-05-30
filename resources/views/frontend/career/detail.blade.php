@@ -1,7 +1,7 @@
 @extends('layout.frontend')
 
 @section('title', $career->title . ' - Karir di Zipzap')
-
+@section('meta_description', $settings['seo_career_detail_description'] ?? 'Bergabung dengan tim Zipzap Corporation. Temukan peluang karir terbaik di dunia konveksi dan garment untuk berkembang bersama kami.')
 @push('css')
     <style>
         /* Article Content Styling (Mirroring Blog for consistency) */

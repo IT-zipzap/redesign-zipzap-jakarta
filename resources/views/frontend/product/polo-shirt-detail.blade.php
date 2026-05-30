@@ -1,7 +1,7 @@
 @extends('layout.frontend')
 
-@section('title', 'Detail Produk Polo Shirt Custom Bordir Premium - Zipzap')
-@section('meta_description', 'Produksi polo shirt custom eksklusif dengan pilihan bahan Lacoste terbaik dan bordir presisi. Cocok untuk seragam kantor dan apparel brand.')
+@section('title', $settings['seo_polo_detail_title'] ?? 'Detail Produk Polo Shirt Custom Bordir Premium - Zipzap')
+@section('meta_description', $settings['seo_polo_detail_description'] ?? 'Produksi polo shirt custom eksklusif dengan pilihan bahan Lacoste terbaik dan bordir presisi. Cocok untuk seragam kantor dan apparel brand.')
 
 @section('content')
     <!-- Breadcrumb Navigation -->

@@ -28,39 +28,46 @@ class TrackVisitor
                 $country = null;
                 $countryCode = null;
 
-                // Check if we already know this IP's country
-                $cached = Visitor::where('ip_address', $ip)
-                                ->whereNotNull('country')
-                                ->latest()
-                                ->first();
+                // Use cache to prevent hammering the DB for the same session and path within 5 minutes
+                $cacheKey = 'visitor_' . md5($request->session()->getId() . '_' . $request->path());
+                
+                if (!\Illuminate\Support\Facades\Cache::has($cacheKey)) {
+                    // Check if we already know this IP's country
+                    $cached = Visitor::where('ip_address', $ip)
+                                    ->whereNotNull('country')
+                                    ->latest()
+                                    ->first();
 
-                if ($cached) {
-                    $country = $cached->country;
-                    $countryCode = $cached->country_code;
-                } elseif ($ip !== '127.0.0.1' && $ip !== '::1') {
-                    // Fetch from API (with short timeout to not slow down user)
-                    $response = \Illuminate\Support\Facades\Http::timeout(2)
-                                ->get("http://ip-api.com/json/{$ip}?fields=status,country,countryCode");
-                    
-                    if ($response->successful() && $response->json('status') === 'success') {
-                        $country = $response->json('country');
-                        $countryCode = $response->json('countryCode');
+                    if ($cached) {
+                        $country = $cached->country;
+                        $countryCode = $cached->country_code;
+                    } elseif ($ip !== '127.0.0.1' && $ip !== '::1') {
+                        // Fetch from API (with short timeout to not slow down user)
+                        $response = \Illuminate\Support\Facades\Http::timeout(2)
+                                    ->get("http://ip-api.com/json/{$ip}?fields=status,country,countryCode");
+                        
+                        if ($response->successful() && $response->json('status') === 'success') {
+                            $country = $response->json('country');
+                            $countryCode = $response->json('countryCode');
+                        }
                     }
-                }
 
-                Visitor::updateOrCreate(
-                    [
-                        'session_id' => $request->session()->getId(),
-                        'ip_address' => $ip,
-                    ],
-                    [
-                        'country' => $country,
-                        'country_code' => $countryCode,
-                        'user_agent' => $request->userAgent(),
-                        'path' => $request->path(),
-                        'updated_at' => now(),
-                    ]
-                );
+                    Visitor::updateOrCreate(
+                        [
+                            'session_id' => $request->session()->getId(),
+                            'ip_address' => $ip,
+                        ],
+                        [
+                            'country' => $country,
+                            'country_code' => $countryCode,
+                            'user_agent' => $request->userAgent(),
+                            'path' => $request->path(),
+                            'updated_at' => now(),
+                        ]
+                    );
+
+                    \Illuminate\Support\Facades\Cache::put($cacheKey, true, now()->addMinutes(5));
+                }
             } catch (\Exception $e) {
                 // Silently fail to not interrupt user experience if DB is locked or session not ready
                 \Log::warning('TrackVisitor failed: ' . $e->getMessage());

@@ -74,7 +74,7 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
                             d="M5 13l4 4L19 7"></path>
                     </svg>
-                    <span class="text-slate-700 font-semibold text-sm">Minimal order 36 pcs</span>
+                    <span class="text-slate-700 font-semibold text-sm">Minimal order 100 pcs</span>
                 </li>
             </ul>
 

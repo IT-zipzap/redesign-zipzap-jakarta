@@ -66,7 +66,7 @@ class BlogController extends Controller
             ->where('id', '!=', $blog->id)
             ->select('id', 'title', 'slug', 'image', 'published_at')
             ->latest('published_at')
-            ->limit(4)
+            ->limit(3)
             ->get();
 
         // Collect all unique tags from published blogs

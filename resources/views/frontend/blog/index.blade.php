@@ -1,7 +1,7 @@
 @extends('layout.frontend')
 
-@section('title', 'Blog & Edukasi - Zipzap Custom Clothing')
-@section('meta_description', 'Baca kumpulan artikel menarik seputar dunia fashion, tips memilih bahan kaos, tren konveksi terbaru, dan update dari Zipzap Corporation.')
+@section('title', $settings['seo_blog_title'] ?? 'Blog & Edukasi - Zipzap Custom Clothing')
+@section('meta_description', $settings['seo_blog_description'] ?? 'Baca kumpulan artikel menarik seputar dunia fashion, tips memilih bahan kaos, tren konveksi terbaru, dan update dari Zipzap Corporation.')
 
 @push('meta')
 <script type="application/ld+json">

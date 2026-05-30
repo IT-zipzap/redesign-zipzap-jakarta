@@ -28,14 +28,15 @@
                     <img src="{{ asset('storage/logos/logo_dinavbar.webp') }}" alt="Zipzap Logo" class="w-full h-auto">
                 </div>
                 <!-- Mini Logo for collapsed sidebar -->
-                <div class="bg-zipzap-red p-2 rounded-xl flex items-center justify-center shrink-0" x-show="!sidebarOpen">
-                    <span class="text-white font-black text-xs leading-none">ZZ</span>
+                <div class="flex items-center justify-center shrink-0 w-10 h-10 ml-1" x-show="!sidebarOpen">
+                    <img src="{{ asset('storage/logos/logo_ditabbrowser.webp') }}" alt="Zipzap Icon" class="w-full h-full object-contain">
                 </div>
             </div>
 
             <!-- Navigation Menu -->
             <nav class="space-y-2">
-                <p class="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em] mb-4 px-2" x-show="sidebarOpen">Menu Utama</p>
+                <!-- GROUP: STATISTIK -->
+                <p class="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em] mb-2 px-2" x-show="sidebarOpen">Statistik</p>
                 
                 <!-- Dashboard -->
                 <a href="/admin/dashboard" class="flex items-center p-3 text-sm font-bold rounded-xl transition-all {{ Request::is('admin/dashboard') ? 'bg-red-50 text-zipzap-red shadow-sm' : 'text-slate-500 hover:bg-slate-50 hover:text-zipzap-red' }}">
@@ -43,28 +44,71 @@
                     <span class="ml-3" x-show="sidebarOpen">Dashboard</span>
                 </a>
 
+                <!-- Data Leads -->
+                @if(in_array(Auth::user()->role, ['admin', 'admin_sales']))
+                <a href="{{ route('admin.leads.index') }}" class="flex items-center p-3 text-sm font-bold rounded-xl transition-all {{ Request::is('admin/leads*') ? 'bg-red-50 text-zipzap-red shadow-sm' : 'text-slate-500 hover:bg-slate-50 hover:text-zipzap-red' }}">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+                    <span class="ml-3" x-show="sidebarOpen">Data Leads</span>
+                </a>
+                @endif
+
+                <!-- GROUP: KONTEN WEB -->
+                @if(in_array(Auth::user()->role, ['admin', 'editor']))
+                <div class="pt-4">
+                    <p class="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em] mb-2 px-2" x-show="sidebarOpen">Konten Web</p>
+                </div>
+                @endif
+                
                 <!-- Beranda (Multi-Section) -->
+                @if(Auth::user()->role === 'admin')
                 <a href="/admin/home" class="flex items-center p-3 text-sm font-bold rounded-xl transition-all {{ Request::is('admin/home*') ? 'bg-red-50 text-zipzap-red shadow-sm' : 'text-slate-500 hover:bg-slate-50 hover:text-zipzap-red' }}">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
                     <span class="ml-3" x-show="sidebarOpen">Beranda</span>
                 </a>
+                @endif
+
+                <!-- Landing Page -->
+                @if(Auth::user()->role === 'admin')
+                <a href="{{ route('admin.landing-page.edit', 'kaos') }}" class="flex items-center p-3 text-sm font-bold rounded-xl transition-all {{ Request::is('admin/landing-page*') ? 'bg-red-50 text-zipzap-red shadow-sm' : 'text-slate-500 hover:bg-slate-50 hover:text-zipzap-red' }}">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>
+                    <span class="ml-3" x-show="sidebarOpen">Landing Page</span>
+                </a>
+                @endif
 
                 <!-- Produk -->
+                @if(Auth::user()->role === 'admin')
                 <a href="{{ route('admin.product.index') }}" class="flex items-center p-3 text-sm font-bold rounded-xl transition-all {{ Request::is('admin/product*') || Request::is('admin/products*') ? 'bg-red-50 text-zipzap-red shadow-sm' : 'text-slate-500 hover:bg-slate-50 hover:text-zipzap-red' }}">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
                     <span class="ml-3" x-show="sidebarOpen">Produk</span>
                 </a>
+                @endif
 
                 <!-- Blog -->
+                @if(in_array(Auth::user()->role, ['admin', 'editor']))
                 <a href="{{ route('admin.blog.index') }}" class="flex items-center p-3 text-sm font-bold rounded-xl transition-all {{ Request::is('admin/blog*') ? 'bg-red-50 text-zipzap-red shadow-sm' : 'text-slate-500 hover:bg-slate-50 hover:text-zipzap-red' }}">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10l4 4v10a2 2 0 01-2 2z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 2v6h6"/></svg>
                     <span class="ml-3" x-show="sidebarOpen">Blog</span>
                 </a>
+                @endif
 
                 <!-- Karir -->
+                @if(in_array(Auth::user()->role, ['admin', 'editor']))
                 <a href="{{ route('admin.career.index') }}" class="flex items-center p-3 text-sm font-bold rounded-xl transition-all {{ Request::is('admin/career*') ? 'bg-red-50 text-zipzap-red shadow-sm' : 'text-slate-500 hover:bg-slate-50 hover:text-zipzap-red' }}">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
                     <span class="ml-3" x-show="sidebarOpen">Karir</span>
+                </a>
+                @endif
+
+                <!-- GROUP: PENGATURAN -->
+                @if(Auth::user()->role === 'admin')
+                <div class="pt-4">
+                    <p class="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em] mb-2 px-2" x-show="sidebarOpen">Pengaturan</p>
+                </div>
+
+                <!-- SEO & Tracking -->
+                <a href="{{ route('admin.seo.index') }}" class="flex items-center p-3 text-sm font-bold rounded-xl transition-all {{ Request::is('admin/seo*') ? 'bg-red-50 text-zipzap-red shadow-sm' : 'text-slate-500 hover:bg-slate-50 hover:text-zipzap-red' }}">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                    <span class="ml-3" x-show="sidebarOpen">SEO & Tracking</span>
                 </a>
 
                 <!-- Manajemen User -->
@@ -72,12 +116,7 @@
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h-1c-2.21 0-4-1.79-4-4v-2c0-1.1.9-2 2-2h2c1.1 0 2 .9 2 2v2c0 2.21-1.79 4-4 4zm-5-9c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zM7 13c-2.21 0-4 1.79-4 4v3h8v-3c0-2.21-1.79-4-4-4z"/></svg>
                     <span class="ml-3" x-show="sidebarOpen">Manajemen User</span>
                 </a>
-
-                <!-- Data Leads -->
-                <a href="{{ route('admin.leads.index') }}" class="flex items-center p-3 text-sm font-bold rounded-xl transition-all {{ Request::is('admin/leads*') ? 'bg-red-50 text-zipzap-red shadow-sm' : 'text-slate-500 hover:bg-slate-50 hover:text-zipzap-red' }}">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
-                    <span class="ml-3" x-show="sidebarOpen">Data Leads</span>
-                </a>
+                @endif
             </nav>
 
             <!-- Bottom Section -->
@@ -120,7 +159,12 @@
             <div class="flex items-center gap-4">
                 <div class="text-right hidden sm:block">
                     <p class="text-xs font-bold text-slate-900">{{ Auth::user()->name }}</p>
-                    <p class="text-[10px] text-slate-400">Super Admin</p>
+                    <p class="text-[10px] text-slate-400">
+                        @if(Auth::user()->role === 'admin') Super Admin 
+                        @elseif(Auth::user()->role === 'editor') Editor
+                        @elseif(Auth::user()->role === 'admin_sales') Admin Sales
+                        @endif
+                    </p>
                 </div>
                 <div class="w-10 h-10 rounded-xl bg-slate-200 flex items-center justify-center text-slate-500 font-bold border-2 border-white shadow-sm">
                     {{ substr(Auth::user()->name, 0, 1) }}

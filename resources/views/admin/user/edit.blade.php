@@ -43,19 +43,26 @@
             <!-- Role -->
             <div class="space-y-4 text-left">
                 <label class="text-xs font-black text-slate-400 uppercase tracking-widest px-1">Role / Hak Akses</label>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
                     <label class="relative flex items-center gap-3 p-4 bg-slate-50 border border-slate-200 rounded-2xl cursor-pointer hover:bg-white hover:border-zipzap-red transition-all group has-[:checked]:border-zipzap-red has-[:checked]:bg-white has-[:checked]:ring-4 has-[:checked]:ring-red-500/10">
                         <input type="radio" name="role" value="admin" class="w-5 h-5 text-zipzap-red border-slate-300 focus:ring-zipzap-red outline-none" {{ old('role', $user->role) == 'admin' ? 'checked' : '' }}>
                         <div class="flex flex-col">
                             <span class="text-sm font-bold text-slate-700 group-hover:text-zipzap-red">Super Admin</span>
-                            <span class="text-[10px] text-slate-400">Akses penuh ke semua fitur.</span>
+                            <span class="text-[10px] text-slate-400">Akses penuh semua fitur.</span>
                         </div>
                     </label>
                     <label class="relative flex items-center gap-3 p-4 bg-slate-50 border border-slate-200 rounded-2xl cursor-pointer hover:bg-white hover:border-zipzap-red transition-all group has-[:checked]:border-zipzap-red has-[:checked]:bg-white has-[:checked]:ring-4 has-[:checked]:ring-red-500/10">
                         <input type="radio" name="role" value="editor" class="w-5 h-5 text-zipzap-red border-slate-300 focus:ring-zipzap-red outline-none" {{ old('role', $user->role) == 'editor' ? 'checked' : '' }}>
                         <div class="flex flex-col">
                             <span class="text-sm font-bold text-slate-700 group-hover:text-zipzap-red">Editor</span>
-                            <span class="text-[10px] text-slate-400">Hanya akses Blog & Karir.</span>
+                            <span class="text-[10px] text-slate-400">Akses Blog & Karir.</span>
+                        </div>
+                    </label>
+                    <label class="relative flex items-center gap-3 p-4 bg-slate-50 border border-slate-200 rounded-2xl cursor-pointer hover:bg-white hover:border-zipzap-red transition-all group has-[:checked]:border-zipzap-red has-[:checked]:bg-white has-[:checked]:ring-4 has-[:checked]:ring-red-500/10">
+                        <input type="radio" name="role" value="admin_sales" class="w-5 h-5 text-zipzap-red border-slate-300 focus:ring-zipzap-red outline-none" {{ old('role', $user->role) == 'admin_sales' ? 'checked' : '' }}>
+                        <div class="flex flex-col">
+                            <span class="text-sm font-bold text-slate-700 group-hover:text-zipzap-red">Admin Sales</span>
+                            <span class="text-[10px] text-slate-400">Akses Data Leads.</span>
                         </div>
                     </label>
                 </div>

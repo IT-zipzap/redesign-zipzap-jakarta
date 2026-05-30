@@ -1,7 +1,7 @@
 @extends('layout.marketing')
 
-@section('title', 'Konveksi Polo Jakarta - Vendor Polo Shirt Custom Premium | Zipzap')
-@section('meta_description', 'Cari vendor konveksi polo Jakarta untuk seragam kantor? Zipzap menyediakan polo shirt custom berkualitas premium dengan pengerjaan cepat & garansi 100%. Pesan sekarang!')
+@section('title', $settings['seo_landing_polo_title'] ?? 'Konveksi Polo Jakarta - Vendor Polo Shirt Custom Premium | Zipzap')
+@section('meta_description', $settings['seo_landing_polo_description'] ?? 'Cari vendor konveksi polo Jakarta untuk seragam kantor? Zipzap menyediakan polo shirt custom berkualitas premium dengan pengerjaan cepat & garansi 100%. Pesan sekarang!')
 
 @push('meta')
 <!-- Google Tag Manager -->
@@ -159,7 +159,57 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </div>
 
     <!-- 2. Hero Section  -->
-        <section id="beranda" class="relative bg-white pt-24 lg:pt-28 pb-4 lg:pb-6 overflow-hidden">
+        <section id="beranda" class="relative bg-white pt-24 lg:pt-28 pb-4 lg:pb-6 overflow-hidden"
+            x-data="{
+                showModal: false,
+                activeSource: '',
+                leadName: '',
+                leadInstitution: '',
+                leadWhatsapp: '',
+                leadEmail: '',
+                isSubmitting: false,
+                submitted: false,
+                downloadLink: '',
+                openModal(source) {
+                    this.activeSource = source;
+                    this.showModal = true;
+                    this.submitted = false;
+                    this.downloadLink = '';
+                },
+                async submitLead() {
+                    if (!this.leadName || !this.leadWhatsapp) return;
+                    this.isSubmitting = true;
+                    try {
+                        const res = await fetch('/leads', {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json', 'X-CSRF-TOKEN': '{{ csrf_token() }}' },
+                            body: JSON.stringify({
+                                name: this.leadName,
+                                institution: this.leadInstitution,
+                                whatsapp: this.leadWhatsapp,
+                                email: this.leadEmail,
+                                source: this.activeSource
+                            })
+                        });
+                        const data = await res.json();
+                        if (data.success && data.link) {
+                            this.downloadLink = data.link;
+                            this.submitted = true;
+                            window.open(data.link, '_blank');
+                        }
+                    } catch (e) { console.error(e); }
+                    finally { this.isSubmitting = false; }
+                },
+                resetModal() {
+                    this.showModal = false;
+                    this.leadName = '';
+                    this.leadInstitution = '';
+                    this.leadWhatsapp = '';
+                    this.leadEmail = '';
+                    this.submitted = false;
+                    this.downloadLink = '';
+                }
+            }">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 pb-16 lg:pb-24">
             <div class="grid grid-cols-1 lg:grid-cols-12 lg:gap-0 items-center">
 
@@ -212,19 +262,91 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     </p>
 
 
-                    <div class="mt-4 lg:mt-8 flex flex-col sm:flex-row justify-center lg:justify-start gap-3">
-                        <div class="rounded-full">
-                            <a href="#contact"
-                                class="w-full flex items-center justify-center px-6 py-3 border border-transparent text-sm font-bold rounded-full text-white bg-zipzap-red hover:bg-red-700 md:px-8 transition-all shadow-lg shadow-red-500/20 hover:shadow-red-500/40 transform hover:-translate-y-0.5">
-                                Konsultasi Sekarang
-                                <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
-                                        d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
-                                    </path>
+                    <div class="mt-6 lg:mt-8 flex flex-row items-center gap-2 lg:gap-4 relative z-20 justify-center lg:justify-start lg:max-w-md w-full">
+                        <div class="flex-1">
+                            <button type="button" @click="openModal('warna_polo')"
+                                class="w-full flex items-center justify-center px-3 py-2.5 sm:px-6 sm:py-3 border border-transparent text-[11px] sm:text-sm font-bold rounded-full text-white bg-zipzap-red hover:bg-red-700 transition-all shadow-lg shadow-red-500/20 hover:shadow-red-500/40 transform hover:-translate-y-0.5">
+                                <span class="truncate">Warna Polo</span>
+                                <svg class="ml-1 w-3 h-3 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
                                 </svg>
-                            </a>
+                            </button>
+                        </div>
+                        <div class="flex-1">
+                            <button type="button" @click="openModal('size_chart_polo')"
+                                class="w-full flex items-center justify-center px-3 py-2.5 sm:px-6 sm:py-3 border-2 border-slate-200 text-[11px] sm:text-sm font-bold rounded-full text-slate-700 bg-white hover:bg-slate-50 transition-all hover:border-slate-300 transform hover:-translate-y-0.5">
+                                Size Chart
+                            </button>
                         </div>
                     </div>
+
+                    <!-- Lead Capture Modal -->
+                    <template x-teleport="body">
+                    <div x-show="showModal" x-cloak
+                        class="fixed inset-0 z-[999] flex items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4"
+                        x-transition:enter="transition ease-out duration-200" x-transition:enter-start="opacity-0" x-transition:enter-end="opacity-100"
+                        x-transition:leave="transition ease-in duration-150" x-transition:leave-start="opacity-100" x-transition:leave-end="opacity-0">
+                        <div @click.away="resetModal()" class="bg-white rounded-3xl shadow-2xl max-w-md w-full p-8 relative"
+                            x-transition:enter="transition ease-out duration-200" x-transition:enter-start="opacity-0 scale-95" x-transition:enter-end="opacity-100 scale-100">
+                            
+                            <button @click="resetModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                            </button>
+    
+                            <!-- Before Submit -->
+                            <div x-show="!submitted">
+                                <div class="text-center mb-6">
+                                    <div class="w-14 h-14 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-3">
+                                        <svg class="w-7 h-7 text-zipzap-red" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                                    </div>
+                                    <h3 class="text-xl font-extrabold text-slate-900" x-text="activeSource.includes('warna') ? 'Download Pilihan Warna' : 'Download Size Chart'"></h3>
+                                    <p class="text-sm text-slate-500 mt-1">Isi data singkat untuk melanjutkan download</p>
+                                </div>
+                                <form @submit.prevent="submitLead()" class="space-y-3">
+                                    <div>
+                                        <label for="lead_name" class="block text-[11px] font-bold text-slate-900 uppercase tracking-wider mb-1 ml-1">Nama Lengkap <span class="text-red-500">*</span></label>
+                                        <input id="lead_name" type="text" x-model="leadName" required class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:border-zipzap-red focus:bg-white outline-none transition-all">
+                                    </div>
+                                    <div>
+                                        <label for="lead_institution" class="block text-[11px] font-bold text-slate-900 uppercase tracking-wider mb-1 ml-1">Instansi / Perusahaan</label>
+                                        <input id="lead_institution" type="text" x-model="leadInstitution" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:border-zipzap-red focus:bg-white outline-none transition-all">
+                                    </div>
+                                    <div>
+                                        <label for="lead_whatsapp" class="block text-[11px] font-bold text-slate-900 uppercase tracking-wider mb-1 ml-1">No. WhatsApp <span class="text-red-500">*</span></label>
+                                        <input id="lead_whatsapp" type="text" x-model="leadWhatsapp" required placeholder="08xxxxxxxxxx" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:border-zipzap-red focus:bg-white outline-none transition-all">
+                                    </div>
+                                    <div>
+                                        <label for="lead_email" class="block text-[11px] font-bold text-slate-900 uppercase tracking-wider mb-1 ml-1">Email</label>
+                                        <input id="lead_email" type="email" x-model="leadEmail" placeholder="email@contoh.com" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:border-zipzap-red focus:bg-white outline-none transition-all">
+                                    </div>
+                                    <button type="submit" :disabled="isSubmitting"
+                                        class="w-full bg-zipzap-red text-white font-extrabold rounded-xl py-3 hover:bg-red-700 shadow-lg shadow-red-200 transition-all flex justify-center items-center gap-2 mt-2">
+                                        <span x-show="!isSubmitting">Download Sekarang</span>
+                                        <span x-show="isSubmitting" class="flex items-center">
+                                            <svg class="animate-spin -ml-1 mr-2 h-5 w-5 text-white" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
+                                            Memproses...
+                                        </span>
+                                    </button>
+                                </form>
+                            </div>
+    
+                            <!-- After Submit - Success -->
+                            <div x-show="submitted" class="text-center py-4">
+                                <div class="w-16 h-16 bg-green-50 rounded-full flex items-center justify-center mx-auto mb-4">
+                                    <svg class="w-8 h-8 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                </div>
+                                <h3 class="text-xl font-extrabold text-slate-900 mb-2">Terima Kasih!</h3>
+                                <p class="text-sm text-slate-500 mb-6">File sedang didownload. Jika tidak terdownload otomatis, klik tombol di bawah.</p>
+                                <a :href="downloadLink" target="_blank"
+                                    class="inline-flex items-center px-6 py-3 bg-zipzap-red text-white font-bold rounded-xl hover:bg-red-700 transition-all shadow-lg shadow-red-200 gap-2">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                                    Download Manual
+                                </a>
+                                <button @click="resetModal()" class="block w-full mt-3 text-sm text-slate-400 hover:text-slate-600 font-bold">Tutup</button>
+                            </div>
+                        </div>
+                    </div>
+                    </template>
 
                 </div>
 
@@ -953,7 +1075,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             </li>
                             <li class="flex items-center gap-3">
                                 <svg class="w-5 h-5 text-red-500 bg-red-50 rounded-full p-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
-                                <span class="text-slate-700 font-semibold text-sm">Min. Order 36 pcs</span>
+                                <span class="text-slate-700 font-semibold text-sm">Min. Order 100 pcs</span>
                             </li>
                         </ul>
                         <a href="#contact"
@@ -1599,7 +1721,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div x-show="active === 1" x-collapse>
                         <div
                             class="px-6 pb-5 text-[#425466]/80 text-sm leading-relaxed border-t border-slate-200/50 pt-4 mt-1">
-                            Minimal order mulai dari 12 pcs saja, sudah bisa produksi custom dengan kualitas terbaik. Cocok untuk kebutuhan komunitas, perusahaan, maupun event.
+                            Minimal order mulai dari 100 pcs, sudah bisa produksi custom dengan kualitas terbaik. Cocok untuk kebutuhan komunitas, perusahaan, maupun event.
                         </div>
                     </div>
                 </div>

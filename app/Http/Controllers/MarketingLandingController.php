@@ -32,6 +32,10 @@ class MarketingLandingController extends Controller
 
         $faqs = Faq::where('is_active', true)->orderBy('sort_order')->get();
 
+        $contentData = \App\Models\LandingPageContent::where('landing_type', 'kaos')->get()->keyBy('section')->map(function ($item) {
+            return $item->content;
+        })->toArray();
+
         return view('frontend.landingpage.kaos', compact(
             'settings', 
             'clients', 
@@ -39,7 +43,8 @@ class MarketingLandingController extends Controller
             'galleries', 
             'category', 
             'products', 
-            'faqs'
+            'faqs',
+            'contentData'
         ));
     }
 
@@ -60,6 +65,10 @@ class MarketingLandingController extends Controller
 
         $faqs = Faq::where('is_active', true)->orderBy('sort_order')->get();
 
+        $contentData = \App\Models\LandingPageContent::where('landing_type', 'polo')->get()->keyBy('section')->map(function ($item) {
+            return $item->content;
+        })->toArray();
+
         return view('frontend.landingpage.polo', compact(
             'settings', 
             'clients', 
@@ -67,7 +76,8 @@ class MarketingLandingController extends Controller
             'galleries', 
             'category', 
             'products', 
-            'faqs'
+            'faqs',
+            'contentData'
         ));
     }
 }

@@ -75,6 +75,11 @@ class BlogController extends Controller
             }
         }
 
+        // If this blog is set as featured, remove featured status from all others
+        if ($request->boolean('is_featured')) {
+            Blog::where('is_featured', true)->update(['is_featured' => false]);
+        }
+
         Blog::create([
             'title' => $request->input('title'),
             'meta_title' => $request->input('meta_title'),
@@ -161,6 +166,11 @@ class BlogController extends Controller
                     return strtoupper($tag['value']);
                 }, $tagList);
             }
+        }
+
+        // If this blog is set as featured, remove featured status from all others
+        if ($request->boolean('is_featured')) {
+            Blog::where('is_featured', true)->where('id', '!=', $blog->id)->update(['is_featured' => false]);
         }
 
         $blog->update([

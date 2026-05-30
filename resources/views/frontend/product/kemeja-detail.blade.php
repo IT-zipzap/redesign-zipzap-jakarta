@@ -1,7 +1,7 @@
 @extends('layout.frontend')
 
-@section('title', 'Detail Produk Kemeja Seragam Kerja Premium - Zipzap')
-@section('meta_description', 'Vendor bikin kemeja custom partai besar untuk seragam PDH, PDL, dan kantor. Bahan Drill/Oxford berkualitas dengan jahitan standar ekspor.')
+@section('title', $settings['seo_kemeja_detail_title'] ?? 'Detail Produk Kemeja Seragam Kerja Premium - Zipzap')
+@section('meta_description', $settings['seo_kemeja_detail_description'] ?? 'Vendor bikin kemeja custom partai besar untuk seragam PDH, PDL, dan kantor. Bahan Drill/Oxford berkualitas dengan jahitan standar ekspor.')
 
 @section('content')
     <!-- Breadcrumb Navigation -->

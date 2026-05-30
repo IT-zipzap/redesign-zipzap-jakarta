@@ -1,7 +1,7 @@
 @extends('layout.frontend')
 
-@section('title', 'Karir di Zipzap - Bergabung dengan Tim Konveksi Kreatif Kami')
-@section('meta_description', 'Cari lowongan kerja konveksi, bordir, dan mekanik terbaru di Zipzap Corporation Yogyakarta. #MungkinLoCocok kerja bareng tim kami!')
+@section('title', $settings['seo_career_title'] ?? 'Karir di Zipzap - Bergabung dengan Tim Konveksi Kreatif Kami')
+@section('meta_description', $settings['seo_career_description'] ?? 'Cari lowongan kerja konveksi, bordir, dan mekanik terbaru di Zipzap Corporation Yogyakarta. #MungkinLoCocok kerja bareng tim kami!')
 
 
 @push('css')

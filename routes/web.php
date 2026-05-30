@@ -82,70 +82,75 @@ Route::middleware(['auth', 'verified'])->prefix('admin')->group(function () {
         return view('admin.dashboard.index', compact('stats', 'recentBlogs', 'recentLeads'));
     })->name('admin.dashboard');
 
-    Route::get('/home', [\App\Http\Controllers\Admin\LandingController::class, 'index'])->name('admin.home');
-    Route::post('/home/settings', [\App\Http\Controllers\Admin\LandingController::class, 'updateSettings'])->name('admin.home.settings.update');
-    Route::post('/home/featured-categories', [\App\Http\Controllers\Admin\LandingController::class, 'updateFeaturedCategories'])->name('admin.home.categories.update');
+    Route::middleware('role:admin')->group(function () {
+        Route::get('/home', [\App\Http\Controllers\Admin\LandingController::class, 'index'])->name('admin.home');
+        Route::post('/home/settings', [\App\Http\Controllers\Admin\LandingController::class, 'updateSettings'])->name('admin.home.settings.update');
+        Route::post('/home/featured-categories', [\App\Http\Controllers\Admin\LandingController::class, 'updateFeaturedCategories'])->name('admin.home.categories.update');
 
-    Route::post('/product/upload', [AdminProductController::class, 'upload'])->name('admin.product.upload');
-    Route::resource('products', AdminProductController::class)->names([
-        'index' => 'admin.product.index',
-        'create' => 'admin.product.create',
-        'store' => 'admin.product.store',
-        'edit' => 'admin.product.edit',
-        'update' => 'admin.product.update',
-        'destroy' => 'admin.product.destroy',
-    ]);
+        Route::post('/product/upload', [AdminProductController::class, 'upload'])->name('admin.product.upload');
+        Route::resource('products', AdminProductController::class)->names([
+            'index' => 'admin.product.index',
+            'create' => 'admin.product.create',
+            'store' => 'admin.product.store',
+            'edit' => 'admin.product.edit',
+            'update' => 'admin.product.update',
+            'destroy' => 'admin.product.destroy',
+        ]);
+    });
 
-    Route::post('/blog/upload', [AdminBlogController::class, 'upload'])->name('admin.blog.upload');
-    Route::resource('blog', AdminBlogController::class)->names([
-        'index' => 'admin.blog.index',
-        'create' => 'admin.blog.create',
-        'store' => 'admin.blog.store',
-        'edit' => 'admin.blog.edit',
-        'update' => 'admin.blog.update',
-        'destroy' => 'admin.blog.destroy',
-    ]);
+    Route::middleware('role:admin,editor')->group(function () {
+        Route::post('/blog/upload', [AdminBlogController::class, 'upload'])->name('admin.blog.upload');
+        Route::resource('blog', AdminBlogController::class)->names([
+            'index' => 'admin.blog.index',
+            'create' => 'admin.blog.create',
+            'store' => 'admin.blog.store',
+            'edit' => 'admin.blog.edit',
+            'update' => 'admin.blog.update',
+            'destroy' => 'admin.blog.destroy',
+        ]);
 
-    Route::post('/career/upload', [AdminCareerController::class, 'upload'])->name('admin.career.upload');
-    Route::resource('career', AdminCareerController::class)->except(['show'])->names([
-        'index' => 'admin.career.index',
-        'create' => 'admin.career.create',
-        'store' => 'admin.career.store',
-        'edit' => 'admin.career.edit',
-        'update' => 'admin.career.update',
-        'destroy' => 'admin.career.destroy',
-    ]);
+        Route::post('/career/upload', [AdminCareerController::class, 'upload'])->name('admin.career.upload');
+        Route::resource('career', AdminCareerController::class)->except(['show'])->names([
+            'index' => 'admin.career.index',
+            'create' => 'admin.career.create',
+            'store' => 'admin.career.store',
+            'edit' => 'admin.career.edit',
+            'update' => 'admin.career.update',
+            'destroy' => 'admin.career.destroy',
+        ]);
+    });
 
-    Route::resource('users', UserController::class)->names([
-        'index' => 'admin.users.index',
-        'create' => 'admin.users.create',
-        'store' => 'admin.users.store',
-        'edit' => 'admin.users.edit',
-        'update' => 'admin.users.update',
-        'destroy' => 'admin.users.destroy',
-    ]);
+    Route::middleware('role:admin')->group(function () {
+        Route::resource('users', UserController::class)->names([
+            'index' => 'admin.users.index',
+            'create' => 'admin.users.create',
+            'store' => 'admin.users.store',
+            'edit' => 'admin.users.edit',
+            'update' => 'admin.users.update',
+            'destroy' => 'admin.users.destroy',
+        ]);
 
-    Route::resource('clients', \App\Http\Controllers\Admin\ClientController::class)->names('admin.clients');
-    Route::resource('features', \App\Http\Controllers\Admin\FeatureController::class)->names('admin.features');
-    Route::resource('home-galleries', \App\Http\Controllers\Admin\HomeGalleryController::class)->names('admin.home-galleries');
-    Route::resource('faqs', \App\Http\Controllers\Admin\FaqController::class)->names('admin.faqs');
-    Route::resource('testimonials', \App\Http\Controllers\Admin\TestimonialController::class)->names('admin.testimonials');
-    Route::get('leads', function (\Illuminate\Http\Request $request) {
-        $query = \App\Models\Lead::latest();
-        if ($request->filled('search')) {
-            $s = $request->search;
-            $query->where(function ($q) use ($s) {
-                $q->where('name', 'like', "%{$s}%")
-                  ->orWhere('institution', 'like', "%{$s}%")
-                  ->orWhere('whatsapp', 'like', "%{$s}%")
-                  ->orWhere('email', 'like', "%{$s}%");
-            });
-        }
-        $leads = $query->paginate(20)->withQueryString();
-        return view('admin.leads.index', compact('leads'));
-    })->name('admin.leads.index');
-    Route::delete('featured-products/{featuredProduct}/image/{index}', [\App\Http\Controllers\Admin\FeaturedProductController::class, 'deleteImage'])->name('admin.featured-products.deleteImage');
-    Route::resource('featured-products', \App\Http\Controllers\Admin\FeaturedProductController::class)->names('admin.featured-products');
+        Route::resource('clients', \App\Http\Controllers\Admin\ClientController::class)->names('admin.clients');
+        Route::resource('features', \App\Http\Controllers\Admin\FeatureController::class)->names('admin.features');
+        Route::resource('home-galleries', \App\Http\Controllers\Admin\HomeGalleryController::class)->names('admin.home-galleries');
+        Route::resource('faqs', \App\Http\Controllers\Admin\FaqController::class)->names('admin.faqs');
+        Route::resource('testimonials', \App\Http\Controllers\Admin\TestimonialController::class)->names('admin.testimonials');
+    });
+    Route::middleware('role:admin,admin_sales')->group(function () {
+        Route::get('leads', [\App\Http\Controllers\Admin\LeadController::class, 'index'])->name('admin.leads.index');
+    });
+    Route::middleware('role:admin')->group(function () {
+        Route::delete('featured-products/{featuredProduct}/image/{index}', [\App\Http\Controllers\Admin\FeaturedProductController::class, 'deleteImage'])->name('admin.featured-products.deleteImage');
+        Route::resource('featured-products', \App\Http\Controllers\Admin\FeaturedProductController::class)->names('admin.featured-products');
+
+        // SEO & Tracking Management
+        Route::get('seo', [\App\Http\Controllers\Admin\SeoController::class, 'index'])->name('admin.seo.index');
+        Route::post('seo', [\App\Http\Controllers\Admin\SeoController::class, 'update'])->name('admin.seo.update');
+        
+        // Landing Page Content Management
+        Route::get('landing-page/{type}', [\App\Http\Controllers\Admin\LandingPageContentController::class, 'edit'])->name('admin.landing-page.edit');
+        Route::post('landing-page/{type}', [\App\Http\Controllers\Admin\LandingPageContentController::class, 'update'])->name('admin.landing-page.update');
+    });
 });
 
 require __DIR__ . '/auth.php';

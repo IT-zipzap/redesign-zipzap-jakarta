@@ -1,3 +1,13 @@
+@php
+    $gtmIdMarketing = 'G-2NTP3NH9QV';
+    if (request()->is('*konveksi-kaos-jakarta*')) {
+        $gtmIdMarketing = !empty($settings['gtm_id_landing_kaos']) ? $settings['gtm_id_landing_kaos'] : $gtmIdMarketing;
+    } elseif (request()->is('*konveksi-polo-jakarta*')) {
+        $gtmIdMarketing = !empty($settings['gtm_id_landing_polo']) ? $settings['gtm_id_landing_polo'] : $gtmIdMarketing;
+    } else {
+        $gtmIdMarketing = !empty($settings['gtm_id_marketing']) ? $settings['gtm_id_marketing'] : $gtmIdMarketing;
+    }
+@endphp
 <!DOCTYPE html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}" class="scroll-smooth">
 
@@ -35,13 +45,13 @@
                 // Load GTM
                 const gtmScript = document.createElement('script');
                 gtmScript.async = true;
-                gtmScript.src = "https://www.googletagmanager.com/gtag/js?id=G-2NTP3NH9QV";
+                gtmScript.src = "https://www.googletagmanager.com/gtag/js?id={{ $gtmIdMarketing }}";
                 document.head.appendChild(gtmScript);
 
                 window.dataLayer = window.dataLayer || [];
                 function gtag(){dataLayer.push(arguments);}
                 gtag('js', new Date());
-                gtag('config', 'G-2NTP3NH9QV');
+                gtag('config', '{{ $gtmIdMarketing }}');
 
                 // Load Swiper JS (only if not already loaded)
                 const swiperScript = document.createElement('script');

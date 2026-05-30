@@ -49,7 +49,7 @@
                 </li>
                 <li class="flex items-center gap-3">
                     <svg class="w-5 h-5 text-red-500 bg-red-50 rounded-full p-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
-                    <span class="text-slate-700 font-semibold text-sm">Min. Order 36 pcs</span>
+                    <span class="text-slate-700 font-semibold text-sm">Min. Order 100 pcs</span>
                 </li>
             </ul>
             <a href="#contact" class="block w-full text-center px-6 py-4 bg-red-50 text-red-600 font-black rounded-2xl hover:bg-red-500 hover:text-white transition-all transform hover:-translate-y-1 shadow-sm">Pesan Sekarang</a>

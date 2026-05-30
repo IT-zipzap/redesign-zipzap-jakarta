@@ -1,3 +1,6 @@
+@php
+    $gtmIdFrontend = \App\Models\LandingSetting::where('key', 'gtm_id_frontend')->value('value') ?: 'G-2NTP3NH9QV';
+@endphp
 <!DOCTYPE html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}" class="scroll-smooth">
 
@@ -31,13 +34,13 @@
                 
                 var script = document.createElement('script');
                 script.async = true;
-                script.src = "https://www.googletagmanager.com/gtag/js?id=G-2NTP3NH9QV";
+                script.src = "https://www.googletagmanager.com/gtag/js?id={{ $gtmIdFrontend }}";
                 document.head.appendChild(script);
 
                 window.dataLayer = window.dataLayer || [];
                 function gtag(){dataLayer.push(arguments);}
                 gtag('js', new Date());
-                gtag('config', 'G-2NTP3NH9QV');
+                gtag('config', '{{ $gtmIdFrontend }}');
             }
 
             // Load on first interaction or after 4 seconds

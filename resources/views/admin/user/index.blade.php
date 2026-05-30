@@ -59,8 +59,10 @@
                         <td class="px-6 py-4">
                             @if($user->role === 'admin')
                             <span class="px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-[10px] font-black uppercase tracking-wider border border-blue-100 italic">Super Admin</span>
-                            @else
+                            @elseif($user->role === 'editor')
                             <span class="px-3 py-1 bg-purple-50 text-purple-600 rounded-full text-[10px] font-black uppercase tracking-wider border border-purple-100 italic">Editor</span>
+                            @elseif($user->role === 'admin_sales')
+                            <span class="px-3 py-1 bg-green-50 text-green-600 rounded-full text-[10px] font-black uppercase tracking-wider border border-green-100 italic">Admin Sales</span>
                             @endif
                         </td>
                         <td class="px-6 py-4 text-sm text-slate-400">{{ $user->created_at->format('d M Y') }}</td>

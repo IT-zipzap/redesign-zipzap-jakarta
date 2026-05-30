@@ -20,6 +20,7 @@ export default {
                 'zipzap-redlight': '#fe3a43',
                 'zipzap-green': '#25D366',
                 'zipzap-dark': '#0f1115',
+                'facebook': '#1877F2',
             },
             animation: {
                 marquee: 'marquee 40s linear infinite',

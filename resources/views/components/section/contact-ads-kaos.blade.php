@@ -197,8 +197,7 @@
                                         class="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-2.5 outline-none focus:border-zipzap-red focus:bg-white appearance-none transition-all text-sm"
                                         style="background-image: none;">
                                         <option value="" disabled selected>Pilih Jumlah Pcs</option>
-                                        <option value="Kurang dari 100 pcs">Kurang dari 100 pcs</option>
-                                        <option value="101 - 200 pcs">101 - 200 pcs</option>
+                                        <option value="100 - 200 pcs">100 - 200 pcs</option>
                                         <option value="201 - 500 pcs">201 - 500 pcs</option>
                                         <option value="501 - 1000 pcs">501 - 1000 pcs</option>
                                         <option value="Lebih dari 1000 pcs">Lebih dari 1000 pcs</option>

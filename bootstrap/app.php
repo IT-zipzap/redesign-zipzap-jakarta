@@ -14,6 +14,10 @@ $app = Application::configure(basePath: dirname(__DIR__))
         $middleware->web(append: [
             \App\Http\Middleware\TrackVisitor::class,
         ]);
+        
+        $middleware->alias([
+            'role' => \App\Http\Middleware\RoleMiddleware::class,
+        ]);
 
         $middleware->redirectTo(
             guests: function (\Illuminate\Http\Request $request) {
@@ -21,7 +25,8 @@ $app = Application::configure(basePath: dirname(__DIR__))
                     abort(404);
                 }
                 return route('login');
-            }
+            },
+            users: '/admin/dashboard'
         );
     })
     ->withExceptions(function (Exceptions $exceptions): void {

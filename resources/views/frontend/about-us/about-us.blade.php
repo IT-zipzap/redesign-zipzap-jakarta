@@ -1,9 +1,7 @@
 @extends('layout.frontend')
 
-@section('title', 'Tentang Zipzap - Perjalanan & Dedikasi Kami dalam Dunia Konveksi')
-@section('meta_description',
-    'Pelajari lebih lanjut tentang Zipzap Corporation. Dedikasi kami dalam menghadirkan produk
-    konveksi berkualitas tinggi sejak 2008.')
+@section('title', $settings['seo_about_title'] ?? 'Tentang Zipzap - Perjalanan & Dedikasi Kami dalam Dunia Konveksi')
+@section('meta_description', $settings['seo_about_description'] ?? 'Pelajari lebih lanjut tentang Zipzap Corporation. Dedikasi kami dalam menghadirkan produk konveksi berkualitas tinggi sejak 2008.')
 
 
 @section('content')
