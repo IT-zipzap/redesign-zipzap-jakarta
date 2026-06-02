@@ -47,7 +47,7 @@ class LeadController extends Controller
      */
     private function exportCsv($query)
     {
-        $leads = $query->get();
+        $leads = $query->cursor();
         $filename = "DATALEADS-" . date('Ymd') . "-" . date('His') . ".csv";
         $headers = [
             "Content-type"        => "text/csv",
@@ -56,18 +56,28 @@ class LeadController extends Controller
             "Cache-Control"       => "must-revalidate, post-check=0, pre-check=0",
             "Expires"             => "0"
         ];
-        $columns = ['TANGGAL', 'NAMA', 'INSTANSI', 'WHATSAPP', 'EMAIL', 'SUMBER', 'JUMLAH PCS', 'JENIS PRODUK', 'CATATAN'];
+        $columns = ['TANGGAL', 'NAMA', 'INSTANSI', 'WILAYAH', 'WHATSAPP', 'EMAIL', 'SUMBER', 'JUMLAH PCS', 'JENIS PRODUK', 'CATATAN'];
         
         $callback = function() use($leads, $columns) {
             $file = fopen('php://output', 'w');
             fputcsv($file, $columns, ';');
             foreach ($leads as $lead) {
                 $meta = $lead->metadata ?? [];
+                
+                // Format WA Number for link
+                $waNumber = preg_replace('/[^0-9]/', '', $lead->whatsapp);
+                if (str_starts_with($waNumber, '0')) {
+                    $waNumber = '62' . substr($waNumber, 1);
+                }
+                // Provide raw URL to avoid CSV Injection warning in browsers
+                $waHyperlink = 'https://wa.me/' . $waNumber;
+
                 $row = [
                     $lead->created_at ? $lead->created_at->format('Y-m-d H:i:s') : '-',
                     $lead->name,
                     $lead->institution,
-                    "'" . $lead->whatsapp, // Quote prevents scientific notation in excel
+                    $meta['wilayah'] ?? '-',
+                    $waHyperlink,
                     $lead->email,
                     $lead->source,
                     $meta['jumlah_pcs'] ?? '-',

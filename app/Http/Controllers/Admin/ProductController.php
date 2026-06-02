@@ -39,7 +39,6 @@ class ProductController extends Controller
         $data = $request->validate([
             'category_id' => 'required|exists:categories,id',
             'title' => 'required|string|max:255',
-            'price' => 'nullable|string|max:255',
             'short_description' => 'nullable|string',
             'description' => 'nullable|string',
             'important_info' => 'nullable|string',
@@ -79,7 +78,6 @@ class ProductController extends Controller
         $data = $request->validate([
             'category_id' => 'required|exists:categories,id',
             'title' => 'required|string|max:255',
-            'price' => 'nullable|string|max:255',
             'short_description' => 'nullable|string',
             'description' => 'nullable|string',
             'important_info' => 'nullable|string',
@@ -128,9 +126,15 @@ class ProductController extends Controller
 
     public function upload(Request $request)
     {
+        $request->validate([
+            'file' => 'required|file|mimes:jpeg,png,jpg,webp,gif|max:5120',
+        ]);
+
         if ($request->hasFile('file')) {
             $path = $request->file('file')->store('products/content', 'public');
             return response()->json(['url' => asset('storage/' . $path)]);
         }
+
+        return response()->json(['error' => 'No file uploaded'], 400);
     }
 }

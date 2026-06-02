@@ -17,7 +17,7 @@ class BlogController extends Controller
      */
     public function index()
     {
-        $blogs = Blog::with('author')->latest()->get();
+        $blogs = Blog::with('author')->latest()->paginate(20);
         return view('admin.blog.index', compact('blogs'));
     }
 
@@ -209,16 +209,20 @@ class BlogController extends Controller
 
     public function upload(\Illuminate\Http\Request $request)
     {
+        $request->validate([
+            'file' => 'required|file|mimes:jpeg,png,jpg,webp,gif|max:5120',
+        ]);
+
         if ($request->hasFile('file')) {
             $file = $request->file('file');
             $filename = time() . '_' . $file->getClientOriginalName();
             $path = $file->storeAs('blog/attachments', $filename, 'public');
-            
+
             return response()->json([
                 'url' => asset('storage/' . $path)
             ]);
         }
-        
+
         return response()->json(['error' => 'No file uploaded'], 400);
     }
 }

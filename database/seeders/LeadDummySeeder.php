@@ -33,7 +33,7 @@ class LeadDummySeeder extends Seeder
                 'whatsapp'    => '08' . rand(10000000, 99999999),
                 'email'       => strtolower(str_replace(' ', '.', $name)) . '@gmail.com',
                 'source'      => $source,
-                'metadata'    => $source === 'proposal' ? ['jumlah_pcs' => rand(50, 500), 'jenis_produk' => 'Kaos Cotton', 'catatan' => 'Butuh sample dulu'] : null,
+                'metadata'    => $source === 'proposal' ? ['jumlah_pcs' => rand(50, 500), 'jenis_produk' => 'Kaos', 'catatan' => 'Butuh sample dulu'] : null,
                 'created_at'  => now()->subDays(rand(1, 120))->subHours(rand(0, 23)),
                 'updated_at'  => now(),
             ]);

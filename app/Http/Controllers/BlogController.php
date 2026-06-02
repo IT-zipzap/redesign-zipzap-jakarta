@@ -48,12 +48,12 @@ class BlogController extends Controller
         try {
             $blog = Blog::with('author:id,name')
                 ->where('slug', $slug)
+                ->where('published_at', '<=', now())
                 ->firstOrFail();
         } catch (\Illuminate\Database\Eloquent\ModelNotFoundException $e) {
             abort(404);
         } catch (\Exception $e) {
-            if (config('app.debug')) throw $e;
-            return "Internal Error (Fetching Blog): " . $e->getMessage();
+            abort(500);
         }
             
         $relatedPosts = Blog::where('category', $blog->category)
@@ -96,8 +96,7 @@ class BlogController extends Controller
         try {
             return view('frontend.blog.detail', compact('blog', 'relatedPosts', 'latestPosts', 'popularTags', 'activeCategories'));
         } catch (\Exception $e) {
-            if (config('app.debug')) throw $e;
-            return "Internal Error (Rendering View): " . $e->getMessage() . " at " . $e->getFile() . ":" . $e->getLine();
+            abort(500);
         }
     }
 }

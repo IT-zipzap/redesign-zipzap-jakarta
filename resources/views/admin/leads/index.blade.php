@@ -238,8 +238,14 @@
                                             Kaos</span>
                                     @elseif($lead->source === 'contact_form_ads')
                                         <span
-                                            class="inline-flex items-center px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest bg-red-50 text-zipzap-red">Ads
-                                            Form</span>
+                                            class="inline-flex items-center px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest bg-red-50 text-zipzap-red">Contact
+                                            Ads</span>
+                                    @elseif(str_contains($lead->source, 'warna_'))
+                                        <span
+                                            class="inline-flex items-center px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest bg-emerald-50 text-emerald-600">{{ str_replace('_', ' ', $lead->source) }}</span>
+                                    @elseif(str_contains($lead->source, 'size_chart_'))
+                                        <span
+                                            class="inline-flex items-center px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest bg-emerald-50 text-emerald-600">{{ str_replace('_', ' ', $lead->source) }}</span>
                                     @else
                                         <span
                                             class="inline-flex items-center px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest bg-red-50 text-zipzap-red">Contact

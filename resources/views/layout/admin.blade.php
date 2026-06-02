@@ -100,7 +100,7 @@
                 @endif
 
                 <!-- GROUP: PENGATURAN -->
-                @if(Auth::user()->role === 'admin')
+                @if(Auth::user()->role === 'admin' || Auth::user()->role === 'editor')
                 <div class="pt-4">
                     <p class="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em] mb-2 px-2" x-show="sidebarOpen">Pengaturan</p>
                 </div>
@@ -110,8 +110,10 @@
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
                     <span class="ml-3" x-show="sidebarOpen">SEO & Tracking</span>
                 </a>
+                @endif
 
                 <!-- Manajemen User -->
+                @if(Auth::user()->role === 'admin')
                 <a href="/admin/users" class="flex items-center p-3 text-sm font-bold rounded-xl transition-all {{ Request::is('admin/users*') ? 'bg-red-50 text-zipzap-red shadow-sm' : 'text-slate-500 hover:bg-slate-50 hover:text-zipzap-red' }}">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h-1c-2.21 0-4-1.79-4-4v-2c0-1.1.9-2 2-2h2c1.1 0 2 .9 2 2v2c0 2.21-1.79 4-4 4zm-5-9c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zM7 13c-2.21 0-4 1.79-4 4v3h8v-3c0-2.21-1.79-4-4-4z"/></svg>
                     <span class="ml-3" x-show="sidebarOpen">Manajemen User</span>

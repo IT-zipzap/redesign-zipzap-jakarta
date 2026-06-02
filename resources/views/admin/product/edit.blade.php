@@ -57,23 +57,11 @@
                 </div>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <!-- Harga -->
-                <div class="space-y-3">
-                    <label class="block text-[10px] font-black text-slate-400 uppercase tracking-widest">Harga (Tampilan)</label>
-                    <div class="relative">
-                        <span class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 font-bold text-sm">Rp</span>
-                        <input type="text" name="price" value="{{ old('price', $product->price) }}" class="w-full bg-slate-50 border-2 border-slate-50 @error('price') border-red-500 @enderror rounded-2xl p-4 pl-12 text-sm font-bold focus:border-zipzap-red focus:bg-white transition-all outline-none">
-                    </div>
-                    @error('price') <p class="text-[10px] text-red-500 font-bold uppercase tracking-tight">{{ $message }}</p> @enderror
-                </div>
-
+            <div class="space-y-3">
                 <!-- Subtitle -->
-                <div class="space-y-3">
-                    <label class="block text-[10px] font-black text-slate-400 uppercase tracking-widest">Ringkasan Singkat (Subtitle)</label>
-                    <input type="text" name="short_description" value="{{ old('short_description', $product->short_description) }}" class="w-full bg-slate-50 border-2 border-slate-50 @error('short_description') border-red-500 @enderror rounded-2xl p-4 text-sm font-bold focus:border-zipzap-red focus:bg-white transition-all outline-none">
-                    @error('short_description') <p class="text-[10px] text-red-500 font-bold uppercase tracking-tight">{{ $message }}</p> @enderror
-                </div>
+                <label class="block text-[10px] font-black text-slate-400 uppercase tracking-widest">Ringkasan Singkat (Subtitle)</label>
+                <input type="text" name="short_description" value="{{ old('short_description', $product->short_description) }}" class="w-full bg-slate-50 border-2 border-slate-50 @error('short_description') border-red-500 @enderror rounded-2xl p-4 text-sm font-bold focus:border-zipzap-red focus:bg-white transition-all outline-none">
+                @error('short_description') <p class="text-[10px] text-red-500 font-bold uppercase tracking-tight">{{ $message }}</p> @enderror
             </div>
 
             <!-- Description (CKEditor) -->

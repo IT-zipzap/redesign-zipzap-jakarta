@@ -31,6 +31,7 @@ class SeoController extends Controller
         'seo_landing_kaos_description',
         'seo_landing_polo_title',
         'seo_landing_polo_description',
+        'seo_career_detail_title',
         'seo_career_detail_description',
         'seo_polo_detail_title',
         'seo_polo_detail_description',

@@ -166,16 +166,20 @@ class CareerController extends Controller
 
     public function upload(Request $request)
     {
+        $request->validate([
+            'file' => 'required|file|mimes:jpeg,png,jpg,webp,gif|max:5120',
+        ]);
+
         if ($request->hasFile('file')) {
             $file = $request->file('file');
             $filename = time() . '_' . $file->getClientOriginalName();
             $path = $file->storeAs('careers/attachments', $filename, 'public');
-            
+
             return response()->json([
                 'url' => asset('storage/' . $path)
             ]);
         }
-        
+
         return response()->json(['error' => 'No file uploaded'], 400);
     }
 }

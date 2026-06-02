@@ -11,7 +11,10 @@ class FeaturedProductController extends Controller
 {
     public function store(Request $request)
     {
-        $request->validate(['name' => 'required', 'images.*' => 'image']);
+        $request->validate([
+            'name' => 'required', 
+            'images.*' => 'image|mimes:jpeg,png,jpg,webp|max:5120'
+        ]);
         $images = [];
         if ($request->hasFile('images')) {
             foreach ($request->file('images') as $image) {
@@ -30,7 +33,10 @@ class FeaturedProductController extends Controller
 
     public function update(Request $request, FeaturedProduct $featuredProduct)
     {
-        $request->validate(['name' => 'required', 'images.*' => 'image|max:2048']);
+        $request->validate([
+            'name' => 'required', 
+            'images.*' => 'image|mimes:jpeg,png,jpg,webp|max:5120'
+        ]);
         $images = $featuredProduct->images ?? [];
         if ($request->hasFile('images')) {
             foreach ($request->file('images') as $image) {

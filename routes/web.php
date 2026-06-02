@@ -78,7 +78,13 @@ Route::middleware(['auth', 'verified'])->prefix('admin')->group(function () {
                 ->toArray(),
         ];
         $recentBlogs = \App\Models\Blog::latest('created_at')->take(5)->get();
-        $recentLeads = \App\Models\Lead::latest('created_at')->take(5)->get();
+        
+        $leadsQuery = \App\Models\Lead::latest('created_at');
+        if (auth()->user()->role === 'editor') {
+            $leadsQuery->where('source', 'like', '%contact%');
+        }
+        $recentLeads = $leadsQuery->take(5)->get();
+        
         return view('admin.dashboard.index', compact('stats', 'recentBlogs', 'recentLeads'));
     })->name('admin.dashboard');
 
@@ -144,12 +150,27 @@ Route::middleware(['auth', 'verified'])->prefix('admin')->group(function () {
         Route::resource('featured-products', \App\Http\Controllers\Admin\FeaturedProductController::class)->names('admin.featured-products');
 
         // SEO & Tracking Management
+    });
+    
+    Route::middleware('role:admin,editor')->group(function () {
         Route::get('seo', [\App\Http\Controllers\Admin\SeoController::class, 'index'])->name('admin.seo.index');
         Route::post('seo', [\App\Http\Controllers\Admin\SeoController::class, 'update'])->name('admin.seo.update');
-        
+    });
+
+    Route::middleware('role:admin')->group(function () {
+
         // Landing Page Content Management
         Route::get('landing-page/{type}', [\App\Http\Controllers\Admin\LandingPageContentController::class, 'edit'])->name('admin.landing-page.edit');
         Route::post('landing-page/{type}', [\App\Http\Controllers\Admin\LandingPageContentController::class, 'update'])->name('admin.landing-page.update');
+
+        // Server Utility Routes (Admin Only)
+        Route::get('/clear-config', function() {
+            \Illuminate\Support\Facades\Artisan::call('config:clear');
+            \Illuminate\Support\Facades\Artisan::call('cache:clear');
+            \Illuminate\Support\Facades\Artisan::call('view:clear');
+            \Illuminate\Support\Facades\Artisan::call('model:prune', ['--model' => [\App\Models\Visitor::class]]);
+            return "All cache cleared and old visitor data pruned successfully!";
+        });
     });
 });
 
@@ -162,58 +183,7 @@ Route::name('landing.')->group(function () {
     Route::get('/konveksi-polo-jakarta', [MarketingLandingController::class, 'polo'])->name('polo');
 });
 
-// Temporary Route to clear cache on shared hosting
-Route::get('/clear-config', function() {
-    \Illuminate\Support\Facades\Artisan::call('config:clear');
-    \Illuminate\Support\Facades\Artisan::call('cache:clear');
-    \Illuminate\Support\Facades\Artisan::call('view:clear');
-    \Illuminate\Support\Facades\Artisan::call('model:prune', ['--model' => [\App\Models\Visitor::class]]);
-    return "All cache cleared and old visitor data pruned successfully!";
-});
 
-// Temporary Route to Update Database in Hosting (Safe for shared hosting)
-Route::get('/update-db', function() {
-    try {
-        \Illuminate\Support\Facades\Artisan::call('migrate', ['--force' => true]);
-        return "Database berhasil diupdate/migrasi!";
-    } catch (\Exception $e) {
-        return "Gagal update database: " . $e->getMessage();
-    }
-});
-
-// Debug Routes
-Route::get('/clear-view', function() {
-    \Illuminate\Support\Facades\Artisan::call('view:clear');
-    return "View cache cleared!";
-});
-
-Route::get('/debug-time', function() {
-    return [
-        'server_time' => now()->toDateTimeString(),
-        'timezone' => config('app.timezone'),
-        'timestamp' => time(),
-    ];
-});
-
-Route::get('/debug-blog/{slug}', function($slug) {
-    try {
-        $blog = \App\Models\Blog::with('author')->where('slug', $slug)->first();
-        if (!$blog) return "Blog not found: " . $slug;
-        
-        return [
-            'id' => $blog->id,
-            'title' => $blog->title,
-            'published_at' => $blog->published_at?->toDateTimeString(),
-            'now' => now()->toDateTimeString(),
-            'is_published' => $blog->published_at <= now(),
-            'author' => $blog->author?->name ?? 'NULL',
-            'tags_type' => gettype($blog->tags),
-            'tags' => $blog->tags,
-        ];
-    } catch (\Exception $e) {
-        return "Error: " . $e->getMessage() . "\n" . $e->getTraceAsString();
-    }
-});
 
 // Dynamic Product Routes (Placed at the bottom to avoid route conflicts)
 Route::get('/{category}', [ProductController::class, 'index'])

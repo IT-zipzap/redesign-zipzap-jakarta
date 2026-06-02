@@ -46,7 +46,6 @@
                     <tr class="bg-slate-50/50 border-b border-slate-100">
                         <th class="px-6 py-5 text-[10px] font-black text-slate-400 uppercase tracking-[0.2em]">Produk</th>
                         <th class="px-6 py-5 text-[10px] font-black text-slate-400 uppercase tracking-[0.2em]">Kategori</th>
-                        <th class="px-6 py-5 text-[10px] font-black text-slate-400 uppercase tracking-[0.2em]">Harga</th>
                         <th class="px-6 py-5 text-[10px] font-black text-slate-400 uppercase tracking-[0.2em]">Status</th>
                         <th class="px-6 py-5 text-[10px] font-black text-slate-400 uppercase tracking-[0.2em] text-right">Aksi</th>
                     </tr>
@@ -77,9 +76,6 @@
                             </span>
                         </td>
                         <td class="px-6 py-4">
-                            <span class="text-xs font-black text-red-600">Rp {{ $product->price ?? '-' }}</span>
-                        </td>
-                        <td class="px-6 py-4">
                             @if($product->is_active)
                             <span class="px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-[10px] font-black uppercase tracking-wider border border-blue-100 italic">Active</span>
                             @else
@@ -102,7 +98,7 @@
                     </tr>
                     @empty
                     <tr>
-                        <td colspan="5" class="px-6 py-20 text-center">
+                        <td colspan="4" class="px-6 py-20 text-center">
                             <div class="max-w-xs mx-auto">
                                 <div class="w-20 h-20 bg-slate-50 rounded-[2rem] flex items-center justify-center mx-auto mb-4 text-slate-300">
                                     <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>

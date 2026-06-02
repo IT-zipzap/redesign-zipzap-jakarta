@@ -267,7 +267,9 @@
         <div class="lg:col-span-3 bg-white rounded-[2rem] border border-slate-100 shadow-sm overflow-hidden">
             <div class="px-8 py-6 border-b border-slate-50 flex items-center justify-between">
                 <h3 class="font-black text-slate-900 uppercase tracking-tight">Leads Terbaru (Calon Customer)</h3>
+                @if(auth()->user()->role !== 'editor')
                 <a href="/admin/leads" class="text-xs font-black text-zipzap-red hover:underline">Lihat Semua Leads</a>
+                @endif
             </div>
             <div class="p-4">
                 <table class="w-full text-left">
@@ -299,7 +301,11 @@
                                 @elseif($lead->source === 'ads_kaos')
                                     <span class="text-[9px] font-black text-red-600 bg-red-50 px-2 py-1 rounded-lg uppercase">Ads Kaos</span>
                                 @elseif($lead->source === 'contact_form_ads')
-                                    <span class="text-[9px] font-black text-red-600 bg-red-50 px-2 py-1 rounded-lg uppercase">Ads Form</span>
+                                    <span class="text-[9px] font-black text-red-600 bg-red-50 px-2 py-1 rounded-lg uppercase">Contact Ads</span>
+                                @elseif(str_contains($lead->source, 'warna_'))
+                                    <span class="text-[9px] font-black text-emerald-600 bg-emerald-50 px-2 py-1 rounded-lg uppercase">{{ str_replace('_', ' ', $lead->source) }}</span>
+                                @elseif(str_contains($lead->source, 'size_chart_'))
+                                    <span class="text-[9px] font-black text-emerald-600 bg-emerald-50 px-2 py-1 rounded-lg uppercase">{{ str_replace('_', ' ', $lead->source) }}</span>
                                 @else
                                     <span class="text-[9px] font-black text-red-600 bg-red-50 px-2 py-1 rounded-lg uppercase">Contact</span>
                                 @endif

@@ -62,6 +62,14 @@ class LandingPageContentController extends Controller
 
         foreach ($data as $key => $value) {
             if ($value instanceof \Illuminate\Http\UploadedFile) {
+                // VALIDASI KEAMANAN FILE (Mencegah Remote Code Execution)
+                $allowedMimes = ['image/jpeg', 'image/png', 'image/webp', 'image/gif', 'image/svg+xml'];
+                if (!in_array($value->getMimeType(), $allowedMimes)) {
+                    throw \Illuminate\Validation\ValidationException::withMessages([
+                        'file' => "File {$value->getClientOriginalName()} ditolak. Hanya format gambar standar yang diperbolehkan."
+                    ]);
+                }
+                
                 // Simpan file baru
                 $data[$key] = $value->store($pathPrefix, 'public');
                 
