@@ -1,7 +1,7 @@
 @extends('layout.frontend')
 
-@section('title', $settings['seo_home_title'] ?? 'Zipzap - Konveksi Kaos, Polo & Seragam Kantor Premium Yogyakarta')
-@section('meta_description', $settings['seo_home_description'] ?? 'Zipzap Corporation adalah vendor konveksi & sablon terbaik di Yogyakarta. Spesialis produksi kaos custom, polo shirt, kemeja, dan seragam kualitas premium dengan pengerjaan cepat.')
+@section('title', $settings['seo_home_title'] ?? 'Zipzap - Konveksi Kaos, Polo & Seragam Kantor Premium Jakarta')
+@section('meta_description', $settings['seo_home_description'] ?? 'Zipzap Corporation adalah vendor konveksi & sablon terbaik di Jakarta. Spesialis produksi kaos custom, polo shirt, kemeja, dan seragam kualitas premium dengan pengerjaan cepat.')
 
 
 @section('content')

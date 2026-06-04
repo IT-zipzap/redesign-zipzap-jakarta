@@ -160,6 +160,118 @@
     <!-- Tracking Slots (Marketing only) -->
     @stack('meta_scripts')
     @stack('js')
+
+    <!-- Vendor GCLID Tracking Script -->
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+
+        // === KONFIGURASI ===
+        const WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbzaMgcIoxX2obNGmgLmjFQpxeOXKx2kuP1eSdSi6j1AoDgHh5RCUqBrcoea2lvzuM0Pcw/exec';
+        
+        // --- BAGIAN A: STICKY HEADER ---
+        const header = document.querySelector('.custom-sticky-header');
+        if (header) {
+            window.addEventListener('scroll', function () {
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+        }
+
+        // --- BAGIAN B: LOGIKA GCLID (DIPERBARUI) ---
+        
+        // 1. Helper: Ambil GCLID (Prioritas: URL -> LocalStorage)
+        function getGclid() {
+            // Cek URL dulu
+            let match = RegExp('[?&]gclid=([^&]*)').exec(window.location.search);
+            let gclidUrl = match && decodeURIComponent(match[1].replace(/\+/g, ' '));
+
+            if (gclidUrl) {
+                // Jika ada di URL, simpan ke memori untuk halaman berikutnya
+                localStorage.setItem('gclid_storage', gclidUrl);
+                return gclidUrl;
+            } else {
+                // Jika tidak ada di URL, cek apakah tersimpan di memori
+                return localStorage.getItem('gclid_storage') || null;
+            }
+        }
+
+        // 2. Fungsi Utama Pelacakan
+        function runGclidTracking() {
+            var gclid = getGclid();
+            
+            // Ambil semua tombol WA
+            var allWaButtons = document.querySelectorAll('a[href*="whatsapp"], a[href*="wa.me"]');
+
+            allWaButtons.forEach(function(btn) {
+                var rawUrl = btn.getAttribute('href');
+                if (!rawUrl) return;
+
+                // --- LOGIKA 1: TEMPEL GCLID KE LINK WA (VISUAL) ---
+                // Hanya jalankan jika ada GCLID dan belum pernah ditempel
+                if (gclid && rawUrl.indexOf('Google_RefID') === -1) {
+                    var cleanUrl = rawUrl.replace(/&/g, '&');
+                    var newUrl = "";
+                    
+                    // Encode pesan agar aman dan tidak memotong link
+                    var trackingTag = "[Google_RefID:_" + gclid + "]";
+                    
+                    // Cek struktur URL saat ini
+                    if (cleanUrl.indexOf('text=') !== -1) {
+                        // Jika sudah ada text, tambahkan baris baru (%0A) + tag
+                        newUrl = cleanUrl + "%0A%0A" + encodeURIComponent(trackingTag);
+                    } else if (cleanUrl.indexOf('?') !== -1) {
+                        // Ada parameter lain tapi tidak ada text
+                        newUrl = cleanUrl + "&text=Halo%20" + encodeURIComponent(trackingTag);
+                    } else {
+                        // Link polos
+                        newUrl = cleanUrl + "?text=Halo%20" + encodeURIComponent(trackingTag);
+                    }
+
+                    btn.setAttribute('href', newUrl);
+                }
+
+                // --- LOGIKA 2: KIRIM DATA KE SHEETS (DI BELAKANG LAYAR) ---
+                // Gunakan event 'mousedown' sebagai backup jika 'click' terlewat, 
+                // tapi 'click' dengan {once:true} biasanya cukup aman dengan keepalive.
+                btn.addEventListener('click', function () {
+                    try {
+                        var note = 'Klik WA - ' + (btn.className || btn.innerText || 'button');
+                        
+                        var sendUrl = WEBAPP_URL
+                            + '?gclid=' + encodeURIComponent(gclid || 'Organic/Direct') // Kirim label jika kosong
+                            + '&page=' + encodeURIComponent(window.location.href)
+                            + '&note=' + encodeURIComponent(note);
+
+                        // PENTING: keepalive: true mencegah request mati saat ganti halaman
+                        fetch(sendUrl, { 
+                            method: 'GET', 
+                            mode: 'no-cors', 
+                            keepalive: true 
+                        });
+                        
+                    } catch (err) {
+                        console.log('Error logging:', err);
+                    }
+                }, { once: true });
+            });
+        }
+
+        // Jalankan script
+        // Gunakan 'load' event window untuk memastikan semua elemen page builder (Elementor/Divi/dll) sudah siap
+        // Jika masih sering gagal load, setTimeout bisa diperbesar
+        if (document.readyState === 'complete') {
+            setTimeout(runGclidTracking, 1000); 
+        } else {
+            window.addEventListener('load', function() {
+                setTimeout(runGclidTracking, 1000);
+            });
+        }
+
+    });
+    </script>
 </body>
 
 </html>
