@@ -285,7 +285,7 @@
 
                             @php
                                 $waLink =
-                                    'https://wa.me/6281234567890?text=Halo%20Zipzap%2C%20saya%20tertarik%20melamar%20sebagai%20' .
+                                    'https://wa.me/6289510530979?text=Halo%20Zipzap%2C%20saya%20tertarik%20melamar%20sebagai%20' .
                                     urlencode($career->title) .
                                     '.';
                                 $applyLink = $career->apply_link ?? $waLink;

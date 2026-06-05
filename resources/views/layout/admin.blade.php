@@ -36,13 +36,17 @@
             <!-- Navigation Menu -->
             <nav class="space-y-2">
                 <!-- GROUP: STATISTIK -->
+                @if(Auth::user()->role !== 'hr')
                 <p class="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em] mb-2 px-2" x-show="sidebarOpen">Statistik</p>
+                @endif
                 
                 <!-- Dashboard -->
+                @if(Auth::user()->role !== 'hr')
                 <a href="/admin/dashboard" class="flex items-center p-3 text-sm font-bold rounded-xl transition-all {{ Request::is('admin/dashboard') ? 'bg-red-50 text-zipzap-red shadow-sm' : 'text-slate-500 hover:bg-slate-50 hover:text-zipzap-red' }}">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
                     <span class="ml-3" x-show="sidebarOpen">Dashboard</span>
                 </a>
+                @endif
 
                 <!-- Data Leads -->
                 @if(in_array(Auth::user()->role, ['admin', 'admin_sales']))
@@ -53,7 +57,7 @@
                 @endif
 
                 <!-- GROUP: KONTEN WEB -->
-                @if(in_array(Auth::user()->role, ['admin', 'editor']))
+                @if(in_array(Auth::user()->role, ['admin', 'editor', 'hr']))
                 <div class="pt-4">
                     <p class="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em] mb-2 px-2" x-show="sidebarOpen">Konten Web</p>
                 </div>
@@ -92,7 +96,7 @@
                 @endif
 
                 <!-- Karir -->
-                @if(in_array(Auth::user()->role, ['admin', 'editor']))
+                @if(in_array(Auth::user()->role, ['admin', 'hr']))
                 <a href="{{ route('admin.career.index') }}" class="flex items-center p-3 text-sm font-bold rounded-xl transition-all {{ Request::is('admin/career*') ? 'bg-red-50 text-zipzap-red shadow-sm' : 'text-slate-500 hover:bg-slate-50 hover:text-zipzap-red' }}">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
                     <span class="ml-3" x-show="sidebarOpen">Karir</span>
@@ -165,6 +169,7 @@
                         @if(Auth::user()->role === 'admin') Super Admin 
                         @elseif(Auth::user()->role === 'editor') Editor
                         @elseif(Auth::user()->role === 'admin_sales') Admin Sales
+                        @elseif(Auth::user()->role === 'hr') HRD
                         @endif
                     </p>
                 </div>

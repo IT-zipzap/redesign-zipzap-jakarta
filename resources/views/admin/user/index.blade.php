@@ -63,6 +63,8 @@
                             <span class="px-3 py-1 bg-purple-50 text-purple-600 rounded-full text-[10px] font-black uppercase tracking-wider border border-purple-100 italic">Editor</span>
                             @elseif($user->role === 'admin_sales')
                             <span class="px-3 py-1 bg-green-50 text-green-600 rounded-full text-[10px] font-black uppercase tracking-wider border border-green-100 italic">Admin Sales</span>
+                            @elseif($user->role === 'hr')
+                            <span class="px-3 py-1 bg-amber-50 text-amber-600 rounded-full text-[10px] font-black uppercase tracking-wider border border-amber-100 italic">HRD</span>
                             @endif
                         </td>
                         <td class="px-6 py-4 text-sm text-slate-400">{{ $user->created_at->format('d M Y') }}</td>

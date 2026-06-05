@@ -39,6 +39,10 @@ Route::post('/leads', [\App\Http\Controllers\LeadController::class, 'store'])->n
 // Admin Panel Routes
 Route::middleware(['auth', 'verified'])->prefix('admin')->group(function () {
     Route::get('/dashboard', function () {
+        if (auth()->user()->role === 'hr') {
+            return redirect()->route('admin.career.index');
+        }
+
         $stats = [
             'total_blog' => \App\Models\Blog::count(),
             'total_career' => \App\Models\Career::count(),
@@ -114,7 +118,9 @@ Route::middleware(['auth', 'verified'])->prefix('admin')->group(function () {
             'update' => 'admin.blog.update',
             'destroy' => 'admin.blog.destroy',
         ]);
+    });
 
+    Route::middleware('role:admin,hr')->group(function () {
         Route::post('/career/upload', [AdminCareerController::class, 'upload'])->name('admin.career.upload');
         Route::resource('career', AdminCareerController::class)->except(['show'])->names([
             'index' => 'admin.career.index',
