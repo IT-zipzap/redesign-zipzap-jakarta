@@ -139,7 +139,8 @@
                             <input type="file" name="gallery[]" multiple class="absolute inset-0 opacity-0 cursor-pointer z-10" @change="previewGallery($event)">
                             <div class="text-center">
                                 <svg class="w-10 h-10 text-slate-300 mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
-                                <span class="text-[10px] font-black text-slate-400 uppercase tracking-widest">Update Gallery</span>
+                                <span class="text-[10px] font-black text-slate-400 uppercase tracking-widest">Ganti Semua Gallery</span>
+                                <p class="text-[9px] text-amber-500 font-bold uppercase tracking-wider mt-1">⚠ Upload foto baru akan mengganti SEMUA foto lama</p>
                             </div>
                         </div>
                         

@@ -34,7 +34,9 @@ Route::middleware('auth')->group(function () {
     Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
 });
 
-Route::post('/leads', [\App\Http\Controllers\LeadController::class, 'store'])->name('leads.store');
+Route::post('/leads', [\App\Http\Controllers\LeadController::class, 'store'])
+    ->name('leads.store')
+    ->middleware('throttle:10,1'); // Max 10 submissions per minute per IP
 
 // Admin Panel Routes
 Route::middleware(['auth', 'verified'])->prefix('admin')->group(function () {

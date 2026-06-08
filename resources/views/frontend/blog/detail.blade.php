@@ -3,24 +3,13 @@
 @section('title', ($blog->meta_title ?? $blog->title) . ' - Blog | Zipzap Custom Clothing')
 @section('canonical', $blog->canonical_url ?? url()->current())
 
+@section('meta_description', $blog->meta_description ?? ($blog->excerpt ?? Str::limit(strip_tags($blog->content), 160)))
+@section('og_image', $blog->image ? asset('storage/' . $blog->image) : asset('storage/site-assets/kemeja3.jpg'))
+
 @push('meta')
-    <meta name="description"
-        content="{{ $blog->meta_description ?? ($blog->excerpt ?? Str::limit(strip_tags($blog->content), 160)) }}">
     @if ($blog->meta_keywords)
         <meta name="keywords" content="{{ $blog->meta_keywords }}">
     @endif
-    <meta property="og:type" content="article">
-    <meta property="og:title" content="{{ $blog->meta_title ?? $blog->title }} - Zipzap">
-    <meta property="og:description"
-        content="{{ $blog->meta_description ?? ($blog->excerpt ?? Str::limit(strip_tags($blog->content), 160)) }}">
-    <meta property="og:image"
-        content="{{ $blog->image ? asset('storage/' . $blog->image) : asset('storage/site-assets/kemeja3.jpg') }}">
-    <meta property="og:url" content="{{ url()->current() }}">
-    <meta name="twitter:title" content="{{ $blog->meta_title ?? $blog->title }} - Zipzap">
-    <meta name="twitter:description"
-        content="{{ $blog->meta_description ?? ($blog->excerpt ?? Str::limit(strip_tags($blog->content), 160)) }}">
-    <meta name="twitter:image"
-        content="{{ $blog->image ? asset('storage/' . $blog->image) : asset('storage/site-assets/kemeja3.jpg') }}">
 
     <script type="application/ld+json">
     {

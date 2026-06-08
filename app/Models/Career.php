@@ -27,7 +27,6 @@ class Career extends Model
         'experience',
         'education',
         'skills',
-        'company_name',
         'image',
         'status',
         'is_active',

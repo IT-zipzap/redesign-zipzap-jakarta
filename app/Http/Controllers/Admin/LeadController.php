@@ -13,7 +13,7 @@ class LeadController extends Controller
      */
     public function index(Request $request)
     {
-        $query = Lead::oldest();
+        $query = Lead::latest();
         
         if ($request->filled('search')) {
             $s = $request->search;
@@ -31,6 +31,10 @@ class LeadController extends Controller
 
         if ($request->filled('year')) {
             $query->whereYear('created_at', $request->year);
+        }
+
+        if ($request->filled('source') && $request->source !== 'all') {
+            $query->where('source', $request->source);
         }
 
         // Handle Export
@@ -56,7 +60,7 @@ class LeadController extends Controller
             "Cache-Control"       => "must-revalidate, post-check=0, pre-check=0",
             "Expires"             => "0"
         ];
-        $columns = ['TANGGAL', 'NAMA', 'INSTANSI', 'WILAYAH', 'WHATSAPP', 'EMAIL', 'SUMBER', 'JUMLAH PCS', 'JENIS PRODUK', 'CATATAN'];
+        $columns = ['TANGGAL', 'NAMA', 'INSTANSI', 'WILAYAH', 'WHATSAPP', 'EMAIL', 'SUMBER', 'JUMLAH PCS', 'JENIS ORDER', 'KEBUTUHAN PRODUKSI'];
         
         $callback = function() use($leads, $columns) {
             $file = fopen('php://output', 'w');
@@ -81,8 +85,8 @@ class LeadController extends Controller
                     $lead->email,
                     $lead->source,
                     $meta['jumlah_pcs'] ?? '-',
-                    $meta['jenis_produk'] ?? '-', 
-                    $meta['catatan'] ?? '-',
+                    $meta['jenis_order'] ?? $meta['jenis_produk'] ?? '-', 
+                    $meta['kebutuhan_produksi'] ?? $meta['catatan'] ?? '-',
                 ];
                 fputcsv($file, $row, ';');
             }

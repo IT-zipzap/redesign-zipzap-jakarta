@@ -38,8 +38,18 @@ class FeaturedProductController extends Controller
             'images.*' => 'image|mimes:jpeg,png,jpg,webp|max:5120'
         ]);
         $images = $featuredProduct->images ?? [];
+        $currentCount = count($images);
+
         if ($request->hasFile('images')) {
-            foreach ($request->file('images') as $image) {
+            $newFiles = $request->file('images');
+            $availableSlots = 5 - $currentCount;
+
+            // BUG-04 FIX: Explicitly reject upload if limit already reached
+            if ($availableSlots <= 0) {
+                return back()->with('error', 'Produk ini sudah memiliki 5 gambar (batas maksimum). Hapus salah satu gambar terlebih dahulu sebelum menambahkan yang baru.');
+            }
+
+            foreach ($newFiles as $image) {
                 if (count($images) < 5) {
                     $images[] = $image->store('featured_products', 'public');
                 }

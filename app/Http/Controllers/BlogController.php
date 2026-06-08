@@ -58,6 +58,7 @@ class BlogController extends Controller
             
         $relatedPosts = Blog::where('category', $blog->category)
             ->where('id', '!=', $blog->id)
+            ->where('published_at', '<=', now()) // Prevent draft/scheduled posts from showing
             ->limit(3)
             ->get();
 

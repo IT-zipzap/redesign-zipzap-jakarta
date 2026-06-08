@@ -3,13 +3,9 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
-use App\Models\Client;
-use App\Models\Feature;
-use App\Models\HomeGallery;
 use App\Models\Category;
 use App\Models\Product;
-use App\Models\Faq;
-use App\Models\LandingSetting;
+use App\Models\LandingPageContent;
 
 class MarketingLandingController extends Controller
 {
@@ -18,34 +14,15 @@ class MarketingLandingController extends Controller
      */
     public function kaos()
     {
-        $settings = LandingSetting::pluck('value', 'key')->all();
-        $clients = Client::where('is_active', true)->orderBy('sort_order')->get();
-        $features = Feature::orderBy('sort_order')->get();
-        $galleries = HomeGallery::orderBy('sort_order')->get();
-        
+        // Shared data (settings, clients, features, galleries, faqs, etc.)
+        // is already injected via AppServiceProvider View Composer (cached).
+        // Only fetch page-specific data here.
+
         $category = Category::where('slug', 'kaos')->firstOrFail();
-        $products = Product::where('category_id', $category->id)
-            ->where('is_active', true)
-            ->latest()
-            ->take(9)
-            ->get();
+        $products  = $this->getActiveProducts($category->id);
+        $contentData = $this->getLandingContent('kaos');
 
-        $faqs = Faq::where('is_active', true)->orderBy('sort_order')->get();
-
-        $contentData = \App\Models\LandingPageContent::where('landing_type', 'kaos')->get()->keyBy('section')->map(function ($item) {
-            return $item->content;
-        })->toArray();
-
-        return view('frontend.landingpage.kaos', compact(
-            'settings', 
-            'clients', 
-            'features', 
-            'galleries', 
-            'category', 
-            'products', 
-            'faqs',
-            'contentData'
-        ));
+        return view('frontend.landingpage.kaos', compact('category', 'products', 'contentData'));
     }
 
     /**
@@ -53,31 +30,39 @@ class MarketingLandingController extends Controller
      */
     public function polo()
     {
-        $settings = LandingSetting::pluck('value', 'key')->all();
-        $clients = Client::where('is_active', true)->orderBy('sort_order')->get();
-        $features = Feature::orderBy('sort_order')->get();
-        $galleries = HomeGallery::orderBy('sort_order')->get();
-        
-        $category = Category::where('slug', 'polo-shirt')->first(); // Fallback if polo-shirt slug
-        if (!$category) $category = Category::where('slug', 'polo')->first();
-        
-        $products = $category ? Product::where('category_id', $category->id)->where('is_active', true)->latest()->take(9)->get() : collect();
+        // Shared data is injected via AppServiceProvider View Composer (cached).
+        // Only fetch page-specific data here.
 
-        $faqs = Faq::where('is_active', true)->orderBy('sort_order')->get();
+        $category = Category::where('slug', 'polo-shirt')->first()
+                    ?? Category::where('slug', 'polo')->first();
 
-        $contentData = \App\Models\LandingPageContent::where('landing_type', 'polo')->get()->keyBy('section')->map(function ($item) {
-            return $item->content;
-        })->toArray();
+        $products    = $category ? $this->getActiveProducts($category->id) : collect();
+        $contentData = $this->getLandingContent('polo');
 
-        return view('frontend.landingpage.polo', compact(
-            'settings', 
-            'clients', 
-            'features', 
-            'galleries', 
-            'category', 
-            'products', 
-            'faqs',
-            'contentData'
-        ));
+        return view('frontend.landingpage.polo', compact('category', 'products', 'contentData'));
+    }
+
+    /**
+     * Get active products for a given category, limited to 9 latest.
+     */
+    private function getActiveProducts(int $categoryId)
+    {
+        return Product::where('category_id', $categoryId)
+            ->where('is_active', true)
+            ->latest()
+            ->take(9)
+            ->get();
+    }
+
+    /**
+     * Get landing page content data keyed by section.
+     */
+    private function getLandingContent(string $type): array
+    {
+        return LandingPageContent::where('landing_type', $type)
+            ->get()
+            ->keyBy('section')
+            ->map(fn($item) => $item->content)
+            ->toArray();
     }
 }

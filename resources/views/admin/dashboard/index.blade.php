@@ -211,7 +211,9 @@
             <div class="bg-white rounded-[2rem] border border-slate-100 shadow-sm overflow-hidden h-full flex flex-col">
                 <div class="px-8 py-6 border-b border-slate-50 flex items-center justify-between">
                     <h3 class="font-black text-slate-900 uppercase tracking-tight text-xs">Postingan Terbaru</h3>
+                    @if(auth()->user()->role !== 'admin_sales')
                     <a href="/admin/blog" class="text-[10px] font-black text-zipzap-red hover:underline">Semua Artikel</a>
+                    @endif
                 </div>
                 <div class="p-4 flex-grow overflow-auto">
                     <table class="w-full text-left">
@@ -248,10 +250,12 @@
                     <h3 class="font-black text-slate-900 uppercase tracking-tight text-xs">Aksi Cepat</h3>
                 </div>
                 <div class="p-6 space-y-3 flex-grow">
+                    @if(auth()->user()->role !== 'admin_sales')
                     <a href="{{ route('admin.blog.create') }}" class="w-full bg-slate-900 text-white p-4 rounded-2xl font-black text-xs uppercase tracking-widest flex items-center justify-center gap-3 hover:bg-slate-800 transition-all">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
                         Tulis Artikel Baru
                     </a>
+                    @endif
                     <a href="{{ route('admin.leads.index') }}" class="w-full bg-white border-2 border-slate-100 text-slate-700 p-4 rounded-2xl font-black text-xs uppercase tracking-widest flex items-center justify-center gap-3 hover:border-zipzap-red hover:text-zipzap-red transition-all">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
                         Lihat Data Leads

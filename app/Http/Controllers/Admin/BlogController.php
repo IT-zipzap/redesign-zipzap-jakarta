@@ -198,9 +198,21 @@ class BlogController extends Controller
      */
     public function destroy(Blog $blog)
     {
+        // Delete main thumbnail image
         if ($blog->image) {
-            \Illuminate\Support\Facades\Storage::disk('public')->delete($blog->image);
+            Storage::disk('public')->delete($blog->image);
         }
+
+        // BUG-01 FIX: Delete all inline attachment images from rich text editor content
+        if ($blog->content) {
+            preg_match_all('/\/storage\/(blog\/attachments\/[^"\s]+)/', $blog->content, $matches);
+            if (!empty($matches[1])) {
+                foreach ($matches[1] as $attachmentPath) {
+                    Storage::disk('public')->delete($attachmentPath);
+                }
+            }
+        }
+
         $blog->delete();
 
         return redirect()->route('admin.blog.index')

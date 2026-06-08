@@ -48,7 +48,7 @@
                             [
                                 'key' => 'about',
                                 'label' => '📖 About Us',
-                                'url' => '/about-us',
+                                'url' => '/about',
                                 'layout' => 'Website Utama',
                             ],
                             [
@@ -63,12 +63,7 @@
                                 'url' => '/career',
                                 'layout' => 'Website Utama',
                             ],
-                            [
-                                'key' => 'career_detail',
-                                'label' => '💼 Karir (Detail Fallback)',
-                                'url' => '/career/posisi',
-                                'layout' => 'Website Utama',
-                            ],
+
                             [
                                 'key' => 'product_kaos',
                                 'label' => '👕 Produk - Kaos',
@@ -81,24 +76,14 @@
                                 'url' => '/polo-shirt',
                                 'layout' => 'Website Utama',
                             ],
-                            [
-                                'key' => 'polo_detail',
-                                'label' => '👕 Produk Detail - Polo',
-                                'url' => '/polo-shirt/detail',
-                                'layout' => 'Website Utama',
-                            ],
+
                             [
                                 'key' => 'product_kemeja',
                                 'label' => '👔 Produk - Kemeja',
                                 'url' => '/kemeja',
                                 'layout' => 'Website Utama',
                             ],
-                            [
-                                'key' => 'kemeja_detail',
-                                'label' => '👔 Produk Detail - Kemeja',
-                                'url' => '/kemeja/detail',
-                                'layout' => 'Website Utama',
-                            ],
+
                             [
                                 'key' => 'landing_kaos',
                                 'label' => '🎯 Landing Page - Kaos',
