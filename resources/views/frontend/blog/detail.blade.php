@@ -1,6 +1,6 @@
 @extends('layout.frontend')
 
-@section('title', ($blog->meta_title ?? $blog->title) . ' - Blog | Zipzap Custom Clothing')
+@section('title', $blog->meta_title ? $blog->meta_title : $blog->title)
 @section('canonical', $blog->canonical_url ?? url()->current())
 
 @section('meta_description', $blog->meta_description ?? ($blog->excerpt ?? Str::limit(strip_tags($blog->content), 160)))
