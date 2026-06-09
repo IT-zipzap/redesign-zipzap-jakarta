@@ -18,7 +18,7 @@ package-lock.json
 .phpunit.result.cache
 /tests/Feature/ExampleTest.php
 /tests/Unit/ExampleTest.php
-/public/build
+
 .DS_Store
 *.sql
 *.zip
