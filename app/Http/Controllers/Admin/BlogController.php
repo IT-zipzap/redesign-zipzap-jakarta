@@ -221,20 +221,31 @@ class BlogController extends Controller
 
     public function upload(\Illuminate\Http\Request $request)
     {
+        $inputName = $request->hasFile('upload') ? 'upload' : 'file';
+
         $request->validate([
-            'file' => 'required|file|mimes:jpeg,png,jpg,webp,gif|max:5120',
+            $inputName => 'required|file|mimes:jpeg,png,jpg,webp,gif|max:5120',
         ]);
 
-        if ($request->hasFile('file')) {
-            $file = $request->file('file');
+        if ($request->hasFile($inputName)) {
+            $file = $request->file($inputName);
             $filename = time() . '_' . $file->getClientOriginalName();
             $path = $file->storeAs('blog/attachments', $filename, 'public');
+            $url = asset('storage/' . $path);
+
+            if ($request->has('CKEditorFuncNum')) {
+                $funcNum = $request->input('CKEditorFuncNum');
+                return response("<script type='text/javascript'>window.parent.CKEDITOR.tools.callFunction($funcNum, '$url', 'Gambar berhasil diupload!');</script>")
+                    ->header('Content-Type', 'text/html');
+            }
 
             return response()->json([
-                'url' => asset('storage/' . $path)
+                'uploaded' => 1,
+                'fileName' => $filename,
+                'url' => $url
             ]);
         }
 
-        return response()->json(['error' => 'No file uploaded'], 400);
+        return response()->json(['uploaded' => 0, 'error' => ['message' => 'No file uploaded']], 400);
     }
 }

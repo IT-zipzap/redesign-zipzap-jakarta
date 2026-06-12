@@ -126,15 +126,31 @@ class ProductController extends Controller
 
     public function upload(Request $request)
     {
+        $inputName = $request->hasFile('upload') ? 'upload' : 'file';
+
         $request->validate([
-            'file' => 'required|file|mimes:jpeg,png,jpg,webp,gif|max:5120',
+            $inputName => 'required|file|mimes:jpeg,png,jpg,webp,gif|max:5120',
         ]);
 
-        if ($request->hasFile('file')) {
-            $path = $request->file('file')->store('products/content', 'public');
-            return response()->json(['url' => asset('storage/' . $path)]);
+        if ($request->hasFile($inputName)) {
+            $file = $request->file($inputName);
+            $filename = time() . '_' . $file->getClientOriginalName();
+            $path = $file->storeAs('products/content', $filename, 'public');
+            $url = asset('storage/' . $path);
+
+            if ($request->has('CKEditorFuncNum')) {
+                $funcNum = $request->input('CKEditorFuncNum');
+                return response("<script type='text/javascript'>window.parent.CKEDITOR.tools.callFunction($funcNum, '$url', 'Gambar berhasil diupload!');</script>")
+                    ->header('Content-Type', 'text/html');
+            }
+
+            return response()->json([
+                'uploaded' => 1,
+                'fileName' => $filename,
+                'url' => $url
+            ]);
         }
 
-        return response()->json(['error' => 'No file uploaded'], 400);
+        return response()->json(['uploaded' => 0, 'error' => ['message' => 'No file uploaded']], 400);
     }
 }
