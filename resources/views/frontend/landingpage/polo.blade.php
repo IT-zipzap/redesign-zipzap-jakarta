@@ -1134,7 +1134,7 @@
                             Exclusive</h3>
                         <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Sentuhan
                             profesional dengan bahan Pique Premium untuk identitas perusahaan Anda.</p>
-                        <a href="#contact"
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+polo.+Saya+ingin+berkonsultasi+mengenai+pemesanan+polo."
                             class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
                             Dapatkan Penawaran
                             <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"
@@ -1159,7 +1159,7 @@
                             Exclusive</h3>
                         <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Gaya semi-formal
                             yang stylish dengan hasil produksi presisi, cocok untuk seragam harian maupun event.</p>
-                        <a href="#contact"
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+polo.+Saya+ingin+berkonsultasi+mengenai+pemesanan+polo."
                             class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
                             Dapatkan Penawaran
                             <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"
@@ -1184,7 +1184,7 @@
                             & Event</h3>
                         <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Solusi seragam
                             kompak dan elegan untuk momen spesial keluarga, kantor, atau acara reuni.</p>
-                        <a href="#contact"
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+polo.+Saya+ingin+berkonsultasi+mengenai+pemesanan+polo."
                             class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
                             Dapatkan Penawaran
                             <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"
@@ -1208,7 +1208,7 @@
                             (Quick-Dry)</h3>
                         <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Didesain tangguh
                             dengan kain pique yang cepat menyerap keringat untuk aktivitas luar ruangan.</p>
-                        <a href="#contact"
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+polo.+Saya+ingin+berkonsultasi+mengenai+pemesanan+polo."
                             class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
                             Dapatkan Penawaran
                             <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"
@@ -1232,7 +1232,7 @@
                             Slim-fit</h3>
                         <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Potongan
                             slim-fit kontemporer yang memberikan kesan modern dan rapi bagi eksekutif muda.</p>
-                        <a href="#contact"
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+polo.+Saya+ingin+berkonsultasi+mengenai+pemesanan+polo."
                             class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
                             Dapatkan Penawaran
                             <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"
@@ -1256,7 +1256,7 @@
                             Shanghai</h3>
                         <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Detail kerah
                             minimalis ala Shanghai yang memberikan kesan elegan, unik, dan premium.</p>
-                        <a href="#contact"
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+polo.+Saya+ingin+berkonsultasi+mengenai+pemesanan+polo."
                             class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
                             Dapatkan Penawaran
                             <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"

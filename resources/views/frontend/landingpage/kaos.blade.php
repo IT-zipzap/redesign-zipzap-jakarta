@@ -1139,7 +1139,7 @@
                             Corporate</h3>
                         <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Sentuhan
                             profesional dengan bahan premium untuk identitas brand perusahaan Anda.</p>
-                        <a href="#contact"
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos.+Saya+ingin+berkonsultasi+mengenai+pemesanan+kaos."
                             class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
                             Dapatkan Penawaran
                             <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"
@@ -1163,7 +1163,7 @@
                         </h3>
                         <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Gaya kasual yang
                             stylish dan nyaman, cocok untuk outfit harian maupun komunitas.</p>
-                        <a href="#contact"
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos.+Saya+ingin+berkonsultasi+mengenai+pemesanan+kaos."
                             class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
                             Dapatkan Penawaran
                             <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"
@@ -1186,7 +1186,7 @@
                         <h3 class="text-slate-900 text-xl font-black mb-2 uppercase tracking-tighter">Kaos Gathering</h3>
                         <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Solusi seragam
                             kompak untuk momen spesial keluarga, kantor, atau acara reuni.</p>
-                        <a href="#contact"
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos.+Saya+ingin+berkonsultasi+mengenai+pemesanan+kaos."
                             class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
                             Dapatkan Penawaran
                             <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"
@@ -1209,7 +1209,7 @@
                         <h3 class="text-slate-900 text-xl font-black mb-2 uppercase tracking-tighter">Kaos Lapangan</h3>
                         <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Didesain tangguh
                             dengan kain yang cepat menyerap keringat untuk aktivitas luar ruangan.</p>
-                        <a href="#contact"
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos.+Saya+ingin+berkonsultasi+mengenai+pemesanan+kaos."
                             class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
                             Dapatkan Penawaran
                             <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"
@@ -1232,7 +1232,7 @@
                         <h3 class="text-slate-900 text-xl font-black mb-2 uppercase tracking-tighter">Kaos Boxy</h3>
                         <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Siluet boxy yang
                             modern, menghadirkan tampilan santai namun tetap stylish.</p>
-                        <a href="#contact"
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos.+Saya+ingin+berkonsultasi+mengenai+pemesanan+kaos."
                             class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
                             Dapatkan Penawaran
                             <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"
@@ -1255,7 +1255,7 @@
                         <h3 class="text-slate-900 text-xl font-black mb-2 uppercase tracking-tighter">Kaos Shanghai</h3>
                         <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Detail kerah
                             minimalis yang memberikan kesan elegan dan semi-formal.</p>
-                        <a href="#contact"
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos.+Saya+ingin+berkonsultasi+mengenai+pemesanan+kaos."
                             class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
                             Dapatkan Penawaran
                             <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"
