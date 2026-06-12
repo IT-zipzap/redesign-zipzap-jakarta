@@ -211,13 +211,13 @@
                         </div>
                         <!-- Right CTA -->
                         <div class="hidden lg:flex items-center">
-                            <a href="#contact"
+                            <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos.+Saya+ingin+berkonsultasi+mengenai+pemesanan+kaos."
                                 class="inline-flex items-center justify-center px-6 py-2.5 border border-transparent text-sm font-semibold rounded-full text-white bg-zipzap-green hover:bg-green-600 shadow-md transition-all">
                                 Konsultasi Sekarang
                             </a>
                         </div>
                         <div class="flex items-center gap-2 lg:hidden">
-                            <a href="#contact"
+                            <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos.+Saya+ingin+berkonsultasi+mengenai+pemesanan+kaos."
                                 class="inline-flex items-center justify-center px-4 py-1.5 border border-transparent text-xs font-semibold rounded-full text-white bg-zipzap-green hover:bg-green-600 shadow-sm transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500">
                                 Konsultasi
                             </a>
@@ -258,7 +258,7 @@
                     class="block pl-3 pr-4 py-3 border-l-4 border-transparent text-slate-900 font-medium">Testimoni</a>
                 <a href="#faq" @click="open = false"
                     class="block pl-3 pr-4 py-3 border-l-4 border-transparent text-slate-900 font-medium">FAQ</a>
-                <a href="#contact" @click="open = false"
+                <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos.+Saya+ingin+berkonsultasi+mengenai+pemesanan+kaos." @click="open = false"
                     class="block pl-3 pr-4 py-3 border-l-4 border-zipzap-red text-zipzap-red bg-red-50 font-medium">Konsultasi</a>
             </div>
         </div>
@@ -1087,7 +1087,7 @@
 
                         <!-- CTA Callout -->
                         <div class="pt-4 pl-2">
-                            <a href="#contact"
+                            <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos.+Saya+ingin+berkonsultasi+mengenai+pemesanan+kaos."
                                 class="relative overflow-hidden inline-flex items-center gap-3 px-8 py-4 bg-slate-950 text-white rounded-full font-black text-xs hover:bg-zipzap-red transition-all group shadow-2xl shadow-slate-300 hover:shadow-red-200 active:scale-95">
                                 <!-- Glint Effect -->
                                 <div
@@ -1358,7 +1358,7 @@
                             </li>
                         </ul>
 
-                        <a href="#contact"
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos.+Saya+ingin+berkonsultasi+mengenai+pemesanan+kaos."
                             class="block w-full text-center px-6 py-4 bg-red-50 text-red-600 font-black rounded-2xl hover:bg-zipzap-red hover:text-white transition-all transform hover:-translate-y-1 shadow-sm uppercase tracking-wider">
                             Pesan Sekarang
                         </a>
@@ -1417,7 +1417,7 @@
                             </li>
                         </ul>
 
-                        <a href="#contact"
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos.+Saya+ingin+berkonsultasi+mengenai+pemesanan+kaos."
                             class="block w-full text-center px-6 py-4 bg-red-50 text-red-600 font-black rounded-2xl hover:bg-zipzap-red hover:text-white transition-all transform hover:-translate-y-1 shadow-sm uppercase tracking-wider">
                             Pesan Sekarang
                         </a>
@@ -2303,7 +2303,7 @@
                 <div class="text-center md:text-right">
                     <p class="text-slate-400 text-sm mb-4 font-bold uppercase tracking-widest">Siap Memulai Project Anda?
                     </p>
-                    <a href="#contact"
+                    <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos.+Saya+ingin+berkonsultasi+mengenai+pemesanan+kaos."
                         class="inline-flex items-center gap-3 px-8 py-4 bg-zipzap-red hover:bg-zipzap-redlight text-white font-black text-xs uppercase tracking-widest rounded-2xl transition-all">
                         Konsultasi Sekarang
                     </a>
