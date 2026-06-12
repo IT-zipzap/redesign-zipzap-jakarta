@@ -194,9 +194,11 @@ Route::name('landing.')->group(function () {
 
 
 // Dynamic Product Routes (Placed at the bottom to avoid route conflicts)
+Route::redirect('/kemeja', '/', 302);
+
 Route::get('/{category}', [ProductController::class, 'index'])
-    ->whereIn('category', ['kaos', 'polo-shirt', 'kemeja'])
+    ->whereIn('category', ['kaos', 'polo-shirt'])
     ->name('product.index');
 Route::get('/{category}/{slug}', [ProductController::class, 'show'])
-    ->whereIn('category', ['kaos', 'polo-shirt', 'kemeja'])
+    ->whereIn('category', ['kaos', 'polo-shirt'])
     ->name('product.show');

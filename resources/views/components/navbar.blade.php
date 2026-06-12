@@ -32,7 +32,7 @@
                         <div class="relative" @mouseenter="productDropdown = true"
                             @mouseleave="productDropdown = false">
                             <button @click="productDropdown = !productDropdown"
-                                class="flex items-center gap-1 {{ (request()->is('kaos*') || request()->is('polo-shirt*') || request()->is('kemeja*')) ? 'text-zipzap-red border-zipzap-red' : 'text-slate-900 border-transparent hover:text-zipzap-red hover:border-zipzap-red' }} transition-colors duration-200 font-medium pb-1 border-b-2 group">
+                                class="flex items-center gap-1 {{ (request()->is('kaos*') || request()->is('polo-shirt*')) ? 'text-zipzap-red border-zipzap-red' : 'text-slate-900 border-transparent hover:text-zipzap-red hover:border-zipzap-red' }} transition-colors duration-200 font-medium pb-1 border-b-2 group">
                                 Produk
                                 <svg class="w-4 h-4 transition-transform duration-300 group-hover:rotate-180"
                                     :class="{ 'rotate-180': productDropdown }" fill="none" stroke="currentColor"
@@ -55,8 +55,6 @@
                                 <a href="/polo-shirt"
                                     class="block px-4 py-2 text-sm font-medium text-slate-900 hover:text-zipzap-red hover:bg-red-50 transition-colors">Polo
                                     Shirt</a>
-                                <a href="/kemeja"
-                                    class="block px-4 py-2 text-sm font-medium text-slate-900 hover:text-zipzap-red hover:bg-red-50 transition-colors">Kemeja</a>
                             </div>
                         </div>
 
@@ -110,7 +108,7 @@
             <!-- Mobile Products Dropdown -->
             <div x-data="{ mobileProductOpen: false }">
                 <button @click="mobileProductOpen = !mobileProductOpen"
-                    class="w-full flex justify-between items-center pl-3 pr-4 py-3 border-l-4 {{ (request()->is('kaos*') || request()->is('polo-shirt*') || request()->is('kemeja*')) ? 'border-zipzap-red text-zipzap-red bg-red-50' : 'border-transparent text-slate-900 hover:text-slate-800 hover:bg-slate-50 hover:border-slate-300' }} text-base font-medium">
+                    class="w-full flex justify-between items-center pl-3 pr-4 py-3 border-l-4 {{ (request()->is('kaos*') || request()->is('polo-shirt*')) ? 'border-zipzap-red text-zipzap-red bg-red-50' : 'border-transparent text-slate-900 hover:text-slate-800 hover:bg-slate-50 hover:border-slate-300' }} text-base font-medium">
                     Produk
                     <svg class="w-4 h-4 transition-transform duration-200" :class="{ 'rotate-180': mobileProductOpen }"
                         fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -124,8 +122,6 @@
                     <a href="/polo-shirt"
                         class="block pl-8 pr-4 py-2.5 text-sm font-medium text-slate-900 hover:text-zipzap-red transition-colors">Polo
                         Shirt</a>
-                    <a href="/kemeja"
-                        class="block pl-8 pr-4 py-2.5 text-sm font-medium text-slate-900 hover:text-zipzap-red transition-colors">Kemeja</a>
                 </div>
             </div>
             <a href="/blog"
