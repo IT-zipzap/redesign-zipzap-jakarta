@@ -1,2 +1,11 @@
 User-agent: *
-Disallow:
+Disallow: /admin/
+Disallow: /zipzap-masuk
+Disallow: /register
+Disallow: /profile
+Disallow: /forgot-password
+Disallow: /reset-password/
+Disallow: /confirm-password
+Disallow: /verify-email
+
+Sitemap: https://konveksijakarta.co.id/sitemap.xml
