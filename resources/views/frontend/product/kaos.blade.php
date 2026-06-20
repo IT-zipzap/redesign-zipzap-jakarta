@@ -4,6 +4,7 @@
 @section('meta_description', $settings['seo_product_kaos_description'] ??
     'Bikin kaos custom partai besar dengan proses produksi cepat, jaminan tepat waktu, dan
     kualitas sablon premium. Jaminan garansi 100% dari Zipzap Corporation.')
+@section('meta_keywords', 'produksi kaos custom, konveksi kaos, vendor kaos sablon, bikin kaos partai, kaos komunitas')
 
 @push('meta')
 @php
@@ -25,6 +26,7 @@
                 '@id' => $currentUrl . '#webpage',
                 'url' => $currentUrl,
                 'name' => 'Katalog Produksi ' . ($category->name ?? 'Kaos') . ' - Konveksi Jakarta',
+                'keywords' => 'produksi kaos custom, konveksi kaos, sablon kaos, vendor kaos, bikin kaos custom',
                 'isPartOf' => [ '@id' => 'https://konveksijakarta.co.id/#website' ],
                 'mainEntity' => [ '@id' => $currentUrl . '#itemlist' ]
             ],

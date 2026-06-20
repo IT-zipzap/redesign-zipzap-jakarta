@@ -4,6 +4,7 @@
 @section('meta_description', $settings['seo_product_kemeja_description'] ??
     'Bikin kemeja custom partai besar dengan proses produksi cepat, jaminan tepat waktu, dan
     kualitas jahitan premium. Jaminan garansi 100% dari Zipzap Corporation.')
+@section('meta_keywords', 'produksi kemeja custom, konveksi kemeja, vendor kemeja kerja, bikin seragam pdh pdl, kemeja instansi')
 
 @push('meta')
 @php
@@ -25,6 +26,7 @@
                 '@id' => $currentUrl . '#webpage',
                 'url' => $currentUrl,
                 'name' => 'Katalog Produksi ' . ($category->name ?? 'Kemeja') . ' - Konveksi Jakarta',
+                'keywords' => 'produksi kemeja custom, konveksi kemeja, seragam kantor kemeja, bikin kemeja pdh pdl, vendor kemeja bordir',
                 'isPartOf' => [ '@id' => 'https://konveksijakarta.co.id/#website' ],
                 'mainEntity' => [ '@id' => $currentUrl . '#itemlist' ]
             ],

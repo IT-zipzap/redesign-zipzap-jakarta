@@ -4,6 +4,7 @@
 @section('meta_description', $settings['seo_product_polo_description'] ??
     'Bikin polo shirt custom partai besar dengan proses produksi cepat, jaminan tepat waktu, dan
     kualitas bordir premium. Jaminan garansi 100% dari Zipzap Corporation.')
+@section('meta_keywords', 'produksi polo shirt custom, konveksi polo shirt, vendor polo shirt, bikin wangki bordir, polo shirt seragam')
 
 @push('meta')
 @php
@@ -25,6 +26,7 @@
                 '@id' => $currentUrl . '#webpage',
                 'url' => $currentUrl,
                 'name' => 'Katalog Produksi ' . ($category->name ?? 'Polo Shirt') . ' - Konveksi Jakarta',
+                'keywords' => 'produksi polo shirt custom, konveksi polo shirt, sablon polo shirt, bordir polo shirt, vendor polo shirt',
                 'isPartOf' => [ '@id' => 'https://konveksijakarta.co.id/#website' ],
                 'mainEntity' => [ '@id' => $currentUrl . '#itemlist' ]
             ],
