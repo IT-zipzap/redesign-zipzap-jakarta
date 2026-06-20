@@ -5,6 +5,38 @@
     'Bikin kemeja custom partai besar dengan proses produksi cepat, jaminan tepat waktu, dan
     kualitas jahitan premium. Jaminan garansi 100% dari Zipzap Corporation.')
 
+@push('meta')
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "{{ url()->current() }}#webpage",
+      "url": "{{ url()->current() }}",
+      "name": "Katalog Produksi {{ $category->name ?? 'Kemeja' }} - Konveksi Jakarta",
+      "isPartOf": { "@id": "https://konveksijakarta.co.id/#website" },
+      "mainEntity": { "@id": "{{ url()->current() }}#itemlist" }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "{{ url()->current() }}#itemlist",
+      "itemListElement": [
+        @foreach($products as $index => $item)
+        {
+          "@type": "ListItem",
+          "position": {{ $index + 1 }},
+          "url": "{{ route('product.show', [$category->slug, $item->slug]) }}",
+          "name": "{{ e($item->title) }}"
+        }{{ !$loop->last ? ',' : '' }}
+        @endforeach
+      ]
+    }
+  ]
+}
+</script>
+@endpush
+
     @push('css')
         <style>
             .bg-dots-pattern {
