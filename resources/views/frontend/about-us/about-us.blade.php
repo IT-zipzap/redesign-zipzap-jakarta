@@ -51,7 +51,7 @@
                     <div class="mb-8">
                         <h3 class="text-xl font-bold text-slate-900 mb-3">Sejarah Singkat</h3>
                         <p class="text-slate-600 leading-relaxed max-w-lg">
-                            Berdiri pada tahun 2008, berangkat dari banyaknya permasalahan dalam dunia produksi
+                            Berdiri pada tahun 2015, berangkat dari banyaknya permasalahan dalam dunia produksi
                             produk-produk garmen/konveksi. Kami melihat adanya kesempatan untuk membuat platform yang bisa
                             membantu sekolah dari berbagai tingkat pendidikan untuk mendapatkan vendor yang dapat diandalkan
                             dan dipercaya dalam memproduksi produk garmen dengan kualitas terbaik.

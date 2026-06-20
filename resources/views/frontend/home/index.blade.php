@@ -4,6 +4,19 @@
 @section('meta_description', $settings['seo_home_description'] ?? 'Zipzap Corporation adalah vendor konveksi & sablon terbaik di Jakarta. Spesialis produksi kaos custom, polo shirt, kemeja, dan seragam kualitas premium dengan pengerjaan cepat.')
 
 @push('meta')
+@php
+    $faqSchemaItems = '';
+    if (isset($faqs) && $faqs->count() > 0) {
+        $items = $faqs->map(function($faq) {
+            return [
+                '@type' => 'Question',
+                'name' => strip_tags($faq->question),
+                'acceptedAnswer' => ['@type' => 'Answer', 'text' => strip_tags($faq->answer)]
+            ];
+        })->values()->toArray();
+        $faqSchemaItems = json_encode($items, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+    }
+@endphp
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -70,18 +83,10 @@
       "isPartOf": { "@id": "https://konveksijakarta.co.id/#website" },
       "about": { "@id": "https://konveksijakarta.co.id/#organization" }
     }
-    @if(isset($faqs) && $faqs->count() > 0)
+    @if($faqSchemaItems)
     ,{
       "@type": "FAQPage",
-      "mainEntity": [
-        @foreach($faqs as $faq)
-        {
-          "@type": "Question",
-          "name": "{{ e($faq->question) }}",
-          "acceptedAnswer": { "@type": "Answer", "text": "{{ e(strip_tags($faq->answer)) }}" }
-        }{{ !$loop->last ? ',' : '' }}
-        @endforeach
-      ]
+      "mainEntity": {!! $faqSchemaItems !!}
     }
     @endif
   ]
