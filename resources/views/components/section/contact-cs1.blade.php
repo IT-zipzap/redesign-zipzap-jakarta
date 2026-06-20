@@ -135,7 +135,7 @@
                                 this.isSubmitting = false;
                             }
                         }
-                    }" @submit.prevent="submitForm()" class="space-y-3">
+                    }" x-on:submit.prevent="submitForm()" class="space-y-3">
                         
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                             <!-- Full Width Name -->
@@ -149,7 +149,7 @@
                             <div class="space-y-1">
                                 <label for="contact_whatsapp" class="text-[11px] font-bold text-slate-900 uppercase tracking-wider ml-1">Nomor WhatsApp</label>
                                 <input id="contact_whatsapp" type="tel" x-model="whatsapp" 
-                                    @input="whatsapp = whatsapp.replace(/[^0-9]/g, '')"
+                                    x-on:input="whatsapp = whatsapp.replace(/[^0-9]/g, '')"
                                     placeholder="Contoh: 08123456789" required
                                     class="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-2.5 outline-none focus:border-zipzap-red focus:bg-white placeholder:text-slate-400 transition-all text-sm">
                             </div>
