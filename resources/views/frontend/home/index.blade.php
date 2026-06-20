@@ -2,6 +2,7 @@
 
 @section('title', $settings['seo_home_title'] ?? 'Zipzap - Konveksi Kaos, Polo & Seragam Kantor Premium Jakarta')
 @section('meta_description', $settings['seo_home_description'] ?? 'Zipzap Corporation adalah vendor konveksi & sablon terbaik di Jakarta. Spesialis produksi kaos custom, polo shirt, kemeja, dan seragam kualitas premium dengan pengerjaan cepat.')
+@section('meta_keywords', 'produksi polo shirt custom, produksi kaos custom, konveksi kaos, konveksi polo shirt, konveksi seragam jakarta')
 
 @push('meta')
 @php
@@ -66,6 +67,7 @@
             "@id" => "https://konveksijakarta.co.id/#webpage",
             "url" => "https://konveksijakarta.co.id",
             "name" => "Pusat Konveksi Kaos & Seragam Jakarta - Zipzap Corporation",
+            "keywords" => "produksi polo shirt custom, produksi kaos custom, konveksi kaos, konveksi polo shirt, vendor seragam",
             "isPartOf" => [ "@id" => "https://konveksijakarta.co.id/#website" ],
             "about" => [ "@id" => "https://konveksijakarta.co.id/#organization" ]
         ]
