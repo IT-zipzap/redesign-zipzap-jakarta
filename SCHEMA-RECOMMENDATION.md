@@ -110,8 +110,9 @@ Halaman beranda adalah titik masuk utama. Kita harus mendeklarasikan entitas `We
     {
       "@type": ["LocalBusiness", "Organization"],
       "@id": "https://konveksijakarta.co.id/#organization",
-      "name": "Zipzap Corporation",
-      "alternateName": "Konveksi Jakarta",
+      "name": "Konveksi Jakarta",
+      "legalName": "CV Zipzap Corporation",
+      "alternateName": "Zipzap Corporation",
       "url": "https://konveksijakarta.co.id",
       "logo": {
         "@type": "ImageObject",
@@ -120,6 +121,28 @@ Halaman beranda adalah titik masuk utama. Kita harus mendeklarasikan entitas `We
       "image": "https://konveksijakarta.co.id/storage/site-assets/logo-zipzap.png",
       "slogan": "Corporate Uniform Solution",
       "description": "Konveksi Seragam Jakarta Berkualitas untuk Perusahaan & Instansi",
+      "knowsAbout": [
+        "Konveksi Kaos",
+        "Konveksi Polo Shirt",
+        "Produksi Kaos Custom",
+        "Produksi Polo Shirt Custom"
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Produksi Kaos Custom"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Produksi Polo Shirt Custom"
+          }
+        }
+      ],
       "telephone": "+6285183089573",
       "foundingDate": "2015",
       "founder": {

@@ -115,7 +115,7 @@
                 <div class="bg-white/5 backdrop-blur-sm border border-white/5 rounded-2xl p-6 flex-grow space-y-5">
 
                     <!-- Jakarta -->
-                    <a href="https://maps.app.goo.gl/QFb9FMgQqf1x94wS6" target="_blank"
+                    <a href="https://maps.app.goo.gl/wYMnMq3RSPRR2cSEA" target="_blank"
                         class="flex items-start gap-3 group">
 
                         <svg class="w-5 h-5 text-zipzap-red mt-1" fill="currentColor" viewBox="0 0 24 24">
@@ -128,7 +128,7 @@
                                 ZIPZAP STORE JAKARTA
                             </span>
                             <span class="text-xs text-slate-400">
-                                Jl. Plumpang Semper No. 21, RT.8/RW.1, Tugu Selatan, Koja, Jakarta Utara, Daerah Khusus Ibukota Jakarta 14260
+                                Jl. Bintaro Tengah, RT.3/RW.8, Bintaro, Kec. Pesanggrahan, Jakarta Selatan, DKI Jakarta, 12330
                             </span>
                         </div>
 
@@ -179,11 +179,20 @@
 
         </div>
 
-        <!-- COPYRIGHT -->
-        <div class="border-t border-slate-700/40 mt-10 pt-5">
-            <p class="text-center text-slate-400 text-sm">
-                &copy; 2026 ZipZap Corporation - All Right Reserved.
-            </p>
+        <!-- COPYRIGHT & LEGAL -->
+        <div class="border-t border-slate-700/40 mt-10 pt-6 pb-2">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-slate-400 text-sm">
+                <p class="text-center md:text-left">
+                    &copy; {{ date('Y') }} ZipZap Corporation - All Right Reserved.
+                </p>
+                
+                <!-- Privacy & Terms Links -->
+                <div class="flex items-center gap-4 text-xs font-bold uppercase tracking-widest">
+                    <a href="{{ route('legal.privacy') }}" class="hover:text-zipzap-red transition-colors">Privacy Policy</a>
+                    <span class="w-1 h-1 rounded-full bg-slate-600"></span>
+                    <a href="{{ route('legal.terms') }}" class="hover:text-zipzap-red transition-colors">Terms of Service</a>
+                </div>
+            </div>
         </div>
 
     </div>

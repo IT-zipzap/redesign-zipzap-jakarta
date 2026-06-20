@@ -193,6 +193,18 @@ Route::name('landing.')->group(function () {
 
 
 
+// SEO & Sitemap
+Route::get('/sitemap.xml', [\App\Http\Controllers\SitemapController::class, 'index'])->name('sitemap');
+
+// Legal Pages
+Route::get('/privacy-policy', function () {
+    return view('frontend.legal.privacy');
+})->name('legal.privacy');
+
+Route::get('/terms-of-service', function () {
+    return view('frontend.legal.terms');
+})->name('legal.terms');
+
 // Dynamic Product Routes (Placed at the bottom to avoid route conflicts)
 Route::redirect('/kemeja', '/', 302);
 
