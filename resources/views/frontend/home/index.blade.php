@@ -11,8 +11,8 @@
             "@type" => ["LocalBusiness", "Organization"],
             "@id" => "https://konveksijakarta.co.id/#organization",
             "name" => "Konveksi Jakarta",
-            "legalName": "CV Zipzap Corporation",
-            "alternateName": "Zipzap Corporation",
+            "legalName" => "CV Zipzap Corporation",
+            "alternateName" => "Zipzap Corporation",
             "url" => "https://konveksijakarta.co.id",
             "logo" => [
                 "@type" => "ImageObject",
