@@ -99,7 +99,7 @@
                 pointer-events: none;
             }
 
-            @keyframes bounce-horizontal {
+            @@keyframes bounce-horizontal {
 
                 0%,
                 100% {

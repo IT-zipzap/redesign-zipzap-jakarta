@@ -273,7 +273,7 @@
     <!-- Include Navbar styling fix specifically for dark/light backgrounds if needed, but app.css handles it -->
 
     <style>
-        @keyframes bounce-slow {
+        @@keyframes bounce-slow {
 
             0%,
             100% {

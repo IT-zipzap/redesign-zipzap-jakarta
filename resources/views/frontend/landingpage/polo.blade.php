@@ -87,7 +87,7 @@
                 animation: bounce-slow 4s ease-in-out infinite;
             }
 
-            @keyframes bounce-slow {
+            @@keyframes bounce-slow {
 
                 0%,
                 100% {
@@ -100,7 +100,7 @@
             }
 
             /* Marquee Animation */
-            @keyframes scroll-left {
+            @@keyframes scroll-left {
                 from {
                     transform: translateX(0);
                 }
@@ -146,7 +146,7 @@
                 animation: float 6s ease-in-out infinite;
             }
 
-            @keyframes float {
+            @@keyframes float {
 
                 0%,
                 100% {
@@ -159,7 +159,7 @@
             }
 
             /* Glint/Shimmer Animation */
-            @keyframes glint {
+            @@keyframes glint {
                 0% {
                     transform: translateX(-100%) skewX(-15deg);
                 }

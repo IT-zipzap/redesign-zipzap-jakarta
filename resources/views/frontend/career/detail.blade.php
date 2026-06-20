@@ -99,7 +99,7 @@
             animation: float-slow 8s ease-in-out infinite;
         }
 
-        @keyframes float-slow {
+        @@keyframes float-slow {
 
             0%,
             100% {

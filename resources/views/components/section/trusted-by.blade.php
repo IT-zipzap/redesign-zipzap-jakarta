@@ -6,7 +6,7 @@
         </p>
 
         <style>
-            @keyframes scroll-left {
+            @@keyframes scroll-left {
                 from {
                     transform: translateX(0);
                 }
