@@ -103,7 +103,6 @@
                     <li><a href="/about" class="text-sm text-slate-300/80 hover:text-zipzap-red transition">Tentang Kami</a></li>
                     <li><a href="/kaos" class="text-sm text-slate-300/80 hover:text-zipzap-red transition">Produk Kaos</a></li>
                     <li><a href="/polo-shirt" class="text-sm text-slate-300/80 hover:text-zipzap-red transition">Produk Polo Shirt</a></li>
-                    <li><a href="/kemeja" class="text-sm text-slate-300/80 hover:text-zipzap-red transition">Produk Kemeja</a></li>
                     <li><a href="/blog" class="text-sm text-slate-300/80 hover:text-zipzap-red transition">Blog</a></li>
                     <li><a href="/career" class="text-sm text-slate-300/80 hover:text-zipzap-red transition">Karir</a></li>
                 </ul>
