@@ -6,34 +6,38 @@
     kualitas bordir premium. Jaminan garansi 100% dari Zipzap Corporation.')
 
 @push('meta')
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "CollectionPage",
-      "@id": "{{ url()->current() }}#webpage",
-      "url": "{{ url()->current() }}",
-      "name": "Katalog Produksi {{ $category->name ?? 'Polo Shirt' }} - Konveksi Jakarta",
-      "isPartOf": { "@id": "https://konveksijakarta.co.id/#website" },
-      "mainEntity": { "@id": "{{ url()->current() }}#itemlist" }
-    },
-    {
-      "@type": "ItemList",
-      "@id": "{{ url()->current() }}#itemlist",
-      "itemListElement": [
-        @foreach($products as $index => $item)
-        {
-          "@type": "ListItem",
-          "position": {{ $index + 1 }},
-          "url": "{{ route('product.show', [$category->slug, $item->slug]) }}",
-          "name": "{{ e($item->title) }}"
-        }{{ !$loop->last ? ',' : '' }}
-        @endforeach
-      ]
+@php
+    $currentUrl = url()->current();
+    $itemListElements = [];
+    foreach($products as $index => $item) {
+        $itemListElements[] = [
+            '@type' => 'ListItem',
+            'position' => $index + 1,
+            'url' => route('product.show', [$category->slug, $item->slug]),
+            'name' => strip_tags($item->title)
+        ];
     }
-  ]
-}
+    $schemaPolo = json_encode([
+        '@context' => 'https://schema.org',
+        '@graph' => [
+            [
+                '@type' => 'CollectionPage',
+                '@id' => $currentUrl . '#webpage',
+                'url' => $currentUrl,
+                'name' => 'Katalog Produksi ' . ($category->name ?? 'Polo Shirt') . ' - Konveksi Jakarta',
+                'isPartOf' => [ '@id' => 'https://konveksijakarta.co.id/#website' ],
+                'mainEntity' => [ '@id' => $currentUrl . '#itemlist' ]
+            ],
+            [
+                '@type' => 'ItemList',
+                '@id' => $currentUrl . '#itemlist',
+                'itemListElement' => $itemListElements
+            ]
+        ]
+    ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT);
+@endphp
+<script type="application/ld+json">
+{!! $schemaPolo !!}
 </script>
 @endpush
 

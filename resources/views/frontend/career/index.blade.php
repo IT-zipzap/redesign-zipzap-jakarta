@@ -56,35 +56,39 @@
 @endpush
 
 @push('meta')
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "CollectionPage",
-      "@id": "{{ url()->current() }}#webpage",
-      "url": "{{ url()->current() }}",
-      "name": "Karir & Lowongan Kerja - Konveksi Jakarta",
-      "description": "Temukan peluang karir dan daftar lowongan pekerjaan terbaru di Konveksi Jakarta.",
-      "isPartOf": { "@id": "https://konveksijakarta.co.id/#website" },
-      "mainEntity": { "@id": "{{ url()->current() }}#itemlist" }
-    },
-    {
-      "@type": "ItemList",
-      "@id": "{{ url()->current() }}#itemlist",
-      "itemListElement": [
-        @foreach($careers as $index => $career)
-        {
-          "@type": "ListItem",
-          "position": {{ $index + 1 }},
-          "url": "{{ route('career.show', $career->slug) }}",
-          "name": "{{ e($career->title) }}"
-        }{{ !$loop->last ? ',' : '' }}
-        @endforeach
-      ]
+@php
+    $currentUrl = url()->current();
+    $careerListElements = [];
+    foreach($careers as $index => $career) {
+        $careerListElements[] = [
+            '@type' => 'ListItem',
+            'position' => $index + 1,
+            'url' => route('career.show', $career->slug),
+            'name' => strip_tags($career->title)
+        ];
     }
-  ]
-}
+    $schemaCareer = json_encode([
+        '@context' => 'https://schema.org',
+        '@graph' => [
+            [
+                '@type' => 'CollectionPage',
+                '@id' => $currentUrl . '#webpage',
+                'url' => $currentUrl,
+                'name' => 'Karir & Lowongan Kerja - Konveksi Jakarta',
+                'description' => 'Temukan peluang karir dan daftar lowongan pekerjaan terbaru di Konveksi Jakarta.',
+                'isPartOf' => [ '@id' => 'https://konveksijakarta.co.id/#website' ],
+                'mainEntity' => [ '@id' => $currentUrl . '#itemlist' ]
+            ],
+            [
+                '@type' => 'ItemList',
+                '@id' => $currentUrl . '#itemlist',
+                'itemListElement' => $careerListElements
+            ]
+        ]
+    ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT);
+@endphp
+<script type="application/ld+json">
+{!! $schemaCareer !!}
 </script>
 @endpush
 
