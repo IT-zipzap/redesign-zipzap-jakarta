@@ -69,6 +69,91 @@
       "name": "Pusat Konveksi Kaos & Seragam Jakarta - Zipzap Corporation",
       "isPartOf": { "@id": "https://konveksijakarta.co.id/#website" },
       "about": { "@id": "https://konveksijakarta.co.id/#organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Berapa minimal order produksi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Minimal order mulai dari 12 pcs saja, sudah bisa produksi custom dengan kualitas terbaik. Cocok untuk kebutuhan komunitas, perusahaan, maupun event."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Produk apa saja yang bisa diproduksi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kami melayani berbagai kebutuhan seperti kaos, polo shirt, jersey, kemeja, jaket, hoodie, seragam kantor, topi, hingga merchandise custom."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah bisa custom desain sesuai keinginan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tentu bisa. Kami menerima desain full custom sesuai kebutuhan dan identitas brand/perusahaan Anda."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana sistem pembayarannya?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pembayaran dilakukan dengan sistem DP (Down Payment) sebelum produksi kemudian pelunasan dilakukan sebelum pengiriman barang. Kami juga menyediakan opsi pembayaran di akhir setelah barang diterima dengan syarat & ketentuan tertentu, sehingga lebih fleksibel dan aman untuk kebutuhan perusahaan atau instansi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah desain bisa dibantu dibuatkan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ya, tim kami siap membantu pembuatan desain secara GRATIS sesuai konsep yang diinginkan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa biaya pengiriman pesanan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Biaya pengiriman menyesuaikan dengan lokasi tujuan, berat barang, dan ekspedisi yang digunakan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah bisa membuat sampel terlebih dahulu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bisa. Kami menyediakan opsi pembuatan sampel terlebih dahulu untuk memastikan kualitas sesuai dengan ekspektasi. Biaya sampel bersifat deposit (uang muka) yang nantinya dapat diperhitungkan dalam total pembayaran jika dilanjutkan ke produksi massal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa lama waktu pengerjaan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Waktu produksi berkisar antara 3-14 hari kerja, tergantung jenis produk, jumlah pesanan dan tingkat kesulitan desain. Untuk mendapatkan estimasi yang lebih akurat dan sesuai kebutuhan Anda, silakan langsung konsultasi dengan tim Customer Service kami."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa biaya estimasi per pcs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Harga per pcs sangat fleksibel, tergantung pada jenis bahan, desain dan jumlah order. Silakan hubungi kami untuk penawaran terbaik."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah bisa dikirim ke seluruh Indonesia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ya, kami melayani pengiriman ke seluruh Indonesia melalui berbagai mitra ekspedisi terpercaya."
+          }
+        }
+      ]
     }
   ]
 }
