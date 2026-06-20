@@ -3,6 +3,23 @@
 @section('title', $settings['seo_about_title'] ?? 'Tentang Zipzap - Perjalanan & Dedikasi Kami dalam Dunia Konveksi')
 @section('meta_description', $settings['seo_about_description'] ?? 'Pelajari lebih lanjut tentang Zipzap Corporation. Dedikasi kami dalam menghadirkan produk konveksi berkualitas tinggi sejak 2008.')
 
+@push('meta')
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "@id": "https://konveksijakarta.co.id/about#webpage",
+      "url": "https://konveksijakarta.co.id/about",
+      "name": "Tentang Kami - Zipzap Corporation",
+      "isPartOf": { "@id": "https://konveksijakarta.co.id/#website" },
+      "mainEntity": { "@id": "https://konveksijakarta.co.id/#organization" }
+    }
+  ]
+}
+</script>
+@endpush
 
 @section('content')
     <!-- Hero Section About Us -->

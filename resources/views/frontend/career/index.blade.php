@@ -55,6 +55,39 @@
     </style>
 @endpush
 
+@push('meta')
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "{{ url()->current() }}#webpage",
+      "url": "{{ url()->current() }}",
+      "name": "Karir & Lowongan Kerja - Konveksi Jakarta",
+      "description": "Temukan peluang karir dan daftar lowongan pekerjaan terbaru di Konveksi Jakarta.",
+      "isPartOf": { "@id": "https://konveksijakarta.co.id/#website" },
+      "mainEntity": { "@id": "{{ url()->current() }}#itemlist" }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "{{ url()->current() }}#itemlist",
+      "itemListElement": [
+        @foreach($careers as $index => $career)
+        {
+          "@type": "ListItem",
+          "position": {{ $index + 1 }},
+          "url": "{{ route('career.show', $career->slug) }}",
+          "name": "{{ e($career->title) }}"
+        }{{ !$loop->last ? ',' : '' }}
+        @endforeach
+      ]
+    }
+  ]
+}
+</script>
+@endpush
+
 @section('content')
     <!-- Hero Section (BCA Style - Red Theme) -->
      <section class="relative pt-24 pb-12 bg-slate-50 flex items-center overflow-hidden">

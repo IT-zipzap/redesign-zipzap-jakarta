@@ -3,6 +3,92 @@
 @section('title', $settings['seo_home_title'] ?? 'Zipzap - Konveksi Kaos, Polo & Seragam Kantor Premium Jakarta')
 @section('meta_description', $settings['seo_home_description'] ?? 'Zipzap Corporation adalah vendor konveksi & sablon terbaik di Jakarta. Spesialis produksi kaos custom, polo shirt, kemeja, dan seragam kualitas premium dengan pengerjaan cepat.')
 
+@push('meta')
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["LocalBusiness", "Organization"],
+      "@id": "https://konveksijakarta.co.id/#organization",
+      "name": "Konveksi Jakarta",
+      "legalName": "CV Zipzap Corporation",
+      "alternateName": "Zipzap Corporation",
+      "url": "https://konveksijakarta.co.id",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://konveksijakarta.co.id/storage/site-assets/logo-zipzap.png"
+      },
+      "image": "https://konveksijakarta.co.id/storage/site-assets/logo-zipzap.png",
+      "slogan": "Corporate Uniform Solution",
+      "description": "Konveksi Seragam Jakarta Berkualitas untuk Perusahaan & Instansi",
+      "knowsAbout": ["Konveksi Kaos", "Konveksi Polo Shirt", "Produksi Kaos Custom", "Produksi Polo Shirt Custom"],
+      "makesOffer": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Produksi Kaos Custom" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Produksi Polo Shirt Custom" } }
+      ],
+      "telephone": "+6285183089573",
+      "foundingDate": "2015",
+      "founder": { "@type": "Person", "name": "Rois Sintesa" },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Jl. Bintaro Tengah, RT.3/RW.8, Bintaro, Kec. Pesanggrahan",
+        "addressLocality": "Jakarta Selatan",
+        "addressRegion": "DKI Jakarta",
+        "postalCode": "12330",
+        "addressCountry": "ID"
+      },
+      "areaServed": ["Jakarta", "Bogor", "Depok", "Tangerang", "Bekasi"],
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "16:30" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "14:00" }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/zipzap.cloth/",
+        "https://www.tiktok.com/@zipzapcloth",
+        "https://web.facebook.com/zipzapcloth",
+        "https://www.youtube.com/@zipzapcloth"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://konveksijakarta.co.id/#website",
+      "url": "https://konveksijakarta.co.id",
+      "name": "Konveksi Jakarta",
+      "publisher": { "@id": "https://konveksijakarta.co.id/#organization" },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://konveksijakarta.co.id/blog?search={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://konveksijakarta.co.id/#webpage",
+      "url": "https://konveksijakarta.co.id",
+      "name": "Pusat Konveksi Kaos & Seragam Jakarta - Zipzap Corporation",
+      "isPartOf": { "@id": "https://konveksijakarta.co.id/#website" },
+      "about": { "@id": "https://konveksijakarta.co.id/#organization" }
+    }
+    @if(isset($faqs) && $faqs->count() > 0)
+    ,{
+      "@type": "FAQPage",
+      "mainEntity": [
+        @foreach($faqs as $faq)
+        {
+          "@type": "Question",
+          "name": "{{ e($faq->question) }}",
+          "acceptedAnswer": { "@type": "Answer", "text": "{{ e(strip_tags($faq->answer)) }}" }
+        }{{ !$loop->last ? ',' : '' }}
+        @endforeach
+      ]
+    }
+    @endif
+  ]
+}
+</script>
+@endpush
+
 
 @section('content')
     @include('components.section.hero')

@@ -113,6 +113,57 @@
     </style>
 @endpush
 
+@push('meta')
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "JobPosting",
+      "@id": "{{ url()->current() }}#job",
+      "title": "{{ e($career->title ?? 'Lowongan Pekerjaan') }}",
+      "description": "{{ e(strip_tags($career->description ?? '')) }}",
+      "datePosted": "{{ isset($career->created_at) ? $career->created_at->toDateString() : now()->toDateString() }}",
+      "employmentType": "{{ $career->employment_type ?? 'FULL_TIME' }}",
+      @if($career->salary)
+      "baseSalary": {
+        "@type": "MonetaryAmount",
+        "currency": "IDR",
+        "value": { "@type": "QuantitativeValue", "value": "{{ e($career->salary) }}" }
+      },
+      @endif
+      "experienceRequirements": "{{ e($career->experience ?? 'Pengalaman relevan') }}",
+      "educationRequirements": "{{ e($career->education ?? 'SMA/SMK') }}",
+      "hiringOrganization": { "@id": "https://konveksijakarta.co.id/#organization" },
+      "jobLocation": [
+        {
+          "@type": "Place",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Jl. Bintaro Tengah, RT.3/RW.8, Bintaro, Kec. Pesanggrahan",
+            "addressLocality": "Jakarta Selatan",
+            "addressRegion": "DKI Jakarta",
+            "postalCode": "12330",
+            "addressCountry": "ID"
+          }
+        },
+        {
+          "@type": "Place",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Gg. Antareja No. 25, Jomegatan, Ngestiharjo, Kec. Kasihan",
+            "addressLocality": "Kabupaten Bantul",
+            "addressRegion": "Daerah Istimewa Yogyakarta",
+            "addressCountry": "ID"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+@endpush
+
 @section('content')
     <!-- Hero Header (Card Style) -->
     <section class="relative pt-32 pb-4 bg-slate-50">
