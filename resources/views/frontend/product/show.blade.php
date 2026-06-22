@@ -4,36 +4,61 @@
 @section('meta_description', $product->short_description ?? 'Detail produk premium dari Zipzap Corporation.')
 
 @push('meta')
+@php
+    $currentUrl = url()->current();
+    $schemaProductDetail = json_encode([
+        '@context' => 'https://schema.org',
+        '@graph' => [
+            [
+                '@type' => 'BreadcrumbList',
+                '@id' => $currentUrl . '#breadcrumb',
+                'itemListElement' => [
+                    [
+                        '@type' => 'ListItem',
+                        'position' => 1,
+                        'name' => 'Home',
+                        'item' => 'https://konveksijakarta.co.id/'
+                    ],
+                    [
+                        '@type' => 'ListItem',
+                        'position' => 2,
+                        'name' => 'Produk ' . ($category->name ?? 'Kategori'),
+                        'item' => route('product.index', $category->slug ?? '')
+                    ],
+                    [
+                        '@type' => 'ListItem',
+                        'position' => 3,
+                        'name' => strip_tags($product->title ?? 'Produk')
+                    ]
+                ]
+            ],
+            [
+                '@type' => 'ItemPage',
+                '@id' => $currentUrl . '#webpage',
+                'url' => $currentUrl,
+                'name' => strip_tags($product->title ?? 'Produk') . ' - Konveksi Jakarta',
+                'isPartOf' => [ '@id' => 'https://konveksijakarta.co.id/#website' ],
+                'mainEntity' => [ '@id' => $currentUrl . '#product' ]
+            ],
+            [
+                '@type' => 'Product',
+                '@id' => $currentUrl . '#product',
+                'name' => strip_tags($product->title ?? 'Produk Konveksi'),
+                'image' => $product->image ? asset('storage/' . $product->image) : asset('storage/site-assets/kemeja3.jpg'),
+                'description' => strip_tags($product->short_description ?? 'Produk konveksi berkualitas dari Zipzap Corporation.'),
+                'brand' => [ '@id' => 'https://konveksijakarta.co.id/#organization' ],
+                'offers' => [
+                    '@type' => 'Offer',
+                    'availability' => 'https://schema.org/InStock',
+                    'priceCurrency' => 'IDR',
+                    'seller' => [ '@id' => 'https://konveksijakarta.co.id/#organization' ]
+                ]
+            ]
+        ]
+    ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT);
+@endphp
 <script type="application/ld+json">
-{
-  "@@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "ItemPage",
-      "@id": "{{ url()->current() }}#webpage",
-      "url": "{{ url()->current() }}",
-      "name": "{{ e($product->title ?? 'Produk') }} - Konveksi Jakarta",
-      "isPartOf": { "@id": "https://konveksijakarta.co.id/#website" },
-      "mainEntity": { "@id": "{{ url()->current() }}#product" }
-    },
-    {
-      "@type": "Product",
-      "@id": "{{ url()->current() }}#product",
-      "name": "{{ e($product->title ?? 'Produk Konveksi') }}",
-      @if($product->image)
-      "image": "{{ asset('storage/' . $product->image) }}",
-      @endif
-      "description": "{{ e($product->short_description ?? 'Produk konveksi berkualitas dari Zipzap Corporation.') }}",
-      "brand": { "@id": "https://konveksijakarta.co.id/#organization" },
-      "offers": {
-        "@type": "Offer",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "IDR",
-        "seller": { "@id": "https://konveksijakarta.co.id/#organization" }
-      }
-    }
-  ]
-}
+{!! $schemaProductDetail !!}
 </script>
 @endpush
 

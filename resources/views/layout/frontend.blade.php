@@ -56,7 +56,7 @@
     <meta name="description" content="@yield('meta_description', 'Zipzap Corporation adalah vendor konveksi premium untuk kaos, polo, kemeja, dan seragam kantor. Pengerjaan cepat, kualitas terbaik, dan bergaransi.')">
     <meta name="keywords" content="@yield('meta_keywords', 'konveksi jakarta, vendor seragam, sablon kaos, bikin polo shirt, konveksi kemeja')">
     <meta name="robots" content="index, follow">
-    <meta name="canonical" href="@yield('canonical', url()->current())">
+    <link rel="canonical" href="@yield('canonical', url()->current())">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     
     <!-- Global SEO Schema (Organization & WebSite) -->
