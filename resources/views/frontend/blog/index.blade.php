@@ -4,22 +4,42 @@
 @section('meta_description', $settings['seo_blog_description'] ?? 'Baca kumpulan artikel menarik seputar dunia fashion, tips memilih bahan kaos, tren konveksi terbaru, dan update dari Zipzap Corporation.')
 
 @push('meta')
-<script type="application/ld+json">
-{
-  "@@context": "https://schema.org",
-  "@@type": "Blog",
-  "name": "Blog Zipzap Custom Clothing",
-  "description": "Kumpulan artikel edukasi bahan, tips fashion, dan tren konveksi dari Zipzap Corporation.",
-  "url": "{{ url('/blog') }}",
-  "publisher": {
-    "@@type": "Organization",
-    "name": "Zipzap Corporation",
-    "logo": {
-      "@@type": "ImageObject",
-      "url": "{{ asset('storage/logos/logo_ditabbrowser.png') }}"
+@php
+    $currentUrl = url()->current();
+    $itemListElements = [];
+    if(isset($blogs)) {
+        foreach($blogs as $index => $post) {
+            $itemListElements[] = [
+                '@type' => 'ListItem',
+                'position' => $index + 1,
+                'url' => route('blog.detail', $post->slug),
+                'name' => strip_tags($post->title)
+            ];
+        }
     }
-  }
-}
+    
+    $schemaBlogIndex = json_encode([
+        '@context' => 'https://schema.org',
+        '@graph' => [
+            [
+                '@type' => 'CollectionPage',
+                '@id' => $currentUrl . '#webpage',
+                'url' => $currentUrl,
+                'name' => 'Blog & Edukasi - Zipzap Custom Clothing',
+                'description' => 'Kumpulan artikel edukasi bahan, tips fashion, dan tren konveksi dari Zipzap Corporation.',
+                'isPartOf' => [ '@id' => 'https://konveksijakarta.co.id/#website' ],
+                'mainEntity' => [ '@id' => $currentUrl . '#itemlist' ]
+            ],
+            [
+                '@type' => 'ItemList',
+                '@id' => $currentUrl . '#itemlist',
+                'itemListElement' => $itemListElements
+            ]
+        ]
+    ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT);
+@endphp
+<script type="application/ld+json">
+{!! $schemaBlogIndex !!}
 </script>
 @endpush
 

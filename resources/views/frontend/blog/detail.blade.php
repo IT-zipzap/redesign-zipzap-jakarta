@@ -11,27 +11,59 @@
         <meta name="keywords" content="{{ $blog->meta_keywords }}">
     @endif
 
+    @php
+        $currentUrl = url()->current();
+        
+        $schemaBlogDetail = json_encode([
+            '@context' => 'https://schema.org',
+            '@graph' => [
+                [
+                    '@type' => 'BreadcrumbList',
+                    '@id' => $currentUrl . '#breadcrumb',
+                    'itemListElement' => [
+                        [
+                            '@type' => 'ListItem',
+                            'position' => 1,
+                            'name' => 'Home',
+                            'item' => 'https://konveksijakarta.co.id/'
+                        ],
+                        [
+                            '@type' => 'ListItem',
+                            'position' => 2,
+                            'name' => 'Blog',
+                            'item' => 'https://konveksijakarta.co.id/blog'
+                        ],
+                        [
+                            '@type' => 'ListItem',
+                            'position' => 3,
+                            'name' => strip_tags($blog->title ?? 'Artikel')
+                        ]
+                    ]
+                ],
+                [
+                    '@type' => 'BlogPosting',
+                    '@id' => $currentUrl . '#article',
+                    'headline' => strip_tags($blog->title ?? 'Judul Artikel'),
+                    'image' => $blog->image ? asset('storage/' . $blog->image) : asset('storage/site-assets/kemeja3.jpg'),
+                    'datePublished' => $blog->published_at ? $blog->published_at->toIso8601String() : now()->toIso8601String(),
+                    'dateModified' => isset($blog->updated_at) ? $blog->updated_at->toIso8601String() : now()->toIso8601String(),
+                    'author' => [
+                        '@type' => 'Person',
+                        'name' => $blog->author->name ?? 'Admin'
+                    ],
+                    'publisher' => [
+                        '@id' => 'https://konveksijakarta.co.id/#organization'
+                    ],
+                    'isPartOf' => [
+                        '@id' => 'https://konveksijakarta.co.id/#website'
+                    ],
+                    'description' => strip_tags($blog->meta_description ?? ($blog->excerpt ?? Str::limit(strip_tags($blog->content), 160)))
+                ]
+            ]
+        ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT);
+    @endphp
     <script type="application/ld+json">
-    {
-      "@@context": "https://schema.org",
-      "@@type": "BlogPosting",
-      "headline": "{{ $blog->title }}",
-      "image": "{{ $blog->image ? asset('storage/' . $blog->image) : asset('storage/site-assets/kemeja3.jpg') }}",
-      "author": {
-        "@@type": "Person",
-        "name": "{{ $blog->author->name ?? 'Admin' }}"
-      },
-      "publisher": {
-        "@@type": "Organization",
-        "name": "Zipzap Corporation",
-        "logo": {
-          "@@type": "ImageObject",
-          "url": "{{ asset('storage/logos/logo_ditabbrowser.png') }}"
-        }
-      },
-      "datePublished": "{{ $blog->published_at ? $blog->published_at->toIso8601String() : now()->toIso8601String() }}",
-      "description": "{{ $blog->meta_description ?? ($blog->excerpt ?? Str::limit(strip_tags($blog->content), 160)) }}"
-    }
+    {!! $schemaBlogDetail !!}
     </script>
 @endpush
 
