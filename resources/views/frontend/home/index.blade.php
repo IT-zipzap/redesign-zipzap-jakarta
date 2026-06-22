@@ -14,34 +14,7 @@
         @php
             // Inisialisasi Schema Graph Primer
             $schemaGraph = [
-                [
-                    '@type' => 'Organization',
-                    '@id' => 'https://konveksijakarta.co.id/#organization',
-                    'name' => 'CV Zipzap Corporation',
-                    'alternateName' => 'Zipzap Corporation',
-                    'url' => 'https://konveksijakarta.co.id',
-                    'logo' => [
-                        '@type' => 'ImageObject',
-                        'url' => 'https://konveksijakarta.co.id/storage/site-assets/logo-zipzap.png',
-                    ],
-                    'image' => 'https://konveksijakarta.co.id/storage/site-assets/logo-zipzap.png',
-                    'slogan' => 'Corporate Uniform Solution',
-                    'description' => 'Konveksi Seragam Jakarta Berkualitas untuk Perusahaan & Instansi',
-                    'foundingDate' => '2015',
-                    'founder' => ['@type' => 'Person', 'name' => 'Rois Sintesa'],
-                    'knowsAbout' => [
-                        'Konveksi Kaos',
-                        'Konveksi Polo Shirt',
-                        'Produksi Kaos Custom',
-                        'Produksi Polo Shirt Custom',
-                    ],
-                    'sameAs' => [
-                        'https://www.instagram.com/zipzap.cloth/',
-                        'https://www.tiktok.com/@zipzapcloth',
-                        'https://web.facebook.com/zipzapcloth',
-                        'https://www.youtube.com/@zipzapcloth',
-                    ],
-                ],
+
                 [
                     '@type' => 'LocalBusiness',
                     '@id' => 'https://konveksijakarta.co.id/#localbusiness',
@@ -82,18 +55,7 @@
                         ],
                     ],
                 ],
-                [
-                    '@type' => 'WebSite',
-                    '@id' => 'https://konveksijakarta.co.id/#website',
-                    'url' => 'https://konveksijakarta.co.id',
-                    'name' => 'Konveksi Jakarta',
-                    'publisher' => ['@id' => 'https://konveksijakarta.co.id/#organization'],
-                    'potentialAction' => [
-                        '@type' => 'SearchAction',
-                        'target' => 'https://konveksijakarta.co.id/blog?search={search_term_string}',
-                        'query-input' => 'required name=search_term_string',
-                    ],
-                ],
+
                 [
                     '@type' => 'WebPage',
                     '@id' => 'https://konveksijakarta.co.id/#webpage',
