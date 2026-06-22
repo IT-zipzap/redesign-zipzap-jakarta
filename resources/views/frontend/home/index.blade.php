@@ -45,7 +45,6 @@
                 [
                     '@type' => 'LocalBusiness',
                     '@id' => 'https://konveksijakarta.co.id/#localbusiness',
-                    'parentOrganization' => ['@id' => 'https://konveksijakarta.co.id/#organization'],
                     'name' => 'Konveksi Jakarta',
                     'image' => 'https://konveksijakarta.co.id/storage/site-assets/logo-zipzap.png',
                     'url' => 'https://konveksijakarta.co.id',
@@ -87,7 +86,6 @@
                     '@id' => 'https://konveksijakarta.co.id/#website',
                     'url' => 'https://konveksijakarta.co.id',
                     'name' => 'Konveksi Jakarta',
-                    'publisher' => ['@id' => 'https://konveksijakarta.co.id/#organization'],
                     'potentialAction' => [
                         '@type' => 'SearchAction',
                         'target' => 'https://konveksijakarta.co.id/blog?search={search_term_string}',
@@ -101,8 +99,6 @@
                     'name' => 'Pusat Konveksi Kaos & Seragam Jakarta - Zipzap Corporation',
                     'keywords' =>
                         'produksi polo shirt custom, produksi kaos custom, konveksi kaos, konveksi polo shirt, vendor seragam',
-                    'isPartOf' => ['@id' => 'https://konveksijakarta.co.id/#website'],
-                    'about' => ['@id' => 'https://konveksijakarta.co.id/#organization'],
                 ],
             ];
 
