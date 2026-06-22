@@ -103,9 +103,14 @@
                 ],
             ]
         ];
+        
+        $globalJsonSchema = json_encode([
+            '@context' => 'https://schema.org', 
+            '@graph' => $globalSchemaGraph
+        ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT);
     @endphp
     <script type="application/ld+json">
-    {!! json_encode(['@context' => 'https://schema.org', '@graph' => $globalSchemaGraph], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) !!}
+    {!! $globalJsonSchema !!}
     </script>
 
     @stack('meta')
