@@ -22,7 +22,7 @@
                     'name' => 'Konveksi Jakarta',
                     'image' => 'https://konveksijakarta.co.id/storage/site-assets/logo-zipzap.png',
                     'url' => 'https://konveksijakarta.co.id',
-                    'telephone' => '+6285183089573',
+                    'telephone' => '+6285176767400',
                     'priceRange' => '$$',
                     'address' => [
                         '@type' => 'PostalAddress',
