@@ -121,6 +121,7 @@
         'title' => strip_tags($career->title ?? 'Lowongan Pekerjaan'),
         'description' => strip_tags($career->description ?? ''),
         'datePosted' => isset($career->created_at) ? $career->created_at->toDateString() : now()->toDateString(),
+        'validThrough' => isset($career->created_at) ? $career->created_at->addMonths(3)->toIso8601String() : now()->addMonths(3)->toIso8601String(),
         'employmentType' => $career->employment_type ?? 'FULL_TIME',
         'experienceRequirements' => strip_tags($career->experience ?? 'Pengalaman relevan'),
         'educationRequirements' => strip_tags($career->education ?? 'SMA/SMK'),

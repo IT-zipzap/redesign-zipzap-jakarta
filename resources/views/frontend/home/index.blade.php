@@ -24,6 +24,11 @@
                     'url' => 'https://konveksijakarta.co.id',
                     'telephone' => '+6285176767400',
                     'priceRange' => '$$',
+                    'geo' => [
+                        '@type' => 'GeoCoordinates',
+                        'latitude' => '-6.258661',
+                        'longitude' => '106.760132',
+                    ],
                     'address' => [
                         '@type' => 'PostalAddress',
                         'streetAddress' => 'Jl. Bintaro Tengah, RT.3/RW.8, Bintaro, Kec. Pesanggrahan',
