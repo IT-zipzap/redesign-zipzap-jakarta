@@ -27,8 +27,7 @@
                     <div class="flex gap-4">
 
                         <!-- Instagram -->
-                        <a href="https://www.instagram.com/zipzap.cloth/" target="_blank"
-                            aria-label="Instagram"
+                        <a href="https://www.instagram.com/zipzap.cloth/" target="_blank" aria-label="Instagram"
                             class="text-slate-400 hover:text-zipzap-red transition-colors duration-300">
                             <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
                                 <path fill-rule="evenodd"
@@ -38,8 +37,7 @@
                         </a>
 
                         <!-- TikTok -->
-                        <a href="https://www.tiktok.com/@zipzapcloth" target="_blank"
-                            aria-label="TikTok"
+                        <a href="https://www.tiktok.com/@zipzapcloth" target="_blank" aria-label="TikTok"
                             class="text-slate-400 hover:text-zipzap-red transition-colors duration-300">
                             <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
                                 <path fill-rule="evenodd" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08
@@ -57,8 +55,7 @@
                         </a>
 
                         <!-- Youtube -->
-                        <a href="https://www.youtube.com/@zipzapcloth" target="_blank"
-                            aria-label="YouTube"
+                        <a href="https://www.youtube.com/@zipzapcloth" target="_blank" aria-label="YouTube"
                             class="text-slate-400 hover:text-zipzap-red transition-colors duration-300">
                             <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
                                 <path fill-rule="evenodd" d="M21.582 6.186a2.616 2.616 0 0 0-1.846-1.846C18.106
@@ -74,8 +71,7 @@
                         </a>
 
                         <!-- Facebook -->
-                        <a href="https://www.facebook.com/zipzapcloth" target="_blank"
-                            aria-label="Facebook"
+                        <a href="https://www.facebook.com/zipzapcloth" target="_blank" aria-label="Facebook"
                             class="text-slate-400 hover:text-zipzap-red transition-colors duration-300">
                             <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
                                 <path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2
@@ -99,12 +95,18 @@
                 <p class="text-base font-bold text-white mb-6 uppercase tracking-wider">Navigasi</p>
 
                 <ul class="space-y-4">
-                    <li><a href="/" class="text-sm text-slate-300/80 hover:text-zipzap-red transition">Beranda</a></li>
-                    <li><a href="/about" class="text-sm text-slate-300/80 hover:text-zipzap-red transition">Tentang Kami</a></li>
-                    <li><a href="/kaos" class="text-sm text-slate-300/80 hover:text-zipzap-red transition">Produk Kaos</a></li>
-                    <li><a href="/polo-shirt" class="text-sm text-slate-300/80 hover:text-zipzap-red transition">Produk Polo Shirt</a></li>
-                    <li><a href="/blog" class="text-sm text-slate-300/80 hover:text-zipzap-red transition">Blog</a></li>
-                    <li><a href="/career" class="text-sm text-slate-300/80 hover:text-zipzap-red transition">Karir</a></li>
+                    <li><a href="/" class="text-sm text-slate-300/80 hover:text-zipzap-red transition">Beranda</a>
+                    </li>
+                    <li><a href="/about" class="text-sm text-slate-300/80 hover:text-zipzap-red transition">Tentang
+                            Kami</a></li>
+                    <li><a href="/kaos" class="text-sm text-slate-300/80 hover:text-zipzap-red transition">Produk
+                            Kaos</a></li>
+                    <li><a href="/polo-shirt" class="text-sm text-slate-300/80 hover:text-zipzap-red transition">Produk
+                            Polo Shirt</a></li>
+                    <li><a href="/blog" class="text-sm text-slate-300/80 hover:text-zipzap-red transition">Blog</a>
+                    </li>
+                    <li><a href="/career" class="text-sm text-slate-300/80 hover:text-zipzap-red transition">Karir</a>
+                    </li>
                 </ul>
             </div>
 
@@ -123,11 +125,13 @@
                         </svg>
 
                         <div>
-                            <span class="block text-white text-sm font-bold group-hover:text-zipzap-red transition-colors mb-1">
+                            <span
+                                class="block text-white text-sm font-bold group-hover:text-zipzap-red transition-colors mb-1">
                                 ZIPZAP STORE JAKARTA
                             </span>
                             <span class="text-xs text-slate-400">
-                                Jl. Bintaro Tengah, RT.3/RW.8, Bintaro, Kec. Pesanggrahan, Jakarta Selatan, DKI Jakarta, 12330
+                                Jl. Bintaro Tengah, RT.3/RW.8, Bintaro, Kec. Pesanggrahan, Jakarta Selatan, DKI Jakarta,
+                                12330
                             </span>
                         </div>
 
@@ -143,11 +147,13 @@
                         </svg>
 
                         <div>
-                            <span class="block text-white text-sm font-bold group-hover:text-zipzap-red transition-colors mb-1">
+                            <span
+                                class="block text-white text-sm font-bold group-hover:text-zipzap-red transition-colors mb-1">
                                 ZIPZAP HEAD OFFICE
                             </span>
                             <span class="text-xs text-slate-400">
-                                Jl. Menayu Lor No.112, Plurugan, Tirtonirmolo, Kec. Kasihan, Bantul, Daerah Istimewa Yogyakarta 55181
+                                Jl. Menayu Lor No.112, Plurugan, Tirtonirmolo, Kec. Kasihan, Bantul, Daerah Istimewa
+                                Yogyakarta 55181
                             </span>
                         </div>
 
@@ -163,11 +169,13 @@
                         </svg>
 
                         <div>
-                            <span class="block text-white text-sm font-bold group-hover:text-zipzap-red transition-colors mb-1">
+                            <span
+                                class="block text-white text-sm font-bold group-hover:text-zipzap-red transition-colors mb-1">
                                 ZIPZAP FACTORY OFFICE
                             </span>
                             <span class="text-xs text-slate-400">
-                                Gg. Antareja No. 25, Jomegatan, Ngestiharjo, Kec. Kasihan, Kab. Bantul, Daerah Istimewa Yogyakarta 55182
+                                Gg. Antareja No. 25, Jomegatan, Ngestiharjo, Kec. Kasihan, Kab. Bantul, Daerah Istimewa
+                                Yogyakarta 55182
                             </span>
                         </div>
 
@@ -180,17 +188,11 @@
 
         <!-- COPYRIGHT & LEGAL -->
         <div class="border-t border-slate-700/40 mt-10 pt-6 pb-2">
-            <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-slate-400 text-sm">
+            <div class="flex flex-col md:flex-row justify-center items-center gap-4 text-slate-400 text-sm">
                 <p class="text-center md:text-left">
                     &copy; {{ date('Y') }} ZipZap Corporation - All Right Reserved.
                 </p>
-                
-                <!-- Privacy & Terms Links -->
-                <div class="flex items-center gap-4 text-xs font-bold uppercase tracking-widest">
-                    <a href="{{ route('legal.privacy') }}" class="hover:text-zipzap-red transition-colors">Privacy Policy</a>
-                    <span class="w-1 h-1 rounded-full bg-slate-600"></span>
-                    <a href="{{ route('legal.terms') }}" class="hover:text-zipzap-red transition-colors">Terms of Service</a>
-                </div>
+
             </div>
         </div>
 

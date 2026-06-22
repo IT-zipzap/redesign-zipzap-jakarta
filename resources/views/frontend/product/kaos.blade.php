@@ -568,3 +568,4 @@
             });
         });
     </script>
+@endpush

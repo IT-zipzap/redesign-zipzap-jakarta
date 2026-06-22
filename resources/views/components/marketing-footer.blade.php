@@ -131,12 +131,6 @@
                     &copy; {{ date('Y') }} ZipZap Corporation - All Right Reserved.
                 </p>
 
-                <!-- Privacy & Terms Links -->
-                <div class="flex items-center gap-4 text-xs font-bold uppercase tracking-widest">
-                    <a href="{{ route('legal.privacy') }}" class="hover:text-zipzap-red transition-colors">Privacy Policy</a>
-                    <span class="w-1 h-1 rounded-full bg-slate-600"></span>
-                    <a href="{{ route('legal.terms') }}" class="hover:text-zipzap-red transition-colors">Terms of Service</a>
-                </div>
             </div>
         </div>
 
