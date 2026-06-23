@@ -143,7 +143,7 @@ Halaman beranda adalah titik masuk utama. Kita harus mendeklarasikan entitas `We
           }
         }
       ],
-      "telephone": "+6285138089573",
+      "telephone": "+6285183089573",
       "foundingDate": "2015",
       "founder": {
         "@type": "Person",

@@ -1,5 +1,5 @@
 @props([
-    'waLink' => 'https://wa.me/6285138089573?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi.',
+    'waLink' => 'https://wa.me/6285183089573?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi.',
 ])
 
 <footer class="bg-[#0f1115] text-white pt-12 pb-5 relative overflow-hidden">
