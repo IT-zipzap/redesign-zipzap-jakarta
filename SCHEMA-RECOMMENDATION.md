@@ -150,7 +150,10 @@ Halaman beranda adalah titik masuk utama. Kelima entitas utama (`Organization`, 
       },
       "potentialAction": {
         "@type": "SearchAction",
-        "target": "https://konveksijakarta.co.id/blog?search={search_term_string}",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://konveksijakarta.co.id/blog?search={search_term_string}"
+        },
         "query-input": "required name=search_term_string"
       }
     },
