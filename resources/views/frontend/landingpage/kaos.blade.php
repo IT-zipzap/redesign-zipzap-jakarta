@@ -212,13 +212,13 @@
                         </div>
                         <!-- Right CTA -->
                         <div class="hidden lg:flex items-center">
-                            <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
+                            <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
                                 class="inline-flex items-center justify-center px-6 py-2.5 border border-transparent text-sm font-semibold rounded-full text-white bg-zipzap-green hover:bg-green-600 shadow-md transition-all">
                                 Konsultasi Sekarang
                             </a>
                         </div>
                         <div class="flex items-center gap-2 lg:hidden">
-                            <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
+                            <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
                                 class="inline-flex items-center justify-center px-4 py-1.5 border border-transparent text-xs font-semibold rounded-full text-white bg-zipzap-green hover:bg-green-600 shadow-sm transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500">
                                 Konsultasi
                             </a>
@@ -259,7 +259,7 @@
                     class="block pl-3 pr-4 py-3 border-l-4 border-transparent text-slate-900 font-medium">Testimoni</a>
                 <a href="#faq" @click="open = false"
                     class="block pl-3 pr-4 py-3 border-l-4 border-transparent text-slate-900 font-medium">FAQ</a>
-                <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih." @click="open = false"
+                <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih." @click="open = false"
                     class="block pl-3 pr-4 py-3 border-l-4 border-zipzap-red text-zipzap-red bg-red-50 font-medium">Konsultasi</a>
             </div>
         </div>
@@ -1089,7 +1089,7 @@
 
                         <!-- CTA Callout -->
                         <div class="pt-4 pl-2">
-                            <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
+                            <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
                                 class="relative overflow-hidden inline-flex items-center gap-3 px-8 py-4 bg-slate-950 text-white rounded-full font-black text-xs hover:bg-zipzap-red transition-all group shadow-2xl shadow-slate-300 hover:shadow-red-200 active:scale-95">
                                 <!-- Glint Effect -->
                                 <div
@@ -1141,7 +1141,7 @@
                             Corporate</h3>
                         <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Sentuhan
                             profesional dengan bahan premium untuk identitas brand perusahaan Anda.</p>
-                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
                             class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
                             Dapatkan Penawaran
                             <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"
@@ -1165,7 +1165,7 @@
                         </h3>
                         <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Gaya kasual yang
                             stylish dan nyaman, cocok untuk outfit harian maupun komunitas.</p>
-                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
                             class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
                             Dapatkan Penawaran
                             <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"
@@ -1188,7 +1188,7 @@
                         <h3 class="text-slate-900 text-xl font-black mb-2 uppercase tracking-tighter">Kaos Gathering</h3>
                         <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Solusi seragam
                             kompak untuk momen spesial keluarga, kantor, atau acara reuni.</p>
-                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
                             class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
                             Dapatkan Penawaran
                             <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"
@@ -1211,7 +1211,7 @@
                         <h3 class="text-slate-900 text-xl font-black mb-2 uppercase tracking-tighter">Kaos Lapangan</h3>
                         <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Didesain tangguh
                             dengan kain yang cepat menyerap keringat untuk aktivitas luar ruangan.</p>
-                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
                             class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
                             Dapatkan Penawaran
                             <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"
@@ -1234,7 +1234,7 @@
                         <h3 class="text-slate-900 text-xl font-black mb-2 uppercase tracking-tighter">Kaos Boxy</h3>
                         <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Siluet boxy yang
                             modern, menghadirkan tampilan santai namun tetap stylish.</p>
-                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
                             class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
                             Dapatkan Penawaran
                             <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"
@@ -1257,7 +1257,7 @@
                         <h3 class="text-slate-900 text-xl font-black mb-2 uppercase tracking-tighter">Kaos Shanghai</h3>
                         <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Detail kerah
                             minimalis yang memberikan kesan elegan dan semi-formal.</p>
-                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
                             class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
                             Dapatkan Penawaran
                             <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"
@@ -1360,7 +1360,7 @@
                             </li>
                         </ul>
 
-                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
                             class="block w-full text-center px-6 py-4 bg-red-50 text-red-600 font-black rounded-2xl hover:bg-zipzap-red hover:text-white transition-all transform hover:-translate-y-1 shadow-sm uppercase tracking-wider">
                             Pesan Sekarang
                         </a>
@@ -1419,7 +1419,7 @@
                             </li>
                         </ul>
 
-                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
                             class="block w-full text-center px-6 py-4 bg-red-50 text-red-600 font-black rounded-2xl hover:bg-zipzap-red hover:text-white transition-all transform hover:-translate-y-1 shadow-sm uppercase tracking-wider">
                             Pesan Sekarang
                         </a>
@@ -2291,7 +2291,7 @@
     <!-- 11. Custom Marketing Footer -->
     @if(!isset($isLayanan) || !$isLayanan)
     <x-marketing-footer 
-        wa-link="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+konveksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
+        wa-link="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+kaos+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
     />
     @endif
 @endsection
