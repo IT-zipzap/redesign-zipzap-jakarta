@@ -96,13 +96,10 @@ Detail Lowongan (/career/{slug})
 *   `FAQPage`
 
 ### Alasan
-Halaman beranda adalah titik masuk utama. Kelima entitas utama (`Organization`, `WebSite`, `LocalBusiness`, `WebPage`, dan `FAQPage`) diletakkan dan dimuat secara terpusat di halaman ini untuk menciptakan *knowledge graph* yang lengkap. Halaman lain cukup mereferensikan `@id` dari entitas-entitas ini tanpa perlu memuat ulang keseluruhan isinya.
+Halaman beranda adalah titik masuk utama. Kelima entitas utama (`Organization`, `WebSite`, `LocalBusiness`, `WebPage`, dan `FAQPage`) diletakkan di halaman ini secara sejajar dan mandiri (tanpa relasi bersarang) agar masing-masing entitas terdeteksi sebagai root node di validator.
 
 ### Hubungan Entity
-`LocalBusiness` -> `parentOrganization` -> `Organization`
-`WebSite` -> `publisher` -> `Organization`
-`WebPage` -> `isPartOf` -> `WebSite`
-`FAQPage` sebagai entitas pendukung di dalam Graph.
+(Tidak ada, semua entitas berdiri sendiri di root level)
 
 ### Contoh JSON-LD
 ```json
@@ -145,9 +142,6 @@ Halaman beranda adalah titik masuk utama. Kelima entitas utama (`Organization`, 
       "@id": "https://konveksijakarta.co.id/#website",
       "url": "https://konveksijakarta.co.id",
       "name": "Konveksi Jakarta",
-      "publisher": {
-        "@id": "https://konveksijakarta.co.id/#organization"
-      },
       "potentialAction": {
         "@type": "SearchAction",
         "target": {
@@ -160,9 +154,6 @@ Halaman beranda adalah titik masuk utama. Kelima entitas utama (`Organization`, 
     {
       "@type": "LocalBusiness",
       "@id": "https://konveksijakarta.co.id/#localbusiness",
-      "parentOrganization": {
-        "@id": "https://konveksijakarta.co.id/#organization"
-      },
       "name": "Konveksi Jakarta",
       "image": "https://konveksijakarta.co.id/storage/site-assets/logo-zipzap.png",
       "url": "https://konveksijakarta.co.id",
@@ -217,13 +208,7 @@ Halaman beranda adalah titik masuk utama. Kelima entitas utama (`Organization`, 
       "@type": "WebPage",
       "@id": "https://konveksijakarta.co.id/#webpage",
       "url": "https://konveksijakarta.co.id",
-      "name": "Pusat Konveksi Kaos & Seragam Jakarta - Zipzap Corporation",
-      "isPartOf": {
-        "@id": "https://konveksijakarta.co.id/#website"
-      },
-      "about": {
-        "@id": "https://konveksijakarta.co.id/#organization"
-      }
+      "name": "Pusat Konveksi Kaos & Seragam Jakarta - Zipzap Corporation"
     },
     {
       "@type": "FAQPage",
