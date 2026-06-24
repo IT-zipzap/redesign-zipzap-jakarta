@@ -85,22 +85,15 @@ Detail Lowongan (/career/{slug})
 
 # Detail Setiap Halaman
 
-## 1. Home (Beranda)
-**URL:** `/`
+## 0. Global Schema (Semua Halaman)
+**URL:** `Semua Halaman (dimuat via layout)`
 
 ### Schema yang direkomendasikan
-*   `WebSite` (Deklarasi root website)
-*   `LocalBusiness` (Deklarasi entitas bisnis utama)
-*   `WebPage`
-*   `FAQPage`
+*   `Organization` (Deklarasi entitas perusahaan secara global)
+*   `WebSite` (Deklarasi root website secara global)
 
 ### Alasan
-Halaman beranda adalah titik masuk utama. Kita harus mendeklarasikan entitas `WebSite` dan `LocalBusiness` di sini untuk pertama kalinya dengan ID yang akan direferensikan halaman lain. Menyisipkan `FAQPage` juga direkomendasikan karena terdapat daftar pertanyaan umum (FAQ) di halaman muka, sehingga berpotensi memunculkan snippet dropdown di pencarian Google.
-
-### Hubungan Entity
-`WebSite` -> `publisher` -> `LocalBusiness`
-`WebPage` -> `isPartOf` -> `WebSite`
-`FAQPage` sebagai entitas pendukung di dalam Graph.
+`Organization` dan `WebSite` adalah entitas universal yang mewakili seluruh situs dan perusahaan secara keseluruhan. Oleh karena itu, skema ini direkomendasikan untuk disematkan di tingkat layout (misal `layout.frontend.blade.php`) sehingga ter-load di setiap halaman.
 
 ### Contoh JSON-LD
 ```json
@@ -108,10 +101,9 @@ Halaman beranda adalah titik masuk utama. Kita harus mendeklarasikan entitas `We
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["LocalBusiness", "Organization"],
+      "@type": "Organization",
       "@id": "https://konveksijakarta.co.id/#organization",
-      "name": "Konveksi Jakarta",
-      "legalName": "CV Zipzap Corporation",
+      "name": "CV Zipzap Corporation",
       "alternateName": "Zipzap Corporation",
       "url": "https://konveksijakarta.co.id",
       "logo": {
@@ -121,34 +113,76 @@ Halaman beranda adalah titik masuk utama. Kita harus mendeklarasikan entitas `We
       "image": "https://konveksijakarta.co.id/storage/site-assets/logo-zipzap.png",
       "slogan": "Corporate Uniform Solution",
       "description": "Konveksi Seragam Jakarta Berkualitas untuk Perusahaan & Instansi",
+      "foundingDate": "2015",
+      "founder": {
+        "@type": "Person",
+        "name": "Rois Sintesa"
+      },
       "knowsAbout": [
         "Konveksi Kaos",
         "Konveksi Polo Shirt",
         "Produksi Kaos Custom",
         "Produksi Polo Shirt Custom"
       ],
-      "makesOffer": [
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Produksi Kaos Custom"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Produksi Polo Shirt Custom"
-          }
-        }
-      ],
-      "telephone": "+6285183089573",
-      "foundingDate": "2015",
-      "founder": {
-        "@type": "Person",
-        "name": "Rois Sintesa"
+      "sameAs": [
+        "https://www.instagram.com/zipzap.cloth/",
+        "https://www.tiktok.com/@zipzapcloth",
+        "https://web.facebook.com/zipzapcloth",
+        "https://www.youtube.com/@zipzapcloth"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://konveksijakarta.co.id/#website",
+      "url": "https://konveksijakarta.co.id",
+      "name": "Konveksi Jakarta",
+      "publisher": {
+        "@id": "https://konveksijakarta.co.id/#organization"
       },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://konveksijakarta.co.id/blog?search={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ]
+}
+```
+
+---
+
+## 1. Home (Beranda)
+**URL:** `/`
+
+### Schema yang direkomendasikan
+*   `LocalBusiness` (Deklarasi entitas bisnis utama)
+*   `WebPage`
+*   `FAQPage`
+
+### Alasan
+Halaman beranda adalah titik masuk utama. Kita harus mendeklarasikan entitas `LocalBusiness` di sini untuk pertama kalinya dengan ID yang akan direferensikan halaman lain, dan merujuknya ke `Organization` pusat. Menyisipkan `FAQPage` juga direkomendasikan karena terdapat daftar pertanyaan umum (FAQ) di halaman muka, sehingga berpotensi memunculkan snippet dropdown di pencarian Google.
+
+### Hubungan Entity
+`LocalBusiness` -> `parentOrganization` -> `Organization`
+`WebPage` -> `isPartOf` -> `WebSite`
+`FAQPage` sebagai entitas pendukung di dalam Graph.
+
+### Contoh JSON-LD
+```json
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://konveksijakarta.co.id/#localbusiness",
+      "parentOrganization": {
+        "@id": "https://konveksijakarta.co.id/#organization"
+      },
+      "name": "Konveksi Jakarta",
+      "image": "https://konveksijakarta.co.id/storage/site-assets/logo-zipzap.png",
+      "url": "https://konveksijakarta.co.id",
+      "telephone": "+6285183089573",
+      "priceRange": "$$",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Jl. Bintaro Tengah, RT.3/RW.8, Bintaro, Kec. Pesanggrahan",
@@ -171,27 +205,7 @@ Halaman beranda adalah titik masuk utama. Kita harus mendeklarasikan entitas `We
           "opens": "08:00",
           "closes": "14:00"
         }
-      ],
-      "sameAs": [
-        "https://www.instagram.com/zipzap.cloth/",
-        "https://www.tiktok.com/@zipzapcloth",
-        "https://web.facebook.com/zipzapcloth?_rdc=1&_rdr#",
-        "https://www.youtube.com/@zipzapcloth"
       ]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://konveksijakarta.co.id/#website",
-      "url": "https://konveksijakarta.co.id",
-      "name": "Konveksi Jakarta",
-      "publisher": {
-        "@id": "https://konveksijakarta.co.id/#organization"
-      },
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": "https://konveksijakarta.co.id/blog?search={search_term_string}",
-        "query-input": "required name=search_term_string"
-      }
     },
     {
       "@type": "WebPage",
