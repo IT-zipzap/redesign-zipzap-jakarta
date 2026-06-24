@@ -127,7 +127,7 @@
                         <div>
                             <span
                                 class="block text-white text-sm font-bold group-hover:text-zipzap-red transition-colors mb-1">
-                                ZIPZAP STORE JAKARTA
+                                ZIPZAP REPRESENTATIVE OFFICE
                             </span>
                             <span class="text-xs text-slate-400">
                                 Jl. Bintaro Tengah, RT.3/RW.8, Bintaro, Kec. Pesanggrahan, Jakarta Selatan, DKI Jakarta,
