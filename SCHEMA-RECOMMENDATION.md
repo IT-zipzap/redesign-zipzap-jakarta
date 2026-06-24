@@ -85,15 +85,24 @@ Detail Lowongan (/career/{slug})
 
 # Detail Setiap Halaman
 
-## 0. Global Schema (Semua Halaman)
-**URL:** `Semua Halaman (dimuat via layout)`
+## 1. Home (Beranda)
+**URL:** `/`
 
 ### Schema yang direkomendasikan
-*   `Organization` (Deklarasi entitas perusahaan secara global)
-*   `WebSite` (Deklarasi root website secara global)
+*   `Organization` (Deklarasi entitas perusahaan)
+*   `WebSite` (Deklarasi root website)
+*   `LocalBusiness` (Deklarasi entitas bisnis utama)
+*   `WebPage`
+*   `FAQPage`
 
 ### Alasan
-`Organization` dan `WebSite` adalah entitas universal yang mewakili seluruh situs dan perusahaan secara keseluruhan. Oleh karena itu, skema ini direkomendasikan untuk disematkan di tingkat layout (misal `layout.frontend.blade.php`) sehingga ter-load di setiap halaman.
+Halaman beranda adalah titik masuk utama. Kelima entitas utama (`Organization`, `WebSite`, `LocalBusiness`, `WebPage`, dan `FAQPage`) diletakkan dan dimuat secara terpusat di halaman ini untuk menciptakan *knowledge graph* yang lengkap. Halaman lain cukup mereferensikan `@id` dari entitas-entitas ini tanpa perlu memuat ulang keseluruhan isinya.
+
+### Hubungan Entity
+`LocalBusiness` -> `parentOrganization` -> `Organization`
+`WebSite` -> `publisher` -> `Organization`
+`WebPage` -> `isPartOf` -> `WebSite`
+`FAQPage` sebagai entitas pendukung di dalam Graph.
 
 ### Contoh JSON-LD
 ```json
@@ -144,34 +153,7 @@ Detail Lowongan (/career/{slug})
         "target": "https://konveksijakarta.co.id/blog?search={search_term_string}",
         "query-input": "required name=search_term_string"
       }
-    }
-  ]
-}
-```
-
----
-
-## 1. Home (Beranda)
-**URL:** `/`
-
-### Schema yang direkomendasikan
-*   `LocalBusiness` (Deklarasi entitas bisnis utama)
-*   `WebPage`
-*   `FAQPage`
-
-### Alasan
-Halaman beranda adalah titik masuk utama. Kita harus mendeklarasikan entitas `LocalBusiness` di sini untuk pertama kalinya dengan ID yang akan direferensikan halaman lain, dan merujuknya ke `Organization` pusat. Menyisipkan `FAQPage` juga direkomendasikan karena terdapat daftar pertanyaan umum (FAQ) di halaman muka, sehingga berpotensi memunculkan snippet dropdown di pencarian Google.
-
-### Hubungan Entity
-`LocalBusiness` -> `parentOrganization` -> `Organization`
-`WebPage` -> `isPartOf` -> `WebSite`
-`FAQPage` sebagai entitas pendukung di dalam Graph.
-
-### Contoh JSON-LD
-```json
-{
-  "@context": "https://schema.org",
-  "@graph": [
+    },
     {
       "@type": "LocalBusiness",
       "@id": "https://konveksijakarta.co.id/#localbusiness",

@@ -59,59 +59,6 @@
     <link rel="canonical" href="@yield('canonical', url()->current())">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     
-    <!-- Global SEO Schema (Organization & WebSite) -->
-    @php
-        $globalSchemaGraph = [
-            [
-                '@type' => 'Organization',
-                '@id' => 'https://konveksijakarta.co.id/#organization',
-                'name' => 'CV Zipzap Corporation',
-                'alternateName' => 'Zipzap Corporation',
-                'url' => 'https://konveksijakarta.co.id',
-                'logo' => [
-                    '@type' => 'ImageObject',
-                    'url' => 'https://konveksijakarta.co.id/storage/site-assets/logo-zipzap.png',
-                ],
-                'image' => 'https://konveksijakarta.co.id/storage/site-assets/logo-zipzap.png',
-                'slogan' => 'Corporate Uniform Solution',
-                'description' => 'Konveksi Seragam Jakarta Berkualitas untuk Perusahaan & Instansi',
-                'foundingDate' => '2015',
-                'founder' => ['@type' => 'Person', 'name' => 'Rois Sintesa'],
-                'knowsAbout' => [
-                    'Konveksi Kaos',
-                    'Konveksi Polo Shirt',
-                    'Produksi Kaos Custom',
-                    'Produksi Polo Shirt Custom',
-                ],
-                'sameAs' => [
-                    'https://www.instagram.com/zipzap.cloth/',
-                    'https://www.tiktok.com/@zipzapcloth',
-                    'https://web.facebook.com/zipzapcloth',
-                    'https://www.youtube.com/@zipzapcloth',
-                ],
-            ],
-            [
-                '@type' => 'WebSite',
-                '@id' => 'https://konveksijakarta.co.id/#website',
-                'url' => 'https://konveksijakarta.co.id',
-                'name' => 'Konveksi Jakarta',
-                'publisher' => ['@id' => 'https://konveksijakarta.co.id/#organization'],
-                'potentialAction' => [
-                    '@type' => 'SearchAction',
-                    'target' => 'https://konveksijakarta.co.id/blog?search={search_term_string}',
-                    'query-input' => 'required name=search_term_string',
-                ],
-            ]
-        ];
-        
-        $globalJsonSchema = json_encode([
-            '@context' => 'https://schema.org', 
-            '@graph' => $globalSchemaGraph
-        ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT);
-    @endphp
-    <script type="application/ld+json">
-    {!! $globalJsonSchema !!}
-    </script>
 
     @stack('meta')
 
