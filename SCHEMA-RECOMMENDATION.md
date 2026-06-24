@@ -183,6 +183,11 @@ Halaman beranda adalah titik masuk utama. Kita harus mendeklarasikan entitas `Lo
       "url": "https://konveksijakarta.co.id",
       "telephone": "+6285183089573",
       "priceRange": "$$",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "-6.258661",
+        "longitude": "106.760132"
+      },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Jl. Bintaro Tengah, RT.3/RW.8, Bintaro, Kec. Pesanggrahan",
@@ -204,6 +209,22 @@ Halaman beranda adalah titik masuk utama. Kita harus mendeklarasikan entitas `Lo
           "dayOfWeek": "Saturday",
           "opens": "08:00",
           "closes": "14:00"
+        }
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Produksi Kaos Custom"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Produksi Polo Shirt Custom"
+          }
         }
       ]
     },
@@ -330,11 +351,12 @@ Route ini menampilkan daftar produk (grid). Penggunaan `ItemList` mengisyaratkan
 **URL:** `/{category}/{slug}`
 
 ### Schema yang direkomendasikan
+*   `BreadcrumbList`
 *   `ItemPage`
 *   `Product`
 
 ### Alasan
-Ini adalah halaman utama untuk katalog. Skema `Product` memastikan deskripsi produk dikenali dengan baik oleh mesin pencari.
+Ini adalah halaman utama untuk katalog. Skema `Product` memastikan deskripsi produk dikenali dengan baik oleh mesin pencari. `BreadcrumbList` membantu search engine memahami posisi halaman di dalam hierarki website secara keseluruhan.
 
 ### Hubungan Entity
 `ItemPage` -> `mainEntity` -> `Product`
@@ -345,6 +367,29 @@ Ini adalah halaman utama untuk katalog. Skema `Product` memastikan deskripsi pro
 {
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ url()->current() }}#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://konveksijakarta.co.id/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Produk {{ $category->name ?? 'Kategori' }}",
+          "item": "{{ route('product.index', $category->slug ?? '') }}"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "{{ strip_tags($product->title ?? 'Produk') }}"
+        }
+      ]
+    },
     {
       "@type": "ItemPage",
       "@id": "{{ url()->current() }}#webpage",
@@ -365,6 +410,14 @@ Ini adalah halaman utama untuk katalog. Skema `Product` memastikan deskripsi pro
       "description": "{{ $product->short_description ?? 'Pembuatan seragam custom.' }}",
       "brand": {
         "@id": "https://konveksijakarta.co.id/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "IDR",
+        "seller": {
+          "@id": "https://konveksijakarta.co.id/#organization"
+        }
       }
     }
   ]
