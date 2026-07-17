@@ -191,6 +191,12 @@ Route::name('landing.')->group(function () {
     Route::get('/konveksi-polo-jakarta', [MarketingLandingController::class, 'polo'])->name('polo');
 });
 
+// Layanan Pages
+Route::name('layanan.')->prefix('layanan')->group(function () {
+    Route::get('/produksi-kaos', [MarketingLandingController::class, 'layananKaos'])->name('kaos');
+    Route::get('/produksi-polo', [MarketingLandingController::class, 'layananPolo'])->name('polo');
+});
+
 
 
 // SEO & Sitemap

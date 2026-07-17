@@ -65,4 +65,32 @@ class MarketingLandingController extends Controller
             ->map(fn($item) => $item->content)
             ->toArray();
     }
+
+    /**
+     * Display the Kaos layanan page (uses frontend layout).
+     */
+    public function layananKaos()
+    {
+        $category = Category::where('slug', 'kaos')->firstOrFail();
+        $products  = $this->getActiveProducts($category->id);
+        $contentData = $this->getLandingContent('kaos');
+        $isLayanan = true;
+
+        return view('frontend.landingpage.kaos', compact('category', 'products', 'contentData', 'isLayanan'));
+    }
+
+    /**
+     * Display the Polo layanan page (uses frontend layout).
+     */
+    public function layananPolo()
+    {
+        $category = Category::where('slug', 'polo-shirt')->first()
+                    ?? Category::where('slug', 'polo')->first();
+
+        $products    = $category ? $this->getActiveProducts($category->id) : collect();
+        $contentData = $this->getLandingContent('polo');
+        $isLayanan = true;
+
+        return view('frontend.landingpage.polo', compact('category', 'products', 'contentData', 'isLayanan'));
+    }
 }

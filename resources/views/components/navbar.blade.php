@@ -21,12 +21,41 @@
 
                     <!-- Center Navigation Menu (Desktop) -->
                     <div class="hidden sm:flex absolute left-1/2 transform -translate-x-1/2 items-center space-x-8"
-                        x-data="{ productDropdown: false }">
+                        x-data="{ productDropdown: false, layananDropdown: false }">
                         <a href="/"
                             class="{{ request()->is('/') ? 'text-zipzap-red border-zipzap-red' : 'text-slate-900 border-transparent hover:text-zipzap-red hover:border-zipzap-red' }} transition-colors duration-200 font-medium pb-1 border-b-2">Beranda</a>
                         <a href="/about"
                             class="{{ request()->is('about*') ? 'text-zipzap-red border-zipzap-red' : 'text-slate-900 border-transparent hover:text-zipzap-red hover:border-zipzap-red' }} transition-colors duration-200 font-medium pb-1 border-b-2">Tentang
                             Kami</a>
+
+                        <!-- Dropdown Layanan -->
+                        <div class="relative" @mouseenter="layananDropdown = true"
+                            @mouseleave="layananDropdown = false">
+                            <button @click="layananDropdown = !layananDropdown"
+                                class="flex items-center gap-1 {{ request()->is('layanan*') ? 'text-zipzap-red border-zipzap-red' : 'text-slate-900 border-transparent hover:text-zipzap-red hover:border-zipzap-red' }} transition-colors duration-200 font-medium pb-1 border-b-2 group">
+                                Layanan
+                                <svg class="w-4 h-4 transition-transform duration-300 group-hover:rotate-180"
+                                    :class="{ 'rotate-180': layananDropdown }" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </button>
+
+                            <!-- Dropdown Menu -->
+                            <div x-show="layananDropdown" x-transition:enter="transition ease-out duration-200"
+                                x-transition:enter-start="opacity-0 translate-y-2"
+                                x-transition:enter-end="opacity-100 translate-y-0"
+                                x-transition:leave="transition ease-in duration-150"
+                                x-transition:leave-start="opacity-100 translate-y-0"
+                                x-transition:leave-end="opacity-0 translate-y-2"
+                                class="absolute top-full left-0 w-48 bg-white rounded-xl shadow-xl border border-slate-100 py-2 mt-2 z-50">
+                                <a href="{{ route('layanan.kaos') }}"
+                                    class="block px-4 py-2 text-sm font-medium text-slate-900 hover:text-zipzap-red hover:bg-red-50 transition-colors">Produksi Kaos</a>
+                                <a href="{{ route('layanan.polo') }}"
+                                    class="block px-4 py-2 text-sm font-medium text-slate-900 hover:text-zipzap-red hover:bg-red-50 transition-colors">Produksi Polo</a>
+                            </div>
+                        </div>
 
                         <!-- Dropdown Product -->
                         <div class="relative" @mouseenter="productDropdown = true"
@@ -105,6 +134,26 @@
             <a href="/about"
                 class="block pl-3 pr-4 py-3 border-l-4 {{ request()->is('about*') ? 'border-zipzap-red text-zipzap-red bg-red-50' : 'border-transparent text-slate-900 hover:text-slate-800 hover:bg-slate-50 hover:border-slate-300' }} text-base font-medium">Tentang
                 Kami</a>
+            
+            <!-- Mobile Layanan Dropdown -->
+            <div x-data="{ mobileLayananOpen: false }">
+                <button @click="mobileLayananOpen = !mobileLayananOpen"
+                    class="w-full flex justify-between items-center pl-3 pr-4 py-3 border-l-4 {{ request()->is('layanan*') ? 'border-zipzap-red text-zipzap-red bg-red-50' : 'border-transparent text-slate-900 hover:text-slate-800 hover:bg-slate-50 hover:border-slate-300' }} text-base font-medium">
+                    Layanan
+                    <svg class="w-4 h-4 transition-transform duration-200" :class="{ 'rotate-180': mobileLayananOpen }"
+                        fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                        </path>
+                    </svg>
+                </button>
+                <div x-show="mobileLayananOpen" x-collapse class="bg-slate-50 border-l-4 border-slate-200/60">
+                    <a href="{{ route('layanan.kaos') }}"
+                        class="block pl-8 pr-4 py-2.5 text-sm font-medium text-slate-900 hover:text-zipzap-red transition-colors">Produksi Kaos</a>
+                    <a href="{{ route('layanan.polo') }}"
+                        class="block pl-8 pr-4 py-2.5 text-sm font-medium text-slate-900 hover:text-zipzap-red transition-colors">Produksi Polo</a>
+                </div>
+            </div>
+
             <!-- Mobile Products Dropdown -->
             <div x-data="{ mobileProductOpen: false }">
                 <button @click="mobileProductOpen = !mobileProductOpen"
