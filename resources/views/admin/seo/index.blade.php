@@ -91,6 +91,18 @@
                                 'layout' => 'Landing Page',
                             ],
                             [
+                                'key' => 'landing_kaos_custom_jakarta',
+                                'label' => '🎯 Landing Page - Kaos Custom Jakarta',
+                                'url' => '/kaos-custom-jakarta',
+                                'layout' => 'Landing Page',
+                            ],
+                            [
+                                'key' => 'landing_poloshirt_custom_jakarta',
+                                'label' => '🎯 Landing Page - Polo Shirt Custom Jakarta',
+                                'url' => '/poloshirt-custom-jakarta',
+                                'layout' => 'Landing Page',
+                            ],
+                            [
                                 'key' => 'landing_polo',
                                 'label' => '🎯 Landing Page - Polo',
                                 'url' => '/konveksi-polo-jakarta',

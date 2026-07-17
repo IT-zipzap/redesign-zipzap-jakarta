@@ -1,8 +1,8 @@
 @php
     $gtmIdMarketing = 'G-2NTP3NH9QV';
-    if (request()->is('*konveksi-kaos-jakarta*')) {
+    if (request()->is('*konveksi-kaos-jakarta*') || request()->is('*kaos-custom-jakarta*')) {
         $gtmIdMarketing = !empty($settings['gtm_id_landing_kaos']) ? $settings['gtm_id_landing_kaos'] : $gtmIdMarketing;
-    } elseif (request()->is('*konveksi-polo-jakarta*')) {
+    } elseif (request()->is('*konveksi-polo-jakarta*') || request()->is('*poloshirt-custom-jakarta*') || request()->is('*polos-hirt-custom-jakarta*')) {
         $gtmIdMarketing = !empty($settings['gtm_id_landing_polo']) ? $settings['gtm_id_landing_polo'] : $gtmIdMarketing;
     } else {
         $gtmIdMarketing = !empty($settings['gtm_id_marketing']) ? $settings['gtm_id_marketing'] : $gtmIdMarketing;

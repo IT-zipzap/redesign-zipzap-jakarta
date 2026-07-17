@@ -26,6 +26,32 @@ class MarketingLandingController extends Controller
     }
 
     /**
+     * Display the Kaos Custom Jakarta campaign landing page.
+     */
+    public function kaosCustomJakarta()
+    {
+        $category = Category::where('slug', 'kaos')->firstOrFail();
+        $products  = $this->getActiveProducts($category->id);
+        $contentData = $this->getLandingContent('kaos');
+
+        return view('frontend.landingpage.kaos-custom-jakarta', compact('category', 'products', 'contentData'));
+    }
+
+    /**
+     * Display the Polo Shirt Custom Jakarta campaign landing page.
+     */
+    public function poloshirtCustomJakarta()
+    {
+        $category = Category::where('slug', 'polo-shirt')->first()
+                    ?? Category::where('slug', 'polo')->first();
+
+        $products    = $category ? $this->getActiveProducts($category->id) : collect();
+        $contentData = $this->getLandingContent('polo');
+
+        return view('frontend.landingpage.poloshirt-custom-jakarta', compact('category', 'products', 'contentData'));
+    }
+
+    /**
      * Display the Polo campaign landing page.
      */
     public function polo()

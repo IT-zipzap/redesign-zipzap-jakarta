@@ -189,6 +189,9 @@ use App\Http\Controllers\MarketingLandingController;
 Route::name('landing.')->group(function () {
     Route::get('/konveksi-kaos-jakarta', [MarketingLandingController::class, 'kaos'])->name('kaos');
     Route::get('/konveksi-polo-jakarta', [MarketingLandingController::class, 'polo'])->name('polo');
+    Route::get('/kaos-custom-jakarta', [MarketingLandingController::class, 'kaosCustomJakarta'])->name('kaos-custom-jakarta');
+    Route::get('/poloshirt-custom-jakarta', [MarketingLandingController::class, 'poloshirtCustomJakarta'])->name('poloshirt-custom-jakarta');
+    Route::get('/polos-hirt-custom-jakarta', [MarketingLandingController::class, 'poloshirtCustomJakarta']);
 });
 
 // Layanan Pages
