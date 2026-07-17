@@ -2410,7 +2410,7 @@
                                 </svg>
                             </div>
                             <div>
-                                <h4 class="text-white text-xs font-bold uppercase tracking-widest mb-1.5">Head Office Jogja</h4>
+                                <h4 class="text-white text-xs font-bold uppercase tracking-widest mb-1.5">Production Center Yogyakarta</h4>
                                 <p class="text-slate-400 text-xs leading-relaxed">Jl. Menayu Lor No.112, Tirtonirmolo, Kec. Kasihan, Kabupaten Bantul, Daerah Istimewa Yogyakarta 55181</p>
                             </div>
                         </div>
