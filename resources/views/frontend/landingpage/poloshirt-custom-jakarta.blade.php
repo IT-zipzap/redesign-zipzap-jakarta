@@ -2,7 +2,7 @@
 
 @section('title',
     $settings['seo_landing_poloshirt_custom_jakarta_title'] ??
-    'Polo Shirt Custom Jakarta | Cepat Jadi & Berkualitas')
+    'Polo Shirt Custom Jakarta | Produksi Berkualitas untuk Seragam Perusahaan')
 @section('meta_description',
     $settings['seo_landing_poloshirt_custom_jakarta_description'] ??
     'Produsen pembuatan polo shirt custom untuk seragam citra perusahaan di Jakarta. Order mulai 150 pcs, cepat jadi dan berkualitas. Konsultasi gratis, mulai order sekarang.')
@@ -1471,28 +1471,28 @@
                     </div>
                 </div>
 
-                <!-- Column 2: Lacoste Diamond Card -->
+                <!-- Column 2: Lacoste Soft Card -->
                 <div class="group relative bg-white rounded-[2.5rem] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-2 border border-slate-100 flex flex-col justify-between">
                     <div>
                         <div class="aspect-[4/3] overflow-hidden bg-slate-100">
-                            <img src="{{ asset('storage/site-assets/bahan lacoste diamond.webp') }}" alt="Bahan Lacoste Diamond" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            <img src="{{ asset('storage/site-assets/bahan lacoste soft.webp') }}" alt="Bahan Lacoste Soft" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-slate-900 text-lg font-black mb-3 uppercase tracking-tighter">Lacoste Diamond</h3>
+                            <h3 class="text-slate-900 text-lg font-black mb-3 uppercase tracking-tighter">Lacoste Soft</h3>
                             <div class="space-y-3 mt-4 text-xs font-semibold text-slate-600 border-t border-slate-100 pt-4 text-left pl-1">
                                 <!-- Poin 1 -->
                                 <div class="flex items-center gap-2.5">
                                     <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
                                         <polyline points="20 6 9 17 4 12" />
                                     </svg>
-                                    <span>Rajutan diamond pique rapi</span>
+                                    <span>Bahan lembut</span>
                                 </div>
                                 <!-- Poin 2 -->
                                 <div class="flex items-center gap-2.5">
                                     <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
                                         <polyline points="20 6 9 17 4 12" />
                                     </svg>
-                                    <span>Pilihan ekonomis & awet</span>
+                                    <span>Mudah kering</span>
                                 </div>
                                 <!-- Poin 3 -->
                                 <div class="flex items-center gap-2.5">
@@ -1520,56 +1520,56 @@
                                     <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
                                         <polyline points="20 6 9 17 4 12" />
                                     </svg>
-                                    <span>Campuran katun & polyester</span>
+                                    <span>Bahan lebih tebal</span>
                                 </div>
                                 <!-- Poin 2 -->
                                 <div class="flex items-center gap-2.5">
                                     <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
                                         <polyline points="20 6 9 17 4 12" />
                                     </svg>
-                                    <span>Menyerap keringat dengan baik</span>
+                                    <span>Tidak menerawang</span>
                                 </div>
                                 <!-- Poin 3 -->
                                 <div class="flex items-center gap-2.5">
                                     <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
                                         <polyline points="20 6 9 17 4 12" />
                                     </svg>
-                                    <span>Tahan lama & tidak susut</span>
+                                    <span>Tekstur lebih premium</span>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Column 4: Lacoste Soft Card -->
+                <!-- Column 4: Lacoste Diamond Card -->
                 <div class="group relative bg-white rounded-[2.5rem] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-2 border border-slate-100 flex flex-col justify-between">
                     <div>
                         <div class="aspect-[4/3] overflow-hidden bg-slate-100">
-                            <img src="{{ asset('storage/site-assets/bahan lacoste soft.webp') }}" alt="Bahan Lacoste Soft" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            <img src="{{ asset('storage/site-assets/bahan lacoste diamond.webp') }}" alt="Bahan Lacoste Diamond" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-slate-900 text-lg font-black mb-3 uppercase tracking-tighter">Lacoste Soft</h3>
+                            <h3 class="text-slate-900 text-lg font-black mb-3 uppercase tracking-tighter">Lacoste Diamond</h3>
                             <div class="space-y-3 mt-4 text-xs font-semibold text-slate-600 border-t border-slate-100 pt-4 text-left pl-1">
                                 <!-- Poin 1 -->
                                 <div class="flex items-center gap-2.5">
                                     <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
                                         <polyline points="20 6 9 17 4 12" />
                                     </svg>
-                                    <span>100% katun rajut premium</span>
+                                    <span>100% katun</span>
                                 </div>
                                 <!-- Poin 2 -->
                                 <div class="flex items-center gap-2.5">
                                     <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
                                         <polyline points="20 6 9 17 4 12" />
                                     </svg>
-                                    <span>Tekstur ekstra lembut</span>
+                                    <span>Bahan adem</span>
                                 </div>
                                 <!-- Poin 3 -->
                                 <div class="flex items-center gap-2.5">
                                     <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
                                         <polyline points="20 6 9 17 4 12" />
                                     </svg>
-                                    <span>Sangat adem & elegan</span>
+                                    <span>Bahan lebih ringan</span>
                                 </div>
                             </div>
                         </div>
@@ -1672,7 +1672,7 @@
                         Testimoni Client
                     </span>
                     <h2 class="font-black text-slate-900 tracking-tight" style="font-size: clamp(24px, 3.2vw, 42px); line-height: 1.2;">
-                        Kepercayaan Client Menjadi Bukti <span class="text-zipzap-red italic">Kualitas Layanan Kami</span>
+                        Apa <span class="text-zipzap-red italic">Kata Client?</span>
                     </h2>
                     <p class="mt-4 text-base text-slate-600 leading-relaxed font-medium">
                         Pengalaman beberapa client yang telah mempercayakan produksi polo shirt seragam kepada Zipzap untuk berbagai kebutuhan perusahaan dan instansi.
@@ -2346,24 +2346,78 @@
     <!-- 11. Custom Marketing Footer (Stand-alone) -->
     <footer class="bg-zipzap-dark text-white py-12 px-6">
         <div class="max-w-7xl mx-auto">
-            <div class="flex flex-col md:flex-row justify-between items-center md:items-start gap-8 border-b border-slate-800 pb-8 mb-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 border-b border-slate-800 pb-8 mb-8">
                 <!-- Column 1: Logo & Brief Description -->
                 <div class="text-center md:text-left">
                     <img src="{{ asset('storage/site-assets/logo-zipzap.png') }}" alt="Zipzap Logo"
                         class="w-12 h-12 mx-auto md:mx-0 brightness-0 invert">
-                    <p class="text-slate-400 text-xs mt-4 max-w-sm leading-relaxed mx-auto md:mx-0">
+                    <p class="text-slate-400 text-xs mt-4 leading-relaxed mx-auto md:mx-0">
                         Zipzap Corporation berdiri sejak 2015 sebagai spesialis pakaian seragam custom berkualitas tinggi di Indonesia. Kami memproduksi polo shirt seragam, seragam kantor/komunitas, polo shirt promosi, dan merchandise custom premium dengan jaminan garansi tepat waktu.
                     </p>
                 </div>
 
-                <!-- Column 2: CTA Button -->
-                <div class="flex flex-col items-center md:items-end text-center md:text-right pt-2">
-                    <p class="text-slate-400 text-sm mb-4 font-bold uppercase tracking-widest">Siap Memulai Project Anda?
-                    </p>
-                    <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+mau+konsultasi+terkait+polo+shirt+custom+dengan+detail+pesanan%0ANama+%3A%0APerusahaan%2FInstansi+%3A%0AWilayah+%3A%0AJumlah+Pesanan+%3A"
-                        class="inline-flex items-center gap-3 px-8 py-4 bg-zipzap-red hover:bg-zipzap-redlight text-white font-black text-xs uppercase tracking-widest rounded-2xl transition-all">
-                        Konsultasi Sekarang
-                    </a>
+                <!-- Column 2: Tengah -->
+                <div class="flex flex-col gap-4 text-left">
+                    <div class="bg-white/5 border border-white/10 rounded-2xl p-5 hover:bg-white/10 transition-colors">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-zipzap-red/10 flex items-center justify-center flex-shrink-0">
+                                <svg class="w-5 h-5 text-zipzap-red" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-white text-xs font-bold uppercase tracking-widest mb-1.5">Representative Office Jakarta</h4>
+                                <p class="text-slate-400 text-xs leading-relaxed">Jl. Bintaro Tengah No.45 Blok N2, RT.3/RW.8, Bintaro, Kec. Pesanggrahan, Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12330</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white/5 border border-white/10 rounded-2xl p-5 hover:bg-white/10 transition-colors">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-zipzap-red/10 flex items-center justify-center flex-shrink-0">
+                                <svg class="w-5 h-5 text-zipzap-red" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-white text-xs font-bold uppercase tracking-widest mb-1.5">Head Office Jogja</h4>
+                                <p class="text-slate-400 text-xs leading-relaxed">Jl. Menayu Lor No.112, Tirtonirmolo, Kec. Kasihan, Kabupaten Bantul, Daerah Istimewa Yogyakarta 55181</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 3: Kanan -->
+                <div class="flex flex-col gap-4 text-left">
+                    <div class="bg-white/5 border border-white/10 rounded-2xl p-5 hover:bg-white/10 transition-colors">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-zipzap-red/10 flex items-center justify-center flex-shrink-0">
+                                <svg class="w-5 h-5 text-zipzap-red" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-white text-xs font-bold uppercase tracking-widest mb-1.5">Showroom Jakarta Utara</h4>
+                                <p class="text-slate-400 text-xs leading-relaxed">Jl. Plumpang Semper No.21, RT.8/RW.1, Tugu Selatan, Kec. Koja, Jakarta Utara, Daerah Khusus Ibukota Jakarta 14260</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white/5 border border-white/10 rounded-2xl p-5 hover:bg-white/10 transition-colors">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-zipzap-red/10 flex items-center justify-center flex-shrink-0">
+                                <svg class="w-5 h-5 text-zipzap-red" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-white text-xs font-bold uppercase tracking-widest mb-1.5">Showroom Bogor</h4>
+                                <p class="text-slate-400 text-xs leading-relaxed">Permata Bogor Residence No.9 Blok B8, Cilebut Barat, Kec. Sukaraja, Kab. Bogor, Jawa Barat 16710</p>
+                            </div>
+                        </div>
+                    </div>
+                    
                 </div>
             </div>
 

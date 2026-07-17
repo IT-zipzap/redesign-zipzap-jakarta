@@ -15,10 +15,6 @@
             
             <!-- Left Info -->
             <div class="lg:w-1/2 flex flex-col justify-center">
-                <!-- Pill -->
-                <div class="inline-flex items-center rounded-full border border-red-400/50 bg-red-800/30 px-4 py-1.5 text-xs font-bold tracking-widest text-red-100 uppercase mb-4 w-max">
-                    Hubungi Kami
-                </div>
                 
                 <h2 class="font-black text-white tracking-tight mb-6" style="font-size: clamp(24px, 3.2vw, 42px); line-height: 1.2;">
                     Diskusikan Kebutuhan <br>
@@ -30,32 +26,45 @@
                 </p>
 
                 <!-- Location Cards -->
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-12">
-                    <!-- Jakarta Studio Card -->
-                    <div class="bg-white/10 border border-white/20 backdrop-blur-sm rounded-3xl p-6 transition-all hover:bg-white/20">
-                        <div class="flex items-center gap-3 mb-4">
-                            <div class="w-8 h-8 bg-slate-950 rounded-full flex items-center justify-center text-white shrink-0">
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
-                                </svg>
-                            </div>
-                            <h3 class="text-white font-bold text-base">Representative Office Jakarta</h3>
+                <div class="flex flex-col gap-4 mb-12">
+                    <!-- Jakarta Office Card -->
+                    <div class="bg-white/10 border border-white/20 backdrop-blur-sm rounded-2xl p-5 transition-all hover:bg-white/20 flex flex-col sm:flex-row items-start sm:items-center gap-4">
+                        <div class="w-10 h-10 bg-slate-950 rounded-full flex items-center justify-center text-white shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
                         </div>
-                        <p class="text-white/80 text-xs leading-relaxed">Jl. Bintaro Tengah, RT.3/RW.8, Bintaro, Jakarta Selatan, DKI Jakarta, 12330</p>
+                        <div>
+                            <h3 class="text-white font-bold text-sm mb-1">Representative Office Jakarta</h3>
+                            <p class="text-white/80 text-xs leading-relaxed">Jl. Bintaro Tengah No.45 Blok N2, RT.3/RW.8, Bintaro, Kec. Pesanggrahan, Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12330</p>
+                        </div>
                     </div>
 
-                    <!-- HQ & Factory Card -->
-                    <div class="bg-white/10 border border-white/20 backdrop-blur-sm rounded-3xl p-6 transition-all hover:bg-white/20">
-                        <div class="flex items-center gap-3 mb-4">
-                            <div class="w-8 h-8 bg-slate-950 rounded-full flex items-center justify-center text-white shrink-0">
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
-                                </svg>
-                            </div>
-                            <h3 class="text-white font-bold text-base">Head Office Yogyakarta</h3>
+                    <!-- Jakarta Utara Card -->
+                    <div class="bg-white/10 border border-white/20 backdrop-blur-sm rounded-2xl p-5 transition-all hover:bg-white/20 flex flex-col sm:flex-row items-start sm:items-center gap-4">
+                        <div class="w-10 h-10 bg-slate-950 rounded-full flex items-center justify-center text-white shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                            </svg>
                         </div>
-                        <p class="text-white/80 text-xs leading-relaxed">Jl. Menayu Lor No.112, Kasihan, Bantul, Daerah Istimewa Yogyakarta 55181</p>
+                        <div>
+                            <h3 class="text-white font-bold text-sm mb-1">Showroom Jakarta Utara</h3>
+                            <p class="text-white/80 text-xs leading-relaxed">Jl. Plumpang Semper No.21, RT.8/RW.1, Tugu Selatan, Kec. Koja, Jakarta Utara, Daerah Khusus Ibukota Jakarta 14260</p>
+                        </div>
+                    </div>
+
+                    <!-- Bogor Card -->
+                    <div class="bg-white/10 border border-white/20 backdrop-blur-sm rounded-2xl p-5 transition-all hover:bg-white/20 flex flex-col sm:flex-row items-start sm:items-center gap-4">
+                        <div class="w-10 h-10 bg-slate-950 rounded-full flex items-center justify-center text-white shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-bold text-sm mb-1">Showroom Bogor</h3>
+                            <p class="text-white/80 text-xs leading-relaxed">Permata Bogor Residence No.9 Blok B8, Cilebut Barat, Kec. Sukaraja, Kab. Bogor, Jawa Barat 16710</p>
+                        </div>
                     </div>
                 </div>
 
