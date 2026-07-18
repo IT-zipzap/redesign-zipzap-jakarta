@@ -1,12 +1,14 @@
-@extends('layout.marketing')
+@extends(isset($isLayanan) && $isLayanan ? 'layout.frontend' : 'layout.marketing')
 
 @section('title',
-    $settings['seo_landing_poloshirt_custom_jakarta_title'] ??
-    'Polo Shirt Custom Jakarta | Produksi Berkualitas untuk Seragam Perusahaan')
+    $settings['seo_landing_polo_title'] ??
+    'Konveksi Polo Jakarta - Vendor Polo Shirt Custom Premium |
+    Zipzap')
 @section('meta_description',
-    $settings['seo_landing_poloshirt_custom_jakarta_description'] ??
-    'Produsen pembuatan polo shirt custom untuk seragam citra perusahaan di Jakarta. Order mulai 150 pcs, cepat jadi dan berkualitas. Konsultasi gratis, mulai order sekarang.')
-
+    $settings['seo_landing_polo_description'] ??
+    'Cari vendor konveksi polo Jakarta untuk
+    seragam kantor? Zipzap menyediakan polo shirt custom berkualitas premium dengan pengerjaan cepat & garansi 100%. Pesan
+    sekarang!')
 
     @push('meta')
         <!-- Google Tag Manager -->
@@ -27,6 +29,7 @@
             })(window, document, 'script', 'dataLayer', 'GTM-MCRMKCKN');
         </script>
         <!-- End Google Tag Manager -->
+
         <!-- Google tag (gtag.js) -->
         <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18170723094"></script>
         <script>
@@ -42,7 +45,7 @@
     @endpush
 
     @push('preloads')
-        <link rel="preload" as="image" href="{{ asset('storage/site-assets/produksi-poloshirt.png') }}" fetchpriority="high">
+        <link rel="preload" as="image" href="{{ asset('storage/site-assets/section-polo.webp') }}" fetchpriority="high">
     @endpush
 
     @push('css')
@@ -50,20 +53,10 @@
         {{-- Swiper.js CSS (Handled globally in marketing.blade.php) --}}
 
         <style>
-            /* Custom Styles from Kaos Product Page */
+            /* Custom Styles from Polo Product Page */
             .bg-dots-pattern {
                 background-image: radial-gradient(rgba(0, 0, 0, 0.05) 1.5px, transparent 1.5px);
                 background-size: 24px 24px;
-            }
-
-            h2 {
-                font-size: clamp(24px, 3.2vw, 40px) !important;
-            }
-
-            @media (min-width: 1024px) {
-                .hero-title {
-                    font-size: 55px !important;
-                }
             }
 
             .hexagon-shape {
@@ -94,7 +87,7 @@
                 animation: bounce-slow 4s ease-in-out infinite;
             }
 
-            @keyframes bounce-slow {
+            @@keyframes bounce-slow {
 
                 0%,
                 100% {
@@ -107,7 +100,7 @@
             }
 
             /* Marquee Animation */
-            @keyframes scroll-left {
+            @@keyframes scroll-left {
                 from {
                     transform: translateX(0);
                 }
@@ -153,7 +146,7 @@
                 animation: float 6s ease-in-out infinite;
             }
 
-            @keyframes float {
+            @@keyframes float {
 
                 0%,
                 100% {
@@ -166,7 +159,7 @@
             }
 
             /* Glint/Shimmer Animation */
-            @keyframes glint {
+            @@keyframes glint {
                 0% {
                     transform: translateX(-100%) skewX(-15deg);
                 }
@@ -185,89 +178,96 @@
     <!-- End Google Tag Manager (noscript) -->
 
     <!-- 1. Navbar -->
-    <div class="fixed top-4 inset-x-0 z-50 flex justify-center pointer-events-none transition-all duration-300"
-        x-data="{ open: false }" @click.away="open = false">
-        <div class="w-full max-w-7xl px-4 sm:px-6 lg:px-8 mx-auto pointer-events-auto">
-            <nav
-                class="bg-white/50 backdrop-blur-md border border-slate-200/60 rounded-2xl sm:rounded-full shadow-lg relative">
-                <div class="px-4 sm:px-8">
-                    <div class="flex justify-between h-14 sm:h-16 items-center">
-                        <div class="flex items-center">
-                            <div class="flex-shrink-0 flex items-center gap-2">
-                                <a href="#beranda" class="flex items-center">
-                                    <img src="{{ asset('storage/logos/logo_dinavbar.webp') }}" class="h-10 w-auto"
-                                        width="150" height="50" alt="Zipzap" decoding="async">
+    @if (!isset($isLayanan) || !$isLayanan)
+        <div class="fixed top-4 inset-x-0 z-50 flex justify-center pointer-events-none transition-all duration-300"
+            x-data="{ open: false }" @click.away="open = false">
+            <div class="w-full max-w-7xl px-4 sm:px-6 lg:px-8 mx-auto pointer-events-auto">
+                <nav
+                    class="bg-white/50 backdrop-blur-md border border-slate-200/60 rounded-2xl sm:rounded-full shadow-lg relative">
+                    <div class="px-4 sm:px-8">
+                        <div class="flex justify-between h-14 sm:h-16 items-center">
+                            <div class="flex items-center">
+                                <div class="flex-shrink-0 flex items-center gap-2">
+                                    <a href="#beranda" class="flex items-center">
+                                        <img src="{{ asset('storage/logos/logo_dinavbar.webp') }}" class="h-10 w-auto"
+                                            width="150" height="50" alt="Zipzap" decoding="async">
+                                    </a>
+                                </div>
+                            </div>
+                            <!-- Center Menu -->
+                            <div class="hidden lg:flex flex-1 justify-center items-center space-x-8"
+                                x-data="{ productDropdown: false }">
+                                <a href="#beranda"
+                                    class="text-slate-900 border-transparent hover:text-zipzap-red hover:border-zipzap-red transition-colors duration-200 font-medium pb-1 border-b-2">Beranda</a>
+                                <a href="#about"
+                                    class="text-slate-900 border-transparent hover:text-zipzap-red hover:border-zipzap-red transition-colors duration-200 font-medium pb-1 border-b-2">Tentang
+                                    Kami</a>
+                                <a href="#features"
+                                    class="text-slate-900 border-transparent hover:text-zipzap-red hover:border-zipzap-red transition-colors duration-200 font-medium pb-1 border-b-2">Keunggulan</a>
+                                <a href="#product"
+                                    class="text-slate-900 border-transparent hover:text-zipzap-red hover:border-zipzap-red transition-colors duration-200 font-medium pb-1 border-b-2">Produk</a>
+                                <a href="#testimoni"
+                                    class="text-slate-900 border-transparent hover:text-zipzap-red hover:border-zipzap-red transition-colors duration-200 font-medium pb-1 border-b-2">Testimoni</a>
+                                <a href="#faq"
+                                    class="text-slate-900 border-transparent hover:text-zipzap-red hover:border-zipzap-red transition-colors duration-200 font-medium pb-1 border-b-2">FAQ</a>
+                            </div>
+                            <!-- Right CTA -->
+                            <div class="hidden lg:flex items-center">
+                                <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+polo+shirt+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
+                                    class="inline-flex items-center justify-center px-6 py-2.5 border border-transparent text-sm font-semibold rounded-full text-white bg-zipzap-green hover:bg-green-600 shadow-md transition-all">
+                                    Konsultasi Sekarang
                                 </a>
                             </div>
-                        </div>
-                        <!-- Center Menu -->
-                        <div class="hidden lg:flex flex-1 justify-center items-center space-x-8" x-data="{ productDropdown: false }">
-                            <a href="#about"
-                                class="text-slate-900 border-transparent hover:text-zipzap-red hover:border-zipzap-red transition-colors duration-200 font-medium pb-1 border-b-2">Tentang
-                                Kami</a>
-                            <a href="#features"
-                                class="text-slate-900 border-transparent hover:text-zipzap-red hover:border-zipzap-red transition-colors duration-200 font-medium pb-1 border-b-2">Keunggulan</a>
-                            <a href="#product"
-                                class="text-slate-900 border-transparent hover:text-zipzap-red hover:border-zipzap-red transition-colors duration-200 font-medium pb-1 border-b-2">Portofolio</a>
-                            <a href="#testimoni"
-                                class="text-slate-900 border-transparent hover:text-zipzap-red hover:border-zipzap-red transition-colors duration-200 font-medium pb-1 border-b-2">Testimoni</a>
-                            <a href="#faq"
-                                class="text-slate-900 border-transparent hover:text-zipzap-red hover:border-zipzap-red transition-colors duration-200 font-medium pb-1 border-b-2">FAQ</a>
-                        </div>
-                        <!-- Right CTA -->
-                        <div class="hidden lg:flex items-center">
-                            <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+mau+konsultasi+terkait+polo+shirt+custom+dengan+detail+pesanan%0ANama+%3A%0APerusahaan%2FInstansi+%3A%0AWilayah+%3A%0AJumlah+Pesanan+%3A"
-                                class="inline-flex items-center justify-center px-6 py-2.5 border border-transparent text-sm font-semibold rounded-full text-white bg-zipzap-green hover:bg-green-600 shadow-md transition-all">
-                                Konsultasi Sekarang
-                            </a>
-                        </div>
-                        <div class="flex items-center gap-2 lg:hidden">
-                            <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+mau+konsultasi+terkait+polo+shirt+custom+dengan+detail+pesanan%0ANama+%3A%0APerusahaan%2FInstansi+%3A%0AWilayah+%3A%0AJumlah+Pesanan+%3A"
-                                class="inline-flex items-center justify-center px-4 py-1.5 border border-transparent text-xs font-semibold rounded-full text-white bg-zipzap-green hover:bg-green-600 shadow-sm transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500">
-                                Konsultasi
-                            </a>
-                            <div class="-mr-2 flex items-center">
-                                <button @click="open = ! open"
-                                    class="inline-flex items-center justify-center p-2 text-slate-900 focus:outline-none"
-                                    aria-label="Toggle Menu">
-                                    <svg class="h-6 w-6" stroke="currentColor" fill="none" viewBox="0 0 24 24">
-                                        <path :class="{ 'hidden': open, 'inline-flex': !open }" class="inline-flex"
-                                            stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M4 6h16M4 12h16M4 18h16" />
-                                        <path :class="{ 'hidden': !open, 'inline-flex': open }" class="hidden"
-                                            stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M6 18L18 6M6 6l12 12" />
-                                    </svg>
-                                </button>
+                            <div class="flex items-center gap-2 lg:hidden">
+                                <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+polo+shirt+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
+                                    class="inline-flex items-center justify-center px-4 py-1.5 border border-transparent text-xs font-semibold rounded-full text-white bg-zipzap-green hover:bg-green-600 shadow-sm transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500">
+                                    Konsultasi
+                                </a>
+                                <div class="-mr-2 flex items-center">
+                                    <button @click="open = ! open"
+                                        class="inline-flex items-center justify-center p-2 text-slate-900 focus:outline-none"
+                                        aria-label="Toggle Menu">
+                                        <svg class="h-6 w-6" stroke="currentColor" fill="none" viewBox="0 0 24 24">
+                                            <path :class="{ 'hidden': open, 'inline-flex': !open }" class="inline-flex"
+                                                stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M4 6h16M4 12h16M4 18h16" />
+                                            <path :class="{ 'hidden': !open, 'inline-flex': open }" class="hidden"
+                                                stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M6 18L18 6M6 6l12 12" />
+                                        </svg>
+                                    </button>
+                                </div>
                             </div>
                         </div>
                     </div>
+                </nav>
+            </div>
+            <!-- Mobile Menu -->
+            <div x-show="open" x-transition:enter="transition ease-out duration-200"
+                x-transition:enter-start="opacity-0 -translate-y-4" x-transition:enter-end="opacity-100 translate-y-0"
+                class="lg:hidden fixed top-24 inset-x-4 z-40 bg-white/95 backdrop-blur-md shadow-xl border border-slate-200/60 rounded-2xl overflow-hidden pointer-events-auto"
+                style="display: none;">
+                <div class="pt-2 pb-3 space-y-1">
+                    <a href="#beranda" @click="open = false"
+                        class="block pl-3 pr-4 py-3 border-l-4 border-transparent text-slate-900 font-medium">Beranda</a>
+                    <a href="#about" @click="open = false"
+                        class="block pl-3 pr-4 py-3 border-l-4 border-transparent text-slate-900 font-medium">Tentang
+                        Kami</a>
+                    <a href="#features" @click="open = false"
+                        class="block pl-3 pr-4 py-3 border-l-4 border-transparent text-slate-900 font-medium">Keunggulan</a>
+                    <a href="#product" @click="open = false"
+                        class="block pl-3 pr-4 py-3 border-l-4 border-transparent text-slate-900 font-medium">Produk</a>
+                    <a href="#testimoni" @click="open = false"
+                        class="block pl-3 pr-4 py-3 border-l-4 border-transparent text-slate-900 font-medium">Testimoni</a>
+                    <a href="#faq" @click="open = false"
+                        class="block pl-3 pr-4 py-3 border-l-4 border-transparent text-slate-900 font-medium">FAQ</a>
+                    <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+polo+shirt+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
+                        @click="open = false"
+                        class="block pl-3 pr-4 py-3 border-l-4 border-zipzap-red text-zipzap-red bg-red-50 font-medium">Konsultasi</a>
                 </div>
-            </nav>
-        </div>
-        <!-- Mobile Menu -->
-        <div x-show="open" x-transition:enter="transition ease-out duration-200"
-            x-transition:enter-start="opacity-0 -translate-y-4" x-transition:enter-end="opacity-100 translate-y-0"
-            class="lg:hidden fixed top-24 inset-x-4 z-40 bg-white/95 backdrop-blur-md shadow-xl border border-slate-200/60 rounded-2xl overflow-hidden pointer-events-auto"
-            style="display: none;">
-            <div class="pt-2 pb-3 space-y-1">
-                <a href="#beranda" @click="open = false"
-                    class="block pl-3 pr-4 py-3 border-l-4 border-transparent text-slate-900 font-medium">Beranda</a>
-                <a href="#about" @click="open = false"
-                    class="block pl-3 pr-4 py-3 border-l-4 border-transparent text-slate-900 font-medium">Tentang Kami</a>
-                <a href="#features" @click="open = false"
-                    class="block pl-3 pr-4 py-3 border-l-4 border-transparent text-slate-900 font-medium">Keunggulan</a>
-                <a href="#product" @click="open = false"
-                    class="block pl-3 pr-4 py-3 border-l-4 border-transparent text-slate-900 font-medium">Portofolio</a>
-                <a href="#testimoni" @click="open = false"
-                    class="block pl-3 pr-4 py-3 border-l-4 border-transparent text-slate-900 font-medium">Testimoni</a>
-                <a href="#faq" @click="open = false"
-                    class="block pl-3 pr-4 py-3 border-l-4 border-transparent text-slate-900 font-medium">FAQ</a>
-                <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+mau+konsultasi+terkait+polo+shirt+custom+dengan+detail+pesanan%0ANama+%3A%0APerusahaan%2FInstansi+%3A%0AWilayah+%3A%0AJumlah+Pesanan+%3A" @click="open = false"
-                    class="block pl-3 pr-4 py-3 border-l-4 border-zipzap-red text-zipzap-red bg-red-50 font-medium">Konsultasi</a>
             </div>
         </div>
-    </div>
+    @endif
 
     <!-- 2. Hero Section  -->
     <section id="beranda" class="relative bg-white pt-24 lg:pt-28 pb-4 lg:pb-6 overflow-hidden" x-data="{
@@ -323,17 +323,17 @@
             <div class="grid grid-cols-1 lg:grid-cols-12 lg:gap-0 items-center">
 
                 <!-- Left Content (Text) -->
-                <div class="text-center lg:text-left lg:col-span-6 order-2 lg:order-1 mt-0">
+                <div class="text-center lg:text-left lg:col-span-7 order-2 lg:order-1 mt-0">
                     <!-- Badge -->
                     <div
-                        class="hidden md:inline-flex items-center rounded-full bg-red-50 border border-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-zipzap-red uppercase mb-6">
+                        class="hidden md:inline-flex items-center px-4 py-1.5 rounded-full bg-red-50 text-zipzap-red font-semibold text-sm mb-6 border border-red-100">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
                             class="w-5 h-5 mr-2">
                             <path fill-rule="evenodd"
                                 d="M8.603 3.799A4.49 4.49 0 0 1 12 2.25c1.357 0 2.573.6 3.397 1.549a4.49 4.49 0 0 1 3.498 1.307 4.491 4.491 0 0 1 1.307 3.497A4.49 4.49 0 0 1 21.75 12a4.49 4.49 0 0 1-1.549 3.397 4.491 4.491 0 0 1-1.307 3.498 4.491 4.491 0 0 1-3.497 1.307A4.49 4.49 0 0 1 12 21.75a4.49 4.49 0 0 1-3.397-1.549 4.49 4.49 0 0 1-3.498-1.307 4.491 4.491 0 0 1-1.307-3.497A4.49 4.49 0 0 1 2.25 12c0-1.357.6-2.573 1.549-3.397a4.49 4.49 0 0 1 1.307-3.498 4.49 4.49 0 0 1 3.498-1.307Zm7.007 6.387a.75.75 0 1 0-1.22-.872l-3.236 4.53L9.53 12.22a.75.75 0 0 0-1.06 1.06l2.25 2.25a.75.75 0 0 0 1.14-.094l3.75-5.25Z"
                                 clip-rule="evenodd" />
                         </svg>
-                        Produksi Polo Shirt Custom
+                        Vendor Polo Shirt Custom
                     </div>
 
                     <!-- Mobile Hero Image (Hidden on Desktop) -->
@@ -344,15 +344,9 @@
                         </div>
 
                         <div class="relative mx-auto w-full flex items-center justify-center">
-                            @if (isset($contentData['hero']['image']) && $contentData['hero']['image'])
-                                <img src="{{ asset('storage/' . $contentData['hero']['image']) }}" alt="Zipzap Production"
-                                    class="w-[85%] h-auto object-contain drop-shadow-[0_20px_35px_rgba(0,0,0,0.15)]"
-                                    width="560" height="560" fetchpriority="high" decoding="async">
-                            @else
-                                <img src="{{ asset('storage/site-assets/produksi-poloshirt.png') }}" alt="Zipzap Production"
-                                    class="w-[85%] h-auto object-contain drop-shadow-[0_20px_35px_rgba(0,0,0,0.15)]"
-                                    width="560" height="560" fetchpriority="high" decoding="async">
-                            @endif
+                            <img src="{{ asset('storage/site-assets/section-polo.webp') }}" alt="Zipzap Konveksi"
+                                class="w-[85%] h-auto object-contain drop-shadow-[0_20px_35px_rgba(0,0,0,0.15)]"
+                                width="560" height="560" fetchpriority="high" decoding="async">
 
                             <!-- Floating Card (Mobile) -->
                             <div
@@ -374,31 +368,35 @@
 
 
                     <h1
-                        class="hero-title text-3xl tracking-tight font-black text-slate-900 sm:text-4xl md:text-5xl lg:leading-[1.1]">
-                        Polo Shirt Custom<br>
-                        Skala Besar untuk <span class="text-zipzap-red italic">Seragam & Citra Perusahaan</span>
+                        class="text-4xl tracking-tight font-black text-slate-900 sm:text-5xl md:text-6xl lg:text-[4rem] lg:leading-[1.1]">
+                        Vendor Polo Shirt<span class="text-zipzap-red"><br>Seragam Corporate</span>
                     </h1>
 
-                    <p class="mt-4 lg:mt-8 text-base text-slate-600 sm:text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed font-medium">
-                        Kami melayani produksi polo shirt custom untuk seragam kantor, instansi, dan organisasi. Pemesanan mulai 150 pcs hingga puluhan ribu pcs dengan pilihan bahan berkualitas dan proses produksi yang terukur. Mulai dari jahit, bordir presisi, hingga finishing, setiap proses dirancang untuk menghasilkan kualitas yang konsisten.
+                    <p class="mt-4 lg:mt-8 text-lg text-slate-600 sm:text-xl max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                        Jasa Konveksi Polo Shirt berpengalaman lebih dari 10 tahun. Siap melayani kebutuhan seragam kantor,
+                        instansi, dan komunitas Anda.
                     </p>
-
 
 
                     <div
                         class="mt-6 lg:mt-8 flex flex-row items-center gap-2 lg:gap-4 relative z-20 justify-center lg:justify-start lg:max-w-md w-full">
                         <div class="flex-1">
-                            <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+mau+konsultasi+terkait+polo+shirt+custom+dengan+detail+pesanan%0ANama+%3A%0APerusahaan%2FInstansi+%3A%0AWilayah+%3A%0AJumlah+Pesanan+%3A"
-                                target="_blank"
+                            <button type="button" @click="openModal('warna_polo')"
                                 class="w-full flex items-center justify-center px-3 py-2.5 sm:px-6 sm:py-3 border border-transparent text-[11px] sm:text-sm font-bold rounded-full text-white bg-zipzap-red hover:bg-red-700 transition-all shadow-lg shadow-red-500/20 hover:shadow-red-500/40 transform hover:-translate-y-0.5">
-                                <span class="truncate">Konsultasi via Whatsapp</span>
-                            </a>
+                                <span class="truncate">Warna Polo</span>
+                                <svg class="ml-1 w-3 h-3 sm:w-4 sm:h-4" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                        d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+                                    </path>
+                                </svg>
+                            </button>
                         </div>
                         <div class="flex-1">
-                            <a href="#product"
+                            <button type="button" @click="openModal('size_chart_polo')"
                                 class="w-full flex items-center justify-center px-3 py-2.5 sm:px-6 sm:py-3 border-2 border-slate-200 text-[11px] sm:text-sm font-bold rounded-full text-slate-700 bg-white hover:bg-slate-50 transition-all hover:border-slate-300 transform hover:-translate-y-0.5">
-                                <span class="truncate">Lihat Hasil Produksi</span>
-                            </a>
+                                Size Chart
+                            </button>
                         </div>
                     </div>
 
@@ -519,7 +517,7 @@
                 </div>
 
                 <!-- Right Content (Image) - Hidden on Mobile, Visible on Desktop -->
-                <div class="hidden lg:block relative lg:col-span-6 order-1 lg:order-2 -ml-4 lg:-ml-6">
+                <div class="hidden lg:block relative lg:col-span-5 order-1 lg:order-2 -ml-4 lg:-ml-12">
 
                     <!-- Background Geometric Shapes -->
                     <div class="absolute -top-10 -right-10 w-64 h-64 bg-red-50/50 rounded-full blur-3xl -z-10">
@@ -530,8 +528,8 @@
                     <!-- Main Hero Image Area -->
                     <div
                         class="relative mx-auto w-full flex items-center justify-center transform hover:scale-[1.02] lg:translate-y-8 transition-transform duration-500">
-                        <img src="{{ asset('storage/site-assets/produksi-poloshirt.png') }}" alt="Zipzap Production"
-                            class="w-full h-auto object-contain drop-shadow-[0_25px_40px_rgba(0,0,0,0.15)]"
+                        <img src="{{ asset('storage/site-assets/section-polo.webp') }}" alt="Zipzap Konveksi"
+                            class="w-[92%] h-auto object-contain drop-shadow-[0_25px_40px_rgba(0,0,0,0.15)]"
                             width="800" height="800" fetchpriority="high" decoding="async">
 
                         <!-- Floating Card 1 -->
@@ -559,18 +557,19 @@
             <div class="bg-white rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-slate-50 p-6 sm:p-8">
                 <div class="grid grid-cols-2 lg:grid-cols-4 gap-x-2 gap-y-8 items-center">
 
-                    <!-- Item 1: Tahun Pengalaman -->
+                    <!-- Item 1: Produksi per Tahun -->
                     <div class="flex flex-col items-center text-center sm:flex-row sm:text-left gap-3 sm:gap-4 px-2">
                         <div
-                            class="w-12 h-12 sm:w-14 sm:h-14 bg-red-50 rounded-full flex-shrink-0 flex items-center justify-center text-zipzap-red">
+                            class="w-12 h-12 sm:w-14 sm:h-14 bg-blue-50 rounded-full flex-shrink-0 flex items-center justify-center text-blue-500">
                             <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" stroke-width="2"
                                 viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
                             </svg>
                         </div>
                         <div>
                             <p class="text-lg sm:text-xl font-extrabold text-slate-950 flex items-center justify-center sm:justify-start gap-1.5"
-                                x-data="{ count: 0, target: 10 }" x-init="let observer = new IntersectionObserver((entries) => {
+                                x-data="{ count: 0, target: 300000 }" x-init="let observer = new IntersectionObserver((entries) => {
                                     if (entries[0].isIntersecting) {
                                         let startTime = null;
                                         const animate = (timestamp) => {
@@ -585,14 +584,14 @@
                                 });
                                 observer.observe($el);">
                                 <span class="text-base sm:text-lg font-black">›</span>
-                                <span x-text="count">0</span> +
+                                <span x-text="count.toLocaleString('id-ID')">0</span>
                             </p>
-                            <p class="text-[10px] sm:text-sm text-slate-600 font-medium leading-tight">Tahun Pengalaman
+                            <p class="text-[10px] sm:text-sm text-slate-600 font-medium leading-tight">Produksi per Tahun
                             </p>
                         </div>
                     </div>
 
-                    <!-- Item 2: Perusahaan & Instansi -->
+                    <!-- Item 2: Pelanggan Puas -->
                     <div class="flex flex-col items-center text-center sm:flex-row sm:text-left gap-3 sm:gap-4 px-2">
                         <div
                             class="w-12 h-12 sm:w-14 sm:h-14 bg-red-50 rounded-full flex-shrink-0 flex items-center justify-center text-zipzap-red">
@@ -604,7 +603,7 @@
                         </div>
                         <div>
                             <p class="text-lg sm:text-xl font-extrabold text-slate-950 flex items-center justify-center sm:justify-start gap-1.5"
-                                x-data="{ count: 0, target: 3000 }" x-init="let observer = new IntersectionObserver((entries) => {
+                                x-data="{ count: 0, target: 3500 }" x-init="let observer = new IntersectionObserver((entries) => {
                                     if (entries[0].isIntersecting) {
                                         let startTime = null;
                                         const animate = (timestamp) => {
@@ -619,16 +618,49 @@
                                 });
                                 observer.observe($el);">
                                 <span class="text-base sm:text-lg font-black">›</span>
-                                <span x-text="count.toLocaleString('id-ID')">0</span> +
+                                <span x-text="count.toLocaleString('id-ID')">0</span>
                             </p>
-                            <p class="text-[10px] sm:text-sm text-slate-600 font-medium leading-tight">Perusahaan & Instansi</p>
+                            <p class="text-[10px] sm:text-sm text-slate-600 font-medium leading-tight">Pelanggan Puas</p>
                         </div>
                     </div>
 
-                    <!-- Item 3: Orderan Diselesaikan -->
+                    <!-- Item 3: Pengalaman Industri -->
                     <div class="flex flex-col items-center text-center sm:flex-row sm:text-left gap-3 sm:gap-4 px-2">
                         <div
-                            class="w-12 h-12 sm:w-14 sm:h-14 bg-red-50 rounded-full flex-shrink-0 flex items-center justify-center text-zipzap-red">
+                            class="w-12 h-12 sm:w-14 sm:h-14 bg-green-50 rounded-full flex-shrink-0 flex items-center justify-center text-zipzap-green">
+                            <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="text-lg sm:text-xl font-extrabold text-slate-950 flex items-center justify-center sm:justify-start gap-1.5"
+                                x-data="{ count: 0, target: 15 }" x-init="let observer = new IntersectionObserver((entries) => {
+                                    if (entries[0].isIntersecting) {
+                                        let startTime = null;
+                                        const animate = (timestamp) => {
+                                            if (!startTime) startTime = timestamp;
+                                            let progress = Math.min((timestamp - startTime) / 2000, 1);
+                                            count = Math.floor(progress * target);
+                                            if (progress < 1) requestAnimationFrame(animate);
+                                        };
+                                        requestAnimationFrame(animate);
+                                        observer.disconnect();
+                                    }
+                                });
+                                observer.observe($el);">
+                                <span class="text-base sm:text-lg font-black">›</span>
+                                <span x-text="count">0</span> Tahun
+                            </p>
+                            <p class="text-[10px] sm:text-sm text-slate-600 font-medium leading-tight">Pengalaman Industri
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 4: Garansi Produk -->
+                    <div class="flex flex-col items-center text-center sm:flex-row sm:text-left gap-3 sm:gap-4 px-2">
+                        <div
+                            class="w-12 h-12 sm:w-14 sm:h-14 bg-purple-50 rounded-full flex-shrink-0 flex items-center justify-center text-purple-500">
                             <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" stroke-width="2"
                                 viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round"
@@ -637,7 +669,7 @@
                         </div>
                         <div>
                             <p class="text-lg sm:text-xl font-extrabold text-slate-950 flex items-center justify-center sm:justify-start gap-1.5"
-                                x-data="{ count: 0, target: 4000 }" x-init="let observer = new IntersectionObserver((entries) => {
+                                x-data="{ count: 0, target: 100 }" x-init="let observer = new IntersectionObserver((entries) => {
                                     if (entries[0].isIntersecting) {
                                         let startTime = null;
                                         const animate = (timestamp) => {
@@ -651,43 +683,9 @@
                                     }
                                 });
                                 observer.observe($el);">
-                                <span class="text-base sm:text-lg font-black">›</span>
-                                <span x-text="count.toLocaleString('id-ID')">0</span> +
+                                <span x-text="count">0</span>%
                             </p>
-                            <p class="text-[10px] sm:text-sm text-slate-600 font-medium leading-tight">Orderan Diselesaikan</p>
-                        </div>
-                    </div>
-
-                    <!-- Item 4: Kapasitas Produksi -->
-                    <div class="flex flex-col items-center text-center sm:flex-row sm:text-left gap-3 sm:gap-4 px-2">
-                        <div
-                            class="w-12 h-12 sm:w-14 sm:h-14 bg-red-50 rounded-full flex-shrink-0 flex items-center justify-center text-zipzap-red">
-                            <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" stroke-width="2"
-                                viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round"
-                                    d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
-                            </svg>
-                        </div>
-                        <div>
-                            <p class="text-lg sm:text-xl font-extrabold text-slate-950 flex items-center justify-center sm:justify-start gap-1.5"
-                                x-data="{ count: 0, target: 1000 }" x-init="let observer = new IntersectionObserver((entries) => {
-                                    if (entries[0].isIntersecting) {
-                                        let startTime = null;
-                                        const animate = (timestamp) => {
-                                            if (!startTime) startTime = timestamp;
-                                            let progress = Math.min((timestamp - startTime) / 2000, 1);
-                                            count = Math.floor(progress * target);
-                                            if (progress < 1) requestAnimationFrame(animate);
-                                        };
-                                        requestAnimationFrame(animate);
-                                        observer.disconnect();
-                                    }
-                                });
-                                observer.observe($el);">
-                                <span class="text-base sm:text-lg font-black">›</span>
-                                <span x-text="count.toLocaleString('id-ID')">0</span> +
-                            </p>
-                            <p class="text-[10px] sm:text-sm text-slate-600 font-medium leading-tight">Kapasitas Produksi/Hari</p>
+                            <p class="text-[10px] sm:text-sm text-slate-600 font-medium leading-tight">Garansi Produk</p>
                         </div>
                     </div>
 
@@ -696,33 +694,232 @@
         </div>
     </section>
 
+
+    <!-- 3. About Us -->
+    <section id="about" class="py-24 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <!-- Left Content -->
+                <div class="space-y-8">
+                    <div>
+                        <span
+                            class="inline-flex items-center rounded-full bg-red-50 px-4 py-1.5 text-xs font-bold tracking-widest text-zipzap-red uppercase mb-4">
+                            Tentang Kami
+                        </span>
+                        <h2
+                            class="text-3xl lg:text-5xl font-black text-slate-900 leading-tight uppercase tracking-tighter">
+                            Zipzap <span class="text-zipzap-red italic">Corporation</span>
+                        </h2>
+                    </div>
+
+                    <p class="text-base text-slate-600 leading-relaxed font-medium max-w-xl">
+                        Zipzap Corporation dirintis sejak tahun 2008 sebagai vendor konveksi Polo Shirt (Kaos Polo) &
+                        Seragam Custom. Kami hadir untuk membantu perusahaan, instansi, dan lembaga mendapatkan vendor yang
+                        dapat diandalkan dalam memproduksi polo shirt berkualitas tinggi dengan standar ekspor.
+                    </p>
+
+                    <!-- Process List -->
+                    <div class="grid grid-cols-2 gap-y-4 gap-x-8">
+                        <div class="flex items-center gap-3">
+                            <div class="w-5 h-5 bg-zipzap-red rounded-full flex items-center justify-center shrink-0">
+                                <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                    stroke-width="4">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <span class="font-bold text-slate-700 text-sm">Cutting (Potong)</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-5 h-5 bg-zipzap-red rounded-full flex items-center justify-center shrink-0">
+                                <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                    stroke-width="4">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <span class="font-bold text-slate-700 text-sm">Printing & Aplikasi Logo</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-5 h-5 bg-zipzap-red rounded-full flex items-center justify-center shrink-0">
+                                <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                    stroke-width="4">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <span class="font-bold text-slate-700 text-sm">Sewing (Jahit)</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-5 h-5 bg-zipzap-red rounded-full flex items-center justify-center shrink-0">
+                                <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                    stroke-width="4">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <span class="font-bold text-slate-700 text-sm">Finishing (QC/Packing)</span>
+                        </div>
+                    </div>
+
+
+                </div>
+
+                <!-- Right Visuals (Single Elegant Image) -->
+                <div class="relative">
+                    <!-- Main Image -->
+                    <div class="relative rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white">
+                        <img src="{{ asset('storage/site-assets/career_culture.webp') }}"
+                            class="w-full h-[400px] object-cover" width="600" height="400" alt="Workshop Zipzap"
+                            loading="lazy" decoding="async">
+                        <div class="absolute inset-0 bg-slate-900/5"></div>
+                    </div>
+
+                    <!-- Experience Badge Card -->
+                    <div
+                        class="absolute -bottom-6 -right-6 bg-zipzap-red text-white p-8 rounded-[2.5-rem] rounded-3xl shadow-[0_20px_40px_rgba(239,68,68,0.3)] max-w-[240px] z-20 border-4 border-white">
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-5xl font-black">13+</span>
+                            <span class="text-xl font-bold">Tahun</span>
+                        </div>
+                        <p class="text-sm font-bold leading-relaxed mt-2 text-white">
+                            Pengalaman di industri konveksi & garment.
+                        </p>
+                    </div>
+
+                    <!-- Decorative Patterns -->
+                    <div class="absolute -top-10 -right-10 w-32 h-32 bg-dots-pattern opacity-10 -z-10"></div>
+                    <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-dots-pattern opacity-10 -z-10"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Trusted By -->
+    @include('components.section.trusted-by', ['hideFloatingCard' => true])
+
+    <section id="features" class="py-24 bg-slate-50/50 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <span
+                    class="inline-flex items-center rounded-full bg-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-red-700 uppercase mb-4">
+                    Our Guarantees
+                </span>
+                <h2 class="text-3xl lg:text-4xl font-black text-slate-900 leading-tight uppercase tracking-tighter">
+                    Mengapa Harus <span class="text-zipzap-red italic">Zipzap?</span>
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                <!-- Feature 1: Garansi Tepat Waktu -->
+                <div
+                    class="group bg-white rounded-[2.5rem] p-10 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-slate-100 hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 relative flex flex-col items-center text-center">
+                    <span
+                        class="absolute top-6 right-8 text-5xl font-black text-slate-300 group-hover:text-red-50 transition-colors duration-500 select-none">01</span>
+                    <div
+                        class="w-32 h-32 bg-white rounded-full flex items-center justify-center mb-8 ring-8 ring-slate-50 group-hover:ring-red-50 transition-all duration-500 shadow-sm relative z-10">
+                        <img src="{{ asset('storage/site-assets/garansiwaktu.webp') }}" alt="Garansi Tepat Waktu"
+                            class="w-20 h-20 object-contain drop-shadow-md" width="80" height="80" loading="lazy"
+                            decoding="async">
+                    </div>
+                    <h3 class="text-xl font-black text-slate-900 mb-4 leading-tight uppercase tracking-tighter">
+                        Garansi Tepat <br> Waktu
+                    </h3>
+                    <p class="text-slate-600 font-medium text-sm leading-relaxed">
+                        Pesanan Anda terlambat 1 hari tanpa konfirmasi? <span class="text-zipzap-red font-bold">STOP bayar
+                            pelunasan</span>.
+                    </p>
+                </div>
+
+                <!-- Feature 2: Garansi Hasil Produksi -->
+                <div
+                    class="group bg-white rounded-[2.5rem] p-10 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-slate-100 hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 relative flex flex-col items-center text-center">
+                    <span
+                        class="absolute top-6 right-8 text-5xl font-black text-slate-300 group-hover:text-red-50 transition-colors duration-500 select-none">02</span>
+                    <div
+                        class="w-32 h-32 bg-white rounded-full flex items-center justify-center mb-8 ring-8 ring-slate-50 group-hover:ring-red-50 transition-all duration-500 shadow-sm relative z-10">
+                        <img src="{{ asset('storage/site-assets/garansiproduksi.webp') }}" alt="Garansi Hasil Produksi"
+                            class="w-18 h-18 object-contain drop-shadow-md" width="72" height="72" loading="lazy"
+                            decoding="async">
+                    </div>
+                    <h3 class="text-xl font-black text-slate-900 mb-4 leading-tight uppercase tracking-tighter">
+                        Garansi Hasil <br> Produksi
+                    </h3>
+                    <p class="text-slate-600 font-medium text-sm leading-relaxed">
+                        Jika barang Anda tidak sesuai pesanan? <span class="text-zipzap-red font-bold">100% Kami ganti
+                            baru</span>.
+                    </p>
+                </div>
+
+                <!-- Feature 3: Gratis Sampel Produk -->
+                <div
+                    class="group bg-white rounded-[2.5rem] p-10 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-slate-100 hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 relative flex flex-col items-center text-center">
+                    <span
+                        class="absolute top-6 right-8 text-5xl font-black text-slate-300 group-hover:text-red-50 transition-colors duration-500 select-none">03</span>
+                    <div
+                        class="w-32 h-32 bg-white rounded-full flex items-center justify-center mb-8 ring-8 ring-slate-50 group-hover:ring-red-50 transition-all duration-500 shadow-sm relative z-10">
+                        <img src="{{ asset('storage/site-assets/sampel.webp') }}" alt="Gratis Sampel Produk"
+                            class="w-20 h-20 object-contain drop-shadow-md" width="80" height="80" loading="lazy"
+                            decoding="async">
+                    </div>
+                    <h3 class="text-xl font-black text-slate-900 mb-4 leading-tight uppercase tracking-tighter">
+                        Gratis Sampel <br> Produk
+                    </h3>
+                    <p class="text-slate-600 font-medium text-sm leading-relaxed">
+                        Anda bosan janji manis? Kami kirim <span class="text-zipzap-red font-bold">sampel gratis</span>
+                        untuk penguijan.
+                    </p>
+                </div>
+
+                <!-- Feature 4: Proses Produksi Cepat -->
+                <div
+                    class="group bg-white rounded-[2.5rem] p-10 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-slate-100 hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 relative flex flex-col items-center text-center">
+                    <span
+                        class="absolute top-6 right-8 text-5xl font-black text-slate-300 group-hover:text-red-50 transition-colors duration-500 select-none">04</span>
+                    <div
+                        class="w-32 h-32 bg-white rounded-full flex items-center justify-center mb-8 ring-8 ring-slate-50 group-hover:ring-red-50 transition-all duration-500 shadow-sm relative z-10">
+                        <img src="{{ asset('storage/site-assets/cepat.webp') }}" alt="Proses Produksi Cepat"
+                            class="w-20 h-20 object-contain drop-shadow-md" width="80" height="80" loading="lazy"
+                            decoding="async">
+                    </div>
+                    <h3 class="text-xl font-black text-slate-900 mb-4 leading-tight uppercase tracking-tighter">
+                        Proses Produksi <br> Cepat
+                    </h3>
+                    <p class="text-slate-600 font-medium text-sm leading-relaxed">
+                        Selamatkan event Anda. Bikin polo dalam <span class="text-zipzap-red font-bold">hitungan
+                            hari</span> saja.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
     <!-- 4.5 Problem & Solution Comparison -->
     <section class="py-24 bg-white overflow-hidden border-t border-slate-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
                 <span
-                    class="inline-flex items-center rounded-full bg-red-50 border border-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-zipzap-red uppercase mb-4">
-                    Tantangan Produksi Polo Shirt Seragam Kantor
+                    class="inline-flex items-center rounded-full bg-red-50 px-4 py-1.5 text-xs font-bold tracking-widest text-zipzap-red uppercase mb-4">
+                    Solusi Produksi
                 </span>
-                <h2 class="font-black text-slate-900 tracking-tight" style="font-size: clamp(24px, 3.2vw, 42px); line-height: 1.2;">
-                    Hasilkan Polo Shirt Seragam Skala Besar <span class="text-zipzap-red italic">Tanpa Drama</span>
+                <h2 class="text-3xl lg:text-4xl font-black text-slate-900 leading-tight uppercase tracking-tighter">
+                    Hasilkan Seragam Premium <span class="text-zipzap-red italic">Tanpa Drama</span>
                 </h2>
             </div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-start">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
                 <!-- Left: The Problems -->
                 <div class="space-y-8 order-2 lg:order-1 text-right">
                     <h3 class="text-xl font-black text-slate-900 uppercase tracking-tight mb-6">
-                        Pernah Ngalamin Bikin Polo Shirt Tapi Hasilnya...
+                        Pernah Ngalamin Bikin Seragam Tapi Hasilnya...
                     </h3>
 
                     <div class="space-y-6">
                         <div class="flex items-center justify-end gap-4 group">
                             <div class="text-right">
-                                <h3 class="font-bold text-slate-950 group-hover:text-zipzap-red transition-colors">Bahan
-                                    Panas & Luntur</h3>
-                                <p class="text-xs text-slate-600 font-medium text-wrap">Kualitas kain rendah yang tidak
-                                    nyaman dipakai seharian.</p>
+                                <h3 class="font-bold text-slate-900 group-hover:text-zipzap-red transition-colors">Bahan
+                                    Kasar & Menyusut</h3>
+                                <p class="text-xs text-slate-600 font-medium text-wrap">Kain pique kualitas rendah yang
+                                    kaku dan menyusut setelah dicuci.</p>
                             </div>
                             <div
                                 class="w-12 h-12 rounded-2xl bg-slate-50 flex items-center justify-center shrink-0 group-hover:bg-red-50 transition-colors">
@@ -736,7 +933,7 @@
 
                         <div class="flex items-center justify-end gap-4 group">
                             <div class="text-right">
-                                <h3 class="font-bold text-slate-950 group-hover:text-zipzap-red transition-colors">Admin
+                                <h3 class="font-bold text-slate-900 group-hover:text-zipzap-red transition-colors">Admin
                                     Slow Respon</h3>
                                 <p class="text-xs text-slate-600 font-medium">Bikin emosi karena tanya status pesanan
                                     sangat lambat.</p>
@@ -753,7 +950,7 @@
 
                         <div class="flex items-center justify-end gap-4 group">
                             <div class="text-right">
-                                <h3 class="font-bold text-slate-950 group-hover:text-zipzap-red transition-colors">Jahitan
+                                <h3 class="font-bold text-slate-900 group-hover:text-zipzap-red transition-colors">Jahitan
                                     Tidak Rapi</h3>
                                 <p class="text-xs text-slate-600 font-medium">Hasil akhir berantakan dan tidak layak untuk
                                     profesional.</p>
@@ -770,7 +967,7 @@
 
                         <div class="flex items-center justify-end gap-4 group">
                             <div class="text-right">
-                                <h3 class="font-bold text-slate-950 group-hover:text-zipzap-red transition-colors">Produksi
+                                <h3 class="font-bold text-slate-900 group-hover:text-zipzap-red transition-colors">Produksi
                                     Molor</h3>
                                 <p class="text-xs text-slate-600 font-medium">Event sudah dekat tapi baju belum juga
                                     dikirim.</p>
@@ -796,7 +993,7 @@
 
                         <div
                             class="relative rounded-[3rem] overflow-hidden border-4 border-white shadow-2xl transition-transform duration-700 hover:scale-[1.02]">
-                            <img src="{{ asset('storage/site-assets/masalah produksi poloshirt.webp') }}" alt="Masalah Produksi Polo Shirt"
+                            <img src="{{ asset('storage/site-assets/frustration.webp') }}" alt="Konveksi Bermasalah"
                                 class="w-full h-auto object-cover aspect-[4/5]" width="600" height="750"
                                 loading="lazy" decoding="async">
 
@@ -804,7 +1001,8 @@
                             <div
                                 class="absolute bottom-10 left-10 right-10 bg-white/90 backdrop-blur-md p-6 rounded-2xl border border-white shadow-xl">
                                 <p class="text-slate-900 font-bold text-sm leading-relaxed">
-                                    "Jangan ulang kesalahan yang sama. Polo shirt seragam adalah cerminan profesionalisme tim Anda."
+                                    "Jangan ulang kesalahan yang sama. Seragam kerja adalah cerminan profesionalisme tim
+                                    Anda."
                                 </p>
                             </div>
                         </div>
@@ -812,8 +1010,8 @@
                 </div>
 
                 <!-- Right: The Solution -->
-                <div class="order-3 lg:order-3">
-                    <h3 class="text-xl font-black text-slate-900 uppercase tracking-tight mb-6">
+                <div class="order-3 lg:order-3 self-center">
+                    <h3 class="text-lg font-black text-slate-900 uppercase tracking-tight mb-4">
                         Di Zipzap, Semua Jadi <br> Lebih Mudah.
                     </h3>
 
@@ -836,10 +1034,10 @@
                                 </div>
                                 <div>
                                     <h3 class="font-black text-slate-900 text-base uppercase leading-tight tracking-tight">
-                                        Jahitan Rapi & <br> Bordir Presisi</h3>
-                                     <p
-                                        class="text-[10px] text-slate-600 font-bold mt-0.5 leading-relaxed italic opacity-80 group-hover:opacity-100 transition-opacity">
-                                        Standar QC ketat untuk setiap helai kain.</p>
+                                        Jahitan Rapi & <br> Hasil Presisi</h3>
+                                    <p
+                                        class="text-[10px] text-slate-600 font-bold mt-0.5 leading-relaxed italic opacity-80 group-hover:opacity-100 italic transition-opacity">
+                                        Standar QC ketat untuk setiap pesanan Anda.</p>
                                 </div>
                             </div>
                         </div>
@@ -885,193 +1083,24 @@
                                 </div>
                             </div>
                         </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- 3. About Us -->
-    <section id="about" class="py-24 bg-white overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid lg:grid-cols-2 gap-16 items-center">
-                <div class="space-y-8">
-                    <div>
-                        <span
-                            class="inline-flex items-center rounded-full bg-red-50 border border-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-zipzap-red uppercase mb-4">
-                            Tentang Kami
-                        </span>
-                        <h2 class="font-black text-slate-900 tracking-tight" style="font-size: clamp(24px, 3.2vw, 42px); line-height: 1.2;">
-                            Partner Produksi Polo Shirt<br> Custom yang Fokus pada<br> <span class="text-zipzap-red italic">Kualitas & Ketepatan</span>
-                        </h2>
-                    </div>
+                        <!-- CTA Callout -->
+                        <div class="pt-4 pl-2">
+                            <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+polo+shirt+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
+                                class="relative overflow-hidden inline-flex items-center gap-3 px-8 py-4 bg-slate-950 text-white rounded-full font-black text-xs hover:bg-zipzap-red transition-all group shadow-2xl shadow-slate-300 hover:shadow-red-200 active:scale-95">
+                                <!-- Glint Effect -->
+                                <div
+                                    class="absolute inset-0 w-1/2 h-full bg-gradient-to-r from-transparent via-white/20 to-transparent -skew-x-12 -translate-x-full group-hover:animate-[glint_1.5s_infinite]">
+                                </div>
 
-                    <p class="text-base text-slate-600 leading-relaxed font-medium max-w-xl">
-                        Zipzap Corporation berdiri sejak 2015 sebagai spesialis produksi polo shirt custom untuk seragam kantor dan instansi skala besar. Kami hadir untuk membantu perusahaan mendapatkan polo shirt berkualitas premium dengan kapasitas produksi hingga 1.000 pcs per hari dan minimal order mulai dari 150 pcs.
-                    </p>
-
-                    <!-- Process List -->
-                    <div class="grid grid-cols-2 gap-y-4 gap-x-8">
-                        <div class="flex items-center gap-3">
-                            <div class="w-5 h-5 bg-zipzap-red rounded-full flex items-center justify-center shrink-0">
-                                <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                                    stroke-width="4">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                                <span class="relative">Cek Harga Sekarang</span>
+                                <svg class="w-5 h-5 group-hover:translate-x-1.5 transition-transform relative"
+                                    fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                                 </svg>
-                            </div>
-                            <span class="font-semibold text-slate-600 text-sm">Cutting (Potong)</span>
-                        </div>
-                        <div class="flex items-center gap-3">
-                            <div class="w-5 h-5 bg-zipzap-red rounded-full flex items-center justify-center shrink-0">
-                                <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                                    stroke-width="4">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
-                                </svg>
-                            </div>
-                            <span class="font-semibold text-slate-600 text-sm">Printing (Sablon/Bordir)</span>
-                        </div>
-                        <div class="flex items-center gap-3">
-                            <div class="w-5 h-5 bg-zipzap-red rounded-full flex items-center justify-center shrink-0">
-                                <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                                    stroke-width="4">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
-                                </svg>
-                            </div>
-                            <span class="font-semibold text-slate-600 text-sm">Sewing (Jahit)</span>
-                        </div>
-                        <div class="flex items-center gap-3">
-                            <div class="w-5 h-5 bg-zipzap-red rounded-full flex items-center justify-center shrink-0">
-                                <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                                    stroke-width="4">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
-                                </svg>
-                            </div>
-                            <span class="font-semibold text-slate-600 text-sm">Finishing (QC/Packing)</span>
+                            </a>
                         </div>
                     </div>
-
-
-                </div>
-
-                <!-- Right Visuals (Single Elegant Image) -->
-                <div class="relative">
-                    <!-- Main Image -->
-                    <div class="relative rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white">
-                        <img src="{{ asset('storage/site-assets/zipzap produksi kaos custom.webp') }}"
-                            class="w-full h-[400px] object-cover" width="600" height="400" alt="Produksi Polo Shirt Custom Zipzap"
-                            loading="lazy" decoding="async">
-                        <div class="absolute inset-0 bg-slate-900/5"></div>
-                    </div>
-
-                    <!-- Floating Badge (Hanging outside bottom right corner) -->
-                    <div
-                        class="absolute bg-zipzap-red text-white flex flex-col justify-center shadow-lg"
-                        style="width: 200px; height: 110px; border-radius: 1.25rem; border: 3px solid white; padding: 14px; bottom: -20px; right: -20px; z-index: 30;">
-                        <div class="flex items-baseline gap-1" style="line-height: 1;">
-                            <span class="font-black" style="font-size: 28px; line-height: 1;">10+</span>
-                            <span class="font-black text-xs" style="line-height: 1;">Tahun</span>
-                        </div>
-                        <p class="font-bold text-white/95" style="font-size: 9px; line-height: 1.3; margin-top: 6px;">
-                            Pengalaman di industri konveksi & garment.
-                        </p>
-                    </div>
-
-                    <!-- Decorative Patterns -->
-                    <div class="absolute -top-10 -right-10 w-32 h-32 bg-dots-pattern opacity-10 -z-10"></div>
-                    <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-dots-pattern opacity-10 -z-10"></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 4. Trusted By -->
-    @include('components.section.trusted-by', ['hideFloatingCard' => true])
-
-
-    <section id="features" class="py-24 bg-white relative overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="border border-slate-200/60 rounded-[2.5rem] p-8 md:p-16" style="background-color: #f8fafc;">
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-                    
-                    <!-- Left Column: Title & Intro -->
-                    <div class="lg:col-span-5 space-y-6 text-left">
-                        <div class="inline-flex items-center gap-2 rounded-full border px-4 py-1.5 text-xs font-black tracking-widest uppercase w-max" style="background-color: #fef2f2; border-color: #fee2e2; color: #E01F26;">
-                            <!-- Ribbon medal icon -->
-                            <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
-                                <circle cx="12" cy="10" r="4" />
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 14c-4.418 0-8 3.582-8 8m16 0c0-4.418-3.582-8-8-8Z" />
-                                <path stroke-linecap="round" stroke-linejoin="round" d="m8.5 17 1 4 2.5-3.5 2.5 3.5 1-4" />
-                            </svg>
-                            <span>Lebih Tenang Bersama Kami</span>
-                        </div>
-                        <h2 class="font-black text-slate-900 tracking-tight leading-[1.1]" style="font-size: clamp(24px, 3.2vw, 42px);">
-                            Produksi Polo Shirt
-                            <span style="color: #E01F26;">Lebih Aman dengan Garansi yang Jelas</span>
-                        </h2>
-                        <p class="text-slate-600 text-sm md:text-base leading-relaxed font-medium">
-                            Ketepatan waktu dan kualitas produk adalah prioritas kami. Garansi ini kami berikan agar Anda bisa memesan dengan tenang dan percaya diri.
-                        </p>
-                    </div>
-
-                    <!-- Right Column: Guarantee Cards Stacked -->
-                    <div class="lg:col-span-7 space-y-6">
-                        
-                        <!-- Card 1: Garansi Pengiriman Tepat Waktu -->
-                        <div class="bg-white rounded-[2rem] p-6 md:p-8 border border-slate-100 shadow-[0_8px_30px_rgb(15,17,21,0.02)] flex gap-6 items-start">
-                            <div class="w-12 h-12 rounded-2xl flex items-center justify-center shrink-0" style="background-color: #fef2f2; color: #E01F26;">
-                                <!-- Calendar icon -->
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5m-9-6h.008v.008H12v-.008ZM12 15h.008v.008H12V15Zm0 2.25h.008v.008H12v-.008ZM9.75 15h.008v.008H9.75V15Zm0 2.25h.008v.008H9.75v-.008ZM7.5 15h.008v.008H7.5V15Zm0 2.25h.008v.008H7.5v-.008Zm6.75-4.5h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V15Zm0 2.25h.008v.008h-.008v-.008Zm2.25-4.5h.008v.008H16.5v-.008Zm0 2.25h.008v.008H16.5V15Z" />
-                                </svg>
-                            </div>
-                            <div class="space-y-1">
-                                <h3 class="text-base md:text-lg font-black text-slate-900 leading-tight">
-                                    Garansi Pengiriman Tepat Waktu
-                                </h3>
-                                <p class="text-slate-500 font-medium text-xs md:text-sm leading-relaxed">
-                                    Pesanan Anda akan dikirim sesuai <span class="font-bold text-slate-900">timeline yang sudah disepakati.</span> Kalau sampai telat karena kesalahan kami, Anda <span class="font-bold" style="color: #E01F26;">tidak perlu melunasi sisa pembayaran.</span>
-                                </p>
-                            </div>
-                        </div>
-
-                        <!-- Card 2: Garansi Hasil Produksi -->
-                        <div class="bg-white rounded-[2rem] p-6 md:p-8 border border-slate-100 shadow-[0_8px_30px_rgb(15,17,21,0.02)] flex gap-6 items-start">
-                            <div class="w-12 h-12 rounded-2xl flex items-center justify-center shrink-0" style="background-color: #fef2f2; color: #E01F26;">
-                                <!-- Shield check icon -->
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z" />
-                                </svg>
-                            </div>
-                            <div class="space-y-1">
-                                <h3 class="text-base md:text-lg font-black text-slate-900 leading-tight">
-                                    Garansi Hasil Produksi
-                                </h3>
-                                <p class="text-slate-500 font-medium text-xs md:text-sm leading-relaxed">
-                                    Setiap polo shirt diproduksi sesuai <span class="font-bold text-slate-900">lembar approval</span> yang sudah Anda setujui. Kalau ada cacat di hasil jahit, ukuran, sablon, atau bordir, kami <span class="font-bold" style="color: #E01F26;">ganti baru 100% tanpa biaya tambahan.</span>
-                                </p>
-                            </div>
-                        </div>
-
-                        <!-- Card 3: Garansi Jahitan -->
-                        <div class="bg-white rounded-[2rem] p-6 md:p-8 border border-slate-100 shadow-[0_8px_30px_rgb(15,17,21,0.02)] flex gap-6 items-start">
-                            <div class="w-12 h-12 rounded-2xl flex items-center justify-center shrink-0" style="background-color: #fef2f2; color: #E01F26;">
-                                <!-- Scissors icon -->
-                                <svg class="w-6 h-6 transform -scale-x-100" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M7.828 7.828a4 4 0 1 0-5.656-5.656 4 4 0 0 0 5.656 5.656Zm0 0L22 22M16.172 7.828a4 4 0 1 1 5.656-5.656 4 4 0 0 1-5.656 5.656Zm0 0L2 22" />
-                                </svg>
-                            </div>
-                            <div class="space-y-1">
-                                <h3 class="text-base md:text-lg font-black text-slate-900 leading-tight">
-                                    Garansi Jahitan
-                                </h3>
-                                <p class="text-slate-500 font-medium text-xs md:text-sm leading-relaxed">
-                                    Kami memberikan <span class="font-bold text-slate-900">garansi jahitan selama 1 tahun.</span> Jika terjadi kerusakan akibat kesalahan produksi, kami siap memperbaiki atau menggantinya <span class="font-bold" style="color: #E01F26;">tanpa biaya tambahan.</span>
-                                </p>
-                            </div>
-                        </div>
-
-                    </div>
-
                 </div>
             </div>
         </div>
@@ -1085,208 +1114,161 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-16">
                 <span
-                    class="inline-flex items-center rounded-full bg-red-50 border border-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-zipzap-red uppercase mb-4">
-                    Portofolio Pilihan
+                    class="inline-flex items-center rounded-full bg-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-red-700 uppercase mb-4">
+                    Hasil Produksi
                 </span>
-                <h2 class="font-black text-slate-900 tracking-tight" style="font-size: clamp(24px, 3.2vw, 42px); line-height: 1.2;">
-                    Berbagai <span class="text-zipzap-red italic">Hasil Produksi</span> <br>Polo Shirt Custom dari Kami
+                <h2 class="text-3xl lg:text-5xl font-black text-slate-900 leading-tight uppercase tracking-tighter">
+                    Katalog Polo <span class="text-zipzap-red italic">Pilihan</span>
                 </h2>
+                <p class="mt-4 text-slate-600 font-medium text-sm">Inilah beberapa hasil produksi terbaik kami yang telah
+                    dipercaya oleh ribuan pelanggan.</p>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-                <!-- Card 1: Polo Shirt Seragam Bank BCA -->
-                <div class="group relative bg-white rounded-[2.5rem] overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 border border-slate-100 flex flex-col">
-                    <div>
-                        <div class="aspect-[4/5] overflow-hidden">
-                            <img src="{{ asset('storage/site-assets/poloshirt seragam bank bca.webp') }}"
-                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                                alt="Polo Shirt Seragam Bank BCA" width="600" height="750" loading="lazy" decoding="async">
-                        </div>
-                        <div class="p-6">
-                            <h3 class="text-slate-900 text-lg font-black mb-3 uppercase tracking-tighter">Polo Shirt Seragam <br>Bank BCA</h3>
-                            <div class="space-y-2.5 mt-4 text-xs font-semibold text-slate-600 border-t border-slate-100 pt-4 text-left pl-1">
-                                <!-- Jumlah -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
-                                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
-                                    </svg>
-                                    <span>Jumlah 1200 pcs</span>
-                                </div>
-                                <!-- Bahan -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
-                                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
-                                    </svg>
-                                    <span>Bahan Lacoste Pique 24s</span>
-                                </div>
-                                <!-- Bordir -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
-                                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
-                                    </svg>
-                                    <span>Bordir Komputer</span>
-                                </div>
-                                <!-- Warna -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
-                                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
-                                    </svg>
-                                    <span>Warna Benhur</span>
-                                </div>
-
-                            </div>
-                        </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1: Polo Shirt Corporate Exclusive -->
+                <div
+                    class="group relative bg-white rounded-[2.5rem] overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 border border-slate-100">
+                    <div class="aspect-[4/5] overflow-hidden">
+                        <img src="{{ asset('storage/site-assets/polo1.webp') }}"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            alt="Polo Shirt Corporate Exclusive" width="600" height="750" loading="lazy"
+                            decoding="async">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-slate-900 text-xl font-black mb-2 uppercase tracking-tighter">Polo Shirt Corporate
+                            Exclusive</h3>
+                        <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Sentuhan
+                            profesional dengan bahan Pique Premium untuk identitas perusahaan Anda.</p>
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+polo+shirt+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
+                            class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
+                            Dapatkan Penawaran
+                            <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
                     </div>
                 </div>
 
-                <!-- Card 2: Polo Shirt Seragam Ormat Technologies -->
-                <div class="group relative bg-white rounded-[2.5rem] overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 border border-slate-100 flex flex-col">
-                    <div>
-                        <div class="aspect-[4/5] overflow-hidden">
-                            <img src="{{ asset('storage/site-assets/poloshirt seragam kantor ormat.webp') }}"
-                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                                alt="Polo Shirt Seragam Ormat Technologies" width="600" height="750" loading="lazy" decoding="async">
-                        </div>
-                        <div class="p-6">
-                            <h3 class="text-slate-900 text-lg font-black mb-3 uppercase tracking-tighter">Polo Shirt Seragam <br>Ormat Technologies</h3>
-                            <div class="space-y-2.5 mt-4 text-xs font-semibold text-slate-600 border-t border-slate-100 pt-4 text-left pl-1">
-                                <!-- Jumlah -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
-                                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
-                                    </svg>
-                                    <span>Jumlah 430 pcs</span>
-                                </div>
-                                <!-- Bahan -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
-                                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
-                                    </svg>
-                                    <span>Bahan Lacoste Pique 24s</span>
-                                </div>
-                                <!-- Bordir -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
-                                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
-                                    </svg>
-                                    <span>Bordir Komputer</span>
-                                </div>
-                                <!-- Warna -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
-                                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
-                                    </svg>
-                                    <span>Warna Navy</span>
-                                </div>
-
-                            </div>
-                        </div>
+                <!-- Card 2: Polo Shirt Custom Exclusive -->
+                <div
+                    class="group relative bg-white rounded-[2.5rem] overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 border border-slate-100">
+                    <div class="aspect-[4/5] overflow-hidden">
+                        <img src="{{ asset('storage/site-assets/polo2.webp') }}"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            alt="Polo Shirt Custom Exclusive" width="600" height="750" loading="lazy"
+                            decoding="async">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-slate-900 text-xl font-black mb-2 uppercase tracking-tighter">Polo Shirt Custom
+                            Exclusive</h3>
+                        <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Gaya semi-formal
+                            yang stylish dengan hasil produksi presisi, cocok untuk seragam harian maupun event.</p>
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+polo+shirt+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
+                            class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
+                            Dapatkan Penawaran
+                            <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
                     </div>
                 </div>
 
-                <!-- Card 3: Polo Shirt Seragam Perusahaan Sicer -->
-                <div class="group relative bg-white rounded-[2.5rem] overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 border border-slate-100 flex flex-col">
-                    <div>
-                        <div class="aspect-[4/5] overflow-hidden">
-                            <img src="{{ asset('storage/site-assets/poloshirt seragam kantor sicer.webp') }}"
-                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                                alt="Polo Shirt Seragam Perusahaan Sicer" width="600" height="750" loading="lazy" decoding="async">
-                        </div>
-                        <div class="p-6">
-                            <h3 class="text-slate-900 text-lg font-black mb-3 uppercase tracking-tighter">Polo Shirt Seragam <br>Perusahaan Sicer</h3>
-                            <div class="space-y-2.5 mt-4 text-xs font-semibold text-slate-600 border-t border-slate-100 pt-4 text-left pl-1">
-                                <!-- Jumlah -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
-                                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
-                                    </svg>
-                                    <span>Jumlah 660 pcs</span>
-                                </div>
-                                <!-- Bahan -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
-                                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
-                                    </svg>
-                                    <span>Bahan Lacoste Pique 24s</span>
-                                </div>
-                                <!-- Bordir -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
-                                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
-                                    </svg>
-                                    <span>Bordir Komputer</span>
-                                </div>
-                                <!-- Warna -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
-                                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
-                                    </svg>
-                                    <span>Warna Putih</span>
-                                </div>
-
-                            </div>
-                        </div>
+                <!-- Card 3: Polo Shirt Gathering & Event -->
+                <div
+                    class="group relative bg-white rounded-[2.5rem] overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 border border-slate-100">
+                    <div class="aspect-[4/5] overflow-hidden">
+                        <img src="{{ asset('storage/site-assets/polo3.webp') }}"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            alt="Polo Shirt Gathering & Event" width="600" height="750" loading="lazy"
+                            decoding="async">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-slate-900 text-xl font-black mb-2 uppercase tracking-tighter">Polo Shirt Gathering
+                            & Event</h3>
+                        <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Solusi seragam
+                            kompak dan elegan untuk momen spesial keluarga, kantor, atau acara reuni.</p>
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+polo+shirt+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
+                            class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
+                            Dapatkan Penawaran
+                            <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
                     </div>
                 </div>
 
-                <!-- Card 4: Polo Shirt Seragam Lintec Corporation -->
-                <div class="group relative bg-white rounded-[2.5rem] overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 border border-slate-100 flex flex-col">
-                    <div>
-                        <div class="aspect-[4/5] overflow-hidden">
-                            <img src="{{ asset('storage/site-assets/poloshirt seragam perusahaan lintec.webp') }}"
-                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                                alt="Polo Shirt Seragam Lintec Corporation" width="600" height="750" loading="lazy" decoding="async">
-                        </div>
-                        <div class="p-6">
-                            <h3 class="text-slate-900 text-lg font-black mb-3 uppercase tracking-tighter">Polo Shirt Seragam <br>Lintec Corporation</h3>
-                            <div class="space-y-2.5 mt-4 text-xs font-semibold text-slate-600 border-t border-slate-100 pt-4 text-left pl-1">
-                                <!-- Jumlah -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
-                                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
-                                    </svg>
-                                    <span>Jumlah 250 pcs</span>
-                                </div>
-                                <!-- Bahan -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
-                                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
-                                    </svg>
-                                    <span>Bahan Lacoste Pique 24s</span>
-                                </div>
-                                <!-- Bordir -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
-                                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
-                                    </svg>
-                                    <span>Bordir Komputer</span>
-                                </div>
-                                <!-- Warna -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
-                                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
-                                    </svg>
-                                    <span>Warna Hitam</span>
-                                </div>
+                <!-- Card 4: Polo Shirt Lapangan -->
+                <div
+                    class="group relative bg-white rounded-[2.5rem] overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 border border-slate-100">
+                    <div class="aspect-[4/5] overflow-hidden">
+                        <img src="{{ asset('storage/site-assets/polo4.webp') }}"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            alt="Polo Shirt Lapangan" width="600" height="750" loading="lazy" decoding="async">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-slate-900 text-xl font-black mb-2 uppercase tracking-tighter">Polo Shirt Lapangan
+                            (Quick-Dry)</h3>
+                        <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Didesain tangguh
+                            dengan kain pique yang cepat menyerap keringat untuk aktivitas luar ruangan.</p>
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+polo+shirt+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
+                            class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
+                            Dapatkan Penawaran
+                            <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
 
-                            </div>
-                        </div>
+                <!-- Card 5: Polo Shirt Oversized -->
+                <div
+                    class="group relative bg-white rounded-[2.5rem] overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 border border-slate-100">
+                    <div class="aspect-[4/5] overflow-hidden">
+                        <img src="{{ asset('storage/site-assets/polo5.webp') }}"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            alt="Polo Shirt Oversized" width="600" height="750" loading="lazy" decoding="async">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-slate-900 text-xl font-black mb-2 uppercase tracking-tighter">Polo Shirt Executive
+                            Slim-fit</h3>
+                        <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Potongan
+                            slim-fit kontemporer yang memberikan kesan modern dan rapi bagi eksekutif muda.</p>
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+polo+shirt+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
+                            class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
+                            Dapatkan Penawaran
+                            <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 6: Polo Shirt Shanghai -->
+                <div
+                    class="group relative bg-white rounded-[2.5rem] overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 border border-slate-100">
+                    <div class="aspect-[4/5] overflow-hidden">
+                        <img src="{{ asset('storage/site-assets/polo6.webp') }}"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            alt="Polo Shirt Shanghai" width="600" height="750" loading="lazy" decoding="async">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-slate-900 text-xl font-black mb-2 uppercase tracking-tighter">Polo Shirt Kerah
+                            Shanghai</h3>
+                        <p class="text-slate-600 text-xs font-bold leading-relaxed mb-6 italic opacity-80">Detail kerah
+                            minimalis ala Shanghai yang memberikan kesan elegan, unik, dan premium.</p>
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+polo+shirt+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
+                            class="inline-flex items-center gap-2 text-zipzap-red font-black text-xs uppercase tracking-widest group/btn">
+                            Dapatkan Penawaran
+                            <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
                     </div>
                 </div>
             </div>
@@ -1298,29 +1280,30 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="text-center max-w-3xl mx-auto mb-16">
                 <span
-                    class="inline-flex items-center rounded-full bg-red-50 border border-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-zipzap-red uppercase mb-4">
+                    class="inline-flex items-center rounded-full bg-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-red-700 uppercase mb-4">
                     Pilihan Harga
                 </span>
-                <h2 class="font-black text-slate-900 tracking-tight" style="font-size: clamp(24px, 3.2vw, 42px); line-height: 1.2;">
-                    Price List {{ $category->name ?? 'Polo Shirt' }} Custom <span class="text-zipzap-red italic">Terbaik</span>
+                <h2 class="text-3xl lg:text-5xl font-black text-slate-900 leading-tight uppercase tracking-tighter">
+                    Price List {{ $category->name ?? 'Polo Shirt' }} <span class="text-zipzap-red italic">Terbaik</span>
                 </h2>
             </div>
-            <div x-show="activeTab === 'polo'" x-transition:enter="transition ease-out duration-300"
+
+            <!-- Tab Content: Polo -->
+            <div x-show="activeTab === 'polo'" style="display: none;"
+                x-transition:enter="transition ease-out duration-300"
                 x-transition:enter-start="opacity-0 transform translate-y-4"
                 x-transition:enter-end="opacity-100 transform translate-y-0"
-                class="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-6xl mx-auto items-stretch">
+                class="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-7xl mx-auto items-stretch mt-8">
+
+                <!-- Promo Banner Card -->
                 <div
                     class="hidden lg:flex bg-gradient-to-br from-zipzap-red to-red-700 rounded-3xl p-8 text-white relative overflow-hidden flex-col justify-between group">
-                    <!-- Decorative circles -->
                     <div class="absolute -top-16 -right-16 w-48 h-48 bg-white/10 rounded-full"></div>
                     <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-white/10 rounded-full"></div>
-
                     <div class="relative z-10 w-full">
-                        <h3 class="text-3xl text-white font-black leading-tight mb-3">
-                            Pesan Sekarang <br> Dapatkan <span class="text-white underline underline-offset-4">Diskon !</span>
-                        </h3>
+                        <h3 class="text-3xl text-white font-black leading-tight mb-3">Pesan Sekarang <br> Dapatkan <span
+                                class="text-yellow-400">Diskon !</span></h3>
                     </div>
-
                     <div
                         class="absolute bottom-0 -left-12 w-[130%] h-[75%] pointer-events-none group-hover:scale-105 transition-transform duration-700 ease-out">
                         <img src="{{ asset('storage/site-assets/hargapolo.webp') }}" alt="Promo Zipzap Polo"
@@ -1334,17 +1317,68 @@
                     class="bg-white rounded-3xl p-8 shadow-xl text-slate-900 border border-slate-100 relative overflow-hidden flex flex-col justify-between">
                     <div class="">
                         <h3 class="text-3xl font-black text-slate-950 mb-1">Basic Polo</h3>
-                        <p class="text-slate-600 font-medium text-sm">Pilihan tepat untuk seragam kantor.</p>
-
+                        <p class="text-slate-600 font-medium text-sm">Pilihan tepat untuk acara santai & event.</p>
                         <hr class="border-red-500 border-t-2 w-full my-6 opacity-80">
-
                         <div class="mb-8 flex items-baseline gap-1">
-                            <span class="text-5xl font-black text-red-600">Rp 113k</span>
+                            <span class="text-5xl font-black text-red-600">Rp 93k</span>
                             <span class="text-slate-600 font-bold text-sm">/pcs</span>
                         </div>
                     </div>
-
                     <div class="relative z-10">
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex items-center gap-3">
+                                <svg class="w-5 h-5 text-red-500 bg-red-50 rounded-full p-1" fill="none"
+                                    stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-slate-700 font-semibold text-sm">Bahan Lacoste Diamond</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <svg class="w-5 h-5 text-red-500 bg-red-50 rounded-full p-1" fill="none"
+                                    stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-slate-700 font-semibold text-sm">Bahan adem dan tidak panas</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <svg class="w-5 h-5 text-red-500 bg-red-50 rounded-full p-1" fill="none"
+                                    stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-slate-700 font-semibold text-sm">Sablon/Bordir 1 lokasi</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <svg class="w-5 h-5 text-red-500 bg-red-50 rounded-full p-1" fill="none"
+                                    stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-slate-700 font-semibold text-sm">Min. Order 100 pcs</span>
+                            </li>
+                        </ul>
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+polo+shirt+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
+                            class="block w-full text-center px-6 py-4 bg-red-50 text-red-600 font-black rounded-2xl hover:bg-zipzap-red hover:text-white transition-all transform hover:-translate-y-1 shadow-sm uppercase tracking-wider">
+                            Pesan Sekarang
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Pricing Card 2 (Premium Polo) -->
+                <div
+                    class="bg-white rounded-3xl p-8 shadow-xl text-slate-900 border border-slate-100 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-3xl font-black text-slate-950 mb-1">Premium Polo</h3>
+                        <p class="text-slate-600 font-medium text-sm">Ideal untuk seragam kantor eksklusif.</p>
+                        <hr class="border-red-500 border-t-2 w-full my-6 opacity-80">
+                        <div class="mb-8 flex items-baseline gap-1">
+                            <span class="text-5xl font-black text-red-600">Rp 104k</span>
+                            <span class="text-slate-600 font-bold text-sm">/pcs</span>
+                        </div>
+                    </div>
+                    <div>
                         <ul class="space-y-4 mb-8">
                             <li class="flex items-center gap-3">
                                 <svg class="w-5 h-5 text-red-500 bg-red-50 rounded-full p-1" fill="none"
@@ -1368,64 +1402,6 @@
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
                                         d="M5 13l4 4L19 7"></path>
                                 </svg>
-                                <span class="text-slate-700 font-semibold text-sm">Sablon/Bordir 1 lokasi</span>
-                            </li>
-                            <li class="flex items-center gap-3">
-                                <svg class="w-5 h-5 text-red-500 bg-red-50 rounded-full p-1" fill="none"
-                                    stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
-                                        d="M5 13l4 4L19 7"></path>
-                                </svg>
-                                <span class="text-slate-700 font-semibold text-sm">Gratis packing</span>
-                            </li>
-                        </ul>
-
-                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+mau+konsultasi+terkait+polo+shirt+custom+dengan+detail+pesanan%0ANama+%3A%0APerusahaan%2FInstansi+%3A%0AWilayah+%3A%0AJumlah+Pesanan+%3A"
-                            class="block w-full text-center px-6 py-4 bg-red-50 text-red-600 font-black rounded-2xl hover:bg-zipzap-red hover:text-white transition-all transform hover:-translate-y-1 shadow-sm uppercase tracking-wider">
-                            Pesan Sekarang
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Pricing Card 2 (Premium Polo) -->
-                <div
-                    class="bg-white rounded-3xl p-8 shadow-xl text-slate-900 border border-slate-100 flex flex-col justify-between">
-                    <div>
-                        <h3 class="text-3xl font-black text-slate-950 mb-1">Premium Polo</h3>
-                        <p class="text-slate-600 font-medium text-sm">Ideal untuk seragam eksklusif.</p>
-
-                        <hr class="border-red-500 border-t-2 w-full my-6 opacity-80">
-
-                        <div class="mb-8 flex items-baseline gap-1">
-                            <span class="text-5xl font-black text-red-600">Rp 119k</span>
-                            <span class="text-slate-600 font-bold text-sm">/pcs</span>
-                        </div>
-                    </div>
-
-                    <div>
-                        <ul class="space-y-4 mb-8">
-                            <li class="flex items-center gap-3">
-                                <svg class="w-5 h-5 text-red-500 bg-red-50 rounded-full p-1" fill="none"
-                                    stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
-                                        d="M5 13l4 4L19 7"></path>
-                                </svg>
-                                <span class="text-slate-700 font-semibold text-sm">Bahan Lacoste Diamond</span>
-                            </li>
-                            <li class="flex items-center gap-3">
-                                <svg class="w-5 h-5 text-red-500 bg-red-50 rounded-full p-1" fill="none"
-                                    stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
-                                        d="M5 13l4 4L19 7"></path>
-                                </svg>
-                                <span class="text-slate-700 font-semibold text-sm">Bahan lembut dan ringan</span>
-                            </li>
-                            <li class="flex items-center gap-3">
-                                <svg class="w-5 h-5 text-red-500 bg-red-50 rounded-full p-1" fill="none"
-                                    stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
-                                        d="M5 13l4 4L19 7"></path>
-                                </svg>
                                 <span class="text-slate-700 font-semibold text-sm">Sablon/Bordir 2 lokasi</span>
                             </li>
                             <li class="flex items-center gap-3">
@@ -1434,11 +1410,11 @@
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
                                         d="M5 13l4 4L19 7"></path>
                                 </svg>
-                                <span class="text-slate-700 font-semibold text-sm">Gratis packing</span>
+                                <span class="text-slate-700 font-semibold text-sm">Diskon untuk pemesanan partai
+                                    besar</span>
                             </li>
                         </ul>
-
-                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+mau+konsultasi+terkait+polo+shirt+custom+dengan+detail+pesanan%0ANama+%3A%0APerusahaan%2FInstansi+%3A%0AWilayah+%3A%0AJumlah+Pesanan+%3A"
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+polo+shirt+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih."
                             class="block w-full text-center px-6 py-4 bg-red-50 text-red-600 font-black rounded-2xl hover:bg-zipzap-red hover:text-white transition-all transform hover:-translate-y-1 shadow-sm uppercase tracking-wider">
                             Pesan Sekarang
                         </a>
@@ -1448,211 +1424,8 @@
         </div>
     </section>
 
-    <!-- 7.5 Material Section -->
-    <section id="material" class="py-24 relative overflow-hidden bg-slate-50 border-y border-slate-100">
-        <!-- Glow accents -->
-        <div class="absolute -top-40 -left-40 w-96 h-96 bg-red-500/5 rounded-full blur-3xl"></div>
-        <div class="absolute -bottom-40 -right-40 w-96 h-96 bg-blue-500/5 rounded-full blur-3xl"></div>
-
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="grid grid-cols-1 lg:grid-cols-4 gap-8 items-stretch">
-                <!-- Column 1: Left Text -->
-                <div class="flex flex-col justify-center text-center lg:text-left mb-8 lg:mb-0">
-                    <div>
-                        <span class="inline-flex items-center rounded-full bg-red-50 border border-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-zipzap-red uppercase mb-6">
-                            Material
-                        </span>
-                        <h2 class="font-black text-slate-900 tracking-tight mb-6" style="font-size: clamp(24px, 3.2vw, 42px); line-height: 1.2;">
-                            Material <br> <span class="text-zipzap-red italic">Bahan Polo Shirt</span>
-                        </h2>
-                        <p class="text-slate-600 text-sm leading-relaxed font-medium">
-                            Kami menyediakan berbagai pilihan bahan polo shirt sesuai kebutuhan dan budget seragam Anda, tanpa mengorbankan kenyamanan.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Column 2: Lacoste Soft Card -->
-                <div class="group relative bg-white rounded-[2.5rem] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-2 border border-slate-100 flex flex-col justify-between">
-                    <div>
-                        <div class="aspect-[4/3] overflow-hidden bg-slate-100">
-                            <img src="{{ asset('storage/site-assets/bahan lacoste soft.webp') }}" alt="Bahan Lacoste Soft" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
-                        </div>
-                        <div class="p-6">
-                            <h3 class="text-slate-900 text-lg font-black mb-3 uppercase tracking-tighter">Lacoste Soft</h3>
-                            <div class="space-y-3 mt-4 text-xs font-semibold text-slate-600 border-t border-slate-100 pt-4 text-left pl-1">
-                                <!-- Poin 1 -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-                                        <polyline points="20 6 9 17 4 12" />
-                                    </svg>
-                                    <span>Bahan lembut</span>
-                                </div>
-                                <!-- Poin 2 -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-                                        <polyline points="20 6 9 17 4 12" />
-                                    </svg>
-                                    <span>Mudah kering</span>
-                                </div>
-                                <!-- Poin 3 -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-                                        <polyline points="20 6 9 17 4 12" />
-                                    </svg>
-                                    <span>Tidak mudah kusut</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Column 3: Lacoste Pique Card -->
-                <div class="group relative bg-white rounded-[2.5rem] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-2 border border-slate-100 flex flex-col justify-between">
-                    <div>
-                        <div class="aspect-[4/3] overflow-hidden bg-slate-100">
-                            <img src="{{ asset('storage/site-assets/bahan lacoste pique.webp') }}" alt="Bahan Lacoste Pique" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
-                        </div>
-                        <div class="p-6">
-                            <h3 class="text-slate-900 text-lg font-black mb-3 uppercase tracking-tighter">Lacoste Pique</h3>
-                            <div class="space-y-3 mt-4 text-xs font-semibold text-slate-600 border-t border-slate-100 pt-4 text-left pl-1">
-                                <!-- Poin 1 -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-                                        <polyline points="20 6 9 17 4 12" />
-                                    </svg>
-                                    <span>Bahan lebih tebal</span>
-                                </div>
-                                <!-- Poin 2 -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-                                        <polyline points="20 6 9 17 4 12" />
-                                    </svg>
-                                    <span>Tidak menerawang</span>
-                                </div>
-                                <!-- Poin 3 -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-                                        <polyline points="20 6 9 17 4 12" />
-                                    </svg>
-                                    <span>Tekstur lebih premium</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Column 4: Lacoste Diamond Card -->
-                <div class="group relative bg-white rounded-[2.5rem] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-2 border border-slate-100 flex flex-col justify-between">
-                    <div>
-                        <div class="aspect-[4/3] overflow-hidden bg-slate-100">
-                            <img src="{{ asset('storage/site-assets/bahan lacoste diamond.webp') }}" alt="Bahan Lacoste Diamond" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
-                        </div>
-                        <div class="p-6">
-                            <h3 class="text-slate-900 text-lg font-black mb-3 uppercase tracking-tighter">Lacoste Diamond</h3>
-                            <div class="space-y-3 mt-4 text-xs font-semibold text-slate-600 border-t border-slate-100 pt-4 text-left pl-1">
-                                <!-- Poin 1 -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-                                        <polyline points="20 6 9 17 4 12" />
-                                    </svg>
-                                    <span>100% katun</span>
-                                </div>
-                                <!-- Poin 2 -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-                                        <polyline points="20 6 9 17 4 12" />
-                                    </svg>
-                                    <span>Bahan adem</span>
-                                </div>
-                                <!-- Poin 3 -->
-                                <div class="flex items-center gap-2.5">
-                                    <svg class="w-4 h-4 text-zipzap-red shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-                                        <polyline points="20 6 9 17 4 12" />
-                                    </svg>
-                                    <span>Bahan lebih ringan</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 7.6 Alur Pemesanan Section (Horizontal Timeline Layout) -->
-    <section id="alur-pemesanan" class="py-24 bg-white relative overflow-hidden border-b border-slate-100">
-        <!-- Glow accents -->
-        <div class="absolute top-1/2 left-0 -translate-y-1/2 w-72 h-72 bg-red-50/50 rounded-full blur-3xl -z-10"></div>
-        
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="inline-flex items-center rounded-full bg-red-50 border border-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-zipzap-red uppercase mb-4">
-                    Alur Pemesanan
-                </span>
-                <h2 class="font-black text-slate-900 tracking-tight" style="font-size: clamp(24px, 3.2vw, 42px); line-height: 1.2;">
-                    Proses Pemesanan yang<br> <span class="text-zipzap-red italic">Mudah & Terstruktur</span>
-                </h2>
-            </div>
-
-            <!-- Steps Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
-                <!-- Step 1 -->
-                <div class="group bg-slate-50/50 rounded-3xl p-6 border border-slate-100 hover:border-red-100 hover:bg-white hover:shadow-xl transition-all duration-300 w-full flex flex-col justify-between">
-                    <div>
-                        <h3 class="text-base font-black text-slate-900 mb-3 uppercase tracking-tight group-hover:text-zipzap-red transition-colors flex items-baseline gap-2">
-                            <span class="text-2xl font-black text-zipzap-red leading-none select-none">1.</span>
-                            <span class="leading-none pt-0.5">Konsultasi & Desain</span>
-                        </h3>
-                        <p class="text-slate-600 text-xs leading-relaxed font-medium">
-                            Konsultasikan kebutuhan bahan, kuantitas, detail desain, dan estimasi biaya secara gratis bersama tim sales kami.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Step 2 -->
-                <div class="group bg-slate-50/50 rounded-3xl p-6 border border-slate-100 hover:border-red-100 hover:bg-white hover:shadow-xl transition-all duration-300 w-full flex flex-col justify-between">
-                    <div>
-                        <h3 class="text-base font-black text-slate-900 mb-3 uppercase tracking-tight group-hover:text-zipzap-red transition-colors flex items-baseline gap-2">
-                            <span class="text-2xl font-black text-zipzap-red leading-none select-none">2.</span>
-                            <span class="leading-none pt-0.5">DP & Approval</span>
-                        </h3>
-                        <p class="text-slate-600 text-xs leading-relaxed font-medium">
-                            Pembayaran uang muka (DP) dilanjutkan pembuatan approval desain mockup sebelum proses produksi massal dimulai.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Step 3 -->
-                <div class="group bg-slate-50/50 rounded-3xl p-6 border border-slate-100 hover:border-red-100 hover:bg-white hover:shadow-xl transition-all duration-300 w-full flex flex-col justify-between">
-                    <div>
-                        <h3 class="text-base font-black text-slate-900 mb-3 uppercase tracking-tight group-hover:text-zipzap-red transition-colors flex items-baseline gap-2">
-                            <span class="text-2xl font-black text-zipzap-red leading-none select-none">3.</span>
-                            <span class="leading-none pt-0.5">Produksi & QC</span>
-                        </h3>
-                        <p class="text-slate-600 text-xs leading-relaxed font-medium">
-                            Polo shirt diproduksi sesuai approval dan melewati tahap Quality Control (QC) ketat untuk menjamin hasil terbaik.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Step 4 -->
-                <div class="group bg-slate-50/50 rounded-3xl p-6 border border-slate-100 hover:border-red-100 hover:bg-white hover:shadow-xl transition-all duration-300 w-full flex flex-col justify-between">
-                    <div>
-                        <h3 class="text-base font-black text-slate-900 mb-3 uppercase tracking-tight group-hover:text-zipzap-red transition-colors flex items-baseline gap-2">
-                            <span class="text-2xl font-black text-zipzap-red leading-none select-none">4.</span>
-                            <span class="leading-none pt-0.5">Pelunasan & Kirim</span>
-                        </h3>
-                        <p class="text-slate-600 text-xs leading-relaxed font-medium">
-                            Pengecekan foto hasil produksi jadi, dilanjutkan pelunasan tagihan dan pengiriman pesanan ke alamat Anda.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- 8. Form Section  -->
-    @include('components.section.contact-ads-poloshirt-custom-jakarta')
+    @include('components.section.contact-ads-polo')
 
 
     <!-- 9. Testimonials (Stand-alone from components/section/testimonials.blade.php) -->
@@ -1668,14 +1441,15 @@
                 <!-- Text Intro -->
                 <div class="lg:col-span-4 mb-12 lg:mb-0">
                     <span
-                        class="inline-flex items-center rounded-full bg-red-50 border border-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-zipzap-red uppercase mb-4">
-                        Testimoni Client
+                        class="inline-flex items-center rounded-full bg-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-red-700 uppercase mb-4">
+                        Testimoni Pelanggan
                     </span>
-                    <h2 class="font-black text-slate-900 tracking-tight" style="font-size: clamp(24px, 3.2vw, 42px); line-height: 1.2;">
-                        Apa <span class="text-zipzap-red italic">Kata Client?</span>
+                    <h2 class="text-3xl lg:text-5xl font-black text-slate-900 leading-tight uppercase tracking-tighter">
+                        Apa Kata <span class="text-zipzap-red italic">Customer?</span>
                     </h2>
-                    <p class="mt-4 text-base text-slate-600 leading-relaxed font-medium">
-                        Pengalaman beberapa client yang telah mempercayakan produksi polo shirt seragam kepada Zipzap untuk berbagai kebutuhan perusahaan dan instansi.
+                    <p class="mt-4 text-lg text-slate-600">
+                        Dari perusahaan besar hingga komunitas lokal, inilah pengalaman mereka mempercayakan produksi
+                        seragamnya kepada Zipzap.
                     </p>
                     <div class="mt-8 flex gap-4" x-data="{}">
                         <button
@@ -1703,81 +1477,206 @@
                 <div id="testimonial-slider"
                     class="lg:col-span-8 flex gap-6 overflow-x-auto scroll-smooth pb-8 snap-x hide-scrollbar">
 
-                    <!-- Card 1: Sun East -->
+                    <!-- Card 1 -->
                     <div
-                        class="snap-center shrink-0 w-80 sm:w-96 bg-white rounded-3xl p-8 border border-slate-100 shadow-xl flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center mb-6 text-zipzap-red">
-                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                            </div>
-                            <p class="text-slate-600 mb-8 leading-relaxed text-sm">
-                                Kualitas bahan yang digunakan sangat baik dan nyaman dipakai. Pelayanannya cepat, tepat, dan profesional. Sangat direkomendasikan.
-                            </p>
+                        class="snap-center shrink-0 w-80 sm:w-96 bg-white rounded-3xl p-8 border border-slate-100 shadow-xl">
+                        <div class="flex items-center mb-6 text-zipzap-red">
+                            <!-- 5 Stars -->
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
                         </div>
-                        <div class="flex items-center gap-4">
-                            <img src="https://ui-avatars.com/api/?name=Sun+East&background=random" alt="Avatar"
-                                class="w-12 h-12 rounded-full border-2 border-white shadow-sm">
-                            <div>
-                                <p class="text-slate-900 font-bold">Sun East</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Card 2: Dinov Production -->
-                    <div
-                        class="snap-center shrink-0 w-80 sm:w-96 bg-white rounded-3xl p-8 border border-slate-100 shadow-xl flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center mb-6 text-zipzap-red">
-                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                            </div>
-                            <p class="text-slate-600 mb-8 leading-relaxed text-sm">
-                                Alhamdulillah pesan seragam untuk usaha pertama saya. Pelayanannya ramah dan gerak cepat. Setiap ada progres selalu di-update oleh CS ZIPZAP, dan hasilnya juga sangat memuaskan.
-                            </p>
-                        </div>
+                        <p class="text-slate-600 mb-8 leading-relaxed">
+                            Alhamdulillah pesan seragam untuk usaha pertama saya, pelayananya ramah dan gercep banget.
+                            Setiap ada progress di update selalu oleh CS Zip Zap. Dan Hasilnya oke banget. Berikut hasil
+                            detail seragamnya.
+                        </p>
                         <div class="flex items-center gap-4">
                             <img src="https://ui-avatars.com/api/?name=Dinov+Production&background=random" alt="Avatar"
-                                class="w-12 h-12 rounded-full border-2 border-white shadow-sm">
+                                class="w-12 h-12 rounded-full border-2 border-white shadow-sm" width="48"
+                                height="48" loading="lazy" decoding="async">
                             <div>
                                 <p class="text-slate-900 font-bold">Dinov Production</p>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Card 3: Ahmad Nazar -->
+                    <!-- Card 2 -->
                     <div
-                        class="snap-center shrink-0 w-80 sm:w-96 bg-white rounded-3xl p-8 border border-slate-100 shadow-xl flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center mb-6 text-zipzap-red">
-                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                            </div>
-                            <p class="text-slate-600 mb-8 leading-relaxed text-sm">
-                                Thanks zipzap atas professional dalam pembuatan poloshirt nya, harga bersahabat, ketepatan waktu dalam penyelesaiannya, tepat waktu dalam pengirimannya.
-                            </p>
+                        class="snap-center shrink-0 w-80 sm:w-96 bg-white rounded-3xl p-8 border border-slate-100 shadow-xl">
+                        <div class="flex items-center mb-6 text-zipzap-red">
+                            <!-- 5 Stars -->
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
                         </div>
+                        <p class="text-slate-600 mb-8 leading-relaxed">
+                            pelayanannya mantep banget, kita dikasih tau udah sampai mana tahapan tahapan pengerjaannya,
+                            buat yang pengalaman mau order pertama kali, dijamin nggak akan khawatir akan zonk. 👍🏼👍🏼
+                        </p>
                         <div class="flex items-center gap-4">
-                            <img src="https://ui-avatars.com/api/?name=Ahmad+Nazar&background=random" alt="Avatar"
-                                class="w-12 h-12 rounded-full border-2 border-white shadow-sm">
+                            <img src="https://ui-avatars.com/api/?name=Zahra+Izzatunnisa&background=random" alt="Avatar"
+                                class="w-12 h-12 rounded-full border-2 border-white shadow-sm" width="48"
+                                height="48" loading="lazy" decoding="async">
                             <div>
-                                <p class="text-slate-900 font-bold">Ahmad Nazar</p>
+                                <p class="text-slate-900 font-bold">Zahra Izzatunnisa</p>
                             </div>
                         </div>
                     </div>
 
-                    
+                    <!-- Card 3 -->
+                    <div
+                        class="snap-center shrink-0 w-80 sm:w-96 bg-white rounded-3xl p-8 border border-slate-100 shadow-xl">
+                        <div class="flex items-center mb-6 text-zipzap-red">
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                        </div>
+                        <p class="text-slate-600 mb-8 leading-relaxed">
+                            hasilnya bagus dan bahannya yang berkualitas jadi tidak rugi deh... buat seragam atau apapun itu
+                            disini,, Good Attitude dan pertahankan buat Zipzap bakalan jadi langganan nich :)
+                        </p>
+                        <div class="flex items-center gap-4">
+                            <img src="https://ui-avatars.com/api/?name=Fadly+Iftikhar&background=random" alt="Avatar"
+                                class="w-12 h-12 rounded-full border-2 border-white shadow-sm" width="48"
+                                height="48" loading="lazy" decoding="async">
+                            <div>
+                                <p class="text-slate-900 font-bold">Fadly Iftikhar</p>
+                            </div>
+                        </div>
+                    </div>
 
-                </div>            </div>
+                    <!-- Card 4 -->
+                    <div
+                        class="snap-center shrink-0 w-80 sm:w-96 bg-white rounded-3xl p-8 border border-slate-100 shadow-xl">
+                        <div class="flex items-center mb-6 text-zipzap-red">
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                        </div>
+                        <p class="text-slate-600 mb-8 leading-relaxed">
+                            Kualitas Bahan yang digunakan terbaik, nyaman digunakan saat beraktifitas dan yang terutama
+                            pelayanan yang di berikan, cepat, tepat dan professional. pokoknya recommended.
+                        </p>
+                        <div class="flex items-center gap-4">
+                            <img src="https://ui-avatars.com/api/?name=Sun+East&background=random" alt="Avatar"
+                                class="w-12 h-12 rounded-full border-2 border-white shadow-sm" width="48"
+                                height="48" loading="lazy" decoding="async">
+                            <div>
+                                <p class="text-slate-900 font-bold">Sun East</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div
+                        class="snap-center shrink-0 w-80 sm:w-96 bg-white rounded-3xl p-8 border border-slate-100 shadow-xl">
+                        <div class="flex items-center mb-6 text-zipzap-red">
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                        </div>
+                        <p class="text-slate-600 mb-8 leading-relaxed">
+                            Thank you uda sangat membantu untuk pesanan polo dalam moq yang ga gitu banyak. saya pesan 50pcs
+                            saja, dan kualitasnya bagus sekali. akan beli disini lagi jika ada kebutuhan. alur jelas, di
+                            bantu konfirmasi design se detail mungkin, pengerjaan cepat, terima kasih!
+                        </p>
+                        <div class="flex items-center gap-4">
+                            <img src="https://ui-avatars.com/api/?name=Devina+Kokumi&background=random" alt="Avatar"
+                                class="w-12 h-12 rounded-full border-2 border-white shadow-sm">
+                            <div>
+                                <p class="text-slate-900 font-bold">Devina Kokumi</p>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
             </div>
         </div>
 
@@ -2103,17 +2002,18 @@
         <div class="absolute bottom-10 right-10 opacity-20 pointer-events-none"
             style="background-image: radial-gradient(#CA0000 2px, transparent 2px); background-size: 20px 20px; width: 200px; height: 200px;">
         </div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <!-- Header -->
             <div class="text-center max-w-3xl mx-auto mb-16">
                 <span
-                    class="inline-flex items-center rounded-full bg-red-50 border border-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-zipzap-red uppercase mb-4">
+                    class="inline-flex items-center rounded-full bg-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-red-700 uppercase mb-4">
                     Pertanyaan Populer
                 </span>
-                <h2 class="font-black text-slate-900 tracking-tight" style="font-size: clamp(24px, 3.2vw, 42px); line-height: 1.2;">
+                <h2 class="text-3xl lg:text-5xl font-black text-slate-900 leading-tight uppercase tracking-tighter">
                     Frequently Asked <span class="text-zipzap-red italic">Questions</span>
                 </h2>
             </div>
+
             <!-- FAQ Grid -->
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-start" x-data="{ active: null }">
 
@@ -2125,7 +2025,8 @@
                         <button @click="active !== 1 ? active = 1 : active = null"
                             class="w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none ring-offset-0">
                             <span class="font-bold transition-colors duration-300"
-                                :class="active === 1 ? 'text-zipzap-red' : 'text-[#425466]'">Berapa minimal order (MOQ) untuk polo shirt custom?</span>
+                                :class="active === 1 ? 'text-zipzap-red' : 'text-[#425466]'">Berapa minimal order
+                                produksi?</span>
                             <svg class="w-5 h-5 transition-all duration-300"
                                 :class="{ 'transform rotate-180 text-zipzap-red': active === 1, 'text-slate-400': active !== 1 }"
                                 fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -2137,7 +2038,8 @@
                         <div x-show="active === 1" x-collapse>
                             <div
                                 class="px-6 pb-5 text-[#425466]/80 text-sm leading-relaxed border-t border-slate-200/50 pt-4 mt-1">
-                                Minimal order kami adalah 150 pcs per desain. Ketentuan ini berlaku untuk memastikan efisiensi produksi sekaligus harga terbaik untuk perusahaan Anda.
+                                Minimal order mulai dari 100 pcs, sudah bisa produksi custom dengan kualitas terbaik. Cocok
+                                untuk kebutuhan komunitas, perusahaan, maupun event.
                             </div>
                         </div>
                     </div>
@@ -2148,7 +2050,8 @@
                         <button @click="active !== 2 ? active = 2 : active = null"
                             class="w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none ring-offset-0">
                             <span class="font-bold transition-colors duration-300"
-                                :class="active === 2 ? 'text-zipzap-red' : 'text-[#425466]'">Berapa lama waktu produksi polo shirt?</span>
+                                :class="active === 2 ? 'text-zipzap-red' : 'text-[#425466]'">Produk apa saja yang bisa
+                                diproduksi?</span>
                             <svg class="w-5 h-5 transition-all duration-300"
                                 :class="{ 'transform rotate-180 text-zipzap-red': active === 2, 'text-slate-400': active !== 2 }"
                                 fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -2160,7 +2063,8 @@
                         <div x-show="active === 2" x-collapse>
                             <div
                                 class="px-6 pb-5 text-[#425466]/80 text-sm leading-relaxed border-t border-slate-200/50 pt-4 mt-1">
-                                Estimasi produksi 3-5 hari kerja, dengan kapasitas hingga 1000 pcs/hari untuk pesanan skala besar.
+                                Kami melayani berbagai kebutuhan seperti polo shirt, kaos, jersey, kemeja, jaket, hoodie,
+                                seragam kantor, topi, hingga merchandise custom.
                             </div>
                         </div>
                     </div>
@@ -2171,7 +2075,8 @@
                         <button @click="active !== 3 ? active = 3 : active = null"
                             class="w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none ring-offset-0">
                             <span class="font-bold transition-colors duration-300"
-                                :class="active === 3 ? 'text-zipzap-red' : 'text-[#425466]'">Apakah bisa request desain khusus sesuai logo atau tema event?</span>
+                                :class="active === 3 ? 'text-zipzap-red' : 'text-[#425466]'">Apakah bisa custom desain
+                                sesuai keinginan?</span>
                             <svg class="w-5 h-5 transition-all duration-300"
                                 :class="{ 'transform rotate-180 text-zipzap-red': active === 3, 'text-slate-400': active !== 3 }"
                                 fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -2183,7 +2088,8 @@
                         <div x-show="active === 3" x-collapse>
                             <div
                                 class="px-6 pb-5 text-[#425466]/80 text-sm leading-relaxed border-t border-slate-200/50 pt-4 mt-1">
-                                Bisa. Kami sediakan mock-up desain terlebih dahulu sebelum naik ke produksi massal.
+                                Tentu bisa. Kami menerima desain full custom sesuai kebutuhan dan identitas brand/perusahaan
+                                Anda.
                             </div>
                         </div>
                     </div>
@@ -2194,7 +2100,8 @@
                         <button @click="active !== 4 ? active = 4 : active = null"
                             class="w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none ring-offset-0">
                             <span class="font-bold transition-colors duration-300"
-                                :class="active === 4 ? 'text-zipzap-red' : 'text-[#425466]'">Apakah ada garansi jika polo shirt tidak sesuai pesanan?</span>
+                                :class="active === 4 ? 'text-zipzap-red' : 'text-[#425466]'">Bagaimana sistem
+                                pembayarannya?</span>
                             <svg class="w-5 h-5 transition-all duration-300"
                                 :class="{ 'transform rotate-180 text-zipzap-red': active === 4, 'text-slate-400': active !== 4 }"
                                 fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -2206,21 +2113,22 @@
                         <div x-show="active === 4" x-collapse>
                             <div
                                 class="px-6 pb-5 text-[#425466]/80 text-sm leading-relaxed border-t border-slate-200/50 pt-4 mt-1">
-                                Ya, tersedia garansi produk sesuai pesanan dan garansi ketepatan waktu pengiriman.
+                                Pembayaran dilakukan dengan sistem DP (Down Payment) sebelum produksi kemudian pelunasan
+                                dilakukan sebelum pengiriman barang. Kami juga menyediakan opsi pembayaran di akhir setelah
+                                barang diterima dengan syarat & ketentuan tertentu, sehingga lebih fleksibel dan aman untuk
+                                kebutuhan perusahaan atau instansi.
                             </div>
                         </div>
                     </div>
-                </div>
 
-                <!-- Right Column -->
-                <div class="space-y-4">
                     <!-- FAQ Item 5 -->
                     <div class="rounded-xl overflow-hidden transition-all duration-300 border-l-4"
                         :class="active === 5 ? 'bg-white shadow-lg border-zipzap-red' : 'bg-[#f4f7fa] border-transparent'">
                         <button @click="active !== 5 ? active = 5 : active = null"
                             class="w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none ring-offset-0">
                             <span class="font-bold transition-colors duration-300"
-                                :class="active === 5 ? 'text-zipzap-red' : 'text-[#425466]'">Apa saja pilihan bahan dan teknik sablon/bordir yang tersedia?</span>
+                                :class="active === 5 ? 'text-zipzap-red' : 'text-[#425466]'">Apakah desain bisa dibantu
+                                dibuatkan?</span>
                             <svg class="w-5 h-5 transition-all duration-300"
                                 :class="{ 'transform rotate-180 text-zipzap-red': active === 5, 'text-slate-400': active !== 5 }"
                                 fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -2232,18 +2140,22 @@
                         <div x-show="active === 5" x-collapse>
                             <div
                                 class="px-6 pb-5 text-[#425466]/80 text-sm leading-relaxed border-t border-slate-200/50 pt-4 mt-1">
-                                Tersedia Lacoste Diamond, Lacoste Pique, dan Lacoste Soft, dengan pilihan aplikasi bordir komputer presisi atau sablon.
+                                Ya, tim kami siap membantu pembuatan desain secara GRATIS sesuai konsep yang diinginkan.
                             </div>
                         </div>
                     </div>
+                </div>
 
+                <!-- Right Column -->
+                <div class="space-y-4">
                     <!-- FAQ Item 6 -->
                     <div class="rounded-xl overflow-hidden transition-all duration-300 border-l-4"
                         :class="active === 6 ? 'bg-white shadow-lg border-zipzap-red' : 'bg-[#f4f7fa] border-transparent'">
                         <button @click="active !== 6 ? active = 6 : active = null"
                             class="w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none ring-offset-0">
                             <span class="font-bold transition-colors duration-300"
-                                :class="active === 6 ? 'text-zipzap-red' : 'text-[#425466]'">Apakah menerima pengiriman di Jakarta?</span>
+                                :class="active === 6 ? 'text-zipzap-red' : 'text-[#425466]'">Berapa biaya pengiriman
+                                pesanan?</span>
                             <svg class="w-5 h-5 transition-all duration-300"
                                 :class="{ 'transform rotate-180 text-zipzap-red': active === 6, 'text-slate-400': active !== 6 }"
                                 fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -2255,7 +2167,8 @@
                         <div x-show="active === 6" x-collapse>
                             <div
                                 class="px-6 pb-5 text-[#425466]/80 text-sm leading-relaxed border-t border-slate-200/50 pt-4 mt-1">
-                                Ya, kami melayani pengiriman untuk perusahaan di Jakarta.
+                                Biaya pengiriman menyesuaikan dengan lokasi tujuan, berat barang, dan ekspedisi yang
+                                digunakan.
                             </div>
                         </div>
                     </div>
@@ -2266,7 +2179,8 @@
                         <button @click="active !== 7 ? active = 7 : active = null"
                             class="w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none ring-offset-0">
                             <span class="font-bold transition-colors duration-300"
-                                :class="active === 7 ? 'text-zipzap-red' : 'text-[#425466]'">Bagaimana cara memulai pemesanan?</span>
+                                :class="active === 7 ? 'text-zipzap-red' : 'text-[#425466]'">Apakah bisa membuat sampel
+                                produk dahulu?</span>
                             <svg class="w-5 h-5 transition-all duration-300"
                                 :class="{ 'transform rotate-180 text-zipzap-red': active === 7, 'text-slate-400': active !== 7 }"
                                 fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -2278,7 +2192,10 @@
                         <div x-show="active === 7" x-collapse>
                             <div
                                 class="px-6 pb-5 text-[#425466]/80 text-sm leading-relaxed border-t border-slate-200/50 pt-4 mt-1">
-                                Klik "Minta Penawaran", lalu konsultasikan jumlah, desain, and bahan dengan tim kami.
+                                Bisa. Kami menyediakan opsi pembuatan sampel terlebih dahulu untuk memastikan kualitas
+                                sesuai dengan ekspektasi.
+                                Biaya sampel bersifat deposit (uang muka) yang nantinya dapat diperhitungkan dalam total
+                                pembayaran jika dilanjutkan ke produksi massal.
                             </div>
                         </div>
                     </div>
@@ -2289,7 +2206,8 @@
                         <button @click="active !== 8 ? active = 8 : active = null"
                             class="w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none ring-offset-0">
                             <span class="font-bold transition-colors duration-300"
-                                :class="active === 8 ? 'text-zipzap-red' : 'text-[#425466]'">Apakah ada diskon untuk pemesanan jumlah besar?</span>
+                                :class="active === 8 ? 'text-zipzap-red' : 'text-[#425466]'">Berapa lama waktu
+                                pengerjaan?</span>
                             <svg class="w-5 h-5 transition-all duration-300"
                                 :class="{ 'transform rotate-180 text-zipzap-red': active === 8, 'text-slate-400': active !== 8 }"
                                 fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -2301,133 +2219,79 @@
                         <div x-show="active === 8" x-collapse>
                             <div
                                 class="px-6 pb-5 text-[#425466]/80 text-sm leading-relaxed border-t border-slate-200/50 pt-4 mt-1">
-                                Ya, semakin banyak jumlah pesanan, semakin kompetitif harga per pcs.
+                                Waktu produksi berkisar antara 3–14 hari kerja, tergantung jenis produk, jumlah pesanan dan
+                                tingkat kesulitan desain. Untuk mendapatkan estimasi yang lebih akurat dan sesuai kebutuhan
+                                Anda, silakan langsung konsultasi dengan tim Customer Service kami ☺️.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 9 -->
+                    <div class="rounded-xl overflow-hidden transition-all duration-300 border-l-4"
+                        :class="active === 9 ? 'bg-white shadow-lg border-zipzap-red' : 'bg-[#f4f7fa] border-transparent'">
+                        <button @click="active !== 9 ? active = 9 : active = null"
+                            class="w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none ring-offset-0">
+                            <span class="font-bold transition-colors duration-300"
+                                :class="active === 9 ? 'text-zipzap-red' : 'text-[#425466]'">Berapa estimasi biaya per
+                                pcs?</span>
+                            <svg class="w-5 h-5 transition-all duration-300"
+                                :class="{ 'transform rotate-180 text-zipzap-red': active === 9, 'text-slate-400': active !== 9 }"
+                                fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7">
+                                </path>
+                            </svg>
+                        </button>
+                        <div x-show="active === 9" x-collapse>
+                            <div
+                                class="px-6 pb-5 text-[#425466]/80 text-sm leading-relaxed border-t border-slate-200/50 pt-4 mt-1">
+                                Harga per pcs sangat fleksibel, tergantung pada jenis bahan, desain dan jumlah order.
+                                Silakan hubungi kami untuk penawaran terbaik ☺️.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 10 -->
+                    <div class="rounded-xl overflow-hidden transition-all duration-300 border-l-4"
+                        :class="active === 10 ? 'bg-white shadow-lg border-zipzap-red' : 'bg-[#f4f7fa] border-transparent'">
+                        <button @click="active !== 10 ? active = 10 : active = null"
+                            class="w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none ring-offset-0">
+                            <span class="font-bold transition-colors duration-300"
+                                :class="active === 10 ? 'text-zipzap-red' : 'text-[#425466]'">Apakah bisa kirim ke seluruh
+                                Indonesia?</span>
+                            <svg class="w-5 h-5 transition-all duration-300"
+                                :class="{
+                                    'transform rotate-180 text-zipzap-red': active === 10,
+                                    'text-slate-400': active !==
+                                        10
+                                }"
+                                fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7">
+                                </path>
+                            </svg>
+                        </button>
+                        <div x-show="active === 10" x-collapse>
+                            <div
+                                class="px-6 pb-5 text-[#425466]/80 text-sm leading-relaxed border-t border-slate-200/50 pt-4 mt-1">
+                                Ya, kami melayani pengiriman ke seluruh Indonesia melalui berbagai mitra ekspedisi
+                                terpercaya.
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
+        </div>
+        </div>
         </div>
     </section>
 
-    <!-- 14. Section CTA -->
-    <section id="cta-bottom" class="py-16 bg-white relative overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="relative rounded-[2.5rem] p-10 md:p-16 overflow-hidden shadow-2xl bg-zipzap-dark text-white">
-                <!-- Glow effects inside the card -->
-                <div class="absolute -top-24 -right-24 w-80 h-80 bg-red-500/10 rounded-full blur-3xl pointer-events-none"></div>
-                <div class="absolute -bottom-24 -left-24 w-80 h-80 bg-red-500/5 rounded-full blur-3xl pointer-events-none"></div>
 
-                <div class="relative z-10 max-w-3xl mx-auto text-center">
-                    <span class="inline-flex items-center rounded-full bg-white/10 px-4 py-1.5 text-xs font-bold tracking-widest text-red-400 uppercase mb-6" style="background: rgba(255, 255, 255, 0.08); color: #f87171;">
-                        Konsultasi Sekarang
-                    </span>
-                    <h2 class="font-black tracking-tight mb-6" style="font-size: clamp(24px, 3.2vw, 42px); line-height: 1.2; color: #ffffff;">
-                        Temukan Produsen Polo Shirt Seragam yang Siap Menjadi <span class="text-zipzap-red italic">Partner Anda</span>
-                    </h2>
-                    <p class="text-slate-300 text-sm md:text-base leading-relaxed font-medium mb-10 max-w-2xl mx-auto" style="color: #cbd5e1;">
-                        Percayakan kebutuhan polo shirt seragam perusahaan Anda kepada Zipzap. Kami siap menjadi partner produksi dengan komunikasi yang responsif, kualitas yang konsisten, dan komitmen menyelesaikan pesanan tepat waktu agar seragam Anda selesai tanpa hambatan.
-                    </p>
-                    <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
-                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+mau+konsultasi+terkait+polo+shirt+custom"
-                            class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-zipzap-red hover:bg-zipzap-redlight text-white font-black text-xs uppercase tracking-widest rounded-2xl transition-all shadow-md w-full sm:w-auto">
-                            Konsultasi via Whatsapp
-                        </a>
-                        <a href="#product"
-                            class="inline-flex items-center justify-center gap-3 px-8 py-4 border border-white/20 hover:bg-white/10 text-white font-black text-xs uppercase tracking-widest rounded-2xl transition-all w-full sm:w-auto">
-                            Lihat Hasil Produksi
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 11. Custom Marketing Footer (Stand-alone) -->
-    <footer class="bg-zipzap-dark text-white py-12 px-6">
-        <div class="max-w-7xl mx-auto">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 border-b border-slate-800 pb-8 mb-8">
-                <!-- Column 1: Logo & Brief Description -->
-                <div class="text-center md:text-left">
-                    <img src="{{ asset('storage/site-assets/logo-zipzap.png') }}" alt="Zipzap Logo"
-                        class="w-12 h-12 mx-auto md:mx-0 brightness-0 invert">
-                    <p class="text-slate-400 text-xs mt-4 leading-relaxed mx-auto md:mx-0">
-                        Zipzap Corporation berdiri sejak 2015 sebagai spesialis pakaian seragam custom berkualitas tinggi di Indonesia. Kami memproduksi polo shirt seragam, seragam kantor/komunitas, polo shirt promosi, dan merchandise custom premium dengan jaminan garansi tepat waktu.
-                    </p>
-                </div>
-
-                <!-- Column 2: Tengah -->
-                <div class="flex flex-col gap-4 text-left">
-                    <div class="bg-white/5 border border-white/10 rounded-2xl p-5 hover:bg-white/10 transition-colors">
-                        <div class="flex items-start gap-4">
-                            <div class="w-10 h-10 rounded-full bg-zipzap-red/10 flex items-center justify-center flex-shrink-0">
-                                <svg class="w-5 h-5 text-zipzap-red" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                                </svg>
-                            </div>
-                            <div>
-                                <h4 class="text-white text-xs font-bold uppercase tracking-widest mb-1.5">Representative Office Jakarta</h4>
-                                <p class="text-slate-400 text-xs leading-relaxed">Jl. Bintaro Tengah No.45 Blok N2, RT.3/RW.8, Bintaro, Kec. Pesanggrahan, Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12330</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="bg-white/5 border border-white/10 rounded-2xl p-5 hover:bg-white/10 transition-colors">
-                        <div class="flex items-start gap-4">
-                            <div class="w-10 h-10 rounded-full bg-zipzap-red/10 flex items-center justify-center flex-shrink-0">
-                                <svg class="w-5 h-5 text-zipzap-red" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-                                </svg>
-                            </div>
-                            <div>
-                                <h4 class="text-white text-xs font-bold uppercase tracking-widest mb-1.5">Production Center</h4>
-                                <p class="text-slate-400 text-xs leading-relaxed">Jl. Menayu Lor No.112, Tirtonirmolo, Kec. Kasihan, Kabupaten Bantul, Daerah Istimewa Yogyakarta 55181</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Column 3: Kanan -->
-                <div class="flex flex-col gap-4 text-left">
-                    <div class="bg-white/5 border border-white/10 rounded-2xl p-5 hover:bg-white/10 transition-colors">
-                        <div class="flex items-start gap-4">
-                            <div class="w-10 h-10 rounded-full bg-zipzap-red/10 flex items-center justify-center flex-shrink-0">
-                                <svg class="w-5 h-5 text-zipzap-red" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                                </svg>
-                            </div>
-                            <div>
-                                <h4 class="text-white text-xs font-bold uppercase tracking-widest mb-1.5">Showroom Jakarta Utara</h4>
-                                <p class="text-slate-400 text-xs leading-relaxed">Jl. Plumpang Semper No.21, RT.8/RW.1, Tugu Selatan, Kec. Koja, Jakarta Utara, Daerah Khusus Ibukota Jakarta 14260</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="bg-white/5 border border-white/10 rounded-2xl p-5 hover:bg-white/10 transition-colors">
-                        <div class="flex items-start gap-4">
-                            <div class="w-10 h-10 rounded-full bg-zipzap-red/10 flex items-center justify-center flex-shrink-0">
-                                <svg class="w-5 h-5 text-zipzap-red" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                                </svg>
-                            </div>
-                            <div>
-                                <h4 class="text-white text-xs font-bold uppercase tracking-widest mb-1.5">Showroom Bogor</h4>
-                                <p class="text-slate-400 text-xs leading-relaxed">Permata Bogor Residence No.9 Blok B8, Cilebut Barat, Kec. Sukaraja, Kab. Bogor, Jawa Barat 16710</p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                </div>
-            </div>
-
-            <div
-                class="flex flex-col md:flex-row justify-center items-center gap-4 text-[10px] font-bold uppercase tracking-[0.2em] text-slate-500">
-                <p>&copy; {{ date('Y') }} Zipzap <span class="italic">Corporation</span>. All Rights Reserved</p>
-
-            </div>
-        </div>
-    </footer>
+    <!-- 11. Custom Marketing Footer -->
+    @if (!isset($isLayanan) || !$isLayanan)
+        <x-marketing-footer
+            wa-link="https://wa.me/{{ $settings['whatsapp'] ?? '6285183089573' }}?text=Halo%2C+saya+tertarik+dengan+layanan+produksi+polo+shirt+dengan+detail+pemesanan+%3A+%0ANama+%3A+%0AProduk%3A%0AJumlah%3A%0ADomisili+%3A%0ADeadline+%3A%0AMohon+dibantu+ya%2C+terimakasih." />
+    @endif
 @endsection
 
 @push('js')
