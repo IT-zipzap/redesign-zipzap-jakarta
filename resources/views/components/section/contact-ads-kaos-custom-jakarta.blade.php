@@ -116,9 +116,9 @@
                                 });
 
                                 if (response.ok) {
-                                    const phone = '{{ $settings['whatsapp'] ?? '6285183089573' }}';
+                                    const phone = '{{ $settings['whatsapp'] ?? '6282136949734' }}';
                                     const kebutuhanMsg = this.kebutuhanProduksi ? `\n\nDetail Kebutuhan Produksi:\n${this.kebutuhanProduksi}` : '';
-                                    const text = `Halo tim Zipzap!\n\nPerkenalkan saya *${this.nama}* dari *${this.perusahaan}*, wilayah *${this.wilayah}*.\nSaya tertarik untuk order *${this.jenisOrder}* dengan jumlah *${this.jumlahPcs}*.${kebutuhanMsg}\n\nTerima kasih.`;
+                                    const text = `Halo Tim Konveksi Jakarta!\n\nPerkenalkan saya *${this.nama}* dari *${this.perusahaan}*, wilayah *${this.wilayah}*.\nSaya tertarik untuk order *${this.jenisOrder}* dengan jumlah *${this.jumlahPcs}*.${kebutuhanMsg}\n\nTerima kasih.`;
                                     
                                     const url = `https://api.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(text)}`;
                                     
