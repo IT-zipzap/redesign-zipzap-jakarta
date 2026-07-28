@@ -117,8 +117,8 @@
 
                                 if (response.ok) {
                                     const phone = '{{ $settings['whatsapp'] ?? '6282136949734' }}';
-                                    const kebutuhanMsg = this.kebutuhanProduksi ? `\n\nDetail Kebutuhan Produksi:\n${this.kebutuhanProduksi}` : '';
-                                    const text = `Halo Tim Konveksi Jakarta!\n\nPerkenalkan saya *${this.nama}* dari *${this.perusahaan}*, wilayah *${this.wilayah}*.\nSaya tertarik untuk order *${this.jenisOrder}* dengan jumlah *${this.jumlahPcs}*.${kebutuhanMsg}\n\nTerima kasih.`;
+                                    const kebutuhanMsg = this.kebutuhanProduksi ? `\nKebutuhan: ${this.kebutuhanProduksi}` : '';
+                                    const text = `Halo Tim Konveksi Jakarta, saya mau konsultasi terkait kaos custom dengan detail pesanan :\nNama : ${this.nama}\nPerusahaan/Instansi : ${this.perusahaan}\nWilayah : ${this.wilayah}\nJenis Order : ${this.jenisOrder}\nJumlah Pesanan : ${this.jumlahPcs}${kebutuhanMsg}\nTerima Kasih.`;
                                     
                                     const url = `https://api.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(text)}`;
                                     

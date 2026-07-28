@@ -2516,7 +2516,7 @@
                         pesanan tepat waktu agar seragam Anda selesai tanpa hambatan.
                     </p>
                     <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
-                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6282136949734' }}?text=Halo+Tim+Konveksi+Jakarta%2C+saya+mau+konsultasi+terkait+polo+shirt+custom"
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6282136949734' }}?text=Halo+Tim+Konveksi+Jakarta%2C+saya+mau+konsultasi+terkait+polo+shirt+custom+dengan+detail+pesanan%0ANama+%3A%0APerusahaan%2FInstansi+%3A%0AWilayah+%3A%0AJumlah+Pesanan+%3A"
                             class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-zipzap-red hover:bg-zipzap-redlight text-white font-black text-xs uppercase tracking-widest rounded-2xl transition-all shadow-md w-full sm:w-auto">
                             Konsultasi via Whatsapp
                         </a>
