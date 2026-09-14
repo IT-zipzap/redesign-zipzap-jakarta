@@ -187,6 +187,7 @@ require __DIR__ . '/auth.php';
 // Marketing Landing Pages (SEO Optimized)
 use App\Http\Controllers\MarketingLandingController;
 Route::name('landing.')->group(function () {
+    Route::get('/konveksi-jakarta', [MarketingLandingController::class, 'konveksiJakarta'])->name('konveksi-jakarta');
     Route::get('/konveksi-kaos-jakarta', [MarketingLandingController::class, 'kaos'])->name('kaos');
     Route::get('/konveksi-polo-jakarta', [MarketingLandingController::class, 'polo'])->name('polo');
     Route::get('/kaos-custom-jakarta', [MarketingLandingController::class, 'kaosCustomJakarta'])->name('kaos-custom-jakarta');

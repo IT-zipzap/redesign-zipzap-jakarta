@@ -10,6 +10,30 @@ use App\Models\LandingPageContent;
 class MarketingLandingController extends Controller
 {
     /**
+     * Display the Konveksi Jakarta campaign landing page.
+     */
+    public function konveksiJakarta()
+    {
+        $categoryIds = Category::whereIn('slug', ['kaos', 'polo-shirt', 'polo'])->pluck('id');
+
+        $products = Product::whereIn('category_id', $categoryIds)
+            ->where('is_active', true)
+            ->latest()
+            ->take(12)
+            ->get();
+
+        $contentData = $this->getLandingContent('konveksi');
+
+        // Pass a dummy category object to avoid errors in the view if it relies on $category
+        $category = (object) [
+            'slug' => 'konveksi',
+            'name' => 'Kaos & Polo'
+        ];
+
+        return view('frontend.landingpage.konveksi-jakarta', compact('category', 'products', 'contentData'));
+    }
+
+    /**
      * Display the Kaos campaign landing page.
      */
     public function kaos()
