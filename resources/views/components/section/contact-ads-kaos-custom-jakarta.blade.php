@@ -116,7 +116,7 @@
                                 });
 
                                 if (response.ok) {
-                                    const phone = '{{ $settings['whatsapp'] ?? '628562785299' }}';
+                                    const phone = '{{ $settings['whatsapp'] ?? '6281911377827' }}';
                                     const kebutuhanMsg = this.kebutuhanProduksi ? `\nKebutuhan: ${this.kebutuhanProduksi}` : '';
                                     const text = `Halo Tim Konveksi Jakarta, saya mau konsultasi terkait kaos custom dengan detail pesanan :\nNama : ${this.nama}\nPerusahaan/Instansi : ${this.perusahaan}\nWilayah : ${this.wilayah}\nJenis Order : ${this.jenisOrder}\nJumlah Pesanan : ${this.jumlahPcs}${kebutuhanMsg}\nTerima Kasih.`;
                                     

@@ -218,13 +218,13 @@
                         </div>
                         <!-- Right CTA -->
                         <div class="hidden lg:flex items-center">
-                            <a href="https://wa.me/{{ $settings['whatsapp'] ?? '628562785299' }}?text=Halo+Tim+Konveksi+Jakarta%2C+saya+mau+konsultasi+terkait+polo+shirt+custom+dengan+detail+pesanan%0ANama+%3A%0APerusahaan%2FInstansi+%3A%0AWilayah+%3A%0AJumlah+Pesanan+%3A"
+                            <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6281911377827' }}?text=Halo+Tim+Konveksi+Jakarta%2C+saya+mau+konsultasi+terkait+polo+shirt+custom+dengan+detail+pesanan%0ANama+%3A%0APerusahaan%2FInstansi+%3A%0AWilayah+%3A%0AJumlah+Pesanan+%3A"
                                 class="inline-flex items-center justify-center px-6 py-2.5 border border-transparent text-sm font-semibold rounded-full text-white bg-zipzap-green hover:bg-green-600 shadow-md transition-all">
                                 Konsultasi Sekarang
                             </a>
                         </div>
                         <div class="flex items-center gap-2 lg:hidden">
-                            <a href="https://wa.me/{{ $settings['whatsapp'] ?? '628562785299' }}?text=Halo+Tim+Konveksi+Jakarta%2C+saya+mau+konsultasi+terkait+polo+shirt+custom+dengan+detail+pesanan%0ANama+%3A%0APerusahaan%2FInstansi+%3A%0AWilayah+%3A%0AJumlah+Pesanan+%3A"
+                            <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6281911377827' }}?text=Halo+Tim+Konveksi+Jakarta%2C+saya+mau+konsultasi+terkait+polo+shirt+custom+dengan+detail+pesanan%0ANama+%3A%0APerusahaan%2FInstansi+%3A%0AWilayah+%3A%0AJumlah+Pesanan+%3A"
                                 class="inline-flex items-center justify-center px-4 py-1.5 border border-transparent text-xs font-semibold rounded-full text-white bg-zipzap-green hover:bg-green-600 shadow-sm transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500">
                                 Konsultasi
                             </a>
@@ -265,7 +265,7 @@
                     class="block pl-3 pr-4 py-3 border-l-4 border-transparent text-slate-900 font-medium">Testimoni</a>
                 <a href="#faq" @click="open = false"
                     class="block pl-3 pr-4 py-3 border-l-4 border-transparent text-slate-900 font-medium">FAQ</a>
-                <a href="https://wa.me/{{ $settings['whatsapp'] ?? '628562785299' }}?text=Halo+Tim+Konveksi+Jakarta%2C+saya+mau+konsultasi+terkait+polo+shirt+custom+dengan+detail+pesanan%0ANama+%3A%0APerusahaan%2FInstansi+%3A%0AWilayah+%3A%0AJumlah+Pesanan+%3A"
+                <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6281911377827' }}?text=Halo+Tim+Konveksi+Jakarta%2C+saya+mau+konsultasi+terkait+polo+shirt+custom+dengan+detail+pesanan%0ANama+%3A%0APerusahaan%2FInstansi+%3A%0AWilayah+%3A%0AJumlah+Pesanan+%3A"
                     @click="open = false"
                     class="block pl-3 pr-4 py-3 border-l-4 border-zipzap-red text-zipzap-red bg-red-50 font-medium">Konsultasi</a>
             </div>
@@ -396,7 +396,7 @@
                     <div
                         class="mt-6 lg:mt-8 flex flex-row items-center gap-2 lg:gap-4 relative z-20 justify-center lg:justify-start lg:max-w-md w-full">
                         <div class="flex-1">
-                            <a href="https://wa.me/{{ $settings['whatsapp'] ?? '628562785299' }}?text=Halo+Tim+Konveksi+Jakarta%2C+saya+mau+konsultasi+terkait+polo+shirt+custom+dengan+detail+pesanan%0ANama+%3A%0APerusahaan%2FInstansi+%3A%0AWilayah+%3A%0AJumlah+Pesanan+%3A"
+                            <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6281911377827' }}?text=Halo+Tim+Konveksi+Jakarta%2C+saya+mau+konsultasi+terkait+polo+shirt+custom+dengan+detail+pesanan%0ANama+%3A%0APerusahaan%2FInstansi+%3A%0AWilayah+%3A%0AJumlah+Pesanan+%3A"
                                 target="_blank"
                                 class="w-full flex items-center justify-center px-3 py-2.5 sm:px-6 sm:py-3 border border-transparent text-[11px] sm:text-sm font-bold rounded-full text-white bg-zipzap-red hover:bg-red-700 transition-all shadow-lg shadow-red-500/20 hover:shadow-red-500/40 transform hover:-translate-y-0.5">
                                 <span class="truncate">Konsultasi via Whatsapp</span>
@@ -1476,7 +1476,7 @@
                             </li>
                         </ul>
 
-                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '628562785299' }}?text=Halo+Tim+Konveksi+Jakarta%2C+saya+mau+konsultasi+terkait+polo+shirt+custom+dengan+detail+pesanan%0ANama+%3A%0APerusahaan%2FInstansi+%3A%0AWilayah+%3A%0AJumlah+Pesanan+%3A"
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6281911377827' }}?text=Halo+Tim+Konveksi+Jakarta%2C+saya+mau+konsultasi+terkait+polo+shirt+custom+dengan+detail+pesanan%0ANama+%3A%0APerusahaan%2FInstansi+%3A%0AWilayah+%3A%0AJumlah+Pesanan+%3A"
                             class="block w-full text-center px-6 py-4 bg-red-50 text-red-600 font-black rounded-2xl hover:bg-zipzap-red hover:text-white transition-all transform hover:-translate-y-1 shadow-sm uppercase tracking-wider">
                             Pesan Sekarang
                         </a>
@@ -1534,7 +1534,7 @@
                             </li>
                         </ul>
 
-                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '628562785299' }}?text=Halo+Tim+Konveksi+Jakarta%2C+saya+mau+konsultasi+terkait+polo+shirt+custom+dengan+detail+pesanan%0ANama+%3A%0APerusahaan%2FInstansi+%3A%0AWilayah+%3A%0AJumlah+Pesanan+%3A"
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6281911377827' }}?text=Halo+Tim+Konveksi+Jakarta%2C+saya+mau+konsultasi+terkait+polo+shirt+custom+dengan+detail+pesanan%0ANama+%3A%0APerusahaan%2FInstansi+%3A%0AWilayah+%3A%0AJumlah+Pesanan+%3A"
                             class="block w-full text-center px-6 py-4 bg-red-50 text-red-600 font-black rounded-2xl hover:bg-zipzap-red hover:text-white transition-all transform hover:-translate-y-1 shadow-sm uppercase tracking-wider">
                             Pesan Sekarang
                         </a>
@@ -2516,7 +2516,7 @@
                         pesanan tepat waktu agar seragam Anda selesai tanpa hambatan.
                     </p>
                     <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
-                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '628562785299' }}?text=Halo+Tim+Konveksi+Jakarta%2C+saya+mau+konsultasi+terkait+polo+shirt+custom+dengan+detail+pesanan%0ANama+%3A%0APerusahaan%2FInstansi+%3A%0AWilayah+%3A%0AJumlah+Pesanan+%3A"
+                        <a href="https://wa.me/{{ $settings['whatsapp'] ?? '6281911377827' }}?text=Halo+Tim+Konveksi+Jakarta%2C+saya+mau+konsultasi+terkait+polo+shirt+custom+dengan+detail+pesanan%0ANama+%3A%0APerusahaan%2FInstansi+%3A%0AWilayah+%3A%0AJumlah+Pesanan+%3A"
                             class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-zipzap-red hover:bg-zipzap-redlight text-white font-black text-xs uppercase tracking-widest rounded-2xl transition-all shadow-md w-full sm:w-auto">
                             Konsultasi via Whatsapp
                         </a>

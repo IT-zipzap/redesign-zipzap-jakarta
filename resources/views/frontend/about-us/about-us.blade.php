@@ -142,7 +142,7 @@
 
                     <!-- Contact & Company Profile -->
                     <div class="flex flex-col sm:flex-row items-center gap-6 pt-6 border-t border-slate-200">
-                        <a href="https://wa.me/628562785299" target="_blank"
+                        <a href="https://wa.me/6281911377827" target="_blank"
                             class="flex items-center gap-3 group bg-white p-3 pr-5 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-all">
                             <div
                                 class="w-10 h-10 rounded-full bg-zipzap-red text-white flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
@@ -154,8 +154,8 @@
                             </div>
                             <div>
                                 <p class="text-xs text-slate-500 font-medium">Hubungi Kami</p>
-                                <p class="font-bold text-slate-900 group-hover:text-zipzap-red transition-colors">0856 2785
-                                    299</p>
+                                <p class="font-bold text-slate-900 group-hover:text-zipzap-red transition-colors">0819 1137
+                                    7827</p>
                             </div>
                         </a>
 

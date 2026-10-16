@@ -157,7 +157,7 @@ Halaman beranda adalah titik masuk utama. Kelima entitas utama (`Organization`, 
       "name": "Konveksi Jakarta",
       "image": "https://konveksijakarta.co.id/storage/site-assets/logo-zipzap.png",
       "url": "https://konveksijakarta.co.id",
-      "telephone": "+6285183089573",
+      "telephone": "+6281911377827",
       "priceRange": "$$",
       "geo": {
         "@type": "GeoCoordinates",
