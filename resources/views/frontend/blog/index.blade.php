@@ -44,13 +44,13 @@
 @endpush
 
 @section('content')
-    <!-- Blog Hero Section & Search -->
-    <section class="bg-slate-50 pt-32 lg:pt-30 border-b border-slate-200 relative overflow-hidden">
+    <!-- Blog Hero Section & Search (Tinggi & Ruang Vertikal Sama Persis dengan Beranda) -->
+    <section class="relative w-full min-h-[85vh] lg:min-h-[750px] xl:min-h-[780px] flex items-center bg-slate-50 pt-28 pb-16 lg:py-32 border-b border-slate-200 overflow-hidden">
         <!-- Background Decor like About Us -->
         <div class="absolute inset-x-0 top-0 h-96 bg-gradient-to-b from-white to-transparent opacity-80 pointer-events-none">
         </div>
 
-        <div class="max-w-7xl mx-auto mb-10 px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="w-full max-w-[1536px] mx-auto px-6 sm:px-8 lg:px-12 xl:px-14 relative z-10">
             
             <div class="text-center max-w-3xl mx-auto mb-5">
                 <h1 class="text-base text-zipzap-red font-semibold tracking-wide uppercase">Blog & Edukasi</h1>

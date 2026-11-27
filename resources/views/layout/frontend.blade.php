@@ -116,11 +116,47 @@
     <link rel="preload" as="image" href="{{ isset($settings['hero_banner']) ? asset('storage/' . $settings['hero_banner']) : asset('storage/site-assets/sectioncore.webp') }}" fetchpriority="high">
     <link rel="preload" as="image" href="{{ asset('storage/logos/logo_dinavbar.webp') }}" fetchpriority="high">
 
+    <!-- Font Awesome Icons 6.5.1 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+
+    <!-- Tailwind CSS CDN Fallback / Tokens Configuration -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+            },
+            colors: {
+              brand: {
+                red: '#C8102E',
+                darkRed: '#9B0A21',
+                lightRed: '#FFF1F3',
+                softRed: '#FFE4E8',
+                dark: '#111827',
+                gray: '#4B5563',
+              },
+              'zipzap-red': '#C8102E',
+            },
+            boxShadow: {
+              'red-glow': '0 10px 35px -5px rgba(200, 16, 46, 0.25)',
+              'red-soft': '0 12px 30px -8px rgba(200, 16, 46, 0.14)',
+              'card': '0 10px 30px -10px rgba(17, 24, 39, 0.08)',
+            }
+          }
+        }
+      };
+    </script>
+
     <!-- Styles / Scripts -->
     @if (file_exists(public_path('build/manifest.json')) || file_exists(public_path('hot')))
         @vite(['resources/css/app.css', 'resources/js/app.js'])
-    @else
-        <script src="https://cdn.tailwindcss.com"></script>
     @endif
 
     <!-- AlpineJS -->
@@ -132,7 +168,7 @@
 
 <body class="font-sans antialiased bg-white text-slate-900">
     <!-- Navbar Component -->
-    <x-navbar />
+    <x-navbar :settings="$settings ?? []" />
 
     <!-- Main Content -->
     <main class="min-h-screen">
@@ -140,7 +176,7 @@
     </main>
 
     <!-- Footer Component -->
-    <x-footer />
+    <x-footer :settings="$settings ?? []" />
 
     @stack('js')
 

@@ -93,13 +93,13 @@
 @endpush
 
 @section('content')
-    <!-- Hero Section (BCA Style - Red Theme) -->
-     <section class="relative pt-24 pb-12 bg-slate-50 flex items-center overflow-hidden">
+    <!-- Hero Section (BCA Style - Red Theme - Tinggi & Ruang Vertikal Sama Persis dengan Beranda) -->
+     <section class="relative w-full min-h-[85vh] lg:min-h-[750px] xl:min-h-[780px] flex items-center bg-slate-50 overflow-hidden pt-28 pb-16 lg:py-32">
         <!-- Background Decor -->
         <div class="absolute top-0 right-0 w-1/2 h-full bg-white opacity-40 mix-blend-overlay z-0 pointer-events-none"></div>
         <div class="absolute -top-40 -left-40 w-96 h-96 bg-zipzap-red/10 rounded-full blur-3xl z-0"></div>
 
-        <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 z-10 mt-10 lg:mt-0">
+        <div class="w-full max-w-[1536px] mx-auto px-6 sm:px-8 lg:px-12 xl:px-14 z-10 mt-10 lg:mt-0">
             <!-- The Floating Hero Card -->
             <div class="relative w-full rounded-[2rem] lg:rounded-[3.5rem] overflow-hidden bg-gradient-to-br from-zipzap-red via-[#CC0000] to-[#800000] shadow-[0_20px_60px_-15px_rgba(220,38,38,0.5)]">
                 

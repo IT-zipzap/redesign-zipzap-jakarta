@@ -122,8 +122,8 @@
 @section('content')
 
 
-    <!-- Section 1: Hero -->
-    <section class="relative bg-white pt-32 pb-24 overflow-hidden"
+    <!-- Section 1: Hero (Tinggi & Ruang Vertikal Sama Persis dengan Beranda) -->
+    <section class="relative w-full min-h-[85vh] lg:min-h-[750px] xl:min-h-[780px] flex items-center bg-white overflow-hidden pt-28 pb-16 lg:py-32"
             x-data="{
                 showModal: false,
                 activeSource: '',
@@ -175,7 +175,7 @@
                 }
             }">
         <div class="absolute top-0 right-0 w-1/3 h-full bg-slate-50/50 -skew-x-12 translate-x-1/2"></div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="w-full max-w-[1536px] mx-auto px-6 sm:px-8 lg:px-12 xl:px-14 relative z-10">
             <div class="lg:grid lg:grid-cols-12 lg:gap-16 items-center">
                 <div class="lg:col-span-7">
                     <div

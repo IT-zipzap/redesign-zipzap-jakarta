@@ -72,7 +72,7 @@ class MarketingLandingController extends Controller
         $products    = $category ? $this->getActiveProducts($category->id) : collect();
         $contentData = $this->getLandingContent('polo');
 
-        return view('frontend.landingpage.poloshirt-custom-jakarta', compact('category', 'products', 'contentData'));
+        return view('frontend.product.polo-shirt', compact('category', 'products', 'contentData'));
     }
 
     /**
@@ -89,7 +89,7 @@ class MarketingLandingController extends Controller
         $products    = $category ? $this->getActiveProducts($category->id) : collect();
         $contentData = $this->getLandingContent('polo');
 
-        return view('frontend.landingpage.polo', compact('category', 'products', 'contentData'));
+        return view('frontend.product.polo-shirt', compact('category', 'products', 'contentData'));
     }
 
     /**
@@ -117,30 +117,18 @@ class MarketingLandingController extends Controller
     }
 
     /**
-     * Display the Kaos layanan page (uses frontend layout).
+     * Display the Kaos layanan page (redirects to product kaos).
      */
     public function layananKaos()
     {
-        $category = Category::where('slug', 'kaos')->firstOrFail();
-        $products  = $this->getActiveProducts($category->id);
-        $contentData = $this->getLandingContent('kaos');
-        $isLayanan = true;
-
-        return view('frontend.landingpage.kaos', compact('category', 'products', 'contentData', 'isLayanan'));
+        return redirect()->to('/kaos');
     }
 
     /**
-     * Display the Polo layanan page (uses frontend layout).
+     * Display the Polo layanan page (redirects to product polo-shirt).
      */
     public function layananPolo()
     {
-        $category = Category::where('slug', 'polo-shirt')->first()
-                    ?? Category::where('slug', 'polo')->first();
-
-        $products    = $category ? $this->getActiveProducts($category->id) : collect();
-        $contentData = $this->getLandingContent('polo');
-        $isLayanan = true;
-
-        return view('frontend.landingpage.polo', compact('category', 'products', 'contentData', 'isLayanan'));
+        return redirect()->to('/polo-shirt');
     }
 }

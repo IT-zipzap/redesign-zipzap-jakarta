@@ -217,6 +217,12 @@ Route::get('/terms-of-service', function () {
 
 // Dynamic Product Routes (Placed at the bottom to avoid route conflicts)
 Route::redirect('/kemeja', '/', 302);
+Route::redirect('/produk-kaos', '/kaos', 301);
+Route::redirect('/produk/kaos', '/kaos', 301);
+Route::redirect('/polo', '/polo-shirt', 301);
+Route::redirect('/produk-polo', '/polo-shirt', 301);
+Route::redirect('/produk/polo', '/polo-shirt', 301);
+Route::redirect('/produk/polo-shirt', '/polo-shirt', 301);
 
 Route::get('/{category}', [ProductController::class, 'index'])
     ->whereIn('category', ['kaos', 'polo-shirt'])
