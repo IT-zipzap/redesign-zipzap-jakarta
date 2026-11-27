@@ -41,6 +41,28 @@
         animation-play-state: paused;
     }
 
+    /* Infinite Seamless Gallery Marquee Bergerak ke Kiri + Pause & Spotlight on Hover */
+    .animate-gallery-marquee {
+        display: flex;
+        width: max-content;
+        animation: clientMarqueeLeft 42s linear infinite;
+        will-change: transform;
+    }
+
+    .animate-gallery-marquee:hover,
+    .animate-gallery-marquee:focus-within {
+        animation-play-state: paused;
+    }
+
+    .gallery-marquee-card {
+        transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .animate-gallery-marquee:hover .gallery-marquee-card:not(:hover) {
+        opacity: 0.62;
+        transform: scale(0.98);
+    }
+
     /* Bouncy Spring Pop Transition untuk Baju Terpilih */
     .hanger-pop-transition {
         transition: transform 0.38s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.3s ease, opacity 0.3s ease;
@@ -392,6 +414,7 @@
              ======================================================== -->
         <div x-show="activeModel !== null" 
              x-cloak
+             style="display: none;"
              x-transition:enter="transition ease-out duration-300"
              x-transition:enter-start="opacity-0"
              x-transition:enter-end="opacity-100"
@@ -504,105 +527,63 @@
                     </p>
                 </div>
 
-                <!-- Kolom Kanan: 3 Kartu Bahan (PE SOFT, COTTON COMBED, COTTON BAMBOO) Sesuai Gambar -->
+                <!-- Kolom Kanan: 3 Kartu Bahan (Putih Campur Merah Sesuai Polo Material) -->
+                @php
+                    $kaosMaterials = [
+                        [
+                            'title' => 'PE SOFT',
+                            'image' => 'storage/site-assets/kain-pe-soft.webp',
+                            'alt' => 'Tekstur Bahan PE Soft',
+                            'features' => ['Cepat kering', 'Tidak mudah kusut', 'Warna lebih awet'],
+                            'badge' => 'Cepat Kering',
+                        ],
+                        [
+                            'title' => 'COTTON COMBED',
+                            'image' => 'storage/site-assets/kain-cotton-combed.webp',
+                            'alt' => 'Tekstur Bahan Cotton Combed',
+                            'features' => ['Bahan 100% katun', 'Bahan nyaman dipakai', 'Menyerap keringat'],
+                            'badge' => '100% Katun',
+                        ],
+                        [
+                            'title' => 'COTTON BAMBOO',
+                            'image' => 'storage/site-assets/kain-cotton-bamboo.webp',
+                            'alt' => 'Tekstur Bahan Cotton Bamboo',
+                            'features' => ['Super lembut', 'Antibakteri alami', 'Bahan adem'],
+                            'badge' => 'Super Lembut',
+                        ],
+                    ];
+                @endphp
                 <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-3 gap-5 sm:gap-6">
-                    
-                    <!-- Kartu 1: PE SOFT -->
-                    <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-xl border border-gray-100 flex flex-col justify-between hover:-translate-y-2 hover:shadow-2xl hover:border-brand-red transition-all duration-300 group">
-                        <div>
-                            <!-- Foto Tekstur Kain Swirl Grey -->
-                            <div class="w-full aspect-[4/3] rounded-2xl overflow-hidden mb-5 bg-slate-100 shadow-inner">
-                                <img src="{{ asset('storage/site-assets/kain-pe-soft.webp') }}" 
-                                     alt="Tekstur Bahan PE Soft" 
-                                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                                     loading="lazy">
-                            </div>
-                            <!-- Judul Bahan -->
-                            <h3 class="text-base sm:text-lg font-extrabold text-gray-900 tracking-tight mb-4">
-                                PE SOFT
-                            </h3>
-                            <!-- 3 Checklist Sesuai Gambar -->
-                            <ul class="space-y-2.5 text-xs sm:text-sm text-gray-700 font-medium">
-                                <li class="flex items-center gap-2.5">
-                                    <i class="fa-solid fa-check text-brand-red text-sm shrink-0"></i>
-                                    <span>Cepat kering</span>
-                                </li>
-                                <li class="flex items-center gap-2.5">
-                                    <i class="fa-solid fa-check text-brand-red text-sm shrink-0"></i>
-                                    <span>Tidak mudah kusut</span>
-                                </li>
-                                <li class="flex items-center gap-2.5">
-                                    <i class="fa-solid fa-check text-brand-red text-sm shrink-0"></i>
-                                    <span>Warna lebih awet</span>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
+                    @foreach($kaosMaterials as $material)
+                        <div class="relative overflow-hidden bg-gradient-to-b from-white via-white to-red-50/70 rounded-3xl p-5 sm:p-6 pt-6 border border-red-200/80 shadow-xl flex flex-col justify-between hover:-translate-y-1.5 hover:border-brand-red hover:shadow-red-glow transition-all duration-300 group">
+                            <!-- Aksen Strip Merah Atas -->
+                            <div class="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-brand-red via-red-500 to-brand-darkRed"></div>
 
-                    <!-- Kartu 2: COTTON COMBED -->
-                    <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-xl border border-gray-100 flex flex-col justify-between hover:-translate-y-2 hover:shadow-2xl hover:border-brand-red transition-all duration-300 group">
-                        <div>
-                            <!-- Foto Tekstur Kain Swirl Off-White / Cream -->
-                            <div class="w-full aspect-[4/3] rounded-2xl overflow-hidden mb-5 bg-slate-100 shadow-inner">
-                                <img src="{{ asset('storage/site-assets/kain-cotton-combed.webp') }}" 
-                                     alt="Tekstur Bahan Cotton Combed" 
-                                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                                     loading="lazy">
+                            <div>
+                                <div class="w-full aspect-[4/3] rounded-2xl overflow-hidden mb-5 bg-red-50/60 border border-red-100 shadow-inner">
+                                    <img src="{{ asset($material['image']) }}"
+                                         alt="{{ $material['alt'] }}"
+                                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                         loading="lazy">
+                                </div>
+                                <h3 class="text-base sm:text-lg font-extrabold text-gray-900 group-hover:text-brand-red transition-colors tracking-tight mb-3.5">
+                                    {{ $material['title'] }}
+                                </h3>
+                                <ul class="space-y-2.5 text-xs sm:text-sm text-gray-700 font-medium mb-5">
+                                    @foreach($material['features'] as $feature)
+                                        <li class="flex items-center gap-2.5">
+                                            <i class="fa-solid fa-check text-brand-red text-sm shrink-0"></i>
+                                            <span>{{ $feature }}</span>
+                                        </li>
+                                    @endforeach
+                                </ul>
                             </div>
-                            <!-- Judul Bahan -->
-                            <h3 class="text-base sm:text-lg font-extrabold text-gray-900 tracking-tight mb-4">
-                                COTTON COMBED
-                            </h3>
-                            <!-- 3 Checklist Sesuai Gambar -->
-                            <ul class="space-y-2.5 text-xs sm:text-sm text-gray-700 font-medium">
-                                <li class="flex items-center gap-2.5">
-                                    <i class="fa-solid fa-check text-brand-red text-sm shrink-0"></i>
-                                    <span>Bahan 100% katun</span>
-                                </li>
-                                <li class="flex items-center gap-2.5">
-                                    <i class="fa-solid fa-check text-brand-red text-sm shrink-0"></i>
-                                    <span>Bahan nyaman dipakai</span>
-                                </li>
-                                <li class="flex items-center gap-2.5">
-                                    <i class="fa-solid fa-check text-brand-red text-sm shrink-0"></i>
-                                    <span>Menyerap keringat</span>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
 
-                    <!-- Kartu 3: COTTON BAMBOO -->
-                    <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-xl border border-gray-100 flex flex-col justify-between hover:-translate-y-2 hover:shadow-2xl hover:border-brand-red transition-all duration-300 group">
-                        <div>
-                            <!-- Foto Tekstur Kain Swirl Sage Green -->
-                            <div class="w-full aspect-[4/3] rounded-2xl overflow-hidden mb-5 bg-slate-100 shadow-inner">
-                                <img src="{{ asset('storage/site-assets/kain-cotton-bamboo.webp') }}" 
-                                     alt="Tekstur Bahan Cotton Bamboo" 
-                                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                                     loading="lazy">
-                            </div>
-                            <!-- Judul Bahan -->
-                            <h3 class="text-base sm:text-lg font-extrabold text-gray-900 tracking-tight mb-4">
-                                COTTON BAMBOO
-                            </h3>
-                            <!-- 3 Checklist Sesuai Gambar -->
-                            <ul class="space-y-2.5 text-xs sm:text-sm text-gray-700 font-medium">
-                                <li class="flex items-center gap-2.5">
-                                    <i class="fa-solid fa-check text-brand-red text-sm shrink-0"></i>
-                                    <span>Super lembut</span>
-                                </li>
-                                <li class="flex items-center gap-2.5">
-                                    <i class="fa-solid fa-check text-brand-red text-sm shrink-0"></i>
-                                    <span>Antibakteri alami</span>
-                                </li>
-                                <li class="flex items-center gap-2.5">
-                                    <i class="fa-solid fa-check text-brand-red text-sm shrink-0"></i>
-                                    <span>Bahan adem</span>
-                                </li>
-                            </ul>
+                            <span class="inline-flex items-center gap-1.5 w-fit px-3 py-1 rounded-full bg-brand-red text-white text-[10px] font-bold uppercase tracking-wider shadow-sm">
+                                {{ $material['badge'] }}
+                            </span>
                         </div>
-                    </div>
-
+                    @endforeach
                 </div>
 
             </div>
@@ -701,7 +682,47 @@
     <!-- ========================================================
          SECTION 5: GALERI HASIL PRODUKSI (HITAM CAMPUR MERAH)
          ======================================================== -->
-    <section class="py-12 lg:py-16 relative overflow-hidden text-white"
+    @php
+        $clientGalleries = [
+            [
+                'image' => asset('storage/galleries/akunls7kpz80O2YnGVGtF0ZDLsDAlg8GxX29FxJT.jpg'),
+                'title' => 'Hijrah Food Group',
+                'subtitle' => 'Employee Gathering — Talaga Cikeas, Bogor',
+                'category' => 'Employee Gathering',
+            ],
+            [
+                'image' => asset('storage/galleries/eUQkngigrS9qtDg0ux4oxMEg3CajOmyhcMieaXlJ.jpg'),
+                'title' => 'Zeodda Indonesia',
+                'subtitle' => 'Corporate Gathering 2025 — Carita Anyer',
+                'category' => 'Corporate Gathering',
+            ],
+            [
+                'image' => asset('storage/galleries/sjnIXqBwQEer2w91aC3fCIlENfkWEYknvkoqGjqB.jpg'),
+                'title' => 'Biro Perekonomian & SDA Setda DIY',
+                'subtitle' => '13th Anniversary — Kaos Kombinasi Custom',
+                'category' => 'Anniversary Event',
+            ],
+            [
+                'image' => asset('storage/galleries/8o9sV4gCzTRxAN4wCK2mBgRCIVMQ9kO4B9tarbkJ.jpg'),
+                'title' => 'PT Wijaya Karya (Persero) Tbk',
+                'subtitle' => 'Dirgahayu ke-64 — Seragam Tim Operasional',
+                'category' => 'BUMN / Korporat',
+            ],
+            [
+                'image' => asset('storage/galleries/5fRriBxusM6uZ770d8EHBTSkE8BWyGYNvYaHHZnh.jpg'),
+                'title' => 'PT IAPMO Group Indonesia',
+                'subtitle' => 'Seragam Kerja Tim Testing & Inspection',
+                'category' => 'Corporate Team',
+            ],
+            [
+                'image' => asset('storage/galleries/L2DpYOdUaowmHbBJ7eXeUAnEbV0h1BalzVXvz0l2.jpg'),
+                'title' => 'Corporate Outing & Community',
+                'subtitle' => 'Kaos Event Outdoor — Cotton Combed Premium',
+                'category' => 'Outdoor Outing',
+            ],
+        ];
+    @endphp
+    <section id="galeri-klien" class="py-14 lg:py-20 relative overflow-hidden text-white"
              style="background: radial-gradient(circle at 50% 35%, rgba(220, 38, 38, 0.22) 0%, rgba(10, 10, 10, 0.98) 70%), #0a0a0a;">
         
         <!-- Ambient Red Glow Spheres (Latar Belakang Hitam Campur Merah Elegan) -->
@@ -712,57 +733,172 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             
             <!-- Header Galeri -->
-            <div class="text-center max-w-3xl mx-auto mb-8 lg:mb-10">
-                <span class="inline-block px-4 py-1 rounded-full bg-red-500/15 border border-red-500/30 text-red-400 text-xs font-extrabold tracking-wider uppercase mb-3 shadow-sm">
+            <div class="text-center max-w-3xl mx-auto mb-10 lg:mb-12">
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-red-500/15 border border-red-500/30 text-red-400 text-xs font-extrabold tracking-wider uppercase mb-3 shadow-sm">
+                    <span class="w-1.5 h-1.5 rounded-full bg-brand-red animate-pulse"></span>
                     GALERI KLIEN
                 </span>
                 <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">
-                    Beberapa Hasil Produksi Kami
+                    Dokumentasi <span class="text-brand-red">Hasil Produksi Kami</span>
                 </h2>
-                <div class="mt-4 h-1 w-20 bg-brand-red mx-auto rounded-full"></div>
-            </div>
-
-            <!-- Grid 5 Kolom Foto Portofolio Kaos Klien -->
-            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-6">
-                
-                <div class="rounded-2xl overflow-hidden border border-white/10 shadow-xl hover:border-brand-red hover:shadow-red-900/30 transition-all duration-300 group aspect-[4/5] bg-neutral-900 relative">
-                    <img src="{{ asset('storage/site-assets/kaos acara matari.webp') }}" alt="Kaos Acara Matari" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/25 to-transparent opacity-90 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                        <span class="text-xs font-bold text-white tracking-wide">Kaos Acara Matari</span>
-                    </div>
-                </div>
-
-                <div class="rounded-2xl overflow-hidden border border-white/10 shadow-xl hover:border-brand-red hover:shadow-red-900/30 transition-all duration-300 group aspect-[4/5] bg-neutral-900 relative">
-                    <img src="{{ asset('storage/site-assets/kaos event jict.webp') }}" alt="Kaos Event JICT" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/25 to-transparent opacity-90 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                        <span class="text-xs font-bold text-white tracking-wide">Kaos Event JICT</span>
-                    </div>
-                </div>
-
-                <div class="rounded-2xl overflow-hidden border border-white/10 shadow-xl hover:border-brand-red hover:shadow-red-900/30 transition-all duration-300 group aspect-[4/5] bg-neutral-900 relative">
-                    <img src="{{ asset('storage/site-assets/kaos gathering labiru tour.webp') }}" alt="Kaos Gathering Labiru Tour" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/25 to-transparent opacity-90 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                        <span class="text-xs font-bold text-white tracking-wide">Kaos Gathering Labiru Tour</span>
-                    </div>
-                </div>
-
-                <div class="rounded-2xl overflow-hidden border border-white/10 shadow-xl hover:border-brand-red hover:shadow-red-900/30 transition-all duration-300 group aspect-[4/5] bg-neutral-900 relative">
-                    <img src="{{ asset('storage/site-assets/kaos merchandise rapid tyres.webp') }}" alt="Kaos Merchandise Rapid Tyres" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/25 to-transparent opacity-90 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                        <span class="text-xs font-bold text-white tracking-wide">Kaos Merchandise Rapid Tyres</span>
-                    </div>
-                </div>
-
-                <div class="rounded-2xl overflow-hidden border border-white/10 shadow-xl hover:border-brand-red hover:shadow-red-900/30 transition-all duration-300 group aspect-[4/5] bg-neutral-900 relative col-span-2 sm:col-span-1">
-                    <img src="{{ asset('storage/site-assets/zipzap produksi kaos custom.jpeg') }}" alt="Kaos Produksi Zipzap Garment" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/25 to-transparent opacity-90 group-hover:opacity-100 transition-opacity flex items-end p-4">
-                        <span class="text-xs font-bold text-white tracking-wide">Produksi Kaos Zipzap</span>
-                    </div>
-                </div>
-
+                <div class="mt-4 h-1.5 w-24 bg-gradient-to-r from-transparent via-brand-red to-transparent mx-auto rounded-full"></div>
+                <p class="mt-4 text-sm sm:text-base text-gray-300 leading-relaxed">
+                    Dipercaya oleh perusahaan BUMN, swasta nasional, instansi pemerintahan, hingga acara gathering berskala ratusan hingga ribuan peserta.
+                </p>
             </div>
 
         </div>
+
+        <!-- Infinite Seamless Marquee Slider Foto Klien (Bergeser ke Kiri, Berhenti Saat Hover) -->
+        <div class="relative w-full overflow-hidden z-10 py-3">
+            <!-- Gradient Edge Fade Kiri & Kanan -->
+            <div class="pointer-events-none absolute inset-y-0 left-0 w-12 sm:w-28 lg:w-40 bg-gradient-to-r from-[#0a0a0a] via-[#0a0a0a]/75 to-transparent z-20"></div>
+            <div class="pointer-events-none absolute inset-y-0 right-0 w-12 sm:w-28 lg:w-40 bg-gradient-to-l from-[#0a0a0a] via-[#0a0a0a]/75 to-transparent z-20"></div>
+
+            <div class="animate-gallery-marquee items-stretch">
+                @for($loopSet = 0; $loopSet < 2; $loopSet++)
+                    <div class="flex items-stretch gap-5 sm:gap-6 shrink-0 pr-5 sm:pr-6" @if($loopSet === 1) aria-hidden="true" @endif>
+                        @foreach($clientGalleries as $index => $gallery)
+                            <button type="button"
+                                    onclick="openGalleryLightbox({{ $index }})"
+                                    @if($loopSet === 1) tabindex="-1" @endif
+                                    class="gallery-marquee-card group w-[290px] sm:w-[360px] lg:w-[410px] shrink-0 text-left rounded-3xl p-2.5 bg-white/[0.04] backdrop-blur-md border border-white/10 shadow-2xl hover:border-brand-red hover:bg-white/[0.08] hover:shadow-[0_20px_50px_-12px_rgba(200,16,46,0.55)] hover:-translate-y-1.5 hover:scale-[1.02] relative cursor-pointer focus:outline-none focus:ring-2 focus:ring-brand-red flex flex-col">
+                                
+                                <!-- Frame Foto Landscape 16:10 Utuh Tanpa Terpotong -->
+                                <div class="relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-neutral-950">
+                                    <img src="{{ $gallery['image'] }}"
+                                         alt="{{ $gallery['title'] }} - {{ $gallery['subtitle'] }}"
+                                         class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                                         loading="lazy"
+                                         decoding="async">
+
+                                    <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-black/20"></div>
+
+                                    <!-- Badge Kategori di Kiri Atas -->
+                                    <span class="absolute top-3 left-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-black/70 backdrop-blur-md border border-white/15 text-[10px] sm:text-[11px] font-bold text-white tracking-wide">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span>
+                                        {{ $gallery['category'] }}
+                                    </span>
+
+                                    <!-- Ikon Zoom Hint di Kanan Atas -->
+                                    <span class="absolute top-3 right-3 w-8 h-8 rounded-full bg-black/60 backdrop-blur-md border border-white/15 text-white/85 group-hover:bg-brand-red group-hover:border-brand-red group-hover:text-white flex items-center justify-center transition-all">
+                                        <i class="fa-solid fa-expand text-xs"></i>
+                                    </span>
+                                </div>
+
+                                <!-- Info Klien di Bawah Foto agar Wajah Tim Tidak Tertutup -->
+                                <div class="px-2.5 pt-3 pb-1.5 flex items-center justify-between gap-3">
+                                    <div class="min-w-0">
+                                        <h3 class="text-sm sm:text-base font-extrabold text-white leading-snug truncate group-hover:text-red-300 transition-colors">
+                                            {{ $gallery['title'] }}
+                                        </h3>
+                                        <p class="text-[11px] sm:text-xs text-gray-400 mt-0.5 truncate">
+                                            {{ $gallery['subtitle'] }}
+                                        </p>
+                                    </div>
+                                    <span class="w-8 h-8 rounded-xl bg-white/5 border border-white/10 text-gray-300 group-hover:bg-brand-red group-hover:border-brand-red group-hover:text-white flex items-center justify-center shrink-0 transition-colors">
+                                        <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+                                    </span>
+                                </div>
+                            </button>
+                        @endforeach
+                    </div>
+                @endfor
+            </div>
+        </div>
+
+        <!-- Hint Interaksi di Bawah Slider -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 mt-6 flex justify-center">
+            <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-[11px] sm:text-xs font-medium text-gray-300">
+                <i class="fa-solid fa-hand-pointer text-brand-red text-xs"></i>
+                <span>Arahkan kursor ke foto untuk berhenti &bull; Klik foto untuk tampilan penuh</span>
+            </div>
+        </div>
+
+        <!-- Modal Lightbox Preview Foto Galeri -->
+        <div id="gallery-lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-label="Preview Galeri Klien">
+            <div class="relative max-w-4xl w-full bg-neutral-900 rounded-3xl overflow-hidden border border-white/15 shadow-2xl">
+                <button type="button" onclick="closeGalleryLightbox()" aria-label="Tutup Preview" class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-black/70 hover:bg-brand-red text-white border border-white/20 flex items-center justify-center transition-colors cursor-pointer">
+                    <i class="fa-solid fa-xmark text-base"></i>
+                </button>
+
+                <button type="button" onclick="navigateGalleryLightbox(-1)" aria-label="Foto Sebelumnya" class="absolute left-3 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-black/65 hover:bg-brand-red text-white border border-white/20 flex items-center justify-center transition-colors cursor-pointer">
+                    <i class="fa-solid fa-chevron-left text-sm"></i>
+                </button>
+                <button type="button" onclick="navigateGalleryLightbox(1)" aria-label="Foto Berikutnya" class="absolute right-3 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-black/65 hover:bg-brand-red text-white border border-white/20 flex items-center justify-center transition-colors cursor-pointer">
+                    <i class="fa-solid fa-chevron-right text-sm"></i>
+                </button>
+
+                <div class="bg-black flex items-center justify-center max-h-[75vh] overflow-hidden">
+                    <img id="lightbox-img" src="" alt="" class="w-full max-h-[75vh] object-contain">
+                </div>
+
+                <div class="p-4 sm:p-5 bg-neutral-950 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <div>
+                        <span id="lightbox-category" class="inline-block text-[10px] font-extrabold uppercase tracking-wider text-red-400"></span>
+                        <h3 id="lightbox-title" class="text-base sm:text-lg font-extrabold text-white"></h3>
+                        <p id="lightbox-subtitle" class="text-xs sm:text-sm text-gray-400"></p>
+                    </div>
+                    <span id="lightbox-counter" class="text-xs font-bold text-gray-400 shrink-0"></span>
+                </div>
+            </div>
+        </div>
+
+        <script>
+            (function () {
+                const galleryItems = @json($clientGalleries);
+                const modal = document.getElementById('gallery-lightbox');
+                const imgEl = document.getElementById('lightbox-img');
+                const catEl = document.getElementById('lightbox-category');
+                const titleEl = document.getElementById('lightbox-title');
+                const subEl = document.getElementById('lightbox-subtitle');
+                const counterEl = document.getElementById('lightbox-counter');
+                let currentIdx = 0;
+
+                function renderLightbox(idx) {
+                    const item = galleryItems[idx];
+                    if (!item) return;
+                    currentIdx = idx;
+                    imgEl.src = item.image;
+                    imgEl.alt = item.title + ' - ' + item.subtitle;
+                    catEl.textContent = item.category;
+                    titleEl.textContent = item.title;
+                    subEl.textContent = item.subtitle;
+                    counterEl.textContent = `${idx + 1} / ${galleryItems.length}`;
+                }
+
+                window.openGalleryLightbox = function (idx) {
+                    renderLightbox(idx);
+                    modal.classList.remove('hidden');
+                    modal.classList.add('flex');
+                    document.body.style.overflow = 'hidden';
+                };
+
+                window.closeGalleryLightbox = function () {
+                    modal.classList.add('hidden');
+                    modal.classList.remove('flex');
+                    document.body.style.overflow = '';
+                };
+
+                window.navigateGalleryLightbox = function (dir) {
+                    const nextIdx = (currentIdx + dir + galleryItems.length) % galleryItems.length;
+                    renderLightbox(nextIdx);
+                };
+
+                if (modal) {
+                    modal.addEventListener('click', (e) => {
+                        if (e.target === modal) window.closeGalleryLightbox();
+                    });
+                }
+
+                document.addEventListener('keydown', (e) => {
+                    if (!modal || modal.classList.contains('hidden')) return;
+                    if (e.key === 'Escape') window.closeGalleryLightbox();
+                    if (e.key === 'ArrowLeft') window.navigateGalleryLightbox(-1);
+                    if (e.key === 'ArrowRight') window.navigateGalleryLightbox(1);
+                });
+            })();
+        </script>
     </section>
 
 
@@ -819,46 +955,49 @@
                     </a>
                 </div>
 
-                <!-- Paket 2: Paket Komandan (KARTU PUTIH POPULER / BEST SELLER MENONJOL) -->
-                <div class="bg-white rounded-3xl p-8 text-gray-900 shadow-2xl relative transform lg:-translate-y-4 border-2 border-brand-red flex flex-col justify-between">
+                <!-- Paket 2: Paket Komandan (KARTU MERAH POPULER / BEST SELLER MENONJOL) -->
+                <div class="bg-gradient-to-br from-red-600 via-brand-red to-red-900 rounded-3xl p-8 text-white relative transform lg:-translate-y-4 border-2 border-red-400/70 flex flex-col justify-between shadow-[0_25px_60px_-15px_rgba(200,16,46,0.55)]">
+                    <!-- Subtle Highlight Overlay -->
+                    <div class="absolute inset-0 rounded-3xl bg-gradient-to-t from-black/25 via-transparent to-white/10 pointer-events-none"></div>
+
                     <!-- Badge Populer -->
-                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-brand-red text-white text-[11px] font-extrabold uppercase tracking-widest px-4 py-1 rounded-full shadow-lg">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 whitespace-nowrap bg-white text-brand-red border-2 border-brand-red text-[11px] font-extrabold uppercase tracking-widest px-4 py-1 rounded-full shadow-lg z-10">
                         BEST SELLER / POPULER
                     </div>
 
-                    <div>
-                        <div class="text-xs font-bold text-brand-red uppercase tracking-widest mb-2 mt-1">Paket Komandan</div>
+                    <div class="relative z-10">
+                        <div class="text-xs font-extrabold text-red-100 uppercase tracking-widest mb-2 mt-1">Paket Komandan</div>
                         <div class="flex items-baseline gap-1 mb-6">
-                            <span class="text-3xl sm:text-4xl font-extrabold text-gray-900">Rp 79.000</span>
-                            <span class="text-xs text-gray-500">/ pcs</span>
+                            <span class="text-3xl sm:text-4xl font-extrabold text-white">Rp 79.000</span>
+                            <span class="text-xs text-red-100/80">/ pcs</span>
                         </div>
-                        <p class="text-xs text-gray-600 mb-6">Pilihan paling direkomendasikan untuk seragam kantor, event premium, &amp; merchandise eksklusif.</p>
+                        <p class="text-xs text-red-50/90 mb-6 font-medium">Pilihan paling direkomendasikan untuk seragam kantor, event premium, &amp; merchandise eksklusif.</p>
                         
-                        <div class="space-y-3.5 text-xs text-gray-700 border-t border-gray-100 pt-6">
+                        <div class="space-y-3.5 text-xs text-white border-t border-white/25 pt-6">
                             <div class="flex items-center gap-2.5">
-                                <i class="fa-solid fa-circle-check text-brand-red text-sm"></i>
+                                <i class="fa-solid fa-circle-check text-white text-sm"></i>
                                 <span class="font-bold">Bahan Cotton Combed 24s Premium</span>
                             </div>
                             <div class="flex items-center gap-2.5">
-                                <i class="fa-solid fa-circle-check text-brand-red text-sm"></i>
+                                <i class="fa-solid fa-circle-check text-white text-sm"></i>
                                 <span class="font-bold">Sablon DTF Full Color / Plastisol HD</span>
                             </div>
                             <div class="flex items-center gap-2.5">
-                                <i class="fa-solid fa-circle-check text-brand-red text-sm"></i>
+                                <i class="fa-solid fa-circle-check text-white text-sm"></i>
                                 <span>Free Digital Proofing &amp; Approval Sample</span>
                             </div>
                             <div class="flex items-center gap-2.5">
-                                <i class="fa-solid fa-circle-check text-brand-red text-sm"></i>
+                                <i class="fa-solid fa-circle-check text-white text-sm"></i>
                                 <span>Free Polybag Satuan &amp; Sorting Size</span>
                             </div>
                             <div class="flex items-center gap-2.5">
-                                <i class="fa-solid fa-circle-check text-brand-red text-sm"></i>
-                                <span class="font-bold text-brand-red">Garansi Tepat Waktu 100%</span>
+                                <i class="fa-solid fa-circle-check text-white text-sm"></i>
+                                <span class="font-extrabold text-white">Garansi Tepat Waktu 100%</span>
                             </div>
                         </div>
                     </div>
 
-                    <a href="{{ $waUrl }}" target="_blank" rel="noopener noreferrer" class="mt-8 block w-full py-4 rounded-xl bg-brand-red hover:bg-red-700 text-white font-extrabold text-center text-xs tracking-wider uppercase shadow-red-glow transition-all">
+                    <a href="{{ $waUrl }}" target="_blank" rel="noopener noreferrer" class="relative z-10 mt-8 block w-full py-4 rounded-xl bg-white hover:bg-red-50 text-brand-red font-extrabold text-center text-xs tracking-wider uppercase shadow-xl transition-all transform hover:-translate-y-0.5">
                         Pesan Paket Komandan Sekarang
                     </a>
                 </div>
@@ -906,79 +1045,109 @@
     <!-- ========================================================
          SECTION 7: ALUR PRODUKSI TERSTRUKTUR (BG-SLATE-50)
          ======================================================== -->
-    <section class="py-12 lg:py-16 bg-slate-50 relative overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-8 lg:mb-10">
-                <span class="inline-block px-3.5 py-1 rounded-full bg-red-100/80 text-brand-red text-xs font-extrabold tracking-wider uppercase mb-3">
+    @php
+        $productionSteps = [
+            [
+                'num' => '01',
+                'icon' => 'fa-comments',
+                'title' => 'Konsultasi',
+                'desc' => 'Diskusi spesifikasi model, jumlah pesanan, pemilihan kain, & estimasi timeline pengiriman.',
+                'output' => 'Gratis Konsultasi & Mockup',
+                'highlight' => false,
+            ],
+            [
+                'num' => '02',
+                'icon' => 'fa-swatchbook',
+                'title' => 'Sampel & Penawaran',
+                'desc' => 'Pemberian mockup digital / proofing fisik sampel kain dan invoice penawaran resmi transparan.',
+                'output' => 'Sample & Quotation Resmi',
+                'highlight' => false,
+            ],
+            [
+                'num' => '03',
+                'icon' => 'fa-gears',
+                'title' => 'Produksi & QC',
+                'desc' => 'Proses potong kain presisi, sablon/bordir, jahit rapi, serta quality control berlapis setiap helai.',
+                'output' => 'QC Berlapis Setiap Unit',
+                'highlight' => false,
+            ],
+            [
+                'num' => '04',
+                'icon' => 'fa-box-open',
+                'title' => 'Packing & Distribusi',
+                'desc' => 'Penyetrikaan uap, pelipatan rapi, polybag individual tebal, & pengelompokan ukuran tertata.',
+                'output' => 'Polybag & Sorting Ukuran',
+                'highlight' => false,
+            ],
+            [
+                'num' => '05',
+                'icon' => 'fa-truck-fast',
+                'title' => 'Pengiriman',
+                'desc' => 'Ekspedisi rekanan terpercaya menjamin pesanan tiba tepat waktu di lokasi Anda se-Indonesia.',
+                'output' => 'Garansi Tepat Waktu',
+                'highlight' => true,
+            ],
+        ];
+    @endphp
+    <section class="py-14 lg:py-20 bg-gradient-to-b from-slate-50 via-white to-slate-50 relative overflow-hidden border-t border-gray-100">
+        <!-- Dekorasi Background Halus -->
+        <div class="pointer-events-none absolute inset-0 opacity-45" style="background-image: radial-gradient(#cbd5e1 1px, transparent 1px); background-size: 24px 24px;"></div>
+        <div class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[560px] h-[220px] bg-red-500/10 blur-3xl rounded-full"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-10 lg:mb-14">
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-lightRed border border-red-200/80 text-brand-red text-xs font-extrabold tracking-wider uppercase mb-3.5 shadow-xs">
+                    <span class="w-1.5 h-1.5 rounded-full bg-brand-red animate-pulse"></span>
                     ALUR PRODUKSI TERSTRUKTUR
                 </span>
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight">
-                    Alur Produksi Terstruktur, <br>Hasil Lebih Terjamin
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight leading-tight">
+                    Alur Produksi Terstruktur, <br><span class="text-brand-red">Hasil Lebih Terjamin</span>
                 </h2>
-                <div class="mt-4 h-1 w-20 bg-brand-red mx-auto rounded-full"></div>
+                <div class="mt-4 h-1.5 w-24 bg-gradient-to-r from-transparent via-brand-red to-transparent mx-auto rounded-full"></div>
             </div>
-            <!-- 5 Langkah Alur Produksi Horizontal -->
+
+            <!-- 5 Langkah Alur Produksi Terhubung -->
             <div class="relative">
-                <!-- Connecting Line Desktop -->
-                <div class="hidden lg:block absolute top-1/2 left-10 right-10 h-1 bg-gray-200 -translate-y-6 z-0"></div>
+                <!-- Garis Penghubung Gradien Desktop -->
+                <div class="hidden lg:block absolute top-[46px] left-[10%] right-[10%] h-0.5 bg-gradient-to-r from-red-200 via-brand-red/50 to-brand-red z-0"></div>
 
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 relative z-10">
-                    
-                    <!-- Langkah 1 -->
-                    <div class="bg-white rounded-2xl p-6 text-center border border-gray-100 shadow-sm hover:shadow-lg transition-all group">
-                        <div class="w-12 h-12 rounded-full bg-brand-red text-white font-extrabold text-sm flex items-center justify-center mx-auto mb-4 shadow-md group-hover:scale-110 transition-transform">
-                            01
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 sm:gap-6 relative z-10">
+                    @foreach($productionSteps as $step)
+                        <div class="group relative rounded-3xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 {{ $step['highlight'] ? 'bg-gradient-to-br from-brand-red via-brand-darkRed to-neutral-950 text-white border border-red-400/40 shadow-red-glow' : 'bg-white text-gray-900 border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200' }}">
+                            <!-- Bar Aksen Atas -->
+                            <div class="h-1.5 w-full {{ $step['highlight'] ? 'bg-gradient-to-r from-white/70 via-red-200 to-transparent' : 'bg-gradient-to-r from-brand-red via-red-500 to-brand-darkRed' }}"></div>
+
+                            <!-- Watermark Angka di Pojok Kanan Atas -->
+                            <span class="pointer-events-none absolute top-4 right-4 text-5xl font-black select-none leading-none transition-colors {{ $step['highlight'] ? 'text-white/15' : 'text-slate-100 group-hover:text-red-100/80' }}">
+                                {{ $step['num'] }}
+                            </span>
+
+                            <div class="relative p-5 sm:p-6 flex-1 flex flex-col justify-between">
+                                <div>
+                                    <div class="flex items-center justify-between gap-2 mb-4">
+                                        <div class="w-12 h-12 rounded-2xl flex items-center justify-center text-lg shadow-sm group-hover:scale-110 transition-transform {{ $step['highlight'] ? 'bg-white text-brand-red shadow-lg' : 'bg-gradient-to-br from-brand-red to-brand-darkRed text-white shadow-red-soft' }}">
+                                            <i class="fa-solid {{ $step['icon'] }}"></i>
+                                        </div>
+                                        <span class="px-2.5 py-1 rounded-full text-[10px] font-extrabold uppercase tracking-wider {{ $step['highlight'] ? 'bg-white/15 text-white border border-white/20' : 'bg-brand-lightRed text-brand-red border border-red-100' }}">
+                                            Tahap {{ $step['num'] }}
+                                        </span>
+                                    </div>
+
+                                    <h4 class="text-base sm:text-lg font-extrabold mb-2 leading-snug transition-colors {{ $step['highlight'] ? 'text-white' : 'text-gray-900 group-hover:text-brand-red' }}">
+                                        {{ $step['title'] }}
+                                    </h4>
+                                    <p class="text-xs leading-relaxed {{ $step['highlight'] ? 'text-red-100' : 'text-gray-600' }}">
+                                        {{ $step['desc'] }}
+                                    </p>
+                                </div>
+
+                                <div class="mt-5 pt-3.5 border-t flex items-center gap-2 text-[11px] font-bold {{ $step['highlight'] ? 'border-white/20 text-white' : 'border-gray-100 text-gray-700' }}">
+                                    <i class="fa-solid fa-circle-check {{ $step['highlight'] ? 'text-red-200' : 'text-brand-red' }} shrink-0"></i>
+                                    <span>{{ $step['output'] }}</span>
+                                </div>
+                            </div>
                         </div>
-                        <h4 class="text-base font-bold text-gray-900 mb-2">Konsultasi</h4>
-                        <p class="text-xs text-gray-500 leading-relaxed">
-                            Diskusi spesifikasi model, jumlah pesanan, pemilihan kain, &amp; estimasi timeline pengiriman.
-                        </p>
-                    </div>
-
-                    <!-- Langkah 2 -->
-                    <div class="bg-white rounded-2xl p-6 text-center border border-gray-100 shadow-sm hover:shadow-lg transition-all group">
-                        <div class="w-12 h-12 rounded-full bg-brand-red text-white font-extrabold text-sm flex items-center justify-center mx-auto mb-4 shadow-md group-hover:scale-110 transition-transform">
-                            02
-                        </div>
-                        <h4 class="text-base font-bold text-gray-900 mb-2">Sampel &amp; Penawaran</h4>
-                        <p class="text-xs text-gray-500 leading-relaxed">
-                            Pemberian mockup digital / proofing fisik sampel kain dan invoice penawaran resmi transparan.
-                        </p>
-                    </div>
-
-                    <!-- Langkah 3 -->
-                    <div class="bg-white rounded-2xl p-6 text-center border border-gray-100 shadow-sm hover:shadow-lg transition-all group">
-                        <div class="w-12 h-12 rounded-full bg-brand-red text-white font-extrabold text-sm flex items-center justify-center mx-auto mb-4 shadow-md group-hover:scale-110 transition-transform">
-                            03
-                        </div>
-                        <h4 class="text-base font-bold text-gray-900 mb-2">Produksi &amp; QC</h4>
-                        <p class="text-xs text-gray-500 leading-relaxed">
-                            Proses potong kain presisi, sablon/bordir, jahit rapi, serta quality control berlapis setiap helai.
-                        </p>
-                    </div>
-
-                    <!-- Langkah 4 -->
-                    <div class="bg-white rounded-2xl p-6 text-center border border-gray-100 shadow-sm hover:shadow-lg transition-all group">
-                        <div class="w-12 h-12 rounded-full bg-brand-red text-white font-extrabold text-sm flex items-center justify-center mx-auto mb-4 shadow-md group-hover:scale-110 transition-transform">
-                            04
-                        </div>
-                        <h4 class="text-base font-bold text-gray-900 mb-2">Packing &amp; Distribusi</h4>
-                        <p class="text-xs text-gray-500 leading-relaxed">
-                            Penyetrikaan uap, pelipatan rapi, polybag individual tebal, &amp; pengelompokan ukuran tertata.
-                        </p>
-                    </div>
-
-                    <!-- Langkah 5 -->
-                    <div class="bg-white rounded-2xl p-6 text-center border border-gray-100 shadow-sm hover:shadow-lg transition-all group">
-                        <div class="w-12 h-12 rounded-full bg-brand-red text-white font-extrabold text-sm flex items-center justify-center mx-auto mb-4 shadow-md group-hover:scale-110 transition-transform">
-                            05
-                        </div>
-                        <h4 class="text-base font-bold text-gray-900 mb-2">Pengiriman</h4>
-                        <p class="text-xs text-gray-500 leading-relaxed">
-                            Ekspedisi rekanan terpercaya menjamin pesanan tiba tepat waktu di lokasi Anda se-Indonesia.
-                        </p>
-                    </div>
-
+                    @endforeach
                 </div>
             </div>
         </div>

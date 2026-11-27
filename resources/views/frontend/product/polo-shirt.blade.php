@@ -205,165 +205,133 @@
 
     <!-- ========================================================
          SECTION 2: PILIHAN MODEL POLO TERBAIK (BG-WHITE)
-         Sesuai visual referensi: 5 Model Card Berdampingan
          ======================================================== -->
-    <section class="py-12 lg:py-16 bg-white relative overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    @php
+        $poloModels = [
+            [
+                'num' => '01',
+                'title' => 'Polo Klasik',
+                'tag' => 'Best Seller',
+                'tag_dark' => false,
+                'spec' => 'Placket 2–3 Kancing',
+                'image' => asset('storage/site-assets/model-polo-klasik.jpg'),
+                'desc' => 'Untuk acara semi-formal & promosi, placket standar 2–3 kancing, rib kerah warna senada.',
+                'wa_text' => 'Halo PT ZIPZAP GARMENT, saya tertarik memesan Polo Klasik.',
+            ],
+            [
+                'num' => '02',
+                'title' => 'Polo Raglan',
+                'tag' => 'Two-Tone Cut',
+                'tag_dark' => true,
+                'spec' => 'Potongan Serong',
+                'image' => asset('storage/site-assets/model-polo-raglan.jpg'),
+                'desc' => 'Potongan serong dari kerah ke ketiak, variasi dua warna aktif berkesan dinamis & modern.',
+                'wa_text' => 'Halo PT ZIPZAP GARMENT, saya tertarik memesan Polo Raglan.',
+            ],
+            [
+                'num' => '03',
+                'title' => 'Polo Kombinasi',
+                'tag' => 'Custom Warna',
+                'tag_dark' => false,
+                'spec' => '2–3 Warna Identitas',
+                'image' => asset('storage/site-assets/model-polo-kombinasi.jpg'),
+                'desc' => 'Perpaduan 2–3 warna custom, list kancing senada, aksen modern untuk identitas perusahaan.',
+                'wa_text' => 'Halo PT ZIPZAP GARMENT, saya tertarik memesan Polo Kombinasi.',
+            ],
+            [
+                'num' => '04',
+                'title' => 'Polo Sport',
+                'tag' => 'Active Wear',
+                'tag_dark' => true,
+                'spec' => 'Panel Samping Atletis',
+                'image' => asset('storage/site-assets/model-polo-sport.jpg'),
+                'desc' => 'Desain sporty dengan aksen panel samping, bahan dryfit/lacoste sport adem & elastis.',
+                'wa_text' => 'Halo PT ZIPZAP GARMENT, saya tertarik memesan Polo Sport.',
+            ],
+            [
+                'num' => '05',
+                'title' => 'Polo Panjang',
+                'tag' => 'Full Sleeve',
+                'tag_dark' => false,
+                'spec' => 'Manset Rib Rapi',
+                'image' => asset('storage/site-assets/model-polo-panjang.jpg'),
+                'desc' => 'Polo shirt lengan panjang premium, proteksi cuaca, cocok untuk lapangan & seragam hijabi.',
+                'wa_text' => 'Halo PT ZIPZAP GARMENT, saya tertarik memesan Polo Lengan Panjang.',
+            ],
+        ];
+    @endphp
+    <section class="py-14 lg:py-20 bg-gradient-to-b from-white via-slate-50/60 to-white relative overflow-hidden">
+        <!-- Dekorasi Ambient Halus -->
+        <div class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[560px] h-[220px] bg-red-500/5 blur-3xl rounded-full"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             
             <!-- Header Section -->
-            <div class="text-center max-w-3xl mx-auto mb-8 lg:mb-10">
-                <span class="inline-block px-4 py-1 rounded-full bg-red-50 text-brand-red text-xs font-extrabold tracking-wider uppercase mb-3 border border-red-100">
+            <div class="text-center max-w-3xl mx-auto mb-10 lg:mb-12">
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-lightRed text-brand-red text-xs font-extrabold tracking-wider uppercase mb-3.5 border border-red-200/80 shadow-xs">
+                    <span class="w-1.5 h-1.5 rounded-full bg-brand-red animate-pulse"></span>
                     KATALOG MODEL
                 </span>
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight">
-                    Berbagai Pilihan Model Polo Terbaik
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight leading-tight">
+                    Berbagai Pilihan <span class="text-brand-red">Model Polo Terbaik</span>
                 </h2>
-                <div class="mt-4 h-1 w-20 bg-brand-red mx-auto rounded-full"></div>
+                <div class="mt-4 h-1.5 w-24 bg-gradient-to-r from-transparent via-brand-red to-transparent mx-auto rounded-full"></div>
             </div>
 
-            <!-- Grid 5 Model Polo Shirt Sesuai Gambar Referensi -->
+            <!-- Grid 5 Model Polo Shirt -->
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 sm:gap-6">
-                
-                <!-- Model 1: Polo Klasik -->
-                <div class="bg-white rounded-2xl p-4 border border-gray-100 shadow-sm hover:shadow-xl hover:border-brand-red/40 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="aspect-[4/5] rounded-xl overflow-hidden mb-4 bg-slate-50 relative flex items-center justify-center p-2">
-                            <img src="/storage/site-assets/model-polo-klasik.jpg" 
-                                 onerror="this.onerror=null;this.src='{{ asset('storage/site-assets/model-polo-klasik.jpg') }}';"
-                                 alt="Polo Klasik" 
-                                 class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
-                                 loading="lazy">
-                            <span class="absolute bottom-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-neutral-900 text-white text-[10px] font-extrabold uppercase tracking-wider">
-                                Polo Klasik
-                            </span>
-                        </div>
-                        <h3 class="text-base font-bold text-gray-900 mb-1.5 group-hover:text-brand-red transition-colors">
-                            Polo Klasik
-                        </h3>
-                        <p class="text-xs text-gray-500 leading-relaxed mb-4">
-                            Untuk acara semi-formal &amp; promosi, placket standar 2-3 kancing, rib leher warna senada.
-                        </p>
-                    </div>
-                    <a href="{{ $waUrl }}&text={{ urlencode('Halo PT ZIPZAP GARMENT, saya tertarik memesan Polo Klasik.') }}" 
-                       target="_blank" 
-                       rel="noopener noreferrer" 
-                       class="block w-full py-2 rounded-lg bg-gray-50 hover:bg-brand-red hover:text-white text-gray-700 text-xs font-bold text-center transition-all">
-                        Pilih Model &rarr;
-                    </a>
-                </div>
+                @foreach($poloModels as $model)
+                    <div class="group bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+                        <div>
+                            <!-- Bar Aksen Gradien Atas -->
+                            <div class="h-1 w-full bg-gradient-to-r from-brand-red via-red-500 to-brand-darkRed"></div>
 
-                <!-- Model 2: Polo Raglan -->
-                <div class="bg-white rounded-2xl p-4 border border-gray-100 shadow-sm hover:shadow-xl hover:border-brand-red/40 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="aspect-[4/5] rounded-xl overflow-hidden mb-4 bg-slate-50 relative flex items-center justify-center p-2">
-                            <img src="/storage/site-assets/model-polo-raglan.jpg" 
-                                 onerror="this.onerror=null;this.src='{{ asset('storage/site-assets/model-polo-raglan.jpg') }}';"
-                                 alt="Polo Raglan" 
-                                 class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
-                                 loading="lazy">
-                            <span class="absolute bottom-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-brand-red text-white text-[10px] font-extrabold uppercase tracking-wider">
-                                Polo Raglan
-                            </span>
-                        </div>
-                        <h3 class="text-base font-bold text-gray-900 mb-1.5 group-hover:text-brand-red transition-colors">
-                            Polo Raglan
-                        </h3>
-                        <p class="text-xs text-gray-500 leading-relaxed mb-4">
-                            Potongan serong dari kerah ke ketiak, variasi dua warna aktif dan aerodinamis tinggi.
-                        </p>
-                    </div>
-                    <a href="{{ $waUrl }}&text={{ urlencode('Halo PT ZIPZAP GARMENT, saya tertarik memesan Polo Raglan.') }}" 
-                       target="_blank" 
-                       rel="noopener noreferrer" 
-                       class="block w-full py-2 rounded-lg bg-gray-50 hover:bg-brand-red hover:text-white text-gray-700 text-xs font-bold text-center transition-all">
-                        Pilih Model &rarr;
-                    </a>
-                </div>
+                            <!-- Area Visual Studio Polo -->
+                            <div class="relative aspect-[4/5] bg-[#f6f6f6] overflow-hidden">
+                                <img src="{{ $model['image'] }}"
+                                     alt="{{ $model['title'] }}"
+                                     class="w-full h-full object-cover object-center scale-[1.03] group-hover:scale-110 transition-transform duration-500"
+                                     loading="lazy"
+                                     decoding="async">
 
-                <!-- Model 3: Polo Kombinasi -->
-                <div class="bg-white rounded-2xl p-4 border border-gray-100 shadow-sm hover:shadow-xl hover:border-brand-red/40 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="aspect-[4/5] rounded-xl overflow-hidden mb-4 bg-slate-50 relative flex items-center justify-center p-2">
-                            <img src="/storage/site-assets/model-polo-kombinasi.jpg" 
-                                 onerror="this.onerror=null;this.src='{{ asset('storage/site-assets/model-polo-kombinasi.jpg') }}';"
-                                 alt="Polo Kombinasi" 
-                                 class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
-                                 loading="lazy">
-                            <span class="absolute bottom-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-brand-red text-white text-[10px] font-extrabold uppercase tracking-wider">
-                                Kombinasi
-                            </span>
-                        </div>
-                        <h3 class="text-base font-bold text-gray-900 mb-1.5 group-hover:text-brand-red transition-colors">
-                            Polo Kombinasi
-                        </h3>
-                        <p class="text-xs text-gray-500 leading-relaxed mb-4">
-                            Perpaduan 2-3 warna custom, list kancing senada, aksen modern dinamis untuk seragam unik.
-                        </p>
-                    </div>
-                    <a href="{{ $waUrl }}&text={{ urlencode('Halo PT ZIPZAP GARMENT, saya tertarik memesan Polo Kombinasi.') }}" 
-                       target="_blank" 
-                       rel="noopener noreferrer" 
-                       class="block w-full py-2 rounded-lg bg-gray-50 hover:bg-brand-red hover:text-white text-gray-700 text-xs font-bold text-center transition-all">
-                        Pilih Model &rarr;
-                    </a>
-                </div>
+                                <div class="pointer-events-none absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-black/10 to-transparent"></div>
 
-                <!-- Model 4: Polo Sport -->
-                <div class="bg-white rounded-2xl p-4 border border-gray-100 shadow-sm hover:shadow-xl hover:border-brand-red/40 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="aspect-[4/5] rounded-xl overflow-hidden mb-4 bg-slate-50 relative flex items-center justify-center p-2">
-                            <img src="/storage/site-assets/model-polo-sport.jpg" 
-                                 onerror="this.onerror=null;this.src='{{ asset('storage/site-assets/model-polo-sport.jpg') }}';"
-                                 alt="Polo Sport" 
-                                 class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
-                                 loading="lazy">
-                            <span class="absolute bottom-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-neutral-900 text-white text-[10px] font-extrabold uppercase tracking-wider">
-                                Polo Sport
-                            </span>
-                        </div>
-                        <h3 class="text-base font-bold text-gray-900 mb-1.5 group-hover:text-brand-red transition-colors">
-                            Polo Sport
-                        </h3>
-                        <p class="text-xs text-gray-500 leading-relaxed mb-4">
-                            Desain sporty dengan aksen atletis, bahan dryfit/lacoste sport adem, elastis &amp; aktif.
-                        </p>
-                    </div>
-                    <a href="{{ $waUrl }}&text={{ urlencode('Halo PT ZIPZAP GARMENT, saya tertarik memesan Polo Sport.') }}" 
-                       target="_blank" 
-                       rel="noopener noreferrer" 
-                       class="block w-full py-2 rounded-lg bg-gray-50 hover:bg-brand-red hover:text-white text-gray-700 text-xs font-bold text-center transition-all">
-                        Pilih Model &rarr;
-                    </a>
-                </div>
+                                <!-- Tag Fitur di Kiri Atas -->
+                                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[10px] font-extrabold uppercase tracking-wider shadow-sm {{ $model['tag_dark'] ? 'bg-neutral-900 text-white' : 'bg-brand-red text-white' }}">
+                                    {{ $model['tag'] }}
+                                </span>
 
-                <!-- Model 5: Polo Lengan Panjang -->
-                <div class="bg-white rounded-2xl p-4 border border-gray-100 shadow-sm hover:shadow-xl hover:border-brand-red/40 transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <div class="aspect-[4/5] rounded-xl overflow-hidden mb-4 bg-slate-50 relative flex items-center justify-center p-2">
-                            <img src="/storage/site-assets/model-polo-panjang.jpg" 
-                                 onerror="this.onerror=null;this.src='{{ asset('storage/site-assets/model-polo-panjang.jpg') }}';"
-                                 alt="Polo Lengan Panjang" 
-                                 class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
-                                 loading="lazy">
-                            <span class="absolute bottom-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-brand-red text-white text-[10px] font-extrabold uppercase tracking-wider">
-                                Polo Panjang
-                            </span>
-                        </div>
-                        <h3 class="text-base font-bold text-gray-900 mb-1.5 group-hover:text-brand-red transition-colors">
-                            Polo Panjang
-                        </h3>
-                        <p class="text-xs text-gray-500 leading-relaxed mb-4">
-                            Polo shirt lengan panjang premium, proteksi cuaca, cocok untuk outdoor dan seragam hijabi.
-                        </p>
-                    </div>
-                    <a href="{{ $waUrl }}&text={{ urlencode('Halo PT ZIPZAP GARMENT, saya tertarik memesan Polo Lengan Panjang.') }}" 
-                       target="_blank" 
-                       rel="noopener noreferrer" 
-                       class="block w-full py-2 rounded-lg bg-gray-50 hover:bg-brand-red hover:text-white text-gray-700 text-xs font-bold text-center transition-all">
-                        Pilih Model &rarr;
-                    </a>
-                </div>
+                                <!-- Nomor Model di Kanan Atas -->
+                                <span class="absolute top-3 right-3 w-7 h-7 rounded-full bg-white/90 backdrop-blur-xs border border-gray-200/80 text-[10px] font-extrabold text-gray-700 flex items-center justify-center shadow-xs">
+                                    {{ $model['num'] }}
+                                </span>
+                            </div>
 
+                            <div class="p-4 sm:p-5 pb-3">
+                                <span class="inline-flex items-center gap-1.5 text-[10px] font-bold text-brand-red uppercase tracking-wider">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span>
+                                    {{ $model['spec'] }}
+                                </span>
+                                <h3 class="mt-1 text-base sm:text-lg font-extrabold text-gray-900 group-hover:text-brand-red transition-colors">
+                                    {{ $model['title'] }}
+                                </h3>
+                                <p class="mt-1.5 text-xs text-gray-600 leading-relaxed">
+                                    {{ $model['desc'] }}
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="px-4 sm:px-5 pb-4 sm:pb-5 pt-2">
+                            <a href="{{ $waUrl }}&text={{ urlencode($model['wa_text']) }}"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-slate-100 group-hover:bg-gradient-to-r group-hover:from-brand-red group-hover:to-brand-darkRed text-gray-800 group-hover:text-white text-xs font-extrabold transition-all shadow-xs group-hover:shadow-red-soft">
+                                <span>Pilih Model</span>
+                                <i class="fa-solid fa-arrow-right text-[11px] group-hover:translate-x-0.5 transition-transform"></i>
+                            </a>
+                        </div>
+                    </div>
+                @endforeach
             </div>
         </div>
     </section>
@@ -565,82 +533,110 @@
 
     <!-- ========================================================
          SECTION 5: ALUR PRODUKSI TERSTRUKTUR (BG-SLATE-50)
-         Sesuai visual referensi: 5 Langkah Horizontal dengan Indikator Merah
          ======================================================== -->
-    <section class="py-12 lg:py-16 bg-slate-50 relative overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-8 lg:mb-10">
-                <span class="inline-block px-3.5 py-1 rounded-full bg-red-100/80 text-brand-red text-xs font-extrabold tracking-wider uppercase mb-3">
+    @php
+        $poloProductionSteps = [
+            [
+                'num' => '01',
+                'icon' => 'fa-comments',
+                'title' => 'Konsultasi & Desain',
+                'desc' => 'Diskusi model kerah, warna kain, posisi bordir logo, & approval mockup digital.',
+                'output' => 'Gratis Mockup & Warna',
+                'highlight' => false,
+            ],
+            [
+                'num' => '02',
+                'icon' => 'fa-file-signature',
+                'title' => 'Estimasi & Kontrak',
+                'desc' => 'Penawaran invoice transparan, sample proofing fisik kain, & kepastian timeline.',
+                'output' => 'Sample Kain & Quotation',
+                'highlight' => false,
+            ],
+            [
+                'num' => '03',
+                'icon' => 'fa-gears',
+                'title' => 'Proses Produksi Massal',
+                'desc' => 'Cutting kain presisi, bordir komputer multi-head otomatis, serta jahit standar distro.',
+                'output' => 'Bordir Multi-Head Presisi',
+                'highlight' => false,
+            ],
+            [
+                'num' => '04',
+                'icon' => 'fa-clipboard-check',
+                'title' => 'Quality Control Ketat',
+                'desc' => 'Pembersihan sisa benang, inspeksi jahitan, setrika uap, & polybag packing rapi.',
+                'output' => 'Inspeksi & Polybag Rapi',
+                'highlight' => false,
+            ],
+            [
+                'num' => '05',
+                'icon' => 'fa-truck-fast',
+                'title' => 'Pengiriman Aman',
+                'desc' => 'Ekspedisi terpercaya menjamin pesanan tiba tepat waktu di lokasi kantor Anda.',
+                'output' => 'Garansi Tepat Waktu',
+                'highlight' => true,
+            ],
+        ];
+    @endphp
+    <section class="py-14 lg:py-20 bg-gradient-to-b from-slate-50 via-white to-slate-50 relative overflow-hidden border-t border-gray-100">
+        <!-- Dekorasi Background Halus -->
+        <div class="pointer-events-none absolute inset-0 opacity-45" style="background-image: radial-gradient(#cbd5e1 1px, transparent 1px); background-size: 24px 24px;"></div>
+        <div class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[560px] h-[220px] bg-red-500/10 blur-3xl rounded-full"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-10 lg:mb-14">
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-lightRed border border-red-200/80 text-brand-red text-xs font-extrabold tracking-wider uppercase mb-3.5 shadow-xs">
+                    <span class="w-1.5 h-1.5 rounded-full bg-brand-red animate-pulse"></span>
                     ALUR PRODUKSI TERSTRUKTUR
                 </span>
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight">
-                    Alur Produksi Terstruktur
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight leading-tight">
+                    Alur Produksi Terstruktur, <br><span class="text-brand-red">Hasil Lebih Terjamin</span>
                 </h2>
-                <div class="mt-4 h-1 w-20 bg-brand-red mx-auto rounded-full"></div>
+                <div class="mt-4 h-1.5 w-24 bg-gradient-to-r from-transparent via-brand-red to-transparent mx-auto rounded-full"></div>
             </div>
 
-            <!-- 5 Langkah Alur Produksi Horizontal -->
+            <!-- 5 Langkah Alur Produksi Terhubung -->
             <div class="relative">
-                <!-- Connecting Line Desktop -->
-                <div class="hidden lg:block absolute top-1/2 left-10 right-10 h-0.5 bg-red-200 -translate-y-8 z-0"></div>
+                <!-- Garis Penghubung Gradien Desktop -->
+                <div class="hidden lg:block absolute top-[46px] left-[10%] right-[10%] h-0.5 bg-gradient-to-r from-red-200 via-brand-red/50 to-brand-red z-0"></div>
 
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 sm:gap-7 relative z-10">
-                    
-                    <!-- Langkah 1 -->
-                    <div class="bg-white rounded-2xl p-5 text-center border border-gray-100 shadow-sm hover:shadow-lg transition-all group">
-                        <div class="w-12 h-12 rounded-full bg-red-50 border-2 border-brand-red text-brand-red flex items-center justify-center mx-auto mb-3.5 shadow-sm group-hover:bg-brand-red group-hover:text-white transition-all">
-                            <i class="fa-solid fa-comments text-base"></i>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 sm:gap-6 relative z-10">
+                    @foreach($poloProductionSteps as $step)
+                        <div class="group relative rounded-3xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 {{ $step['highlight'] ? 'bg-gradient-to-br from-brand-red via-brand-darkRed to-neutral-950 text-white border border-red-400/40 shadow-red-glow' : 'bg-white text-gray-900 border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200' }}">
+                            <!-- Bar Aksen Atas -->
+                            <div class="h-1.5 w-full {{ $step['highlight'] ? 'bg-gradient-to-r from-white/70 via-red-200 to-transparent' : 'bg-gradient-to-r from-brand-red via-red-500 to-brand-darkRed' }}"></div>
+
+                            <!-- Watermark Angka di Pojok Kanan Atas -->
+                            <span class="pointer-events-none absolute top-4 right-4 text-5xl font-black select-none leading-none transition-colors {{ $step['highlight'] ? 'text-white/15' : 'text-slate-100 group-hover:text-red-100/80' }}">
+                                {{ $step['num'] }}
+                            </span>
+
+                            <div class="relative p-5 sm:p-6 flex-1 flex flex-col justify-between">
+                                <div>
+                                    <div class="flex items-center justify-between gap-2 mb-4">
+                                        <div class="w-12 h-12 rounded-2xl flex items-center justify-center text-lg shadow-sm group-hover:scale-110 transition-transform {{ $step['highlight'] ? 'bg-white text-brand-red shadow-lg' : 'bg-gradient-to-br from-brand-red to-brand-darkRed text-white shadow-red-soft' }}">
+                                            <i class="fa-solid {{ $step['icon'] }}"></i>
+                                        </div>
+                                        <span class="px-2.5 py-1 rounded-full text-[10px] font-extrabold uppercase tracking-wider {{ $step['highlight'] ? 'bg-white/15 text-white border border-white/20' : 'bg-brand-lightRed text-brand-red border border-red-100' }}">
+                                            Tahap {{ $step['num'] }}
+                                        </span>
+                                    </div>
+
+                                    <h4 class="text-base sm:text-lg font-extrabold mb-2 leading-snug transition-colors {{ $step['highlight'] ? 'text-white' : 'text-gray-900 group-hover:text-brand-red' }}">
+                                        {{ $step['title'] }}
+                                    </h4>
+                                    <p class="text-xs leading-relaxed {{ $step['highlight'] ? 'text-red-100' : 'text-gray-600' }}">
+                                        {{ $step['desc'] }}
+                                    </p>
+                                </div>
+
+                                <div class="mt-5 pt-3.5 border-t flex items-center gap-2 text-[11px] font-bold {{ $step['highlight'] ? 'border-white/20 text-white' : 'border-gray-100 text-gray-700' }}">
+                                    <i class="fa-solid fa-circle-check {{ $step['highlight'] ? 'text-red-200' : 'text-brand-red' }} shrink-0"></i>
+                                    <span>{{ $step['output'] }}</span>
+                                </div>
+                            </div>
                         </div>
-                        <h4 class="text-sm font-bold text-gray-900 mb-1">Konsultasi &amp; Desain</h4>
-                        <p class="text-xs text-gray-500 leading-relaxed">
-                            Diskusi model kerah, warna kain, posisi bordir logo, &amp; approval mockup digital.
-                        </p>
-                    </div>
-
-                    <!-- Langkah 2 -->
-                    <div class="bg-white rounded-2xl p-5 text-center border border-gray-100 shadow-sm hover:shadow-lg transition-all group">
-                        <div class="w-12 h-12 rounded-full bg-red-50 border-2 border-brand-red text-brand-red flex items-center justify-center mx-auto mb-3.5 shadow-sm group-hover:bg-brand-red group-hover:text-white transition-all">
-                            <i class="fa-solid fa-file-signature text-base"></i>
-                        </div>
-                        <h4 class="text-sm font-bold text-gray-900 mb-1">Estimasi &amp; Kontrak</h4>
-                        <p class="text-xs text-gray-500 leading-relaxed">
-                            Penawaran invoice transparan, sample proofing fisik kain, &amp; kepastian timeline.
-                        </p>
-                    </div>
-
-                    <!-- Langkah 3 -->
-                    <div class="bg-white rounded-2xl p-5 text-center border border-gray-100 shadow-sm hover:shadow-lg transition-all group">
-                        <div class="w-12 h-12 rounded-full bg-red-50 border-2 border-brand-red text-brand-red flex items-center justify-center mx-auto mb-3.5 shadow-sm group-hover:bg-brand-red group-hover:text-white transition-all">
-                            <i class="fa-solid fa-gears text-base"></i>
-                        </div>
-                        <h4 class="text-sm font-bold text-gray-900 mb-1">Proses Produksi Massal</h4>
-                        <p class="text-xs text-gray-500 leading-relaxed">
-                            Cutting kain presisi, bordir komputer multi-head otomatis, serta jahit standar distro.
-                        </p>
-                    </div>
-
-                    <!-- Langkah 4 -->
-                    <div class="bg-white rounded-2xl p-5 text-center border border-gray-100 shadow-sm hover:shadow-lg transition-all group">
-                        <div class="w-12 h-12 rounded-full bg-red-50 border-2 border-brand-red text-brand-red flex items-center justify-center mx-auto mb-3.5 shadow-sm group-hover:bg-brand-red group-hover:text-white transition-all">
-                            <i class="fa-solid fa-clipboard-check text-base"></i>
-                        </div>
-                        <h4 class="text-sm font-bold text-gray-900 mb-1">Quality Control Ketat</h4>
-                        <p class="text-xs text-gray-500 leading-relaxed">
-                            Pembersihan sisa benang, inspeksi jahitan, setrika uap, &amp; polybag packing rapi.
-                        </p>
-                    </div>
-
-                    <!-- Langkah 5 -->
-                    <div class="bg-white rounded-2xl p-5 text-center border border-gray-100 shadow-sm hover:shadow-lg transition-all group">
-                        <div class="w-12 h-12 rounded-full bg-red-50 border-2 border-brand-red text-brand-red flex items-center justify-center mx-auto mb-3.5 shadow-sm group-hover:bg-brand-red group-hover:text-white transition-all">
-                            <i class="fa-solid fa-truck-fast text-base"></i>
-                        </div>
-                        <h4 class="text-sm font-bold text-gray-900 mb-1">Pengiriman Aman</h4>
-                        <p class="text-xs text-gray-500 leading-relaxed">
-                            Ekspedisi terpercaya menjamin pesanan tiba tepat waktu di lokasi kantor Anda.
-                        </p>
-                    </div>
-
+                    @endforeach
                 </div>
             </div>
         </div>
@@ -886,87 +882,147 @@
 
     <!-- ========================================================
          SECTION 8: PERTANYAAN YANG SERING DIAJUKAN (FAQ ACCORDION)
-         Sesuai visual referensi: 4 FAQ Pill Box dengan Icon Plus Merah
          ======================================================== -->
-    <section class="py-12 lg:py-16 bg-white relative overflow-hidden" 
-             x-data="{ activeFaq: null }">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    @php
+        $poloFaqs = [
+            [
+                'id' => 1,
+                'tag' => 'Minimum Order',
+                'icon' => 'fa-box-open',
+                'question' => 'Berapa minimal order pembuatan polo shirt custom?',
+                'answer' => 'Minimal pemesanan standar mulai dari 30 pcs untuk polo shirt custom bordir maupun sablon. Anda bebas mengombinasikan berbagai ukuran (S, M, L, XL, hingga XXL+) dalam satu kali pemesanan.',
+            ],
+            [
+                'id' => 2,
+                'tag' => 'Garansi Produk',
+                'icon' => 'fa-shield-halved',
+                'question' => 'Apakah ada garansi jika terdapat cacat produksi atau luntur?',
+                'answer' => 'Kami memberikan garansi 100% perbaikan atau ganti baru apabila ditemukan cacat jahitan, bordir tidak sesuai mockup yang disetujui, atau bahan mengalami kerusakan dari pihak produksi.',
+            ],
+            [
+                'id' => 3,
+                'tag' => 'Estimasi Waktu',
+                'icon' => 'fa-clock',
+                'question' => 'Berapa lama waktu pengerjaan produksi polo shirt?',
+                'answer' => 'Rata-rata waktu produksi berkisar antara 7 hingga 12 hari kerja tergantung jumlah pesanan dan tingkat kerumitan bordir/kombinasi warna. Untuk kebutuhan mendesak, tersedia opsi jalur prioritas.',
+            ],
+            [
+                'id' => 4,
+                'tag' => 'Desain & Sampel',
+                'icon' => 'fa-swatchbook',
+                'question' => 'Apakah tersedia mockup desain dan konsultasi bahan gratis?',
+                'answer' => 'Ya! Tim desainer kami siap membuatkan mockup digital secara gratis dan membantu memilihkan material terbaik seperti Lacoste CVC, Cotton Pique, atau Lacoste Cotton sesuai anggaran perusahaan.',
+            ],
+            [
+                'id' => 5,
+                'tag' => 'Pengiriman',
+                'icon' => 'fa-truck-fast',
+                'question' => 'Bagaimana pengiriman pesanan untuk area Jabodetabek dan luar kota?',
+                'answer' => 'Untuk wilayah Jabodetabek kami melayani pengantaran langsung menggunakan armada konveksi. Untuk luar kota hingga seluruh Indonesia, kami bekerja sama dengan ekspedisi kargo darat, laut, dan udara terpercaya.',
+            ],
+        ];
+    @endphp
+    <section id="faq-polo" class="py-14 lg:py-20 bg-gradient-to-b from-slate-50/80 via-white to-white relative overflow-hidden border-t border-gray-100" 
+             x-data="{ activeFaq: 1 }">
+        <!-- Dekorasi Background Halus -->
+        <div class="pointer-events-none absolute -top-24 right-0 w-[420px] h-[240px] bg-red-500/5 blur-3xl rounded-full"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             
-            <div class="text-center max-w-3xl mx-auto mb-8 lg:mb-10">
-                <span class="inline-block px-3.5 py-1 rounded-full bg-red-50 text-brand-red text-xs font-extrabold tracking-wider uppercase mb-3">
-                    FAQ
+            <div class="text-center max-w-3xl mx-auto mb-10 lg:mb-12">
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-lightRed border border-red-200/80 text-brand-red text-xs font-extrabold tracking-wider uppercase mb-3.5 shadow-xs">
+                    <span class="w-1.5 h-1.5 rounded-full bg-brand-red animate-pulse"></span>
+                    FAQ POLO SHIRT
                 </span>
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight">
-                    Pertanyaan yang Sering Diajukan
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight leading-tight">
+                    Pertanyaan yang <span class="text-brand-red">Sering Diajukan</span>
                 </h2>
-                <div class="mt-4 h-1 w-20 bg-brand-red mx-auto rounded-full"></div>
+                <div class="mt-4 h-1.5 w-24 bg-gradient-to-r from-transparent via-brand-red to-transparent mx-auto rounded-full"></div>
             </div>
 
-            <!-- Grid 2 Kolom FAQ Sesuai Gambar Referensi -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+            <!-- Split Layout: Kartu Bantuan Cepat (Kiri) + Accordion Interaktif (Kanan) -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-8 items-start">
                 
-                <!-- FAQ 1: Minimal Order -->
-                <div class="border border-gray-200 rounded-2xl overflow-hidden shadow-sm transition-all bg-white">
-                    <button type="button" 
-                            @click="activeFaq = (activeFaq === 1 ? null : 1)"
-                            class="w-full px-5 py-4 text-left flex items-center justify-between gap-3 font-bold text-xs sm:text-sm text-gray-800 hover:text-brand-red transition-colors cursor-pointer">
-                        <span>Minimal order minimal 30 pcs?</span>
-                        <div class="w-6 h-6 rounded-md bg-brand-red text-white flex items-center justify-center shrink-0 transition-transform"
-                             :class="{ 'rotate-45': activeFaq === 1 }">
-                            <i class="fa-solid fa-plus text-[10px]"></i>
+                <!-- Kolom Kiri: Kartu Dukungan Konsultasi -->
+                <div class="lg:col-span-4 bg-gradient-to-br from-neutral-900 via-neutral-950 to-brand-darkRed text-white rounded-3xl p-6 sm:p-7 shadow-xl border border-white/10 relative overflow-hidden">
+                    <div class="pointer-events-none absolute inset-0 opacity-15" style="background-image: radial-gradient(rgba(255,255,255,0.4) 1px, transparent 1px); background-size: 18px 18px;"></div>
+                    <div class="pointer-events-none absolute -bottom-16 -right-16 w-48 h-48 rounded-full bg-brand-red/25 blur-2xl"></div>
+
+                    <div class="relative z-10">
+                        <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-red to-brand-darkRed text-white flex items-center justify-center text-lg shadow-red-glow mb-5">
+                            <i class="fa-solid fa-headset"></i>
                         </div>
-                    </button>
-                    <div x-show="activeFaq === 1" x-collapse class="px-5 pb-4 text-xs text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
-                        Ya, minimal pemesanan standar mulai dari 36 pcs untuk polo shirt custom bordir. Anda dapat mengombinasikan berbagai ukuran (S, M, L, XL, XXL) dalam satu kali pemesanan.
+                        <span class="text-[11px] font-extrabold uppercase tracking-[0.18em] text-red-300 block">KONSULTASI LANGSUNG</span>
+                        <h3 class="mt-1.5 text-xl sm:text-2xl font-extrabold leading-snug">
+                            Masih Ada Pertanyaan Lain?
+                        </h3>
+                        <p class="mt-2.5 text-xs sm:text-sm text-gray-300 leading-relaxed">
+                            Tim konsultan konveksi kami siap membantu rekomendasi bahan Lacoste, estimasi titik bordir, hingga penawaran resmi.
+                        </p>
+
+                        <div class="mt-5 space-y-2.5 pt-5 border-t border-white/15 text-xs text-gray-200">
+                            <div class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-circle-check text-red-400"></i>
+                                <span>Gratis konsultasi &amp; mockup desain</span>
+                            </div>
+                            <div class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-circle-check text-red-400"></i>
+                                <span>Bisa kirim sampel fisik kain</span>
+                            </div>
+                            <div class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-circle-check text-red-400"></i>
+                                <span>Dukungan administrasi &amp; faktur B2B</span>
+                            </div>
+                        </div>
+
+                        <a href="{{ $waUrl }}" target="_blank" rel="noopener noreferrer"
+                           class="mt-6 w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-white hover:bg-red-50 text-brand-red font-extrabold text-xs sm:text-sm shadow-lg transition-all hover:-translate-y-0.5">
+                            <i class="fa-brands fa-whatsapp text-green-600 text-base"></i>
+                            <span>Tanya CS via WhatsApp</span>
+                        </a>
                     </div>
                 </div>
 
-                <!-- FAQ 2: Garansi Kualitas -->
-                <div class="border border-gray-200 rounded-2xl overflow-hidden shadow-sm transition-all bg-white">
-                    <button type="button" 
-                            @click="activeFaq = (activeFaq === 2 ? null : 2)"
-                            class="w-full px-5 py-4 text-left flex items-center justify-between gap-3 font-bold text-xs sm:text-sm text-gray-800 hover:text-brand-red transition-colors cursor-pointer">
-                        <span>Garansi kualitas cacat/rusak/luntur?</span>
-                        <div class="w-6 h-6 rounded-md bg-brand-red text-white flex items-center justify-center shrink-0 transition-transform"
-                             :class="{ 'rotate-45': activeFaq === 2 }">
-                            <i class="fa-solid fa-plus text-[10px]"></i>
-                        </div>
-                    </button>
-                    <div x-show="activeFaq === 2" x-collapse class="px-5 pb-4 text-xs text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
-                        Kami memberikan garansi 100% perbaikan atau ganti baru bila ditemukan cacat jahitan, logo bordir tidak sesuai mockup yang disetujui, atau bahan mengalami kerusakan dari pabrik.
-                    </div>
-                </div>
+                <!-- Kolom Kanan: Accordion FAQ Interaktif -->
+                <div class="lg:col-span-8 space-y-3.5">
+                    @foreach($poloFaqs as $faq)
+                        <div class="rounded-2xl border overflow-hidden transition-all duration-300"
+                             :class="activeFaq === {{ $faq['id'] }} ? 'bg-white border-brand-red/60 shadow-red-soft ring-1 ring-brand-red/15' : 'bg-white border-gray-200/90 shadow-xs hover:border-red-200 hover:shadow-md'">
+                            <button type="button"
+                                    @click="activeFaq = (activeFaq === {{ $faq['id'] }} ? null : {{ $faq['id'] }})"
+                                    :aria-expanded="activeFaq === {{ $faq['id'] }}"
+                                    class="w-full px-5 py-4 sm:px-6 sm:py-5 text-left flex items-center justify-between gap-4 transition-colors cursor-pointer">
+                                <div class="flex items-center gap-3.5 min-w-0">
+                                    <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0 transition-all duration-300"
+                                         :class="activeFaq === {{ $faq['id'] }} ? 'bg-gradient-to-br from-brand-red to-brand-darkRed text-white shadow-sm' : 'bg-brand-lightRed text-brand-red'">
+                                        <i class="fa-solid {{ $faq['icon'] }} text-sm"></i>
+                                    </div>
+                                    <div class="min-w-0">
+                                        <span class="inline-block text-[10px] font-extrabold uppercase tracking-wider text-brand-red mb-0.5">
+                                            {{ $faq['tag'] }}
+                                        </span>
+                                        <h3 class="text-sm sm:text-base font-extrabold leading-snug transition-colors"
+                                            :class="activeFaq === {{ $faq['id'] }} ? 'text-brand-red' : 'text-gray-900'">
+                                            {{ $faq['question'] }}
+                                        </h3>
+                                    </div>
+                                </div>
 
-                <!-- FAQ 3: Waktu Pengerjaan -->
-                <div class="border border-gray-200 rounded-2xl overflow-hidden shadow-sm transition-all bg-white">
-                    <button type="button" 
-                            @click="activeFaq = (activeFaq === 3 ? null : 3)"
-                            class="w-full px-5 py-4 text-left flex items-center justify-between gap-3 font-bold text-xs sm:text-sm text-gray-800 hover:text-brand-red transition-colors cursor-pointer">
-                        <span>Waktu pengerjaan maksimal 12 hari?</span>
-                        <div class="w-6 h-6 rounded-md bg-brand-red text-white flex items-center justify-center shrink-0 transition-transform"
-                             :class="{ 'rotate-45': activeFaq === 3 }">
-                            <i class="fa-solid fa-plus text-[10px]"></i>
-                        </div>
-                    </button>
-                    <div x-show="activeFaq === 3" x-collapse class="px-5 pb-4 text-xs text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
-                        Rata-rata waktu produksi berkisar antara 7 hingga 12 hari kerja tergantung jumlah pesanan dan tingkat kerumitan desain. Untuk kebutuhan mendesak, kami menyediakan opsi express priority.
-                    </div>
-                </div>
+                                <div class="w-8 h-8 rounded-xl flex items-center justify-center shrink-0 transition-all duration-300"
+                                     :class="activeFaq === {{ $faq['id'] }} ? 'bg-brand-red text-white rotate-45 shadow-sm' : 'bg-slate-100 text-gray-600'">
+                                    <i class="fa-solid fa-plus text-xs"></i>
+                                </div>
+                            </button>
 
-                <!-- FAQ 4: Bantuan Pengiriman -->
-                <div class="border border-gray-200 rounded-2xl overflow-hidden shadow-sm transition-all bg-white">
-                    <button type="button" 
-                            @click="activeFaq = (activeFaq === 4 ? null : 4)"
-                            class="w-full px-5 py-4 text-left flex items-center justify-between gap-3 font-bold text-xs sm:text-sm text-gray-800 hover:text-brand-red transition-colors cursor-pointer">
-                        <span>Pengiriman bantu pengiriman?</span>
-                        <div class="w-6 h-6 rounded-md bg-brand-red text-white flex items-center justify-center shrink-0 transition-transform"
-                             :class="{ 'rotate-45': activeFaq === 4 }">
-                            <i class="fa-solid fa-plus text-[10px]"></i>
+                            <div x-show="activeFaq === {{ $faq['id'] }}" x-collapse>
+                                <div class="px-5 pb-5 sm:px-6 sm:pb-5 pt-0">
+                                    <div class="pl-0 sm:pl-[54px] pt-3 border-t border-gray-100 text-xs sm:text-sm text-gray-600 leading-relaxed">
+                                        {{ $faq['answer'] }}
+                                    </div>
+                                </div>
+                            </div>
                         </div>
-                    </button>
-                    <div x-show="activeFaq === 4" x-collapse class="px-5 pb-4 text-xs text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
-                        Tentu! Kami melayani pengiriman langsung armada konveksi untuk area Jabodetabek serta bekerja sama dengan kargo rekanan terpercaya (darat, laut, udara) ke seluruh pelosok Indonesia.
-                    </div>
+                    @endforeach
                 </div>
 
             </div>

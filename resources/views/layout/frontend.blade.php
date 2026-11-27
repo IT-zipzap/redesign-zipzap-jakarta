@@ -110,6 +110,7 @@
 
         body { background-color: #ffffff; color: #0f172a; font-family: var(--font-sans); margin: 0; padding: 0; }
         .min-h-screen { min-height: 100vh; }
+        [x-cloak] { display: none !important; }
     </style>
 
     <!-- Preload Critical LCP Asset (Hero Image) -->

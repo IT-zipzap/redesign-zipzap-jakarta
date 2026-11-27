@@ -428,82 +428,129 @@
   </section>
 
   <!-- ==================== 3. VISI, MISI & NILAI INTI (CORE VALUES) ==================== -->
-  <section id="visi-misi" class="py-16 lg:py-24 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+  <section id="visi-misi" class="relative py-16 lg:py-24 bg-gradient-to-b from-white via-slate-50/50 to-white overflow-hidden">
+    <!-- Dekorasi Background Halus -->
+    <div class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[560px] h-[220px] bg-red-500/10 blur-3xl rounded-full"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 z-10">
       
       <!-- Header Section -->
       <div class="text-center max-w-2xl mx-auto mb-12">
-        <span class="inline-block px-3.5 py-1 rounded-full bg-brand-lightRed text-brand-red text-xs font-extrabold tracking-[0.18em] uppercase mb-3">
-          ARAH &amp; KOMITMEN PERUSAHAAN
+        <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-lightRed border border-red-200/80 text-brand-red text-[11px] sm:text-xs font-extrabold tracking-[0.16em] uppercase shadow-xs mb-3.5">
+          <span class="w-1.5 h-1.5 rounded-full bg-brand-red animate-pulse"></span>
+          <span>ARAH &amp; KOMITMEN PERUSAHAAN</span>
         </span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark tracking-tight leading-tight">
+        <h2 class="text-3xl sm:text-4xl lg:text-[40px] font-extrabold text-brand-dark tracking-tight leading-tight">
           Visi &amp; <span class="text-brand-red">Misi Zipzap Garment</span>
         </h2>
-        <div class="w-16 h-1.5 bg-gradient-to-r from-brand-red to-red-400 rounded-full mx-auto mt-4"></div>
+        <div class="w-24 h-1.5 bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mx-auto mt-4"></div>
       </div>
 
-      <!-- Split Layout: Visi Kami (Merah Korporat) & Misi Kami (Putih dengan Top-Accent Bar Merah) -->
+      <!-- Split Layout: Visi Kami (Merah Korporat) & Misi Kami (Putih dengan Top-Accent Gradient) -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-stretch">
         
         <!-- Kartu Visi Kami (Merah Korporat) -->
-        <div class="lg:col-span-5 bg-gradient-to-br from-brand-red via-brand-darkRed to-brand-deepRed text-white rounded-3xl p-8 sm:p-10 shadow-red-glow flex flex-col justify-between relative overflow-hidden">
-          <!-- Dekorasi Lingkaran Halus -->
+        <div class="lg:col-span-5 bg-gradient-to-br from-brand-red via-brand-darkRed to-neutral-950 text-white rounded-3xl p-7 sm:p-9 shadow-red-glow border border-white/10 flex flex-col justify-between relative overflow-hidden">
+          <!-- Dekorasi Tekstur Titik & Lingkaran Cahaya Halus -->
+          <div class="pointer-events-none absolute inset-0 opacity-15" style="background-image: radial-gradient(rgba(255,255,255,0.45) 1px, transparent 1px); background-size: 20px 20px;"></div>
           <div class="absolute -right-12 -bottom-12 w-52 h-52 rounded-full bg-white/10 pointer-events-none"></div>
-          <div class="absolute right-8 top-8 w-20 h-20 rounded-full bg-white/5 pointer-events-none"></div>
-
-          <div>
-            <div class="w-14 h-14 rounded-2xl bg-white/15 backdrop-blur-xs border border-white/25 flex items-center justify-center text-white text-2xl mb-6">
-              <i class="fa-solid fa-eye"></i>
-            </div>
-            <span class="text-xs font-extrabold uppercase tracking-[0.2em] text-red-200">VISI PERUSAHAAN</span>
-            <h3 class="mt-2 text-2xl sm:text-3xl font-extrabold leading-snug">
-              Visi Kami
-            </h3>
-            <div class="w-12 h-1 bg-white rounded-full my-4"></div>
-            <p class="text-base sm:text-lg text-red-50 leading-relaxed font-medium">
-              Menjadi mitra manufaktur konveksi kaos dan polo terdepan di Indonesia yang diakui atas standar presisi kualitas korporat, inovasi material, serta keandalan pengiriman tepat waktu bagi setiap institusi.
-            </p>
+          <div class="absolute right-6 top-6 text-white/10 text-6xl pointer-events-none select-none">
+            <i class="fa-solid fa-quote-right"></i>
           </div>
 
-          <div class="mt-8 pt-5 border-t border-white/20 flex items-center gap-3 text-xs font-bold text-red-100">
-            <i class="fa-solid fa-circle-check text-white text-sm"></i>
-            <span>Berdedikasi sejak 2008 untuk identitas visual perusahaan Anda</span>
+          <div class="relative z-10">
+            <div class="flex items-center gap-3.5 mb-6">
+              <div class="w-12 h-12 rounded-2xl bg-white/15 backdrop-blur-xs border border-white/25 flex items-center justify-center text-white text-xl shadow-xs shrink-0">
+                <i class="fa-solid fa-eye"></i>
+              </div>
+              <div>
+                <span class="text-[11px] font-extrabold uppercase tracking-[0.2em] text-red-200 block">VISI PERUSAHAAN</span>
+                <h3 class="text-2xl font-extrabold leading-snug text-white">Visi Kami</h3>
+              </div>
+            </div>
+
+            <div class="w-14 h-1 bg-gradient-to-r from-white to-red-300/60 rounded-full mb-5"></div>
+
+            <blockquote class="text-base sm:text-lg text-red-50 leading-relaxed font-medium">
+              &ldquo;Menjadi perusahaan penyedia seragam terbaik dan terbesar di Indonesia yang berorientasi kepada kepuasan pelanggan.&rdquo;
+            </blockquote>
+          </div>
+
+          <div class="relative z-10 mt-8 pt-5 border-t border-white/15 space-y-3">
+            <div class="grid grid-cols-2 gap-2.5">
+              <div class="rounded-xl bg-white/10 backdrop-blur-xs border border-white/15 px-3.5 py-2.5">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-red-200">Standar Mutu</span>
+                <span class="text-xs sm:text-sm font-extrabold text-white">Kualitas Terbaik</span>
+              </div>
+              <div class="rounded-xl bg-white/10 backdrop-blur-xs border border-white/15 px-3.5 py-2.5">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-red-200">Orientasi</span>
+                <span class="text-xs sm:text-sm font-extrabold text-white">Kepuasan Pelanggan</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-2.5 text-xs font-semibold text-red-100 pt-1">
+              <i class="fa-solid fa-circle-check text-white text-sm shrink-0"></i>
+              <span>Berdedikasi sejak 2008 untuk identitas visual perusahaan Anda</span>
+            </div>
           </div>
         </div>
 
-        <!-- Kartu Misi Kami (Putih Bersih dengan Red Top-Accent Bar) -->
-        <div class="lg:col-span-7 bg-white rounded-3xl border border-gray-200/80 border-t-4 border-t-brand-red shadow-card p-8 sm:p-10 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center gap-3.5 mb-5">
-              <div class="w-12 h-12 rounded-2xl bg-brand-lightRed text-brand-red flex items-center justify-center text-xl shrink-0">
-                <i class="fa-solid fa-bullseye"></i>
+        <!-- Kartu Misi Kami (Putih Bersih dengan Top Gradient Bar & 5 Sub-Cards) -->
+        <div class="lg:col-span-7 bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card flex flex-col">
+          <div class="h-1.5 w-full bg-gradient-to-r from-brand-red via-red-500 to-brand-deepRed"></div>
+          <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-5">
+                <div class="flex items-center gap-3.5">
+                  <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-red to-brand-deepRed text-white flex items-center justify-center text-xl shadow-red-soft shrink-0">
+                    <i class="fa-solid fa-bullseye"></i>
+                  </div>
+                  <div>
+                    <span class="text-[11px] font-extrabold uppercase tracking-[0.2em] text-brand-red block">MISI PERUSAHAAN</span>
+                    <h3 class="text-2xl font-extrabold text-brand-dark">Misi Kami</h3>
+                  </div>
+                </div>
+                <span class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-lightRed text-brand-red text-[11px] font-extrabold border border-red-100">
+                  5 Pilar Misi
+                </span>
               </div>
-              <div>
-                <span class="text-xs font-extrabold uppercase tracking-[0.2em] text-brand-red">MISI PERUSAHAAN</span>
-                <h3 class="text-2xl font-extrabold text-brand-dark">Misi Kami</h3>
-              </div>
-            </div>
 
-            <ul class="space-y-4 mt-6">
-              <li class="flex items-start gap-3.5">
-                <span class="w-7 h-7 rounded-lg bg-brand-red text-white text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">01</span>
-                <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
-                  Menghadirkan produk seragam polo, kaos gathering, dan merchandise menggunakan <strong class="text-brand-dark">kain Grade-A (Cotton Combed &amp; Lacoste pilihan)</strong> yang nyaman dipakai seharian.
-                </p>
-              </li>
-              <li class="flex items-start gap-3.5">
-                <span class="w-7 h-7 rounded-lg bg-brand-red text-white text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">02</span>
-                <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
-                  Menerapkan teknologi <strong class="text-brand-dark">bordir komputer presisi tinggi dan sablon Plastisol/DTF</strong> berdaya tahan cuci tinggi sesuai panduan identitas merek klien.
-                </p>
-              </li>
-              <li class="flex items-start gap-3.5">
-                <span class="w-7 h-7 rounded-lg bg-brand-red text-white text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">03</span>
-                <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
-                  Menjamin kepastian jadwal produksi dan pengiriman melalui sistem <strong class="text-brand-dark">Quality Control 3 tahap</strong> serta tata kelola administrasi B2B yang profesional.
-                </p>
-              </li>
-            </ul>
+              <ul class="space-y-2.5">
+                <li class="group flex items-center gap-3.5 rounded-2xl bg-slate-50/85 hover:bg-brand-lightRed/55 border border-gray-100 hover:border-red-200/80 p-3.5 sm:px-4 sm:py-3.5 transition-all duration-200">
+                  <span class="w-8 h-8 rounded-xl bg-gradient-to-br from-brand-red to-brand-deepRed text-white text-xs font-extrabold flex items-center justify-center shrink-0 shadow-xs group-hover:scale-105 transition-transform">01</span>
+                  <p class="text-xs sm:text-sm font-semibold text-gray-700 leading-relaxed group-hover:text-brand-dark transition-colors">
+                    Terus berinovasi, berorientasi pada kepuasan pelanggan.
+                  </p>
+                </li>
+
+                <li class="group flex items-center gap-3.5 rounded-2xl bg-slate-50/85 hover:bg-brand-lightRed/55 border border-gray-100 hover:border-red-200/80 p-3.5 sm:px-4 sm:py-3.5 transition-all duration-200">
+                  <span class="w-8 h-8 rounded-xl bg-gradient-to-br from-brand-dark to-neutral-700 text-white text-xs font-extrabold flex items-center justify-center shrink-0 shadow-xs group-hover:scale-105 transition-transform">02</span>
+                  <p class="text-xs sm:text-sm font-semibold text-gray-700 leading-relaxed group-hover:text-brand-dark transition-colors">
+                    Hanya menghasilkan produk kualitas terbaik seragam.
+                  </p>
+                </li>
+
+                <li class="group flex items-center gap-3.5 rounded-2xl bg-slate-50/85 hover:bg-brand-lightRed/55 border border-gray-100 hover:border-red-200/80 p-3.5 sm:px-4 sm:py-3.5 transition-all duration-200">
+                  <span class="w-8 h-8 rounded-xl bg-gradient-to-br from-brand-red to-brand-deepRed text-white text-xs font-extrabold flex items-center justify-center shrink-0 shadow-xs group-hover:scale-105 transition-transform">03</span>
+                  <p class="text-xs sm:text-sm font-semibold text-gray-700 leading-relaxed group-hover:text-brand-dark transition-colors">
+                    Terus menumbuhkan kapasitas SDM.
+                  </p>
+                </li>
+
+                <li class="group flex items-center gap-3.5 rounded-2xl bg-slate-50/85 hover:bg-brand-lightRed/55 border border-gray-100 hover:border-red-200/80 p-3.5 sm:px-4 sm:py-3.5 transition-all duration-200">
+                  <span class="w-8 h-8 rounded-xl bg-gradient-to-br from-brand-dark to-neutral-700 text-white text-xs font-extrabold flex items-center justify-center shrink-0 shadow-xs group-hover:scale-105 transition-transform">04</span>
+                  <p class="text-xs sm:text-sm font-semibold text-gray-700 leading-relaxed group-hover:text-brand-dark transition-colors">
+                    Terus mengembangkan jaringan pemasaran, distribusi, dan kemitraan.
+                  </p>
+                </li>
+
+                <li class="group flex items-center gap-3.5 rounded-2xl bg-slate-50/85 hover:bg-brand-lightRed/55 border border-gray-100 hover:border-red-200/80 p-3.5 sm:px-4 sm:py-3.5 transition-all duration-200">
+                  <span class="w-8 h-8 rounded-xl bg-gradient-to-br from-brand-red to-brand-deepRed text-white text-xs font-extrabold flex items-center justify-center shrink-0 shadow-xs group-hover:scale-105 transition-transform">05</span>
+                  <p class="text-xs sm:text-sm font-semibold text-gray-700 leading-relaxed group-hover:text-brand-dark transition-colors">
+                    Berkontribusi melalui program sosial bagi masyarakat Indonesia.
+                  </p>
+                </li>
+              </ul>
+            </div>
           </div>
         </div>
 
@@ -724,114 +771,195 @@
   </section>
 
   <!-- ==================== 3C. BUDAYA KERJA & IMPACT VALUES ==================== -->
-  <section id="nilai-perusahaan" class="relative py-20 bg-slate-50/80 overflow-hidden border-t border-gray-100">
+  <section id="nilai-perusahaan" class="relative py-16 lg:py-24 bg-gradient-to-b from-slate-50 via-white to-slate-50/90 overflow-hidden border-t border-gray-100">
     <!-- Dekorasi Background Halus (Pola Titik & Pendaran Merah) -->
-    <div class="absolute inset-0 pointer-events-none opacity-40" 
+    <div class="absolute inset-0 pointer-events-none opacity-45" 
          style="background-image: radial-gradient(#cbd5e1 1.2px, transparent 1.2px); background-size: 24px 24px;"></div>
-    <div class="absolute -bottom-24 left-1/2 -translate-x-1/2 w-[600px] h-[220px] bg-red-600/10 blur-3xl rounded-full pointer-events-none"></div>
+    <div class="absolute -top-24 right-0 w-[420px] h-[260px] bg-red-500/10 blur-3xl rounded-full pointer-events-none"></div>
+    <div class="absolute -bottom-24 left-1/2 -translate-x-1/2 w-[620px] h-[240px] bg-red-600/10 blur-3xl rounded-full pointer-events-none"></div>
 
-    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 z-10">
       
       <!-- Header Section -->
-      <div class="text-center max-w-2xl mx-auto mb-14">
-        <div class="inline-flex items-center gap-2 px-5 py-1.5 rounded-full bg-brand-red text-white shadow-xs mb-4">
-          <span class="text-xs font-extrabold tracking-wider uppercase">NILAI-NILAI PERUSAHAAN</span>
-        </div>
+      <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-12">
+        <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-lightRed border border-red-200/80 text-brand-red shadow-xs mb-3.5">
+          <span class="w-1.5 h-1.5 rounded-full bg-brand-red animate-pulse"></span>
+          <span class="text-[11px] sm:text-xs font-extrabold tracking-[0.16em] uppercase">NILAI-NILAI PERUSAHAAN</span>
+        </span>
         <h2 class="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-brand-dark tracking-tight leading-tight">
           Budaya Kerja &amp; <span class="text-brand-red">IMPACT Values</span>
         </h2>
+        <div class="w-24 h-1.5 bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mx-auto mt-4"></div>
       </div>
 
       <!-- Grid 6 Kartu IMPACT Values (2 Baris x 3 Kolom) -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
         
         <!-- I - Integrity -->
-        <div class="bg-white rounded-3xl p-7 sm:p-8 border border-gray-200/80 shadow-card hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
-          <div>
-            <div class="w-12 h-12 rounded-2xl bg-red-50 text-brand-red flex items-center justify-center text-2xl font-black mb-5 shadow-xs">
-              I
+        <div class="group relative bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+          <div class="h-1.5 w-full bg-gradient-to-r from-brand-red via-red-500 to-brand-deepRed"></div>
+          <span class="pointer-events-none absolute top-4 right-6 text-7xl font-black text-slate-100 group-hover:text-red-100/80 transition-colors select-none leading-none">I</span>
+          <div class="relative p-7 sm:p-8 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-5">
+                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-red to-brand-deepRed text-white flex items-center justify-center text-lg shadow-red-soft group-hover:scale-105 transition-transform">
+                  <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-brand-lightRed text-brand-red text-[10px] font-extrabold uppercase tracking-wider border border-red-100">
+                  Pilar 01 &bull; I
+                </span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5 group-hover:text-brand-red transition-colors">
+                <span class="text-brand-red">I</span>ntegrity
+              </h3>
+              <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                Menjunjung tinggi kejujuran, transparansi spesifikasi bahan, dan komitmen penuh di setiap kerjasama bisnis.
+              </p>
             </div>
-            <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5">
-              <span class="text-brand-red">I</span>ntegrity
-            </h3>
-            <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-              Menjunjung tinggi kejujuran, transparansi, dan komitmen di setiap kerjasama.
-            </p>
+            <div class="mt-6 pt-4 border-t border-gray-100 flex items-center gap-2 text-xs font-semibold text-gray-700">
+              <i class="fa-solid fa-circle-check text-brand-red"></i>
+              <span>Transparansi Kontrak &amp; Material</span>
+            </div>
           </div>
         </div>
 
         <!-- M - Market & Customer Focus -->
-        <div class="bg-white rounded-3xl p-7 sm:p-8 border border-gray-200/80 shadow-card hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
-          <div>
-            <div class="w-12 h-12 rounded-2xl bg-red-50 text-brand-red flex items-center justify-center text-2xl font-black mb-5 shadow-xs">
-              M
+        <div class="group relative bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+          <div class="h-1.5 w-full bg-gradient-to-r from-neutral-900 via-brand-red to-red-500"></div>
+          <span class="pointer-events-none absolute top-4 right-6 text-7xl font-black text-slate-100 group-hover:text-red-100/80 transition-colors select-none leading-none">M</span>
+          <div class="relative p-7 sm:p-8 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-5">
+                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-dark to-neutral-700 text-white flex items-center justify-center text-lg shadow-md group-hover:scale-105 transition-transform">
+                  <i class="fa-solid fa-user-check"></i>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-slate-100 text-brand-dark text-[10px] font-extrabold uppercase tracking-wider border border-gray-200">
+                  Pilar 02 &bull; M
+                </span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5 group-hover:text-brand-red transition-colors">
+                <span class="text-brand-red">M</span>arket &amp; Customer Focus
+              </h3>
+              <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                Memprioritaskan kepuasan klien serta menghadirkan solusi desain dan garmen sesuai kebutuhan instansi Anda.
+              </p>
             </div>
-            <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5">
-              <span class="text-brand-red">M</span>arket &amp; Customer Focus
-            </h3>
-            <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-              Memprioritaskan kepuasan klien serta solusi produk sesuai kebutuhan pasar.
-            </p>
+            <div class="mt-6 pt-4 border-t border-gray-100 flex items-center gap-2 text-xs font-semibold text-gray-700">
+              <i class="fa-solid fa-circle-check text-brand-red"></i>
+              <span>Solusi Custom Berbasis Klien</span>
+            </div>
           </div>
         </div>
 
         <!-- P - Professional Excellence -->
-        <div class="bg-white rounded-3xl p-7 sm:p-8 border border-gray-200/80 shadow-card hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
-          <div>
-            <div class="w-12 h-12 rounded-2xl bg-red-50 text-brand-red flex items-center justify-center text-2xl font-black mb-5 shadow-xs">
-              P
+        <div class="group relative bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+          <div class="h-1.5 w-full bg-gradient-to-r from-brand-red via-red-500 to-brand-deepRed"></div>
+          <span class="pointer-events-none absolute top-4 right-6 text-7xl font-black text-slate-100 group-hover:text-red-100/80 transition-colors select-none leading-none">P</span>
+          <div class="relative p-7 sm:p-8 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-5">
+                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-red to-brand-deepRed text-white flex items-center justify-center text-lg shadow-red-soft group-hover:scale-105 transition-transform">
+                  <i class="fa-solid fa-award"></i>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-brand-lightRed text-brand-red text-[10px] font-extrabold uppercase tracking-wider border border-red-100">
+                  Pilar 03 &bull; P
+                </span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5 group-hover:text-brand-red transition-colors">
+                <span class="text-brand-red">P</span>rofessional Excellence
+              </h3>
+              <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                Bekerja dengan etika dan standar profesionalisme tinggi di setiap lini produksi maupun layanan B2B.
+              </p>
             </div>
-            <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5">
-              <span class="text-brand-red">P</span>rofessional Excellence
-            </h3>
-            <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-              Bekerja dengan standar profesionalisme tinggi di setiap lini produksi.
-            </p>
+            <div class="mt-6 pt-4 border-t border-gray-100 flex items-center gap-2 text-xs font-semibold text-gray-700">
+              <i class="fa-solid fa-circle-check text-brand-red"></i>
+              <span>Standar Manufaktur Korporat</span>
+            </div>
           </div>
         </div>
 
         <!-- A - Attention to Details -->
-        <div class="bg-white rounded-3xl p-7 sm:p-8 border border-gray-200/80 shadow-card hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
-          <div>
-            <div class="w-12 h-12 rounded-2xl bg-red-50 text-brand-red flex items-center justify-center text-2xl font-black mb-5 shadow-xs">
-              A
+        <div class="group relative bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+          <div class="h-1.5 w-full bg-gradient-to-r from-neutral-900 via-brand-red to-red-500"></div>
+          <span class="pointer-events-none absolute top-4 right-6 text-7xl font-black text-slate-100 group-hover:text-red-100/80 transition-colors select-none leading-none">A</span>
+          <div class="relative p-7 sm:p-8 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-5">
+                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-dark to-neutral-700 text-white flex items-center justify-center text-lg shadow-md group-hover:scale-105 transition-transform">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-slate-100 text-brand-dark text-[10px] font-extrabold uppercase tracking-wider border border-gray-200">
+                  Pilar 04 &bull; A
+                </span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5 group-hover:text-brand-red transition-colors">
+                <span class="text-brand-red">A</span>ttention to Details
+              </h3>
+              <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                Ketelitian ekstra pada setiap pola potongan, kerapatan jahitan, presisi bordir komputer, dan hasil sablon.
+              </p>
             </div>
-            <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5">
-              <span class="text-brand-red">A</span>ttention to Details
-            </h3>
-            <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-              Ketelitian ekstra pada setiap pola, jahitan, bordir, dan sablon.
-            </p>
+            <div class="mt-6 pt-4 border-t border-gray-100 flex items-center gap-2 text-xs font-semibold text-gray-700">
+              <i class="fa-solid fa-circle-check text-brand-red"></i>
+              <span>Inspeksi Quality Control Berlapis</span>
+            </div>
           </div>
         </div>
 
         <!-- C - Consistency, Speed, Accuracy -->
-        <div class="bg-white rounded-3xl p-7 sm:p-8 border border-gray-200/80 shadow-card hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
-          <div>
-            <div class="w-12 h-12 rounded-2xl bg-red-50 text-brand-red flex items-center justify-center text-2xl font-black mb-5 shadow-xs">
-              C
+        <div class="group relative bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+          <div class="h-1.5 w-full bg-gradient-to-r from-brand-red via-red-500 to-brand-deepRed"></div>
+          <span class="pointer-events-none absolute top-4 right-6 text-7xl font-black text-slate-100 group-hover:text-red-100/80 transition-colors select-none leading-none">C</span>
+          <div class="relative p-7 sm:p-8 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-5">
+                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-red to-brand-deepRed text-white flex items-center justify-center text-lg shadow-red-soft group-hover:scale-105 transition-transform">
+                  <i class="fa-solid fa-stopwatch"></i>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-brand-lightRed text-brand-red text-[10px] font-extrabold uppercase tracking-wider border border-red-100">
+                  Pilar 05 &bull; C
+                </span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5 group-hover:text-brand-red transition-colors">
+                <span class="text-brand-red">C</span>onsistency, Speed, Accuracy
+              </h3>
+              <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                Menjaga konsistensi mutu ribuan pcs, kecepatan proses produksi, dan ketepatan waktu pengiriman.
+              </p>
             </div>
-            <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5">
-              <span class="text-brand-red">C</span>onsistency, Speed, Accuracy
-            </h3>
-            <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-              Menjaga konsistensi mutu, kecepatan proses, dan ketepatan pengiriman.
-            </p>
+            <div class="mt-6 pt-4 border-t border-gray-100 flex items-center gap-2 text-xs font-semibold text-gray-700">
+              <i class="fa-solid fa-circle-check text-brand-red"></i>
+              <span>Garansi Ketepatan Deadline</span>
+            </div>
           </div>
         </div>
 
         <!-- T - Transformative Growth -->
-        <div class="bg-white rounded-3xl p-7 sm:p-8 border border-gray-200/80 shadow-card hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
-          <div>
-            <div class="w-12 h-12 rounded-2xl bg-red-50 text-brand-red flex items-center justify-center text-2xl font-black mb-5 shadow-xs">
-              T
+        <div class="group relative bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+          <div class="h-1.5 w-full bg-gradient-to-r from-neutral-900 via-brand-red to-red-500"></div>
+          <span class="pointer-events-none absolute top-4 right-6 text-7xl font-black text-slate-100 group-hover:text-red-100/80 transition-colors select-none leading-none">T</span>
+          <div class="relative p-7 sm:p-8 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-5">
+                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-dark to-neutral-700 text-white flex items-center justify-center text-lg shadow-md group-hover:scale-105 transition-transform">
+                  <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-slate-100 text-brand-dark text-[10px] font-extrabold uppercase tracking-wider border border-gray-200">
+                  Pilar 06 &bull; T
+                </span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5 group-hover:text-brand-red transition-colors">
+                <span class="text-brand-red">T</span>ransformative Growth
+              </h3>
+              <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                Terus berinovasi dalam teknologi mesin, material kain, dan layanan untuk bertumbuh bersama mitra.
+              </p>
             </div>
-            <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5">
-              <span class="text-brand-red">T</span>ransformative Growth
-            </h3>
-            <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-              Terus berinovasi dalam teknologi garmen untuk bertumbuh bersama mitra.
-            </p>
+            <div class="mt-6 pt-4 border-t border-gray-100 flex items-center gap-2 text-xs font-semibold text-gray-700">
+              <i class="fa-solid fa-circle-check text-brand-red"></i>
+              <span>Inovasi Teknologi &amp; Material</span>
+            </div>
           </div>
         </div>
 

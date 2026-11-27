@@ -1,4 +1,4 @@
-@php
+﻿@php
     $waNumber = preg_replace('/[^0-9]/', '', $settings['whatsapp'] ?? '6281911377827');
     if (str_starts_with($waNumber, '0')) {
         $waNumber = '62' . substr($waNumber, 1);
@@ -832,12 +832,13 @@
       
       <!-- Section Header -->
       <div class="text-center max-w-2xl mx-auto">
-        <span class="inline-block text-xs font-extrabold tracking-[0.18em] text-brand-red uppercase mb-2">
-          LAYANAN & KATALOG PRODUK
+        <span class="inline-flex items-center gap-2 text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.16em] text-brand-red bg-red-100/80 border border-red-200/70 px-4 py-1.5 rounded-full shadow-xs">
+          <span class="w-1.5 h-1.5 rounded-full bg-brand-red animate-pulse"></span> Layanan &amp; Katalog Produk
         </span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark">
+        <h2 class="mt-4 text-3xl sm:text-4xl font-extrabold text-brand-dark leading-tight">
           Solusi Garmen Lengkap untuk <span class="text-brand-red">Kebutuhan Instansi Anda</span>
         </h2>
+        <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-3.5"></div>
       </div>
 
       <!-- Filter Tabs Interaktif sesuai Spesifikasi -->
@@ -860,142 +861,156 @@
       <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="catalog-grid">
         
         <!-- Produk 1: Polo Shirt Korporat (Lacoste CVC/Pique) -->
-        <div class="catalog-card bg-white rounded-3xl overflow-hidden border border-gray-200/80 shadow-card hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col" data-category="polo">
-          <div class="relative h-56 bg-gray-100 overflow-hidden group">
+        <div class="catalog-card bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group" data-category="polo">
+          <div class="h-1 w-full bg-gradient-to-r from-brand-red via-red-500 to-brand-darkRed"></div>
+          <div class="relative h-64 bg-gradient-to-b from-slate-100 to-slate-200/70 overflow-hidden">
             <img 
-              src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=600&q=80" 
+              src="{{ asset('storage/site-assets/' . rawurlencode('poloshirt seragam perusahaan lintec.webp')) }}" 
               onerror="this.onerror=null;this.src='https://placehold.co/500x400/111827/FFFFFF?text=Polo+Shirt+Korporat';"
               alt="Seragam Polo Shirt Lacoste CVC/Pique" 
-              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+              loading="lazy"
             />
-            <span class="absolute top-3 left-3 bg-brand-red text-white text-[11px] font-extrabold px-3 py-1 rounded-full shadow">
+            <div class="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/20 to-transparent"></div>
+            <span class="absolute top-3 left-3 bg-brand-red text-white text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow-md">
               Best Seller
             </span>
           </div>
           <div class="p-5 flex-1 flex flex-col justify-between">
             <div>
-              <span class="text-[11px] font-bold text-brand-red uppercase tracking-wider">Seragam Perusahaan / Polo</span>
-              <h3 class="mt-1 text-lg font-extrabold text-brand-dark">Polo Shirt Lacoste Pique</h3>
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold text-brand-red uppercase tracking-wider">
+                <span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span> Seragam Perusahaan / Polo
+              </span>
+              <h3 class="mt-1.5 text-lg font-extrabold text-brand-dark group-hover:text-brand-red transition-colors">Polo Shirt Lacoste Pique</h3>
               <p class="mt-2 text-xs text-gray-600 leading-relaxed">
-                Bahan <strong>Lacoste CVC / Cotton Pique</strong> berpori sejuk, kerah rib kokoh, kombinasi list kerah & manset, serta bordir komputer presisi.
+                Bahan <strong>Lacoste CVC / Cotton Pique</strong> berpori sejuk, kerah rib kokoh, kombinasi list kerah &amp; manset, serta bordir komputer presisi.
               </p>
-              <div class="mt-3 flex flex-wrap gap-1.5">
-                <span class="text-[10px] font-semibold bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Lacoste CVC/Pique</span>
-                <span class="text-[10px] font-semibold bg-brand-lightRed text-brand-red px-2.5 py-1 rounded-md">Bordir Komputer</span>
+              <div class="mt-3.5 flex flex-wrap gap-1.5">
+                <span class="text-[10px] font-semibold bg-gray-100 text-gray-700 px-2.5 py-1 rounded-lg border border-gray-200/70">Lacoste CVC/Pique</span>
+                <span class="text-[10px] font-semibold bg-brand-lightRed text-brand-red px-2.5 py-1 rounded-lg border border-red-100">Bordir Komputer</span>
               </div>
             </div>
-            <div class="mt-5 pt-4 border-t border-gray-100 flex items-center justify-between">
-              <div>
-                <span class="block text-[10px] text-gray-400 font-semibold">Mulai dari</span>
-                <span class="text-sm font-extrabold text-brand-dark">Rp 68.000<span class="text-xs font-normal text-gray-500">/pcs</span></span>
-              </div>
-              <button type="button" onclick="openOrderModal('Polo Shirt Lacoste Pique')" class="px-3.5 py-2 rounded-xl bg-brand-red hover:bg-brand-darkRed text-white text-xs font-bold transition-colors cursor-pointer">
-                Pesan Cepat
+            <div class="mt-5 pt-4 border-t border-gray-100">
+              <button type="button" onclick="openOrderModal('Polo Shirt Lacoste Pique')" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-brand-red to-brand-darkRed hover:from-brand-darkRed hover:to-brand-red text-white text-xs font-bold shadow-red-soft hover:shadow-red-glow transition-all cursor-pointer">
+                <span>Pesan Cepat</span>
+                <i class="fa-solid fa-arrow-right text-[11px]"></i>
               </button>
             </div>
           </div>
         </div>
 
         <!-- Produk 2: Polo Shirt Kombinasi Raglan / Sporty -->
-        <div class="catalog-card bg-white rounded-3xl overflow-hidden border border-gray-200/80 shadow-card hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col" data-category="polo">
-          <div class="relative h-56 bg-gray-100 overflow-hidden group">
+        <div class="catalog-card bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group" data-category="polo">
+          <div class="h-1 w-full bg-gradient-to-r from-brand-red via-red-500 to-brand-darkRed"></div>
+          <div class="relative h-64 bg-gradient-to-b from-slate-100 to-slate-200/70 overflow-hidden">
             <img 
-              src="https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?auto=format&fit=crop&w=600&q=80" 
+              src="{{ asset('storage/site-assets/produk-polo2.jpeg') }}" 
               onerror="this.onerror=null;this.src='https://placehold.co/9B0A21/FFFFFF?text=Polo+Custom+Two-Tone';"
               alt="Seragam Polo Kombinasi Warna Perusahaan" 
-              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+              loading="lazy"
             />
+            <div class="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/20 to-transparent"></div>
+            <span class="absolute top-3 left-3 bg-neutral-900/85 backdrop-blur-xs text-white text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow-md">
+              Custom Warna
+            </span>
           </div>
           <div class="p-5 flex-1 flex flex-col justify-between">
             <div>
-              <span class="text-[11px] font-bold text-brand-red uppercase tracking-wider">Seragam Perusahaan / Polo</span>
-              <h3 class="mt-1 text-lg font-extrabold text-brand-dark">Polo Custom Two-Tone</h3>
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold text-brand-red uppercase tracking-wider">
+                <span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span> Seragam Perusahaan / Polo
+              </span>
+              <h3 class="mt-1.5 text-lg font-extrabold text-brand-dark group-hover:text-brand-red transition-colors">Polo Custom Two-Tone</h3>
               <p class="mt-2 text-xs text-gray-600 leading-relaxed">
-                Desain kombinasi 2â€“3 warna identitas perusahaan berbahan <strong>Lacoste Cotton Pique</strong> lembut, tidak mudah melar atau pudar.
+                Desain kombinasi 2–3 warna identitas perusahaan berbahan <strong>Lacoste Cotton Pique</strong> lembut, tidak mudah melar atau pudar.
               </p>
-              <div class="mt-3 flex flex-wrap gap-1.5">
-                <span class="text-[10px] font-semibold bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Cotton Pique</span>
-                <span class="text-[10px] font-semibold bg-brand-lightRed text-brand-red px-2.5 py-1 rounded-md">Custom Warna</span>
+              <div class="mt-3.5 flex flex-wrap gap-1.5">
+                <span class="text-[10px] font-semibold bg-gray-100 text-gray-700 px-2.5 py-1 rounded-lg border border-gray-200/70">Cotton Pique</span>
+                <span class="text-[10px] font-semibold bg-brand-lightRed text-brand-red px-2.5 py-1 rounded-lg border border-red-100">Custom Warna</span>
               </div>
             </div>
-            <div class="mt-5 pt-4 border-t border-gray-100 flex items-center justify-between">
-              <div>
-                <span class="block text-[10px] text-gray-400 font-semibold">Mulai dari</span>
-                <span class="text-sm font-extrabold text-brand-dark">Rp 75.000<span class="text-xs font-normal text-gray-500">/pcs</span></span>
-              </div>
-              <button type="button" onclick="openOrderModal('Polo Custom Two-Tone')" class="px-3.5 py-2 rounded-xl bg-brand-red hover:bg-brand-darkRed text-white text-xs font-bold transition-colors cursor-pointer">
-                Pesan Cepat
+            <div class="mt-5 pt-4 border-t border-gray-100">
+              <button type="button" onclick="openOrderModal('Polo Custom Two-Tone')" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-brand-red to-brand-darkRed hover:from-brand-darkRed hover:to-brand-red text-white text-xs font-bold shadow-red-soft hover:shadow-red-glow transition-all cursor-pointer">
+                <span>Pesan Cepat</span>
+                <i class="fa-solid fa-arrow-right text-[11px]"></i>
               </button>
             </div>
           </div>
         </div>
 
         <!-- Produk 3: Kaos Event & Gathering (Cotton Combed 24s / 30s) -->
-        <div class="catalog-card bg-white rounded-3xl overflow-hidden border border-gray-200/80 shadow-card hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col" data-category="gathering">
-          <div class="relative h-56 bg-gray-100 overflow-hidden group">
+        <div class="catalog-card bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group" data-category="gathering">
+          <div class="h-1 w-full bg-gradient-to-r from-brand-red via-red-500 to-brand-darkRed"></div>
+          <div class="relative h-64 bg-gradient-to-b from-slate-100 to-slate-200/70 overflow-hidden">
             <img 
-              src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80" 
+              src="{{ asset('storage/site-assets/' . rawurlencode('kaos gathering labiru tour.webp')) }}" 
               onerror="this.onerror=null;this.src='https://placehold.co/C8102E/FFFFFF?text=Kaos+Gathering+Combed';"
               alt="Kaos Event dan Gathering Cotton Combed 24s/30s" 
-              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+              loading="lazy"
             />
-            <span class="absolute top-3 left-3 bg-brand-dark text-white text-[11px] font-extrabold px-3 py-1 rounded-full shadow">
+            <div class="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/20 to-transparent"></div>
+            <span class="absolute top-3 left-3 bg-brand-dark text-white text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow-md">
               Favorit Gathering
             </span>
           </div>
           <div class="p-5 flex-1 flex flex-col justify-between">
             <div>
-              <span class="text-[11px] font-bold text-brand-red uppercase tracking-wider">Kaos Event & Gathering</span>
-              <h3 class="mt-1 text-lg font-extrabold text-brand-dark">Kaos Gathering Combed 24s/30s</h3>
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold text-brand-red uppercase tracking-wider">
+                <span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span> Kaos Event &amp; Gathering
+              </span>
+              <h3 class="mt-1.5 text-lg font-extrabold text-brand-dark group-hover:text-brand-red transition-colors">Kaos Gathering Combed 24s/30s</h3>
               <p class="mt-2 text-xs text-gray-600 leading-relaxed">
                 100% <strong>Cotton Combed 24s / 30s</strong> super adem untuk aktivitas outdoor maupun family gathering. Sablon Plastisol / DTF tajam.
               </p>
-              <div class="mt-3 flex flex-wrap gap-1.5">
-                <span class="text-[10px] font-semibold bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Combed 24s/30s</span>
-                <span class="text-[10px] font-semibold bg-brand-lightRed text-brand-red px-2.5 py-1 rounded-md">Plastisol / DTF</span>
+              <div class="mt-3.5 flex flex-wrap gap-1.5">
+                <span class="text-[10px] font-semibold bg-gray-100 text-gray-700 px-2.5 py-1 rounded-lg border border-gray-200/70">Combed 24s/30s</span>
+                <span class="text-[10px] font-semibold bg-brand-lightRed text-brand-red px-2.5 py-1 rounded-lg border border-red-100">Plastisol / DTF</span>
               </div>
             </div>
-            <div class="mt-5 pt-4 border-t border-gray-100 flex items-center justify-between">
-              <div>
-                <span class="block text-[10px] text-gray-400 font-semibold">Mulai dari</span>
-                <span class="text-sm font-extrabold text-brand-dark">Rp 45.000<span class="text-xs font-normal text-gray-500">/pcs</span></span>
-              </div>
-              <button type="button" onclick="openOrderModal('Kaos Gathering Combed 24s/30s')" class="px-3.5 py-2 rounded-xl bg-brand-red hover:bg-brand-darkRed text-white text-xs font-bold transition-colors cursor-pointer">
-                Pesan Cepat
+            <div class="mt-5 pt-4 border-t border-gray-100">
+              <button type="button" onclick="openOrderModal('Kaos Gathering Combed 24s/30s')" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-brand-red to-brand-darkRed hover:from-brand-darkRed hover:to-brand-red text-white text-xs font-bold shadow-red-soft hover:shadow-red-glow transition-all cursor-pointer">
+                <span>Pesan Cepat</span>
+                <i class="fa-solid fa-arrow-right text-[11px]"></i>
               </button>
             </div>
           </div>
         </div>
 
         <!-- Produk 4: Merchandise & Sablon Perusahaan -->
-        <div class="catalog-card bg-white rounded-3xl overflow-hidden border border-gray-200/80 shadow-card hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col" data-category="merchandise">
-          <div class="relative h-56 bg-gray-100 overflow-hidden group">
+        <div class="catalog-card bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group" data-category="merchandise">
+          <div class="h-1 w-full bg-gradient-to-r from-brand-red via-red-500 to-brand-darkRed"></div>
+          <div class="relative h-64 bg-gradient-to-b from-slate-100 to-slate-200/70 overflow-hidden">
             <img 
-              src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=600&q=80" 
+              src="{{ asset('storage/site-assets/' . rawurlencode('kaos merchandise rapid tyres.webp')) }}" 
               onerror="this.onerror=null;this.src='https://placehold.co/1F2937/FFFFFF?text=Merchandise+dan+Sablon';"
               alt="Kaos Merchandise Promosi dan Sablon Custom" 
-              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+              loading="lazy"
             />
+            <div class="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/20 to-transparent"></div>
+            <span class="absolute top-3 left-3 bg-neutral-900/85 backdrop-blur-xs text-white text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow-md">
+              Sablon Presisi
+            </span>
           </div>
           <div class="p-5 flex-1 flex flex-col justify-between">
             <div>
-              <span class="text-[11px] font-bold text-brand-red uppercase tracking-wider">Merchandise & Sablon</span>
-              <h3 class="mt-1 text-lg font-extrabold text-brand-dark">Kaos Merchandise & Promosi</h3>
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold text-brand-red uppercase tracking-wider">
+                <span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span> Merchandise &amp; Sablon
+              </span>
+              <h3 class="mt-1.5 text-lg font-extrabold text-brand-dark group-hover:text-brand-red transition-colors">Kaos Merchandise &amp; Promosi</h3>
               <p class="mt-2 text-xs text-gray-600 leading-relaxed">
                 Pilihan <strong>Cotton Combed 30s</strong> atau CVC dengan kemasan polybag individual, hangtag custom, dan sablon full-color presisi tinggi.
               </p>
-              <div class="mt-3 flex flex-wrap gap-1.5">
-                <span class="text-[10px] font-semibold bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Custom Packaging</span>
-                <span class="text-[10px] font-semibold bg-brand-lightRed text-brand-red px-2.5 py-1 rounded-md">Discharge / DTF</span>
+              <div class="mt-3.5 flex flex-wrap gap-1.5">
+                <span class="text-[10px] font-semibold bg-gray-100 text-gray-700 px-2.5 py-1 rounded-lg border border-gray-200/70">Custom Packaging</span>
+                <span class="text-[10px] font-semibold bg-brand-lightRed text-brand-red px-2.5 py-1 rounded-lg border border-red-100">Discharge / DTF</span>
               </div>
             </div>
-            <div class="mt-5 pt-4 border-t border-gray-100 flex items-center justify-between">
-              <div>
-                <span class="block text-[10px] text-gray-400 font-semibold">Mulai dari</span>
-                <span class="text-sm font-extrabold text-brand-dark">Rp 42.000<span class="text-xs font-normal text-gray-500">/pcs</span></span>
-              </div>
-              <button type="button" onclick="openOrderModal('Kaos Merchandise & Promosi')" class="px-3.5 py-2 rounded-xl bg-brand-red hover:bg-brand-darkRed text-white text-xs font-bold transition-colors cursor-pointer">
-                Pesan Cepat
+            <div class="mt-5 pt-4 border-t border-gray-100">
+              <button type="button" onclick="openOrderModal('Kaos Merchandise & Promosi')" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-brand-red to-brand-darkRed hover:from-brand-darkRed hover:to-brand-red text-white text-xs font-bold shadow-red-soft hover:shadow-red-glow transition-all cursor-pointer">
+                <span>Pesan Cepat</span>
+                <i class="fa-solid fa-arrow-right text-[11px]"></i>
               </button>
             </div>
           </div>
@@ -1145,30 +1160,144 @@
         </div>
       </div>
 
-      <!-- CTA Banner Merah-Putih -->
-      <div class="relative rounded-3xl overflow-hidden bg-gradient-to-r from-brand-red via-brand-darkRed to-neutral-900 text-white p-8 sm:p-12 shadow-red-glow">
-        <div class="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-8 text-center lg:text-left">
-          <div class="max-w-2xl">
-            <span class="inline-block bg-white/15 backdrop-blur-sm text-white text-xs font-extrabold uppercase tracking-wider px-3.5 py-1 rounded-full mb-3">
-              Konsultasi & Mockup Desain Gratis
+      <!-- CTA Banner & Form Konsultasi & Mockup Desain Gratis -->
+      <div id="konsultasi" class="relative rounded-3xl overflow-hidden bg-gradient-to-br from-brand-red via-brand-darkRed to-neutral-950 text-white p-5 sm:p-7 lg:p-8 shadow-red-glow border border-white/10">
+        <!-- Aksen Dekoratif Halus -->
+        <div class="pointer-events-none absolute inset-0 opacity-15" style="background-image: radial-gradient(rgba(255,255,255,0.45) 1px, transparent 1px); background-size: 20px 20px;"></div>
+        <div class="pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full bg-red-400/25 blur-3xl"></div>
+        <div class="pointer-events-none absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-black/40 blur-3xl"></div>
+
+        <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
+          
+          <!-- Kolom Kiri: Informasi & Keunggulan Konsultasi -->
+          <div class="lg:col-span-5 text-center lg:text-left">
+            <span class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm border border-white/20 text-white text-[11px] font-extrabold uppercase tracking-wider px-3.5 py-1 rounded-full mb-3">
+              <span class="w-1.5 h-1.5 rounded-full bg-red-300 animate-pulse"></span>
+              Konsultasi &amp; Mockup Desain Gratis
             </span>
-            <h2 class="text-2xl sm:text-4xl font-extrabold leading-tight">
+            <h2 class="text-xl sm:text-2xl lg:text-[28px] font-extrabold leading-tight tracking-tight">
               Siap Mewujudkan Seragam Terbaik untuk Perusahaan Anda?
             </h2>
-            <p class="mt-3 text-sm sm:text-base text-red-100">
+            <p class="mt-2.5 text-xs sm:text-sm text-red-100/95 leading-relaxed">
               Konsultasikan spesifikasi bahan, estimasi harga grosir, dan jadwal produksi bersama tim konsultan PT Zipzap Garment sekarang juga.
             </p>
+
+            <div class="mt-4 space-y-2 text-left max-w-md mx-auto lg:mx-0">
+              <div class="flex items-center gap-3 rounded-xl bg-white/10 backdrop-blur-xs border border-white/15 px-3.5 py-2 text-xs sm:text-sm text-red-50">
+                <span class="w-6 h-6 rounded-lg bg-white text-brand-red flex items-center justify-center shrink-0 shadow-xs">
+                  <i class="fa-solid fa-pen-ruler text-[11px]"></i>
+                </span>
+                <span><strong class="text-white">Gratis Mockup Desain</strong> sebelum masuk produksi</span>
+              </div>
+              <div class="flex items-center gap-3 rounded-xl bg-white/10 backdrop-blur-xs border border-white/15 px-3.5 py-2 text-xs sm:text-sm text-red-50">
+                <span class="w-6 h-6 rounded-lg bg-white text-brand-red flex items-center justify-center shrink-0 shadow-xs">
+                  <i class="fa-solid fa-swatchbook text-[11px]"></i>
+                </span>
+                <span><strong class="text-white">Penawaran Resmi &amp; Sampel Bahan</strong> korporat</span>
+              </div>
+              <div class="flex items-center gap-3 rounded-xl bg-white/10 backdrop-blur-xs border border-white/15 px-3.5 py-2 text-xs sm:text-sm text-red-50">
+                <span class="w-6 h-6 rounded-lg bg-white text-brand-red flex items-center justify-center shrink-0 shadow-xs">
+                  <i class="fa-brands fa-whatsapp text-xs"></i>
+                </span>
+                <span><strong class="text-white">Respon Cepat Konsultan</strong> langsung via WhatsApp</span>
+              </div>
+            </div>
           </div>
 
-          <div class="flex flex-col sm:flex-row items-center gap-3.5 shrink-0">
-            <a href="https://wa.me/{{ $waNumber }}?text={{ urlencode('Halo PT ZIPZAP GARMENT, saya ingin konsultasi gratis mengenai pemesanan seragam perusahaan/kaos.') }}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 bg-white hover:bg-gray-100 text-brand-red font-extrabold text-sm px-6 py-4 rounded-2xl shadow-lg transition-all transform hover:-translate-y-0.5 cursor-pointer">
-              <i class="fa-brands fa-whatsapp text-xl text-green-600"></i>
-              <span>Konsultasi Gratis via WA</span>
-            </a>
-            <button type="button" onclick="openOrderModal('Permintaan Sample & Penawaran')" class="inline-flex items-center gap-2 bg-transparent hover:bg-white/10 text-white border-2 border-white/40 font-bold text-sm px-6 py-3.5 rounded-2xl transition-all cursor-pointer">
-              <span>Minta Penawaran</span>
-            </button>
+          <!-- Kolom Kanan: Form Pengisian Konsultasi & Mockup Desain Gratis -->
+          <div class="lg:col-span-7">
+            <div class="bg-white text-brand-dark rounded-2xl overflow-hidden shadow-2xl border border-white/30">
+              <div class="h-1.5 w-full bg-gradient-to-r from-brand-red via-red-500 to-brand-darkRed"></div>
+              <div class="p-4 sm:p-5 lg:p-6">
+                <div class="flex items-start justify-between gap-3 mb-3.5">
+                  <div>
+                    <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark">Form Konsultasi &amp; Mockup Gratis</h3>
+                    <p class="text-xs text-gray-500 mt-0.5">Isi data kebutuhan Anda untuk mendapatkan mockup dan estimasi terbaik.</p>
+                  </div>
+                  <span class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-brand-lightRed text-brand-red text-[10px] font-extrabold uppercase tracking-wider shrink-0">
+                    <i class="fa-solid fa-bolt text-[9px]"></i> Fast Respon
+                  </span>
+                </div>
+
+                <form id="consultation-form" class="space-y-2.5" novalidate>
+                  @csrf
+                  <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-2.5">
+                    <div>
+                      <label for="consult-name" class="block text-[11px] font-bold text-gray-700 mb-1">Nama Lengkap / PIC <span class="text-brand-red">*</span></label>
+                      <input type="text" id="consult-name" name="name" required placeholder="Contoh: Budi Santoso" class="w-full rounded-xl border border-gray-200 bg-slate-50 px-3 py-2 text-xs sm:text-sm text-brand-dark placeholder:text-gray-400 focus:bg-white focus:border-brand-red focus:ring-2 focus:ring-brand-red/15 focus:outline-none transition-all" />
+                    </div>
+                    <div>
+                      <label for="consult-whatsapp" class="block text-[11px] font-bold text-gray-700 mb-1">Nomor WhatsApp <span class="text-brand-red">*</span></label>
+                      <input type="tel" id="consult-whatsapp" name="whatsapp" required inputmode="numeric" maxlength="15" placeholder="081234567890" class="w-full rounded-xl border border-gray-200 bg-slate-50 px-3 py-2 text-xs sm:text-sm text-brand-dark placeholder:text-gray-400 focus:bg-white focus:border-brand-red focus:ring-2 focus:ring-brand-red/15 focus:outline-none transition-all" />
+                    </div>
+                    <div>
+                      <label for="consult-institution" class="block text-[11px] font-bold text-gray-700 mb-1">Perusahaan / Instansi</label>
+                      <input type="text" id="consult-institution" name="institution" placeholder="PT Maju Bersama" class="w-full rounded-xl border border-gray-200 bg-slate-50 px-3 py-2 text-xs sm:text-sm text-brand-dark placeholder:text-gray-400 focus:bg-white focus:border-brand-red focus:ring-2 focus:ring-brand-red/15 focus:outline-none transition-all" />
+                    </div>
+                    <div>
+                      <label for="consult-city" class="block text-[11px] font-bold text-gray-700 mb-1">Wilayah / Kota</label>
+                      <input type="text" id="consult-city" name="city" placeholder="Jakarta Selatan" class="w-full rounded-xl border border-gray-200 bg-slate-50 px-3 py-2 text-xs sm:text-sm text-brand-dark placeholder:text-gray-400 focus:bg-white focus:border-brand-red focus:ring-2 focus:ring-brand-red/15 focus:outline-none transition-all" />
+                    </div>
+                    <div>
+                      <label for="consult-product" class="block text-[11px] font-bold text-gray-700 mb-1">Jenis Produk <span class="text-brand-red">*</span></label>
+                      <div class="relative">
+                        <select id="consult-product" name="product" required class="w-full appearance-none rounded-xl border border-gray-200 bg-slate-50 pl-3 pr-8 py-2 text-xs sm:text-sm text-brand-dark focus:bg-white focus:border-brand-red focus:ring-2 focus:ring-brand-red/15 focus:outline-none transition-all">
+                          <option value="" selected disabled>Pilih Produk</option>
+                          <option value="Polo Shirt (Lacoste CVC / Pique)">Polo Shirt (Lacoste CVC / Pique)</option>
+                          <option value="Kaos Custom / Event & Gathering">Kaos Custom / Event &amp; Gathering</option>
+                          <option value="Seragam Kerja / Kemeja PDH">Seragam Kerja / Kemeja PDH</option>
+                          <option value="Kaos Merchandise & Promosi">Kaos Merchandise &amp; Promosi</option>
+                          <option value="Konsultasi & Mockup Desain Lainnya">Konsultasi &amp; Mockup Lainnya</option>
+                        </select>
+                        <i class="fa-solid fa-chevron-down pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-[10px] text-gray-400"></i>
+                      </div>
+                    </div>
+                    <div>
+                      <label for="consult-qty" class="block text-[11px] font-bold text-gray-700 mb-1">Estimasi Jumlah <span class="text-brand-red">*</span></label>
+                      <div class="relative">
+                        <select id="consult-qty" name="qty" required class="w-full appearance-none rounded-xl border border-gray-200 bg-slate-50 pl-3 pr-8 py-2 text-xs sm:text-sm text-brand-dark focus:bg-white focus:border-brand-red focus:ring-2 focus:ring-brand-red/15 focus:outline-none transition-all">
+                          <option value="" selected disabled>Pilih Jumlah</option>
+                          <option value="20 - 50 pcs">20 - 50 pcs</option>
+                          <option value="51 - 150 pcs">51 - 150 pcs</option>
+                          <option value="151 - 500 pcs">151 - 500 pcs</option>
+                          <option value="501 - 1.000 pcs">501 - 1.000 pcs</option>
+                          <option value="Lebih dari 1.000 pcs">Lebih dari 1.000 pcs</option>
+                        </select>
+                        <i class="fa-solid fa-chevron-down pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-[10px] text-gray-400"></i>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="consult-notes" class="block text-[11px] font-bold text-gray-700 mb-1">Detail Kebutuhan &amp; Referensi Desain</label>
+                    <input type="text" id="consult-notes" name="notes" placeholder="Contoh: Polo navy bordir logo dada kiri, target selesai bulan depan..." class="w-full rounded-xl border border-gray-200 bg-slate-50 px-3 py-2 text-xs sm:text-sm text-brand-dark placeholder:text-gray-400 focus:bg-white focus:border-brand-red focus:ring-2 focus:ring-brand-red/15 focus:outline-none transition-all" />
+                  </div>
+
+                  <!-- Alert Error Inline -->
+                  <div id="consult-error" class="hidden p-2.5 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-semibold"></div>
+
+                  <button type="submit" id="consult-submit-btn" class="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-brand-red to-brand-darkRed hover:from-brand-darkRed hover:to-brand-red text-white font-extrabold text-xs sm:text-sm py-3 px-5 rounded-xl shadow-red-glow hover:shadow-lg transition-all cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span id="consult-submit-text">Ajukan Konsultasi &amp; Mockup Gratis</span>
+                  </button>
+                </form>
+
+                <!-- Alert Sukses Inline -->
+                <div id="consult-success" class="hidden mt-3 p-3.5 rounded-xl bg-green-50 border border-green-200 text-green-800 text-xs">
+                  <div class="flex items-center gap-2 font-extrabold text-green-700 mb-1">
+                    <i class="fa-solid fa-circle-check text-sm"></i>
+                    <span>Permintaan Konsultasi Berhasil Dikirim!</span>
+                  </div>
+                  <p id="consult-success-text" class="leading-relaxed"></p>
+                  <a id="consult-wa-fallback" href="#" target="_blank" rel="noopener noreferrer" class="mt-2 inline-flex items-center gap-1.5 font-bold text-green-700 underline hover:text-green-900">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>Klik di sini jika WhatsApp belum terbuka otomatis</span>
+                  </a>
+                </div>
+              </div>
+            </div>
           </div>
+
         </div>
       </div>
 
@@ -1364,6 +1493,155 @@ Mohon info harga resmi dan ketersediaan slot produksinya. Terima kasih!`;
         setTimeout(() => {
           window.open(waUrl, '_blank');
         }, 800);
+      });
+    }
+
+    // 4B. Form Konsultasi & Mockup Desain Gratis (Section #konsultasi)
+    const consultForm = document.getElementById('consultation-form');
+    const consultPhoneInput = document.getElementById('consult-whatsapp');
+    const consultError = document.getElementById('consult-error');
+    const consultSuccess = document.getElementById('consult-success');
+    const consultSuccessText = document.getElementById('consult-success-text');
+    const consultWaFallback = document.getElementById('consult-wa-fallback');
+    const consultSubmitBtn = document.getElementById('consult-submit-btn');
+    const consultSubmitText = document.getElementById('consult-submit-text');
+
+    if (consultPhoneInput) {
+      consultPhoneInput.addEventListener('input', () => {
+        consultPhoneInput.value = consultPhoneInput.value.replace(/[^0-9]/g, '');
+      });
+    }
+
+    if (consultForm) {
+      consultForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById('consult-name').value.trim();
+        const phone = (consultPhoneInput ? consultPhoneInput.value : '').replace(/[^0-9]/g, '');
+        const institution = document.getElementById('consult-institution').value.trim();
+        const city = document.getElementById('consult-city').value.trim() || '-';
+        const product = document.getElementById('consult-product').value;
+        const qty = document.getElementById('consult-qty').value;
+        const notes = document.getElementById('consult-notes').value.trim() || '-';
+
+        if (consultError) {
+          consultError.classList.add('hidden');
+          consultError.textContent = '';
+        }
+        if (consultSuccess) {
+          consultSuccess.classList.add('hidden');
+        }
+
+        if (!name) {
+          if (consultError) {
+            consultError.textContent = 'Mohon isi Nama Lengkap / PIC terlebih dahulu.';
+            consultError.classList.remove('hidden');
+          }
+          document.getElementById('consult-name').focus();
+          return;
+        }
+
+        if (!phone || phone.length < 8 || phone.length > 15) {
+          if (consultError) {
+            consultError.textContent = 'Mohon masukkan nomor WhatsApp yang valid (8–15 digit angka).';
+            consultError.classList.remove('hidden');
+          }
+          if (consultPhoneInput) consultPhoneInput.focus();
+          return;
+        }
+
+        if (!product || !qty) {
+          if (consultError) {
+            consultError.textContent = 'Silakan pilih Jenis Produk dan Estimasi Jumlah (Pcs) terlebih dahulu.';
+            consultError.classList.remove('hidden');
+          }
+          return;
+        }
+
+        const waMessage =
+`Halo PT ZIPZAP GARMENT, saya ingin konsultasi & request mockup desain gratis:
+• Nama PIC: ${name}
+• Perusahaan / Instansi: ${institution || 'Personal / Instansi'}
+• No. WhatsApp: ${phone}
+• Wilayah / Kota: ${city}
+• Jenis Produk: ${product}
+• Estimasi Jumlah: ${qty}
+• Detail Kebutuhan: ${notes}
+
+Mohon dibantu untuk konsultasi desain dan estimasi penawaran harganya. Terima kasih!`;
+
+        const waUrl = `https://wa.me/${WA_TARGET_NUMBER}?text=${encodeURIComponent(waMessage)}`;
+
+        if (consultSubmitBtn) consultSubmitBtn.disabled = true;
+        if (consultSubmitText) consultSubmitText.textContent = 'Mengirim...';
+
+        try {
+          const response = await fetch('/leads', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'Accept': 'application/json',
+              'X-CSRF-TOKEN': '{{ csrf_token() }}'
+            },
+            body: JSON.stringify({
+              name: name,
+              institution: institution || null,
+              whatsapp: phone,
+              source: 'contact_form',
+              metadata: {
+                wilayah: city,
+                jenis_order: product,
+                jumlah_pcs: qty,
+                kebutuhan_produksi: notes,
+                form_section: 'konsultasi_mockup_gratis'
+              }
+            })
+          });
+
+          if (!response.ok) {
+            let errorMessage = 'Terjadi kendala saat menyimpan data. Anda tetap dapat melanjutkan konsultasi langsung via WhatsApp.';
+            if (response.status === 422) {
+              const errData = await response.json().catch(() => null);
+              if (errData && errData.message) {
+                errorMessage = errData.message;
+              }
+              if (consultError) {
+                consultError.textContent = errorMessage;
+                consultError.classList.remove('hidden');
+              }
+              return;
+            }
+            if (consultWaFallback) consultWaFallback.href = waUrl;
+            if (consultSuccessText && consultSuccess) {
+              consultSuccessText.textContent = `Terima kasih, ${name}. Silakan lanjutkan konsultasi Anda ke WhatsApp CS PT ZIPZAP GARMENT.`;
+              consultSuccess.classList.remove('hidden');
+            }
+            window.open(waUrl, '_blank', 'noopener,noreferrer');
+            return;
+          }
+
+          if (consultWaFallback) consultWaFallback.href = waUrl;
+          if (consultSuccessText && consultSuccess) {
+            consultSuccessText.textContent = `Terima kasih, ${name}${institution ? ' (' + institution + ')' : ''}. Data konsultasi Anda sudah tercatat dan sedang diarahkan ke WhatsApp CS PT ZIPZAP GARMENT.`;
+            consultSuccess.classList.remove('hidden');
+          }
+
+          consultForm.reset();
+
+          setTimeout(() => {
+            window.open(waUrl, '_blank', 'noopener,noreferrer');
+          }, 500);
+        } catch (err) {
+          if (consultWaFallback) consultWaFallback.href = waUrl;
+          if (consultSuccessText && consultSuccess) {
+            consultSuccessText.textContent = `Terima kasih, ${name}. Silakan lanjutkan konsultasi Anda ke WhatsApp CS PT ZIPZAP GARMENT.`;
+            consultSuccess.classList.remove('hidden');
+          }
+          window.open(waUrl, '_blank', 'noopener,noreferrer');
+        } finally {
+          if (consultSubmitBtn) consultSubmitBtn.disabled = false;
+          if (consultSubmitText) consultSubmitText.textContent = 'Ajukan Konsultasi & Mockup Gratis';
+        }
       });
     }
 
