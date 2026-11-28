@@ -16,8 +16,8 @@ export default {
                 sans: ['Plus Jakarta Sans', 'Inter', ...defaultTheme.fontFamily.sans],
             },
             colors: {
-                'zipzap-red': '#E01F26',
-                'zipzap-redlight': '#fe3a43',
+                'zipzap-red': '#EB1B21',
+                'zipzap-redlight': '#FF3B41',
                 'zipzap-green': '#25D366',
                 'zipzap-dark': '#0f1115',
                 'facebook': '#1877F2',

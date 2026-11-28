@@ -136,18 +136,18 @@
             },
             colors: {
               brand: {
-                red: '#C8102E',
-                darkRed: '#9B0A21',
-                lightRed: '#FFF1F3',
-                softRed: '#FFE4E8',
+                red: '#EB1B21',
+                darkRed: '#B81217',
+                lightRed: '#FFF1F2',
+                softRed: '#FFE4E6',
                 dark: '#111827',
                 gray: '#4B5563',
               },
-              'zipzap-red': '#C8102E',
+              'zipzap-red': '#EB1B21',
             },
             boxShadow: {
-              'red-glow': '0 10px 35px -5px rgba(200, 16, 46, 0.25)',
-              'red-soft': '0 12px 30px -8px rgba(200, 16, 46, 0.14)',
+              'red-glow': '0 10px 35px -5px rgba(235, 27, 33, 0.28)',
+              'red-soft': '0 12px 30px -8px rgba(235, 27, 33, 0.14)',
               'card': '0 10px 30px -10px rgba(17, 24, 39, 0.08)',
             }
           }
@@ -167,17 +167,17 @@
     @stack('css')
 </head>
 
-<body class="font-sans antialiased bg-white text-slate-900">
-    <!-- Navbar Component -->
-    <x-navbar :settings="$settings ?? []" />
+<body class="font-sans antialiased bg-white text-slate-900 overflow-x-clip">
+    <!-- Navbar Section -->
+    @include('frontend.sections.navbar', ['settings' => $settings ?? [], 'lightHero' => trim($__env->yieldContent('light_hero')) === '1'])
 
     <!-- Main Content -->
     <main class="min-h-screen">
         @yield('content')
     </main>
 
-    <!-- Footer Component -->
-    <x-footer :settings="$settings ?? []" />
+    <!-- Footer Section -->
+    @include('frontend.sections.footer', ['settings' => $settings ?? []])
 
     @stack('js')
 

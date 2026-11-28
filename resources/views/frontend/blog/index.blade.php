@@ -1,5 +1,6 @@
 @extends('layout.frontend')
 
+@section('light_hero', '1')
 @section('title', $settings['seo_blog_title'] ?? 'Blog & Edukasi - Zipzap Custom Clothing')
 @section('meta_description', $settings['seo_blog_description'] ?? 'Baca kumpulan artikel menarik seputar dunia fashion, tips memilih bahan kaos, tren konveksi terbaru, dan update dari Zipzap Corporation.')
 
@@ -44,13 +45,13 @@
 @endpush
 
 @section('content')
-    <!-- Blog Hero Section & Search (Tinggi & Ruang Vertikal Sama Persis dengan Beranda) -->
-    <section class="relative w-full min-h-[85vh] lg:min-h-[750px] xl:min-h-[780px] flex items-center bg-slate-50 pt-28 pb-16 lg:py-32 border-b border-slate-200 overflow-hidden">
+    <!-- Blog Hero Section & Search -->
+    <section class="relative w-full lg:min-h-[680px] flex items-center bg-slate-50 pt-24 pb-10 sm:pt-28 sm:pb-14 lg:py-28 border-b border-slate-200 overflow-hidden">
         <!-- Background Decor like About Us -->
         <div class="absolute inset-x-0 top-0 h-96 bg-gradient-to-b from-white to-transparent opacity-80 pointer-events-none">
         </div>
 
-        <div class="w-full max-w-[1536px] mx-auto px-6 sm:px-8 lg:px-12 xl:px-14 relative z-10">
+        <div class="w-full max-w-[1536px] mx-auto px-4 sm:px-8 lg:px-12 xl:px-14 relative z-10">
             
             <div class="text-center max-w-3xl mx-auto mb-5">
                 <h1 class="text-base text-zipzap-red font-semibold tracking-wide uppercase">Blog & Edukasi</h1>
@@ -120,31 +121,31 @@
             <div class="max-w-4xl mx-auto mb-10">
                 <!-- Search Input -->
                 <form action="{{ route('blog.index') }}" method="GET"
-                    class="relative mb-8 shadow-sm rounded-full overflow-hidden border border-slate-200 bg-white group hover:shadow-md transition-shadow flex items-center p-1.5 pl-6 gap-2">
+                    class="relative mb-6 sm:mb-8 shadow-sm rounded-full overflow-hidden border border-slate-200 bg-white group hover:shadow-md transition-shadow flex items-center p-1.5 pl-4 gap-2">
                     @if(request('category'))
                         <input type="hidden" name="category" value="{{ request('category') }}">
                     @endif
-                    <svg class="w-5 h-5 text-slate-400 group-focus-within:text-zipzap-red transition-colors shrink-0 ml-9"
+                    <svg class="w-5 h-5 text-slate-400 group-focus-within:text-zipzap-red transition-colors shrink-0"
                         fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                             d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
                     </svg>
                     <input type="text" name="search" value="{{ request('search') }}"
-                        class="block w-full py-3 border-none text-base text-slate-800 focus:ring-0 focus:outline-none placeholder-slate-400 bg-transparent flex-1"
+                        class="block w-full min-w-0 py-2.5 sm:py-3 border-none text-sm sm:text-base text-slate-800 focus:ring-0 focus:outline-none placeholder-slate-400 bg-transparent flex-1"
                         placeholder="Cari blog, panduan bahan, tips...">
                     <button type="submit"
-                        class="px-8 py-3 bg-zipzap-red hover:bg-red-700 text-white font-bold rounded-full transition-colors whitespace-nowrap shadow-sm shrink-0">
+                        class="min-h-[44px] px-5 sm:px-8 py-2.5 sm:py-3 bg-zipzap-red hover:bg-red-700 text-white text-sm font-bold rounded-full transition-colors whitespace-nowrap shadow-sm shrink-0">
                         Cari
                     </button>
                 </form>
 
                 <!-- Category Pills -->
-                <div class="flex flex-wrap justify-center gap-3">
+                <div class="flex flex-wrap justify-center gap-2 sm:gap-3">
                     <a href="{{ route('blog.index', ['search' => request('search')]) }}"
-                        class="px-5 py-2 rounded-full text-sm font-semibold {{ !request('category') ? 'bg-zipzap-red text-white shadow-sm' : 'bg-white text-slate-600 border border-slate-200 hover:border-zipzap-red hover:text-zipzap-red' }} transition-all">Semua</a>
+                        class="inline-flex items-center min-h-[40px] px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-semibold {{ !request('category') ? 'bg-zipzap-red text-white shadow-sm' : 'bg-white text-slate-600 border border-slate-200 hover:border-zipzap-red hover:text-zipzap-red' }} transition-all">Semua</a>
                     @foreach(['Edukasi', 'Tips & Trik', 'Inspirasi', 'Corporate', 'Guide'] as $cat)
                     <a href="{{ route('blog.index', ['category' => $cat, 'search' => request('search')]) }}"
-                        class="px-5 py-2 rounded-full text-sm font-semibold {{ request('category') == $cat ? 'bg-zipzap-red text-white shadow-sm' : 'bg-white text-slate-600 border border-slate-200 hover:border-zipzap-red hover:text-zipzap-red' }} transition-all">{{ $cat }}</a>
+                        class="inline-flex items-center min-h-[40px] px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-semibold {{ request('category') == $cat ? 'bg-zipzap-red text-white shadow-sm' : 'bg-white text-slate-600 border border-slate-200 hover:border-zipzap-red hover:text-zipzap-red' }} transition-all">{{ $cat }}</a>
                     @endforeach
                 </div>
             </div>

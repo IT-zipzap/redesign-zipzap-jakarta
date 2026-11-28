@@ -21,12 +21,12 @@ class ProductController extends Controller
 
         // Map category slugs to existing blade views for transition
         $viewMap = [
-            'kaos' => 'frontend.product.kaos',
-            'polo-shirt' => 'frontend.product.polo-shirt',
+            'kaos' => 'frontend.product.kaos.index',
+            'polo-shirt' => 'frontend.product.polo-shirt.index',
             'kemeja' => 'frontend.product.kemeja'
         ];
 
-        $view = $viewMap[$category_slug] ?? 'frontend.product.kaos';
+        $view = $viewMap[$category_slug] ?? 'frontend.product.kaos.index';
 
         return view($view, compact('category', 'products'));
     }

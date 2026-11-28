@@ -1,5 +1,6 @@
 @extends('layout.frontend')
 
+@section('light_hero', '1')
 @section('title', $blog->meta_title ? $blog->meta_title : $blog->title)
 @section('canonical', $blog->canonical_url ?? url()->current())
 
@@ -212,7 +213,7 @@
 
 @section('content')
     <!-- Header Section -->
-    <section class="relative pt-32 pb-16 bg-slate-50 overflow-hidden">
+    <section class="relative pt-24 sm:pt-32 pb-12 sm:pb-16 bg-slate-50 overflow-hidden">
         <div class="absolute inset-0 bg-white pointer-events-none"></div>
         <div
             class="absolute -top-40 -right-20 w-[600px] h-[600px] bg-red-50 rounded-full blur-[80px] opacity-70 pointer-events-none">

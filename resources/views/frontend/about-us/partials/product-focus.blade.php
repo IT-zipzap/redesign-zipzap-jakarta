@@ -1,0 +1,157 @@
+  <!-- ==================== 3D. FOKUS PRODUK ZIPZAP GARMENT - DARK HERO THEME ==================== -->
+  <section id="fokus-produk" class="py-12 lg:py-16 bg-neutral-950 relative overflow-hidden border-t border-neutral-800">
+    <!-- Aksen Garis Merah Atas (seperti di Hero) -->
+    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-brand-red via-red-500 to-transparent z-10"></div>
+
+    <!-- Background Gradien Gelap-Merah Mewah (Hero Variation) -->
+    <div class="absolute inset-0 bg-gradient-to-br from-[#0a0a0a] via-[#141414] to-[#2e0507] pointer-events-none"></div>
+    <div class="absolute -top-24 right-1/4 w-[450px] h-[280px] bg-brand-red/20 blur-[120px] rounded-full pointer-events-none"></div>
+    <div class="absolute -bottom-24 left-1/4 w-[500px] h-[300px] bg-brand-red/20 blur-[130px] rounded-full pointer-events-none"></div>
+
+    <!-- Pola Titik Grid Halus Gelap -->
+    <div class="absolute inset-0 pointer-events-none opacity-20" 
+         style="background-image: radial-gradient(#64748b 1px, transparent 1px); background-size: 24px 24px;"></div>
+
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 z-10">
+      
+      <!-- Header Section Tema Gelap -->
+      <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-10">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/15 shadow-sm mb-3">
+          <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
+          <span class="text-xs font-bold tracking-widest text-red-400 uppercase">LAYANAN UTAMA</span>
+        </div>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight leading-tight">
+          Fokus Produk <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-400 via-brand-red to-brand-darkRed">ZIPZAP GARMENT</span>
+        </h2>
+        <p class="mt-2.5 text-xs sm:text-sm text-gray-300 leading-relaxed max-w-xl mx-auto">
+          Dua lini manufaktur utama dengan spesialisasi kapasitas produksi masal dan presisi standar korporat.
+        </p>
+      </div>
+
+      <!-- Desain 2 Kartu Kontras (Dual-Tone) dengan Tampilan Foto Full & Elegan -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-7 items-stretch">
+        
+        <!-- Kartu Kiri — Kaos Custom (CORE VOLUME PRODUCT) -->
+        <div class="group relative bg-white rounded-3xl border border-white/10 shadow-2xl shadow-black/50 hover:shadow-red-900/25 hover:-translate-y-1.5 transition-all duration-300 overflow-hidden flex flex-col sm:flex-row items-stretch gap-5 sm:gap-6 p-5 sm:p-6">
+          <!-- Garis Aksen Gradasi Merah di Atas (h-1.5) -->
+          <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-brand-red via-red-500 to-amber-500"></div>
+
+          <!-- Wadah Foto Kaos Full-Bleed Portrait Modern -->
+          <div class="relative w-full sm:w-52 lg:w-56 h-64 sm:h-auto min-h-[250px] sm:min-h-[280px] rounded-2xl overflow-hidden shrink-0 shadow-md group-hover:shadow-xl transition-all border border-gray-100 bg-gray-100">
+            <!-- Foto Model Full Cover (Tampilan Penuh Tajam & Presisi) -->
+            <img 
+              src="/storage/site-assets/kaos1.webp" 
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=600&q=80';"
+              alt="Kaos Custom ZIPZAP GARMENT" 
+              class="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
+            />
+            <!-- Gradient Overlay Halus Bawah -->
+            <div class="absolute inset-0 bg-gradient-to-t from-black/65 via-black/10 to-transparent pointer-events-none"></div>
+
+            <!-- Badge Kaos Icon Pojok Kiri Atas -->
+            <div class="absolute top-3 left-3 z-20 px-2.5 py-1 rounded-lg bg-black/60 backdrop-blur-md border border-white/20 flex items-center gap-1.5 text-white text-[10px] font-bold tracking-wider uppercase">
+              <i class="fa-solid fa-shirt text-red-400"></i>
+              <span>Kaos Custom</span>
+            </div>
+
+            <!-- Keterangan Mutu di Bawah Foto -->
+            <div class="absolute bottom-3 left-3 right-3 z-20 flex items-center justify-between text-white text-[11px] font-semibold drop-shadow-sm">
+              <span class="inline-flex items-center gap-1">
+                <i class="fa-solid fa-award text-amber-400"></i> Standar Garmen
+              </span>
+              <span class="px-2 py-0.5 rounded-md bg-brand-red text-[10px] font-bold text-white shadow-xs">B2B</span>
+            </div>
+          </div>
+
+          <!-- Konten Teks Kartu Kiri -->
+          <div class="flex flex-col justify-between flex-1 py-1 text-left">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-brand-lightRed border border-red-100 text-brand-red text-[10px] sm:text-[11px] font-extrabold uppercase tracking-widest mb-2">
+                CORE VOLUME PRODUCT
+              </span>
+              <h3 class="text-xl sm:text-2xl font-extrabold text-gray-900 group-hover:text-brand-red transition-colors leading-tight">
+                Kaos Custom &amp; Event
+              </h3>
+              <p class="mt-2 text-xs sm:text-[13px] text-gray-600 leading-relaxed font-normal text-justify hyphens-auto">
+                Spesialis produksi skala masal untuk kaos gathering, seragam komunitas, event nasional, hingga merchandise berkualitas dengan kerapatan benang stabil dan hasil cetak tahan lama.
+              </p>
+            </div>
+
+            <!-- 2 Tag Pill Spesifikasi -->
+            <div class="mt-4 pt-3.5 border-t border-gray-100 flex flex-wrap items-center gap-2">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-gray-50 border border-gray-200/80 text-gray-700 text-xs font-bold shadow-xs">
+                <i class="fa-solid fa-circle-check text-brand-red text-[11px]"></i>
+                <span>Combed 24s / 30s</span>
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-gray-50 border border-gray-200/80 text-gray-700 text-xs font-bold shadow-xs">
+                <i class="fa-solid fa-circle-check text-brand-red text-[11px]"></i>
+                <span>Sablon Plastisol &amp; DTF</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kartu Kanan — Polo Shirt (CORE BRANDING PRODUCT) -->
+        <div class="group relative bg-gradient-to-br from-brand-darkRed via-brand-red to-brand-darkRed rounded-3xl shadow-2xl shadow-red-900/50 hover:shadow-red-900/80 hover:-translate-y-1.5 transition-all duration-300 overflow-hidden flex flex-col sm:flex-row items-stretch gap-5 sm:gap-6 p-5 sm:p-6 border border-red-500/40 text-white">
+          <!-- Garis Aksen Kaca Halus di Atas (h-1.5) -->
+          <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-white/40 via-white/80 to-white/20"></div>
+
+          <!-- Wadah Foto Polo Shirt Full-Bleed Portrait Modern -->
+          <div class="relative w-full sm:w-52 lg:w-56 h-64 sm:h-auto min-h-[250px] sm:min-h-[280px] rounded-2xl overflow-hidden shrink-0 shadow-lg group-hover:shadow-2xl transition-all border border-white/25 bg-red-900/40">
+            <!-- Foto Model Full Cover (Tampilan Penuh Tajam & Presisi) -->
+            <img 
+              src="/storage/site-assets/polo1.webp" 
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=600&q=80';"
+              alt="Polo Shirt Korporat ZIPZAP GARMENT" 
+              class="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
+            />
+            <!-- Gradient Overlay Halus Bawah -->
+            <div class="absolute inset-0 bg-gradient-to-t from-red-950/85 via-red-950/20 to-transparent pointer-events-none"></div>
+
+            <!-- Badge Polo Icon Pojok Kiri Atas -->
+            <div class="absolute top-3 left-3 z-20 px-2.5 py-1 rounded-lg bg-black/50 backdrop-blur-md border border-white/25 flex items-center gap-1.5 text-white text-[10px] font-bold tracking-wider uppercase">
+              <i class="fa-solid fa-ribbon text-amber-300"></i>
+              <span>Polo Shirt</span>
+            </div>
+
+            <!-- Keterangan Mutu di Bawah Foto -->
+            <div class="absolute bottom-3 left-3 right-3 z-20 flex items-center justify-between text-white text-[11px] font-semibold drop-shadow-sm">
+              <span class="inline-flex items-center gap-1">
+                <i class="fa-solid fa-crown text-amber-300"></i> Kerah Kokoh &amp; Rapi
+              </span>
+              <span class="px-2 py-0.5 rounded-md bg-white/25 backdrop-blur-xs text-[10px] font-bold text-white shadow-xs">Eksekutif</span>
+            </div>
+          </div>
+
+          <!-- Konten Teks Kartu Kanan -->
+          <div class="flex flex-col justify-between flex-1 py-1 text-left">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-white/20 backdrop-blur-xs text-white border border-white/25 text-[10px] sm:text-[11px] font-extrabold uppercase tracking-widest mb-2">
+                CORE BRANDING PRODUCT
+              </span>
+              <h3 class="text-xl sm:text-2xl font-extrabold text-white leading-tight">
+                Polo Shirt Korporat
+              </h3>
+              <p class="mt-2 text-xs sm:text-[13px] text-red-100 leading-relaxed font-normal text-justify hyphens-auto">
+                Pilihan utama busana korporat eksekutif, seragam kerja harian kantor, dan front-liner dengan konstruksi kerah kokoh, potongan proporsional, serta aura profesionalitas tinggi.
+              </p>
+            </div>
+
+            <!-- 2 Tag Pill Spesifikasi -->
+            <div class="mt-4 pt-3.5 border-t border-white/20 flex flex-wrap items-center gap-2">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/20 backdrop-blur-xs border border-white/25 text-white text-xs font-bold shadow-xs">
+                <i class="fa-solid fa-circle-check text-white text-[11px]"></i>
+                <span>Lacoste CVC &amp; Pique</span>
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/20 backdrop-blur-xs border border-white/25 text-white text-xs font-bold shadow-xs">
+                <i class="fa-solid fa-circle-check text-white text-[11px]"></i>
+                <span>Bordir Komputer Presisi</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>

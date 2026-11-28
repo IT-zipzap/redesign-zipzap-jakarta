@@ -1,5 +1,6 @@
 @extends('layout.frontend')
 
+@section('light_hero', '1')
 @section('title', $settings['seo_career_title'] ?? 'Karir di Zipzap - Bergabung dengan Tim Konveksi Kreatif Kami')
 @section('meta_description', $settings['seo_career_description'] ?? 'Cari lowongan kerja konveksi, bordir, dan mekanik terbaru di Zipzap Corporation Yogyakarta. #MungkinLoCocok kerja bareng tim kami!')
 
@@ -94,14 +95,14 @@
 
 @section('content')
     <!-- Hero Section (BCA Style - Red Theme - Tinggi & Ruang Vertikal Sama Persis dengan Beranda) -->
-     <section class="relative w-full min-h-[85vh] lg:min-h-[750px] xl:min-h-[780px] flex items-center bg-slate-50 overflow-hidden pt-28 pb-16 lg:py-32">
+     <section class="relative w-full lg:min-h-[720px] flex items-center bg-slate-50 overflow-hidden pt-24 pb-10 sm:pt-28 sm:pb-14 lg:py-28">
         <!-- Background Decor -->
         <div class="absolute top-0 right-0 w-1/2 h-full bg-white opacity-40 mix-blend-overlay z-0 pointer-events-none"></div>
         <div class="absolute -top-40 -left-40 w-96 h-96 bg-zipzap-red/10 rounded-full blur-3xl z-0"></div>
 
-        <div class="w-full max-w-[1536px] mx-auto px-6 sm:px-8 lg:px-12 xl:px-14 z-10 mt-10 lg:mt-0">
+        <div class="w-full max-w-[1536px] mx-auto px-4 sm:px-8 lg:px-12 xl:px-14 z-10 mt-2 lg:mt-0">
             <!-- The Floating Hero Card -->
-            <div class="relative w-full rounded-[2rem] lg:rounded-[3.5rem] overflow-hidden bg-gradient-to-br from-zipzap-red via-[#CC0000] to-[#800000] shadow-[0_20px_60px_-15px_rgba(220,38,38,0.5)]">
+            <div class="relative w-full rounded-3xl lg:rounded-[3.5rem] overflow-hidden bg-gradient-to-br from-brand-red via-[#B81217] to-[#8F0D11] shadow-[0_20px_60px_-15px_rgba(235,27,33,0.5)]">
                 
                 <!-- Abstract glowing background shapes -->
                 <div class="absolute top-0 right-0 w-[400px] lg:w-[800px] h-[400px] lg:h-[800px] bg-white opacity-[0.04] rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
@@ -153,9 +154,9 @@ Jadilah bagian dari tim yang saling menginspirasi dan terus berkembang.
                     </div>
 
                     <!-- Right Visuals / Composition -->
-                    <div class="relative h-[300px] sm:h-[400px] lg:h-[480px] w-full lg:-mr-16 order-1 lg:order-2">
+                    <div class="relative h-[240px] sm:h-[340px] lg:h-[480px] w-full lg:-mr-16 order-1 lg:order-2">
                         <!-- Huge pill-shaped main image -->
-                        <div class="absolute top-1/2 lg:top-0 -translate-y-1/2 lg:translate-y-0 right-0 w-[95%] lg:w-full h-full lg:h-[110%] rounded-l-[3rem] lg:rounded-l-[4rem] rounded-r-[2rem] lg:rounded-r-none overflow-hidden border-[6px] lg:border-8 border-white/10 shadow-2xl z-10">
+                        <div class="lg:absolute lg:top-0 right-0 w-full h-full lg:h-[110%] rounded-2xl sm:rounded-3xl lg:rounded-l-[4rem] lg:rounded-r-none overflow-hidden border-4 lg:border-8 border-white/15 shadow-2xl z-10">
                             <!-- Zoom effect image -->
                             <img src="{{ asset('storage/site-assets/hero-karir2.jpeg') }}" class="w-full h-full object-cover transform scale-105 hover:scale-100 transition-transform duration-1000 ease-out" alt="Kerja di Zipzap">
                             <!-- Gradient overlay for text legibility if needed -->

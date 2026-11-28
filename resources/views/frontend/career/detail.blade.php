@@ -1,5 +1,6 @@
 @extends('layout.frontend')
 
+@section('light_hero', '1')
 @section('title', $career->title . ' - Karir di Zipzap')
 @section('meta_description', $settings['seo_career_detail_description'] ?? 'Bergabung dengan tim Zipzap Corporation. Temukan peluang karir terbaik di dunia konveksi dan garment untuk berkembang bersama kami.')
 @push('css')
@@ -92,7 +93,7 @@
         }
 
         .career-hero-gradient {
-            background: linear-gradient(135deg, #E01F26 0%, #800000 100%);
+            background: linear-gradient(135deg, #EB1B21 0%, #8F0D11 100%);
         }
 
         .animate-float-slow {
@@ -171,10 +172,10 @@
 
 @section('content')
     <!-- Hero Header (Card Style) -->
-    <section class="relative pt-32 pb-4 bg-slate-50">
+    <section class="relative pt-24 sm:pt-32 pb-4 bg-slate-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div
-                class="relative career-hero-gradient rounded-[3rem] p-10 sm:p-16 overflow-hidden shadow-2xl shadow-red-900/20">
+                class="relative career-hero-gradient rounded-3xl sm:rounded-[3rem] p-6 sm:p-12 lg:p-16 overflow-hidden shadow-2xl shadow-red-900/20">
                 <!-- Abstract Decor -->
                 <div class="absolute top-0 right-0 w-1/2 h-full bg-white/5 opacity-20 pointer-events-none"></div>
                 <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-white/10 rounded-full blur-3xl pointer-events-none">

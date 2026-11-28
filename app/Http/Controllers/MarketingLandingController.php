@@ -72,7 +72,7 @@ class MarketingLandingController extends Controller
         $products    = $category ? $this->getActiveProducts($category->id) : collect();
         $contentData = $this->getLandingContent('polo');
 
-        return view('frontend.product.polo-shirt', compact('category', 'products', 'contentData'));
+        return view('frontend.product.polo-shirt.index', compact('category', 'products', 'contentData'));
     }
 
     /**
@@ -89,7 +89,7 @@ class MarketingLandingController extends Controller
         $products    = $category ? $this->getActiveProducts($category->id) : collect();
         $contentData = $this->getLandingContent('polo');
 
-        return view('frontend.product.polo-shirt', compact('category', 'products', 'contentData'));
+        return view('frontend.product.polo-shirt.index', compact('category', 'products', 'contentData'));
     }
 
     /**
