@@ -1,0 +1,136 @@
+@php
+    $badge = $badge ?? 'Katalog Produk';
+    $heading = $heading ?? 'Produk Konveksi Custom yang';
+    $headingAccent = $headingAccent ?? 'Rapi & Tepat Waktu';
+    $lines = $lines ?? [];
+    $ctaLabel = $ctaLabel ?? 'Jelajahi Katalog';
+    $ctaHref = $ctaHref ?? '#katalog-produk';
+    $waUrl = $waUrl ?? 'https://wa.me/6281911377827';
+    $topImages = $topImages ?? [];
+    $bottomImages = $bottomImages ?? [];
+    $imageAlt = $imageAlt ?? 'Produk konveksi Zip Zap';
+    $speed = $speed ?? '30s';
+@endphp
+
+<style>
+    .hero-marquee {
+        --gap: 1rem;
+        --duration: 30s;
+        overflow: hidden;
+    }
+    .hero-marquee-track {
+        display: flex;
+        gap: var(--gap);
+        width: max-content;
+    }
+    .hero-marquee-strip {
+        display: flex;
+        flex-shrink: 0;
+        gap: var(--gap);
+        width: max-content;
+        animation: hero-marquee-scroll var(--duration) linear infinite;
+    }
+    .hero-marquee-reverse .hero-marquee-strip {
+        animation-direction: reverse;
+    }
+    .hero-marquee:hover .hero-marquee-strip {
+        animation-play-state: paused;
+    }
+    @keyframes hero-marquee-scroll {
+        from { transform: translateX(0); }
+        to { transform: translateX(calc(-100% - var(--gap))); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+        .hero-marquee-strip { animation: none; }
+    }
+</style>
+
+<section class="relative min-h-screen flex items-center overflow-hidden bg-white pt-28 pb-16 sm:pt-32">
+    <div class="pointer-events-none absolute -top-24 right-0 h-72 w-72 rounded-full bg-[#b91c1c]/10 blur-3xl"></div>
+    <div class="pointer-events-none absolute bottom-0 left-1/4 h-56 w-56 rounded-full bg-[#0a0a0a]/5 blur-3xl"></div>
+
+    <div class="relative w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-10 lg:gap-12 items-center">
+            <div class="space-y-6">
+                <span class="inline-flex items-center gap-2 text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.16em] text-[#b91c1c] bg-red-50 border border-red-100 px-4 py-1.5 rounded-full">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#b91c1c] animate-pulse"></span> {{ $badge }}
+                </span>
+
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight text-[#0a0a0a]">
+                    {{ $heading }} <span class="text-[#b91c1c]">{{ $headingAccent }}</span>
+                </h1>
+
+                @if (!empty($lines))
+                    <div class="space-y-1 text-gray-600">
+                        @foreach ($lines as $line)
+                            <p class="text-base sm:text-lg">{{ $line }}</p>
+                        @endforeach
+                    </div>
+                @endif
+
+                <div class="flex flex-wrap items-center gap-3">
+                    <a href="{{ $ctaHref }}" data-scramble="{{ $ctaLabel }}"
+                        class="px-8 py-3 bg-[#b91c1c] text-white rounded-full font-semibold shadow-lg hover:bg-[#0a0a0a] transition-colors">
+                        {{ $ctaLabel }}
+                    </a>
+                    <a href="{{ $waUrl }}" target="_blank" rel="noopener noreferrer"
+                        class="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-gray-300 text-[#0a0a0a] font-semibold hover:border-[#b91c1c] hover:text-[#b91c1c] transition-colors">
+                        <i class="fa-brands fa-whatsapp text-base"></i> Konsultasi via WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <div class="space-y-4 overflow-hidden">
+                @foreach ([['images' => $topImages, 'reverse' => true], ['images' => $bottomImages, 'reverse' => false]] as $row)
+                    <div class="hero-marquee {{ $row['reverse'] ? 'hero-marquee-reverse' : '' }}" style="--duration: {{ $speed }};">
+                        <div class="hero-marquee-track">
+                            @for ($pass = 0; $pass < 2; $pass++)
+                                <div class="hero-marquee-strip" @if ($pass === 1) aria-hidden="true" @endif>
+                                    @foreach ($row['images'] as $src)
+                                        <div class="relative h-44 w-44 sm:h-48 sm:w-48 shrink-0 overflow-hidden rounded-2xl border border-gray-200/80 bg-gray-100 shadow-sm">
+                                            <img src="{{ $src }}" alt="{{ $pass === 0 ? $imageAlt : '' }}" loading="lazy" draggable="false" class="h-full w-full object-cover">
+                                        </div>
+                                    @endforeach
+                                </div>
+                            @endfor
+                        </div>
+                    </div>
+                @endforeach
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+    (function () {
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+        var chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#$%^&*';
+
+        document.querySelectorAll('[data-scramble]').forEach(function (btn) {
+            var original = btn.dataset.scramble;
+            var running = false;
+
+            btn.addEventListener('mouseenter', function () {
+                if (running) return;
+                running = true;
+
+                var iteration = 0;
+                var timer = setInterval(function () {
+                    btn.textContent = original.split('').map(function (char, index) {
+                        if (char === ' ') return ' ';
+                        return index < iteration ? original[index] : chars[Math.floor(Math.random() * chars.length)];
+                    }).join('');
+
+                    if (iteration >= original.length) {
+                        clearInterval(timer);
+                        btn.textContent = original;
+                        running = false;
+                    }
+
+                    iteration += 1 / 3;
+                }, 30);
+            });
+        });
+    })();
+</script>

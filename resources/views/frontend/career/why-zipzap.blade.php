@@ -1,0 +1,39 @@
+<section class="bg-white py-16 sm:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+            <div>
+                <p class="text-xs font-extrabold uppercase tracking-[0.2em] text-[#b91c1c]">Mengapa Zipzap?</p>
+                <h2 class="mt-3 text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-[#0a0a0a]">
+                    Grow <span class="text-[#b91c1c]">Yourself</span><br> Everyday
+                </h2>
+                <p class="mt-4 max-w-md text-sm sm:text-base leading-relaxed text-gray-600">
+                    Kembangkan potensi diri melalui pembelajaran berkelanjutan, tantangan baru, dan lingkungan yang mendukung eksplorasi kemampuan terbaikmu.
+                </p>
+
+                <ul class="mt-7 space-y-3.5">
+                    @foreach (['Belajar Berkelanjutan', 'Tantangan Baru', 'Ekosistem Kolaboratif', 'Growth Scompnership', 'Creature & Benefits'] as $reason)
+                        <li class="flex items-center gap-3">
+                            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#b91c1c] text-white">
+                                <i class="fa-solid fa-check text-[10px]"></i>
+                            </span>
+                            <span class="text-sm sm:text-base font-bold text-[#0a0a0a]">{{ $reason }}</span>
+                        </li>
+                    @endforeach
+                </ul>
+            </div>
+
+            <div class="grid h-[320px] sm:h-[440px] grid-cols-3 grid-rows-3 gap-2 sm:gap-3">
+                <img src="{{ asset('storage/site-assets/career_culture.webp') }}" alt="Budaya Zipzap"
+                    class="col-span-2 row-span-1 h-full w-full rounded-2xl object-cover shadow-md">
+                <img src="{{ asset('storage/site-assets/growth-impact.jpeg') }}" alt="Budaya Zipzap"
+                    class="col-span-1 row-span-2 h-full w-full rounded-2xl object-cover shadow-md">
+                <img src="{{ asset('storage/site-assets/growth-career.jpeg') }}" alt="Budaya Zipzap"
+                    class="col-span-1 row-span-2 h-full w-full rounded-2xl object-cover shadow-md">
+                <img src="{{ asset('storage/site-assets/about-hero-team.jpg') }}" alt="Tim Zipzap"
+                    class="col-span-1 row-span-1 h-full w-full rounded-2xl object-cover shadow-md">
+                <img src="{{ asset('storage/site-assets/growth-family.jpeg') }}" alt="Budaya Zipzap"
+                    class="col-span-2 row-span-1 h-full w-full rounded-2xl object-cover shadow-md">
+            </div>
+        </div>
+    </div>
+</section>

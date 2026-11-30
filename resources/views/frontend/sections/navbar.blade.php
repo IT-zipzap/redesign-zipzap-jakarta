@@ -133,7 +133,7 @@
           </div>
         </div>
 
-        <a href="/#katalog" class="nav-link-item {{ (request()->is('kaos*') || request()->is('polo-shirt*')) ? 'active font-bold' : 'font-semibold' }} text-sm transition-colors whitespace-nowrap">Katalog Produk</a>
+        <a href="/katalog" class="nav-link-item {{ request()->is('katalog*') ? 'active font-bold' : 'font-semibold' }} text-sm transition-colors whitespace-nowrap">Katalog Produk</a>
         <a href="/blog" class="nav-link-item {{ request()->is('blog*') ? 'active font-bold' : 'font-semibold' }} text-sm transition-colors whitespace-nowrap">Blog</a>
         <a href="/career" class="nav-link-item {{ request()->is('career*') ? 'active font-bold' : 'font-semibold' }} text-sm transition-colors whitespace-nowrap">Karir</a>
       </nav>
@@ -183,7 +183,7 @@
       </div>
     </div>
 
-    <a href="/#katalog" class="mobile-nav-link min-h-[44px] flex items-center px-4 py-2.5 rounded-xl text-sm font-semibold {{ (request()->is('kaos*') || request()->is('polo-shirt*')) ? 'text-brand-red bg-brand-lightRed font-bold' : 'text-gray-700 hover:bg-gray-50' }}">Katalog Produk</a>
+    <a href="/katalog" class="mobile-nav-link min-h-[44px] flex items-center px-4 py-2.5 rounded-xl text-sm font-semibold {{ request()->is('katalog*') ? 'text-brand-red bg-brand-lightRed font-bold' : 'text-gray-700 hover:bg-gray-50' }}">Katalog Produk</a>
     <a href="/blog" class="mobile-nav-link min-h-[44px] flex items-center px-4 py-2.5 rounded-xl text-sm font-semibold {{ request()->is('blog*') ? 'text-brand-red bg-brand-lightRed font-bold' : 'text-gray-700 hover:bg-gray-50' }}">Blog</a>
     <a href="/career" class="mobile-nav-link min-h-[44px] flex items-center px-4 py-2.5 rounded-xl text-sm font-semibold {{ request()->is('career*') ? 'text-brand-red bg-brand-lightRed font-bold' : 'text-gray-700 hover:bg-gray-50' }}">Karir</a>
     <div class="pt-3 border-t border-gray-100">

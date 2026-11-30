@@ -8,6 +8,7 @@ use App\Http\Controllers\BlogController;
 use App\Http\Controllers\CareerController;
 use App\Http\Controllers\Admin\ProductController as AdminProductController;
 use App\Http\Controllers\ProductController;
+use App\Http\Controllers\KatalogController;
 use App\Http\Controllers\HomeController;
 use Illuminate\Support\Facades\Route;
 
@@ -16,6 +17,8 @@ Route::get('/', [HomeController::class, 'index']);
 Route::get('/about', function () {
     return view('frontend.about-us.about-us');
 });
+
+Route::get('/katalog', [KatalogController::class, 'index'])->name('katalog.index');
 
 Route::get('/blog', [BlogController::class, 'index'])->name('blog.index');
 
@@ -223,6 +226,8 @@ Route::redirect('/polo', '/polo-shirt', 301);
 Route::redirect('/produk-polo', '/polo-shirt', 301);
 Route::redirect('/produk/polo', '/polo-shirt', 301);
 Route::redirect('/produk/polo-shirt', '/polo-shirt', 301);
+
+Route::get('/produk/{slug}', [KatalogController::class, 'show'])->name('produk.show');
 
 Route::get('/{category}', [ProductController::class, 'index'])
     ->whereIn('category', ['kaos', 'polo-shirt'])

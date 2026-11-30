@@ -28,7 +28,7 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        View::composer(['frontend.*', 'components.section.*'], function ($view) {
+        View::composer(['frontend.*', 'components.section.*', 'katalog', 'pages.*'], function ($view) {
             try {
                 // Cache all 8 shared queries — runs ONCE per 10 minutes instead of every request
                 $sharedData = Cache::remember(self::FRONTEND_CACHE_KEY, self::FRONTEND_CACHE_TTL, function () {
