@@ -1297,7 +1297,7 @@
 
                 <!-- Promo Banner Card -->
                 <div
-                    class="hidden lg:flex bg-gradient-to-br from-zipzap-red to-red-700 rounded-3xl p-8 text-white relative overflow-hidden flex-col justify-between group">
+                    class="hidden lg:flex bg-gradient-to-br from-zipzap-red via-[#8A0A0F] to-[#3B0508] rounded-3xl p-8 text-white relative overflow-hidden flex-col justify-between group">
                     <div class="absolute -top-16 -right-16 w-48 h-48 bg-white/10 rounded-full"></div>
                     <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-white/10 rounded-full"></div>
                     <div class="relative z-10 w-full">
@@ -2002,7 +2002,7 @@
         <div class="absolute bottom-10 right-10 opacity-20 pointer-events-none"
             style="background-image: radial-gradient(#CA0000 2px, transparent 2px); background-size: 20px 20px; width: 200px; height: 200px;">
         </div>
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <!-- Header -->
             <div class="text-center max-w-3xl mx-auto mb-16">
                 <span

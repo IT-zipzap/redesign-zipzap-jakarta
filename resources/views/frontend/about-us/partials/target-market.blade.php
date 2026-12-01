@@ -1,28 +1,32 @@
-  <!-- ==================== 3B. TARGET MARKET (SIAPA YANG KAMI LAYANI) - DARK HERO THEME ==================== -->
-  <section id="target-market" class="relative py-10 lg:py-14 bg-neutral-950 overflow-hidden border-t border-neutral-800">
-    <!-- Aksen Garis Merah Atas (seperti di Hero) -->
-    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-brand-red via-red-500 to-transparent z-10"></div>
+  <!-- ==================== 3B. TARGET MARKET (SIAPA YANG KAMI LAYANI) - MERAH LOGO & MAROON BLEND ==================== -->
+  <section id="target-market" class="relative py-12 lg:py-16 bg-[#3B0508] overflow-hidden border-t border-[#8F0D11]/40">
+    <!-- Aksen Garis Merah Atas -->
+    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-brand-red via-[#FF5C61] to-transparent z-10"></div>
 
-    <!-- Background Gradien Gelap-Merah Mewah (Hero Variation) -->
-    <div class="absolute inset-0 bg-gradient-to-br from-[#0a0a0a] via-[#141414] to-[#2e0507] pointer-events-none"></div>
-    <div class="absolute -top-24 left-1/4 w-[500px] h-[320px] bg-brand-red/20 blur-[120px] rounded-full pointer-events-none"></div>
-    <div class="absolute -bottom-24 right-1/4 w-[550px] h-[350px] bg-brand-red/20 blur-[130px] rounded-full pointer-events-none"></div>
+    <!-- Background Gradien Merah Logo (#EB1B21) di-mix Merah Maroon Mewah -->
+    <div class="absolute inset-0 bg-gradient-to-br from-[#9E0D13] via-[#610509] to-[#2E0204] pointer-events-none"></div>
+    <div class="absolute -top-28 left-10 w-[520px] h-[360px] bg-brand-red/35 blur-[120px] rounded-full pointer-events-none"></div>
+    <div class="absolute -bottom-28 right-10 w-[580px] h-[380px] bg-brand-red/25 blur-[130px] rounded-full pointer-events-none"></div>
+    <div class="absolute top-1/2 left-1/3 -translate-y-1/2 w-[420px] h-[300px] bg-[#B81217]/30 blur-[100px] rounded-full pointer-events-none"></div>
 
-    <!-- Pola Titik Grid Halus Gelap -->
-    <div class="absolute inset-0 pointer-events-none opacity-20" 
-         style="background-image: radial-gradient(#64748b 1px, transparent 1px); background-size: 24px 24px;"></div>
+    <!-- Pola Titik Grid Halus Lembut -->
+    <div class="absolute inset-0 pointer-events-none opacity-25" 
+         style="background-image: radial-gradient(rgba(255, 255, 255, 0.4) 1px, transparent 1px); background-size: 24px 24px;"></div>
 
-    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 z-10">
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 z-10">
       
-      <!-- Header Section Tema Gelap Ringkas -->
+      <!-- Header Section Tema Merah Logo & Maroon -->
       <div class="max-w-2xl mb-6 sm:mb-8">
-        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/15 shadow-sm mb-3.5">
-          <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
-          <span class="text-xs font-bold tracking-widest text-red-400 uppercase">Target Market</span>
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/20 shadow-xs mb-3.5">
+          <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
+          <span class="text-xs font-extrabold tracking-widest text-white uppercase">Target Market</span>
         </div>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight leading-tight">
-          Siapa yang <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-400 via-brand-red to-brand-darkRed">Kami Layani</span>
+          Siapa yang <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-red-100 to-rose-200">Kami Layani</span>
         </h2>
+        <p class="mt-2 text-xs sm:text-sm text-red-100/90 leading-relaxed max-w-xl">
+          Solusi konveksi dan manufaktur garmen terpercaya untuk berbagai segmen korporasi dan institusi.
+        </p>
       </div>
 
       <!-- Container: Foto Produksi di Kiri (Vertical Overhang) & Slider Kartu Overlapping di Kanan -->
@@ -101,7 +105,7 @@
             <div id="target-market-track" class="flex gap-5 sm:gap-6 items-center transition-transform duration-500 ease-out will-change-transform">
               
               <!-- 0. Perusahaan & Corporate (Default Aktif Merah) -->
-              <div onclick="goToSlide(0)" data-tm-index="0" class="tm-card active cursor-pointer w-[255px] sm:w-[275px] h-[305px] lg:h-[325px] rounded-2xl p-5 sm:p-5.5 bg-brand-red text-white shadow-2xl shadow-red-900/50 flex flex-col justify-between shrink-0 transition-all duration-300 hover:-translate-y-1">
+              <div onclick="goToSlide(0)" data-tm-index="0" class="tm-card active cursor-pointer w-[255px] sm:w-[275px] h-[305px] lg:h-[325px] rounded-2xl p-5 sm:p-5.5 bg-brand-red text-white shadow-2xl shadow-black/40 border-2 border-white/40 ring-2 ring-brand-red/50 flex flex-col justify-between shrink-0 transition-all duration-300 hover:-translate-y-1">
                 <div>
                   <h3 class="tm-card-title text-base sm:text-lg font-extrabold leading-tight text-white">
                   Perusahaan &amp; Corporate

@@ -43,10 +43,11 @@
             <!-- Split Layout: Kartu Bantuan Cepat (Kiri) + Accordion Interaktif (Kanan) -->
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-8 items-start">
                 
-                <!-- Kolom Kiri: Kartu Dukungan Konsultasi -->
-                <div class="lg:col-span-4 bg-gradient-to-br from-neutral-900 via-neutral-950 to-brand-darkRed text-white rounded-3xl p-6 sm:p-7 shadow-xl border border-white/10 relative overflow-hidden">
+                <!-- Kolom Kiri: Kartu Dukungan Konsultasi (Latar Merah Logo & Maroon Blend) -->
+                <div class="lg:col-span-4 bg-gradient-to-br from-[#9E0D13] via-[#610509] to-[#2E0204] text-white rounded-3xl p-6 sm:p-7 shadow-2xl border border-white/15 relative overflow-hidden">
                     <div class="pointer-events-none absolute inset-0 opacity-15" style="background-image: radial-gradient(rgba(255,255,255,0.4) 1px, transparent 1px); background-size: 18px 18px;"></div>
-                    <div class="pointer-events-none absolute -bottom-16 -right-16 w-48 h-48 rounded-full bg-brand-red/25 blur-2xl"></div>
+                    <div class="pointer-events-none absolute -bottom-16 -right-16 w-48 h-48 rounded-full bg-[#5C0609]/60 blur-2xl"></div>
+                    <div class="pointer-events-none absolute -top-16 -left-16 w-48 h-48 rounded-full bg-brand-red/35 blur-2xl"></div>
 
                     <div class="relative z-10">
                         <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-red to-brand-darkRed text-white flex items-center justify-center text-lg shadow-red-glow mb-5">

@@ -1,10 +1,12 @@
     <!-- ========================================================
-         SECTION 7: HARGA PRODUKSI POLO SHIRT (DARK STUDIO)
+         SECTION 7: HARGA PRODUKSI POLO SHIRT (MERAH LOGO & MAROON BLEND)
          Sesuai visual referensi: Paket Standar, Paket Populer (Paling Banyak Dipesan), Paket Eksklusif
          ======================================================== -->
-    <section id="pricelist" class="py-12 lg:py-16 bg-gradient-to-b from-[#0a0a0a] via-[#140406] to-[#0a0a0a] text-white relative overflow-hidden">
-        <!-- Ambient Red Glow -->
-        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-brand-red/20 rounded-full blur-[130px] pointer-events-none"></div>
+    <section id="pricelist" class="py-12 lg:py-16 bg-gradient-to-br from-[#9E0D13] via-[#610509] to-[#2E0204] text-white relative overflow-hidden border-t border-[#8F0D11]/40">
+        <!-- Ambient Red & Maroon Glow -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-brand-red/25 rounded-full blur-[130px] pointer-events-none"></div>
+        <div class="absolute -bottom-24 -right-24 w-80 h-80 rounded-full bg-[#5C0609]/60 blur-3xl pointer-events-none"></div>
+        <div class="absolute -top-24 -left-24 w-80 h-80 rounded-full bg-brand-red/20 blur-3xl pointer-events-none"></div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="text-center max-w-3xl mx-auto mb-8 lg:mb-10">
@@ -21,7 +23,7 @@
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch max-w-6xl mx-auto">
                 
                 <!-- Paket 1: Paket Standar -->
-                <div class="bg-neutral-900 rounded-3xl p-8 border border-white/10 shadow-xl flex flex-col justify-between hover:border-gray-600 transition-all">
+                <div class="bg-[#3B0508]/90 backdrop-blur-md rounded-3xl p-8 border border-white/15 shadow-xl flex flex-col justify-between hover:border-white/30 transition-all">
                     <div>
                         <div class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Paket Standar</div>
                         <div class="flex items-baseline gap-1 mb-3">
@@ -113,7 +115,7 @@
                 </div>
 
                 <!-- Paket 3: Paket Eksklusif -->
-                <div class="bg-neutral-900 rounded-3xl p-8 border border-white/10 shadow-xl flex flex-col justify-between hover:border-gray-600 transition-all">
+                <div class="bg-[#3B0508]/90 backdrop-blur-md rounded-3xl p-8 border border-white/15 shadow-xl flex flex-col justify-between hover:border-white/30 transition-all">
                     <div>
                         <div class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Paket Eksklusif</div>
                         <div class="flex items-baseline gap-1 mb-3">

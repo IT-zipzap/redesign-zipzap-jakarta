@@ -19,7 +19,7 @@
       <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs sm:text-sm font-medium text-gray-500 mb-5 sm:mb-9">
         <a href="/" class="hover:text-brand-dark transition-colors">Beranda</a>
         <span class="text-gray-400">/</span>
-        <span class="text-[#b91c1c] font-semibold">Tentang Kami</span>
+        <span class="text-brand-red font-semibold">Tentang Kami</span>
       </nav>
 
       <!-- Main Grid (Kiri Teks & Statistik, Kanan Split Photo Workshop & Tim) -->
@@ -27,13 +27,13 @@
 
         <!-- Kolom Kiri -->
         <div class="lg:col-span-6 text-left">
-          <span class="inline-block rounded-full bg-[#b91c1c] px-4 py-1 text-[11px] font-extrabold uppercase tracking-[0.14em] text-white mb-4 shadow-xs">
+          <span class="inline-block rounded-full bg-brand-red px-4 py-1 text-[11px] font-extrabold uppercase tracking-[0.14em] text-white mb-4 shadow-xs">
             TENTANG KAMI
           </span>
 
           <h1 class="text-3xl sm:text-4xl lg:text-[2.7rem] xl:text-[3rem] font-extrabold leading-[1.15] tracking-tight text-[#111827]">
             Mengenal Lebih Dekat<br>
-            <span class="text-[#b91c1c]">Zipzap Clothing Manufacture</span>
+            <span class="text-brand-red">Zipzap Clothing Manufacture</span>
           </h1>
 
           <p class="mt-4 text-sm sm:text-[15px] text-gray-600 leading-relaxed max-w-xl text-justify hyphens-auto">
@@ -44,10 +44,10 @@
           <div id="about-stats-bar" class="mt-6 sm:mt-7 grid grid-cols-2 gap-3 sm:gap-5 max-w-full sm:max-w-[430px]">
             <!-- Card 1: 18+ Tahun Pengalaman -->
             <div class="relative pt-1 pr-1.5 pb-1.5 group">
-              <div class="absolute inset-0 top-2 left-1.5 rounded-2xl bg-[#b91c1c] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5"></div>
+              <div class="absolute inset-0 top-2 left-1.5 rounded-2xl bg-brand-red transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5"></div>
               <div class="relative bg-white rounded-2xl border-[1.5px] border-[#111827] px-4 py-4 text-center shadow-xs">
                 <span class="pointer-events-none absolute -top-1.5 right-3 h-2.5 w-11 rounded-full bg-[#111827]"></span>
-                <div class="text-2xl sm:text-[1.75rem] font-extrabold text-[#b91c1c] leading-none tracking-tight">
+                <div class="text-2xl sm:text-[1.75rem] font-extrabold text-brand-red leading-none tracking-tight">
                   <span class="about-counter" data-target="18" data-suffix="+">0</span>
                 </div>
                 <div class="text-xs font-semibold text-gray-700 mt-1.5">Tahun Pengalaman</div>
@@ -56,10 +56,10 @@
 
             <!-- Card 2: 2.9M+ Garment Diproduksi -->
             <div class="relative pt-1 pr-1.5 pb-1.5 group">
-              <div class="absolute inset-0 top-2 left-1.5 rounded-2xl bg-[#b91c1c] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5"></div>
+              <div class="absolute inset-0 top-2 left-1.5 rounded-2xl bg-brand-red transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5"></div>
               <div class="relative bg-white rounded-2xl border-[1.5px] border-[#111827] px-4 py-4 text-center shadow-xs">
                 <span class="pointer-events-none absolute -top-1.5 right-3 h-2.5 w-11 rounded-full bg-[#111827]"></span>
-                <div class="text-2xl sm:text-[1.75rem] font-extrabold text-[#b91c1c] leading-none tracking-tight">
+                <div class="text-2xl sm:text-[1.75rem] font-extrabold text-brand-red leading-none tracking-tight">
                   <span class="about-counter" data-target="2.9" data-decimals="1" data-suffix="M+">0</span>
                 </div>
                 <div class="text-xs font-semibold text-gray-700 mt-1.5">Garment Diproduksi</div>
@@ -72,7 +72,7 @@
         <div class="lg:col-span-6 relative px-2 sm:px-5 lg:px-3">
           <div class="relative mx-auto max-w-[580px]">
             <!-- Layer Aksen Merah Miring di Belakang Frame -->
-            <div class="pointer-events-none absolute -inset-2 sm:-inset-2.5 -rotate-2 rounded-[26px] bg-[#b91c1c]"></div>
+            <div class="pointer-events-none absolute -inset-2 sm:-inset-2.5 -rotate-2 rounded-[26px] bg-brand-red shadow-red-soft"></div>
 
             <!-- Frame Foto Utama Split 2 Kolom -->
             <div class="relative z-10 grid grid-cols-2 rounded-[22px] border-2 border-[#111827] bg-white overflow-hidden shadow-xl h-[270px] sm:h-[330px] lg:h-[350px]">
@@ -98,8 +98,8 @@
 
             <!-- Floating Card Kiri Bawah: Ikon Swatch Bahan -->
             <div class="absolute -bottom-3 -left-2 sm:-left-5 z-20 flex h-12 w-12 items-center justify-center rounded-xl border border-gray-200 bg-white shadow-[0_10px_25px_rgba(17,24,39,0.14)]">
-              <svg class="h-6 w-6 text-[#b91c1c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M5 4L7 2.5L9 4L11 2.5L13 4L15 2.5L17 4L19 2.5V19.5L17 21L15 19.5L13 21L11 19.5L9 21L7 19.5L5 21V4Z" fill="#b91c1c" fill-opacity="0.16" stroke="#b91c1c" stroke-width="1.6" stroke-linejoin="round"/>
+              <svg class="h-6 w-6 text-brand-red" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5 4L7 2.5L9 4L11 2.5L13 4L15 2.5L17 4L19 2.5V19.5L17 21L15 19.5L13 21L11 19.5L9 21L7 19.5L5 21V4Z" fill="#EB1B21" fill-opacity="0.16" stroke="#EB1B21" stroke-width="1.6" stroke-linejoin="round"/>
               </svg>
             </div>
 
@@ -130,7 +130,7 @@
                 Kualitas Terbaik
               </span>
               <span class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-white px-3 py-1.5 text-[11px] font-bold text-[#111827] shadow-xs">
-                <span class="flex h-4 w-4 items-center justify-center rounded-full bg-[#b91c1c] text-white"><i class="fa-solid fa-check text-[8px]"></i></span>
+                <span class="flex h-4 w-4 items-center justify-center rounded-full bg-brand-red text-white"><i class="fa-solid fa-check text-[8px]"></i></span>
                 Standar Presisi
               </span>
             </div>

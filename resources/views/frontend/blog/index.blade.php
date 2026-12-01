@@ -51,7 +51,7 @@
         <div class="absolute inset-x-0 top-0 h-96 bg-gradient-to-b from-white to-transparent opacity-80 pointer-events-none">
         </div>
 
-        <div class="w-full max-w-[1536px] mx-auto px-4 sm:px-8 lg:px-12 xl:px-14 relative z-10">
+        <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             
             <div class="text-center max-w-3xl mx-auto mb-5">
                 <h1 class="text-base text-zipzap-red font-semibold tracking-wide uppercase">Blog & Edukasi</h1>

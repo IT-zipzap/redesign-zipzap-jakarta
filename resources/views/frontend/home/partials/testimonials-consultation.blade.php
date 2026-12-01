@@ -65,12 +65,13 @@
         </div>
       </div>
 
-      <!-- CTA Banner & Form Konsultasi & Mockup Desain Gratis -->
-      <div id="konsultasi" class="relative rounded-3xl overflow-hidden bg-gradient-to-br from-brand-red via-brand-darkRed to-neutral-950 text-white p-5 sm:p-7 lg:p-8 shadow-red-glow border border-white/10">
+      <!-- CTA Banner & Form Konsultasi & Mockup Desain Gratis (Latar Merah Logo & Maroon Blend) -->
+      <div id="konsultasi" class="relative rounded-3xl overflow-hidden section-brand-blend text-white p-5 sm:p-7 lg:p-8 shadow-2xl border border-white/15">
         <!-- Aksen Dekoratif Halus -->
         <div class="pointer-events-none absolute inset-0 opacity-15" style="background-image: radial-gradient(rgba(255,255,255,0.45) 1px, transparent 1px); background-size: 20px 20px;"></div>
-        <div class="pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full bg-red-400/25 blur-3xl"></div>
-        <div class="pointer-events-none absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-black/40 blur-3xl"></div>
+        <div class="pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full bg-brand-red/35 blur-3xl"></div>
+        <div class="pointer-events-none absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-[#5C0609]/60 blur-3xl"></div>
+        <div class="pointer-events-none absolute top-1/2 left-1/3 -translate-y-1/2 w-64 h-64 rounded-full bg-brand-red/25 blur-3xl"></div>
 
         <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
           
@@ -112,7 +113,7 @@
           <!-- Kolom Kanan: Form Pengisian Konsultasi & Mockup Desain Gratis -->
           <div class="lg:col-span-7">
             <div class="bg-white text-brand-dark rounded-2xl overflow-hidden shadow-2xl border border-white/30">
-              <div class="h-1.5 w-full bg-gradient-to-r from-brand-red via-red-500 to-brand-darkRed"></div>
+              <div class="h-1.5 w-full bg-gradient-to-r from-brand-red via-[#B81217] to-[#5C0609]"></div>
               <div class="p-4 sm:p-5 lg:p-6">
                 <div class="flex items-start justify-between gap-3 mb-3.5">
                   <div>

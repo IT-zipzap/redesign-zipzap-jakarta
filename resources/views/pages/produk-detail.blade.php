@@ -17,11 +17,11 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 sm:pt-32">
             <nav aria-label="Breadcrumb" class="text-xs sm:text-sm text-gray-500">
                 <ol class="flex flex-wrap items-center gap-1.5">
-                    <li><a href="{{ url('/') }}" class="hover:text-[#b91c1c] transition-colors">Beranda</a></li>
+                    <li><a href="{{ url('/') }}" class="hover:text-brand-red transition-colors">Beranda</a></li>
                     <li aria-hidden="true" class="text-gray-300">/</li>
-                    <li><a href="{{ route('katalog.index') }}" class="hover:text-[#b91c1c] transition-colors">{{ $product['kategori_label'] }}</a></li>
+                    <li><a href="{{ route('katalog.index') }}" class="hover:text-brand-red transition-colors">{{ $product['kategori_label'] }}</a></li>
                     <li aria-hidden="true" class="text-gray-300">/</li>
-                    <li class="font-semibold text-[#0a0a0a]" aria-current="page">{{ $product['nama'] }}</li>
+                    <li class="font-semibold text-brand-dark" aria-current="page">{{ $product['nama'] }}</li>
                 </ol>
             </nav>
         </div>
@@ -79,12 +79,12 @@
 
                     <div class="mt-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 rounded-xl border border-red-100 bg-red-50/60 p-4">
                         <div>
-                            <p class="text-[10px] font-extrabold uppercase tracking-wider text-[#b91c1c]">Mulai dari</p>
-                            <p class="text-sm font-bold text-[#0a0a0a]">{{ $product['min_order'] }} • harga menyesuaikan spesifikasi</p>
+                            <p class="text-[10px] font-extrabold uppercase tracking-wider text-brand-red">Mulai dari</p>
+                            <p class="text-sm font-bold text-brand-dark">{{ $product['min_order'] }} • harga menyesuaikan spesifikasi</p>
                         </div>
                         <a href="https://wa.me/{{ $waNumber }}?text={{ urlencode($waText) }}"
                             target="_blank" rel="noopener noreferrer"
-                            class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#b91c1c] hover:bg-[#0a0a0a] text-white text-sm font-bold shadow-lg transition-all">
+                            class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-brand-red hover:bg-brand-darkRed text-white text-sm font-bold shadow-red-glow hover:shadow-lg transition-all">
                             <i class="fa-brands fa-whatsapp text-base"></i> Konsultasi Produk Ini
                         </a>
                     </div>

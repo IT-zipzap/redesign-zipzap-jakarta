@@ -1,14 +1,20 @@
     <!-- ========================================================
-         SECTION 6: PAKET ESTIMASI HARGA (BG-WHITE)
+         SECTION 6: PAKET ESTIMASI HARGA (MERAH LOGO & MAROON BLEND)
+         Sesuai section pada Produk Polo Shirt
          ======================================================== -->
-    <section class="py-12 lg:py-16 bg-white text-gray-900 relative overflow-hidden border-t border-gray-100">
+    <section id="pricelist-kaos" class="py-12 lg:py-16 bg-gradient-to-br from-[#9E0D13] via-[#610509] to-[#2E0204] text-white relative overflow-hidden border-t border-[#8F0D11]/40">
+        <!-- Ambient Red & Maroon Glow -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-brand-red/25 rounded-full blur-[130px] pointer-events-none"></div>
+        <div class="absolute -bottom-24 -right-24 w-80 h-80 rounded-full bg-[#5C0609]/60 blur-3xl pointer-events-none"></div>
+        <div class="absolute -top-24 -left-24 w-80 h-80 rounded-full bg-brand-red/20 blur-3xl pointer-events-none"></div>
+
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="text-center max-w-3xl mx-auto mb-8 lg:mb-10">
-                <span class="inline-block px-4 py-1 rounded-full bg-red-50 text-brand-red text-xs font-extrabold tracking-wider uppercase mb-3 border border-red-100">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-white/10 border border-white/20 text-brand-red text-xs font-extrabold tracking-wider uppercase mb-3">
                     PAKET ESTIMASI
                 </span>
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight">
-                    Harga Produksi Kaos Custom
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">
+                    Harga Produksi <span class="text-brand-red">Kaos Custom</span>
                 </h2>
                 <div class="mt-4 h-1 w-20 bg-brand-red mx-auto rounded-full"></div>
             </div>
@@ -16,17 +22,17 @@
             <!-- 3 Kartu Paket Harga Berdampingan -->
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch max-w-6xl mx-auto">
                 
-                <!-- Paket 1: Paket Sersan (Kartu Putih Elegan / Border Halus) -->
-                <div class="bg-slate-50/70 rounded-3xl p-8 border border-gray-200 shadow-sm flex flex-col justify-between hover:shadow-xl hover:border-gray-300 transition-all">
+                <!-- Paket 1: Paket Sersan -->
+                <div class="bg-[#3B0508]/90 backdrop-blur-md rounded-3xl p-8 border border-white/15 shadow-xl flex flex-col justify-between hover:border-white/30 transition-all">
                     <div>
-                        <div class="text-xs font-bold text-gray-500 uppercase tracking-widest mb-2">Paket Sersan</div>
+                        <div class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Paket Sersan</div>
                         <div class="flex items-baseline gap-1 mb-6">
-                            <span class="text-3xl sm:text-4xl font-extrabold text-gray-900">Rp 55.000</span>
-                            <span class="text-xs text-gray-500">/ pcs</span>
+                            <span class="text-3xl sm:text-4xl font-extrabold text-white">Rp 55.000</span>
+                            <span class="text-xs text-gray-400">/ pcs</span>
                         </div>
-                        <p class="text-xs text-gray-600 mb-6 text-justify hyphens-auto">Pilihan ekonomis terbaik untuk event skala besar, gathering akbar, &amp; merchandise umum.</p>
+                        <p class="text-xs text-gray-400 mb-6 text-justify hyphens-auto">Pilihan ekonomis terbaik untuk event skala besar, gathering akbar, &amp; merchandise umum.</p>
                         
-                        <div class="space-y-3.5 text-xs text-gray-700 border-t border-gray-200/80 pt-6">
+                        <div class="space-y-3.5 text-xs text-gray-300 border-t border-white/10 pt-6">
                             <div class="flex items-center gap-2.5">
                                 <i class="fa-solid fa-check text-brand-red text-sm"></i>
                                 <span>Bahan Cotton Combed 30s Standar</span>
@@ -46,7 +52,7 @@
                         </div>
                     </div>
 
-                    <a href="{{ $waUrl }}" target="_blank" rel="noopener noreferrer" class="mt-8 block w-full py-3.5 rounded-xl bg-white hover:bg-gray-100 text-gray-800 font-bold text-center text-xs tracking-wider uppercase transition-all border border-gray-200 shadow-sm">
+                    <a href="{{ $waUrl }}" target="_blank" rel="noopener noreferrer" class="mt-8 block w-full py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-center text-xs tracking-wider uppercase transition-all">
                         Konsultasi Paket Sersan
                     </a>
                 </div>
@@ -98,17 +104,17 @@
                     </a>
                 </div>
 
-                <!-- Paket 3: Paket Jenderal (Kartu Putih Elegan / Border Halus) -->
-                <div class="bg-slate-50/70 rounded-3xl p-8 border border-gray-200 shadow-sm flex flex-col justify-between hover:shadow-xl hover:border-gray-300 transition-all">
+                <!-- Paket 3: Paket Jenderal -->
+                <div class="bg-[#3B0508]/90 backdrop-blur-md rounded-3xl p-8 border border-white/15 shadow-xl flex flex-col justify-between hover:border-white/30 transition-all">
                     <div>
-                        <div class="text-xs font-bold text-gray-500 uppercase tracking-widest mb-2">Paket Jenderal</div>
+                        <div class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Paket Jenderal</div>
                         <div class="flex items-baseline gap-1 mb-6">
-                            <span class="text-3xl sm:text-4xl font-extrabold text-gray-900">Rp 89.000</span>
-                            <span class="text-xs text-gray-500">/ pcs</span>
+                            <span class="text-3xl sm:text-4xl font-extrabold text-white">Rp 89.000</span>
+                            <span class="text-xs text-gray-400">/ pcs</span>
                         </div>
-                        <p class="text-xs text-gray-600 mb-6 text-justify hyphens-auto">Kualitas ultra luxury untuk brand apparel premium, seragam VIP korporat, &amp; eksekutif.</p>
+                        <p class="text-xs text-gray-400 mb-6 text-justify hyphens-auto">Kualitas ultra luxury untuk brand apparel premium, seragam VIP korporat, &amp; eksekutif.</p>
                         
-                        <div class="space-y-3.5 text-xs text-gray-700 border-t border-gray-200/80 pt-6">
+                        <div class="space-y-3.5 text-xs text-gray-300 border-t border-white/10 pt-6">
                             <div class="flex items-center gap-2.5">
                                 <i class="fa-solid fa-check text-brand-red text-sm"></i>
                                 <span>Bahan Cotton Bamboo Super Soft / Heavyweight</span>
@@ -128,7 +134,7 @@
                         </div>
                     </div>
 
-                    <a href="{{ $waUrl }}" target="_blank" rel="noopener noreferrer" class="mt-8 block w-full py-3.5 rounded-xl bg-white hover:bg-gray-100 text-gray-800 font-bold text-center text-xs tracking-wider uppercase transition-all border border-gray-200 shadow-sm">
+                    <a href="{{ $waUrl }}" target="_blank" rel="noopener noreferrer" class="mt-8 block w-full py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-center text-xs tracking-wider uppercase transition-all">
                         Konsultasi Paket Jenderal
                     </a>
                 </div>

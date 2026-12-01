@@ -1,29 +1,30 @@
-  <!-- ==================== 3D. FOKUS PRODUK ZIPZAP GARMENT - DARK HERO THEME ==================== -->
-  <section id="fokus-produk" class="py-12 lg:py-16 bg-neutral-950 relative overflow-hidden border-t border-neutral-800">
-    <!-- Aksen Garis Merah Atas (seperti di Hero) -->
-    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-brand-red via-red-500 to-transparent z-10"></div>
+  <!-- ==================== 3D. FOKUS PRODUK ZIPZAP GARMENT - MERAH LOGO & MAROON BLEND ==================== -->
+  <section id="fokus-produk" class="py-12 lg:py-16 bg-[#3B0508] relative overflow-hidden border-t border-[#8F0D11]/40">
+    <!-- Aksen Garis Merah Atas -->
+    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-brand-red via-[#FF5C61] to-transparent z-10"></div>
 
-    <!-- Background Gradien Gelap-Merah Mewah (Hero Variation) -->
-    <div class="absolute inset-0 bg-gradient-to-br from-[#0a0a0a] via-[#141414] to-[#2e0507] pointer-events-none"></div>
-    <div class="absolute -top-24 right-1/4 w-[450px] h-[280px] bg-brand-red/20 blur-[120px] rounded-full pointer-events-none"></div>
-    <div class="absolute -bottom-24 left-1/4 w-[500px] h-[300px] bg-brand-red/20 blur-[130px] rounded-full pointer-events-none"></div>
+    <!-- Background Gradien Merah Logo (#EB1B21) di-mix Merah Maroon Mewah -->
+    <div class="absolute inset-0 bg-gradient-to-br from-[#9E0D13] via-[#610509] to-[#2E0204] pointer-events-none"></div>
+    <div class="absolute -top-28 right-10 w-[520px] h-[360px] bg-brand-red/35 blur-[120px] rounded-full pointer-events-none"></div>
+    <div class="absolute -bottom-28 left-10 w-[580px] h-[380px] bg-brand-red/25 blur-[130px] rounded-full pointer-events-none"></div>
+    <div class="absolute top-1/2 right-1/3 -translate-y-1/2 w-[420px] h-[300px] bg-[#B81217]/30 blur-[100px] rounded-full pointer-events-none"></div>
 
-    <!-- Pola Titik Grid Halus Gelap -->
-    <div class="absolute inset-0 pointer-events-none opacity-20" 
-         style="background-image: radial-gradient(#64748b 1px, transparent 1px); background-size: 24px 24px;"></div>
+    <!-- Pola Titik Grid Halus Lembut -->
+    <div class="absolute inset-0 pointer-events-none opacity-25" 
+         style="background-image: radial-gradient(rgba(255, 255, 255, 0.4) 1px, transparent 1px); background-size: 24px 24px;"></div>
 
-    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 z-10">
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 z-10">
       
-      <!-- Header Section Tema Gelap -->
+      <!-- Header Section Tema Merah Logo & Maroon -->
       <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-10">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/15 shadow-sm mb-3">
-          <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
-          <span class="text-xs font-bold tracking-widest text-red-400 uppercase">LAYANAN UTAMA</span>
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/20 shadow-xs mb-3">
+          <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
+          <span class="text-xs font-extrabold tracking-widest text-white uppercase">LAYANAN UTAMA</span>
         </div>
         <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight leading-tight">
-          Fokus Produk <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-400 via-brand-red to-brand-darkRed">ZIPZAP GARMENT</span>
+          Fokus Produk <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-red-100 to-rose-200">ZIPZAP GARMENT</span>
         </h2>
-        <p class="mt-2.5 text-xs sm:text-sm text-gray-300 leading-relaxed max-w-xl mx-auto">
+        <p class="mt-2.5 text-xs sm:text-sm text-red-100/90 leading-relaxed max-w-xl mx-auto">
           Dua lini manufaktur utama dengan spesialisasi kapasitas produksi masal dan presisi standar korporat.
         </p>
       </div>
@@ -92,7 +93,7 @@
         </div>
 
         <!-- Kartu Kanan — Polo Shirt (CORE BRANDING PRODUCT) -->
-        <div class="group relative bg-gradient-to-br from-brand-darkRed via-brand-red to-brand-darkRed rounded-3xl shadow-2xl shadow-red-900/50 hover:shadow-red-900/80 hover:-translate-y-1.5 transition-all duration-300 overflow-hidden flex flex-col sm:flex-row items-stretch gap-5 sm:gap-6 p-5 sm:p-6 border border-red-500/40 text-white">
+        <div class="group relative bg-gradient-to-br from-brand-red via-[#B81217] to-[#750A0E] rounded-3xl shadow-2xl shadow-black/50 hover:shadow-black/70 hover:-translate-y-1.5 transition-all duration-300 overflow-hidden flex flex-col sm:flex-row items-stretch gap-5 sm:gap-6 p-5 sm:p-6 border-2 border-white/35 text-white">
           <!-- Garis Aksen Kaca Halus di Atas (h-1.5) -->
           <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-white/40 via-white/80 to-white/20"></div>
 

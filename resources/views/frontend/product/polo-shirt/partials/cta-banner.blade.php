@@ -3,9 +3,10 @@
          Sesuai visual referensi: Background Merah Gradien + Foto Stack Polo Rapi
          ======================================================== -->
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
-        <div class="bg-gradient-to-r from-brand-darkRed via-brand-red to-[#FF3B41] rounded-3xl shadow-2xl p-8 sm:p-12 lg:p-14 text-white relative overflow-hidden flex flex-col lg:flex-row items-center justify-between gap-8">
+        <div class="bg-gradient-to-br from-[#9E0D13] via-[#610509] to-[#2E0204] rounded-3xl shadow-2xl border border-white/15 p-8 sm:p-12 lg:p-14 text-white relative overflow-hidden flex flex-col lg:flex-row items-center justify-between gap-8">
             <!-- Ambient Pattern Glow -->
-            <div class="absolute -right-20 -top-20 w-80 h-80 bg-white/10 rounded-full blur-2xl pointer-events-none"></div>
+            <div class="absolute -right-20 -top-20 w-80 h-80 bg-brand-red/30 rounded-full blur-2xl pointer-events-none"></div>
+            <div class="absolute -left-20 -bottom-20 w-80 h-80 bg-[#5C0609]/60 rounded-full blur-2xl pointer-events-none"></div>
 
             <div class="max-w-2xl text-left relative z-10">
                 <span class="inline-block px-3 py-1 rounded-full bg-white/20 text-white text-xs font-extrabold uppercase tracking-wider mb-3">

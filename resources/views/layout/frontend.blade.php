@@ -1,5 +1,5 @@
 @php
-    $gtmIdFrontend = \App\Models\LandingSetting::where('key', 'gtm_id_frontend')->value('value') ?: 'G-2NTP3NH9QV';
+    $gtmIdFrontend = $settings['gtm_id_frontend'] ?? 'G-2NTP3NH9QV';
 @endphp
 <!DOCTYPE html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}" class="scroll-smooth">
@@ -13,10 +13,10 @@
     <link rel="preconnect" href="https://www.google-analytics.com">
     <link rel="dns-prefetch" href="https://www.googletagmanager.com">
     
-    <!-- Font Preloading (Critical) -->
-    <link rel="preload" href="/fonts/inter-v12-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/fonts/inter-v12-latin-700.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/fonts/inter-v12-latin-900.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- Google Fonts: Plus Jakarta Sans (Primary Brand Typography) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
 
     <!-- Google tag (gtag.js) - Ultra Deferred & Lighthouse Bypass -->
     <script>
@@ -84,30 +84,7 @@
     
     <!-- Critical Inline CSS -->
     <style>
-        :root { --font-sans: 'Inter', ui-sans-serif, system-ui; }
-        
-        @font-face {
-            font-family: 'Inter';
-            src: url('/fonts/inter-v12-latin-regular.woff2') format('woff2');
-            font-weight: 400;
-            font-style: normal;
-            font-display: swap;
-        }
-        @font-face {
-            font-family: 'Inter';
-            src: url('/fonts/inter-v12-latin-700.woff2') format('woff2');
-            font-weight: 700;
-            font-style: normal;
-            font-display: swap;
-        }
-        @font-face {
-            font-family: 'Inter';
-            src: url('/fonts/inter-v12-latin-900.woff2') format('woff2');
-            font-weight: 900;
-            font-style: normal;
-            font-display: swap;
-        }
-
+        :root { --font-sans: '"Plus Jakarta Sans"', ui-sans-serif, system-ui, sans-serif; }
         body { background-color: #ffffff; color: #0f172a; font-family: var(--font-sans); margin: 0; padding: 0; }
         .min-h-screen { min-height: 100vh; }
         [x-cloak] { display: none !important; }
@@ -117,13 +94,9 @@
     <link rel="preload" as="image" href="{{ isset($settings['hero_banner']) ? asset('storage/' . $settings['hero_banner']) : asset('storage/site-assets/sectioncore.webp') }}" fetchpriority="high">
     <link rel="preload" as="image" href="{{ asset('storage/logos/logo_dinavbar.webp') }}" fetchpriority="high">
 
-    <!-- Font Awesome Icons 6.5.1 -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-    <!-- Google Fonts: Plus Jakarta Sans -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+    <!-- Font Awesome Icons 6.5.1 (non-render-blocking) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" /></noscript>
 
     <!-- Tailwind CSS CDN Fallback / Tokens Configuration -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -132,7 +105,7 @@
         theme: {
           extend: {
             fontFamily: {
-              sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+              sans: ['"Plus Jakarta Sans"', 'sans-serif'],
             },
             colors: {
               brand: {

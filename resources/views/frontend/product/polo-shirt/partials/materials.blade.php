@@ -1,13 +1,13 @@
     <!-- ========================================================
-         SECTION 3: MATERIAL TERBAIK (HITAM CAMPUR MERAH)
+         SECTION 3: MATERIAL TERBAIK (MERAH LOGO & MAROON BLEND)
          Sesuai visual referensi: Spesialisasi Material + 4 Kartu Kain Pique/Lacoste
          ======================================================== -->
-    <section class="py-12 lg:py-16 relative overflow-hidden text-white"
-             style="background: radial-gradient(circle at 68% 45%, rgba(235, 27, 33, 0.28) 0%, rgba(15, 15, 15, 0.97) 68%), #0a0a0a;">
-        
-        <!-- Ambient Red Glow Spheres -->
-        <div class="absolute -top-32 right-1/4 w-[500px] h-[500px] bg-red-600/20 rounded-full blur-[120px] pointer-events-none"></div>
-        <div class="absolute -bottom-32 left-10 w-[500px] h-[500px] bg-red-900/25 rounded-full blur-[140px] pointer-events-none"></div>
+    <section class="py-12 lg:py-16 relative overflow-hidden text-white bg-[#3B0508] border-t border-[#8F0D11]/40">
+        <!-- Background Gradien Merah Logo (#EB1B21) di-mix Merah Maroon Mewah -->
+        <div class="absolute inset-0 bg-gradient-to-br from-[#9E0D13] via-[#610509] to-[#2E0204] pointer-events-none"></div>
+        <div class="absolute -top-32 right-1/4 w-[500px] h-[500px] bg-brand-red/35 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute -bottom-32 left-10 w-[500px] h-[500px] bg-[#5C0609]/70 rounded-full blur-[140px] pointer-events-none"></div>
+        <div class="absolute top-1/2 left-1/3 -translate-y-1/2 w-[420px] h-[300px] bg-brand-red/25 blur-[100px] rounded-full pointer-events-none"></div>
         <div class="absolute inset-0 bg-dot-pattern opacity-10 pointer-events-none"></div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">

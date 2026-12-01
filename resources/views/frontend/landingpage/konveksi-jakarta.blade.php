@@ -1437,7 +1437,7 @@
 
                 <!-- Pricing Card 2 (Popular Tees) -->
                 <div
-                    class="bg-gradient-to-br from-zipzap-red to-red-700 rounded-3xl p-8 shadow-2xl shadow-red-500/40 border-2 border-red-500 flex flex-col justify-between relative lg:scale-105 z-10">
+                    class="bg-gradient-to-br from-zipzap-red via-[#8A0A0F] to-[#3B0508] rounded-3xl p-8 shadow-2xl shadow-red-500/40 border-2 border-red-500 flex flex-col justify-between relative lg:scale-105 z-10">
                     <!-- Badge -->
                     <div class="absolute w-full flex justify-center" style="top: -16px; left: 0;">
                         <span class="bg-white text-red-600 text-xs font-bold uppercase tracking-widest py-1.5 px-4 rounded-full shadow-md border border-slate-100">
@@ -1600,7 +1600,7 @@
                 </div>
 
                 <!-- Polo Popular (Center) -->
-                <div class="bg-gradient-to-br from-zipzap-red to-red-700 rounded-3xl p-8 shadow-2xl shadow-red-500/40 border-2 border-red-500 flex flex-col justify-between relative lg:scale-105 z-10">
+                <div class="bg-gradient-to-br from-zipzap-red via-[#8A0A0F] to-[#3B0508] rounded-3xl p-8 shadow-2xl shadow-red-500/40 border-2 border-red-500 flex flex-col justify-between relative lg:scale-105 z-10">
                     <div class="absolute w-full flex justify-center" style="top: -16px; left: 0;">
                         <span class="bg-white text-red-600 text-xs font-bold uppercase tracking-widest py-1.5 px-4 rounded-full shadow-md border border-slate-100">
                             Paling Diminati

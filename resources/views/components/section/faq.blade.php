@@ -7,7 +7,7 @@
     <div class="absolute bottom-10 right-10 opacity-20 pointer-events-none"
         style="background-image: radial-gradient(#CA0000 2px, transparent 2px); background-size: 20px 20px; width: 200px; height: 200px;">
     </div>
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <!-- Header -->
         <div class="text-center max-w-3xl mx-auto mb-16">
             <h2 class="text-base text-zipzap-red font-semibold tracking-wide uppercase">Pertanyaan Populer</h2>

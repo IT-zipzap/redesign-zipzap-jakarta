@@ -2,6 +2,7 @@
 
 @section('title', 'Detail ' . $product->title . ' - Zipzap Corporation')
 @section('meta_description', $product->short_description ?? 'Detail produk premium dari Zipzap Corporation.')
+@section('light_hero', '1')
 
 @push('meta')
 @php

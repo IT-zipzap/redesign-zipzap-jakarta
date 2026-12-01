@@ -192,13 +192,13 @@
       animation-play-state: paused;
     }
 
-    /* Latar merah logo (#EB1B21) bercampur putih lembut dan sentuhan hitam */
+    /* Latar merah logo (#EB1B21) di-mix merah maroon mewah */
     .section-brand-blend,
     .section-dark-hero {
       background:
-        radial-gradient(circle at 10% 15%, rgba(255, 255, 255, 0.28) 0%, rgba(255, 255, 255, 0.08) 32%, transparent 60%),
-        radial-gradient(circle at 92% 88%, rgba(10, 10, 10, 0.52) 0%, rgba(10, 10, 10, 0.16) 38%, transparent 65%),
-        linear-gradient(125deg, #F43F44 0%, #EB1B21 48%, #B81217 82%, #111827 100%);
+        radial-gradient(circle at 10% 15%, rgba(255, 255, 255, 0.25) 0%, rgba(255, 255, 255, 0.06) 35%, transparent 60%),
+        radial-gradient(circle at 90% 90%, rgba(74, 4, 7, 0.75) 0%, rgba(74, 4, 7, 0.3) 45%, transparent 70%),
+        linear-gradient(125deg, #EB1B21 0%, #C4141A 28%, #8A0A0F 62%, #420407 100%);
     }
   </style>
 

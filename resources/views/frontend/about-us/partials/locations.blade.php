@@ -1,6 +1,6 @@
   <!-- ==================== 5. JARINGAN OPERASIONAL & LOKASI KAMI (INTERACTIVE MAPS) ==================== -->
   <section id="lokasi-kami" class="py-16 lg:py-24 bg-white">
-    <div class="w-full max-w-[1536px] mx-auto px-6 sm:px-8 lg:px-12 xl:px-14">
+    <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <!-- Header Section -->
       <div class="text-center max-w-2xl mx-auto mb-12">

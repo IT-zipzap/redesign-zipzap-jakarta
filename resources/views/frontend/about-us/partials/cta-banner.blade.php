@@ -1,10 +1,10 @@
   <!-- ==================== 7. CORPORATE CTA BANNER & CLEAN FOOTER ==================== -->
   <section class="py-12 lg:py-16 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="relative rounded-3xl bg-gradient-to-r from-brand-red via-brand-darkRed to-brand-deepRed p-8 sm:p-12 lg:p-14 text-white shadow-red-glow overflow-hidden flex flex-col lg:flex-row items-center justify-between gap-8">
+      <div class="relative rounded-3xl bg-gradient-to-br from-[#9E0D13] via-[#610509] to-[#2E0204] p-8 sm:p-12 lg:p-14 text-white shadow-2xl border border-white/15 overflow-hidden flex flex-col lg:flex-row items-center justify-between gap-8">
         <!-- Dekorasi Geometris -->
-        <div class="absolute -right-16 -top-16 w-64 h-64 rounded-full bg-white/10 pointer-events-none"></div>
-        <div class="absolute left-1/3 -bottom-20 w-56 h-56 rounded-full bg-black/10 pointer-events-none"></div>
+        <div class="absolute -right-16 -top-16 w-64 h-64 rounded-full bg-brand-red/30 pointer-events-none"></div>
+        <div class="absolute left-1/3 -bottom-20 w-56 h-56 rounded-full bg-[#5C0609]/60 pointer-events-none"></div>
 
         <div class="relative z-10 text-center lg:text-left max-w-2xl">
           <span class="inline-block px-3.5 py-1 rounded-full bg-white/15 text-white text-xs font-extrabold tracking-widest uppercase mb-3">

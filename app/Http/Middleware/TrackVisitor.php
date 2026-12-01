@@ -16,6 +16,14 @@ class TrackVisitor
      */
     public function handle(Request $request, Closure $next): Response
     {
+        return $next($request);
+    }
+
+    /**
+     * Track visitor after the response has been sent to the browser.
+     */
+    public function terminate(Request $request, Response $response): void
+    {
         // Don't track admin panel or non-GET requests
         // Also skip binary/static files if they ever hit the app
         if ($request->isMethod('GET') && 
@@ -42,13 +50,13 @@ class TrackVisitor
                         $country = $cached->country;
                         $countryCode = $cached->country_code;
                     } elseif ($ip !== '127.0.0.1' && $ip !== '::1') {
-                        // Fetch from API (with short timeout to not slow down user)
-                        $response = \Illuminate\Support\Facades\Http::timeout(2)
+                        // Fetch from API (with short timeout)
+                        $apiResponse = \Illuminate\Support\Facades\Http::timeout(2)
                                     ->get("http://ip-api.com/json/{$ip}?fields=status,country,countryCode");
                         
-                        if ($response->successful() && $response->json('status') === 'success') {
-                            $country = $response->json('country');
-                            $countryCode = $response->json('countryCode');
+                        if ($apiResponse->successful() && $apiResponse->json('status') === 'success') {
+                            $country = $apiResponse->json('country');
+                            $countryCode = $apiResponse->json('countryCode');
                         }
                     }
 
@@ -73,7 +81,5 @@ class TrackVisitor
                 \Log::warning('TrackVisitor failed: ' . $e->getMessage());
             }
         }
-
-        return $next($request);
     }
 }

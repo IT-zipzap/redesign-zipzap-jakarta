@@ -13,7 +13,7 @@
   @endphp
 
   <section id="beranda" class="relative w-full overflow-hidden bg-white pt-24 pb-10 sm:pt-28 sm:pb-14 lg:min-h-[88vh] lg:flex lg:items-center">
-    <div class="mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-10 xl:px-12">
+    <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-4">
 
         <!-- Sisi Kiri: Foto Model Kaos Merah + Lingkaran Merah + Floating Badge -->

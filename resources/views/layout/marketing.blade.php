@@ -20,10 +20,10 @@
     <link rel="preconnect" href="https://www.google-analytics.com">
     <link rel="dns-prefetch" href="https://www.googletagmanager.com">
     
-    <!-- Font Preloading (Critical) -->
-    <link rel="preload" href="/fonts/inter-v12-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/fonts/inter-v12-latin-700.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/fonts/inter-v12-latin-900.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- Google Fonts: Plus Jakarta Sans (Primary Brand Typography) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
 
     <!-- Optimized Script Loading (GTM & Swiper) -->
     <script>
@@ -102,30 +102,7 @@
     
     <!-- Critical Inline CSS -->
     <style>
-        :root { --font-sans: 'Inter', ui-sans-serif, system-ui; }
-        
-        @font-face {
-            font-family: 'Inter';
-            src: url('/fonts/inter-v12-latin-regular.woff2') format('woff2');
-            font-weight: 400;
-            font-style: normal;
-            font-display: swap;
-        }
-        @font-face {
-            font-family: 'Inter';
-            src: url('/fonts/inter-v12-latin-700.woff2') format('woff2');
-            font-weight: 700;
-            font-style: normal;
-            font-display: swap;
-        }
-        @font-face {
-            font-family: 'Inter';
-            src: url('/fonts/inter-v12-latin-900.woff2') format('woff2');
-            font-weight: 900;
-            font-style: normal;
-            font-display: swap;
-        }
-
+        :root { --font-sans: '"Plus Jakarta Sans"', ui-sans-serif, system-ui, sans-serif; }
         body { background-color: #ffffff; color: #0f172a; font-family: var(--font-sans); margin: 0; padding: 0; }
         .min-h-screen { min-height: 100vh; }
     </style>

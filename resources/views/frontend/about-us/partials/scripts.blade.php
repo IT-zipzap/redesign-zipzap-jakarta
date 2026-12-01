@@ -306,7 +306,7 @@ Mohon info penawaran harga resmi dan konsultasi sampel bahan. Terima kasih!`;
 
         if (i === index) {
           // Kartu Aktif Merah Korporat
-          card.className = 'tm-card active cursor-pointer w-[255px] sm:w-[275px] h-[305px] lg:h-[325px] rounded-2xl p-5 sm:p-5.5 bg-brand-red text-white shadow-2xl shadow-red-900/50 flex flex-col justify-between shrink-0 transition-all duration-300 hover:-translate-y-1';
+          card.className = 'tm-card active cursor-pointer w-[255px] sm:w-[275px] h-[305px] lg:h-[325px] rounded-2xl p-5 sm:p-5.5 bg-brand-red text-white shadow-2xl shadow-black/40 border-2 border-white/40 ring-2 ring-brand-red/50 flex flex-col justify-between shrink-0 transition-all duration-300 hover:-translate-y-1';
           if (title) title.className = 'tm-card-title text-xl sm:text-2xl font-extrabold leading-tight text-white';
           if (divider) divider.className = 'tm-card-divider w-8 h-1 bg-white rounded-full my-4 transition-colors';
           if (desc) desc.className = 'tm-card-desc text-xs sm:text-sm leading-relaxed text-red-50 font-normal text-justify hyphens-auto';

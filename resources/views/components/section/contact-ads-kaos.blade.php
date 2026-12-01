@@ -1,4 +1,4 @@
-<section id="contact" class="bg-zipzap-red relative overflow-hidden" style="padding: 4rem 0;">
+<section id="contact" class="bg-gradient-to-br from-[#9E0D13] via-[#610509] to-[#2E0204] relative overflow-hidden border-t border-[#8F0D11]/40" style="padding: 4rem 0;">
     <!-- Base Texture -->
     <div class="absolute inset-0 opacity-[0.05] pointer-events-none" style="background-image: url('https://www.transparenttextures.com/patterns/carbon-fibre.png');"></div>
     

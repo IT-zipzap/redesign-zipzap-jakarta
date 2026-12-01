@@ -100,22 +100,22 @@
             </div>
         </div>
 
-        <div class="relative mt-14 overflow-hidden rounded-2xl bg-[#0a0a0a] px-6 py-10 sm:px-12 sm:py-12 text-center">
-            <div class="pointer-events-none absolute -top-24 -right-24 h-64 w-64 rounded-full bg-[#b91c1c]/20 blur-3xl"></div>
-            <div class="pointer-events-none absolute -bottom-24 -left-24 h-64 w-64 rounded-full bg-[#b91c1c]/10 blur-3xl"></div>
+        <div class="relative mt-14 overflow-hidden rounded-3xl bg-gradient-to-br from-[#9E0D13] via-[#610509] to-[#2E0204] px-6 py-10 sm:px-12 sm:py-12 text-center border border-white/15 shadow-2xl">
+            <div class="pointer-events-none absolute -top-24 -right-24 h-64 w-64 rounded-full bg-brand-red/35 blur-3xl"></div>
+            <div class="pointer-events-none absolute -bottom-24 -left-24 h-64 w-64 rounded-full bg-[#5C0609]/60 blur-3xl"></div>
             <div class="relative">
-                <p class="text-[11px] font-extrabold uppercase tracking-[0.2em] text-[#ef4444]">Siap Produksi Bersama Kami?</p>
+                <p class="text-[11px] font-extrabold uppercase tracking-[0.2em] text-red-200">Siap Produksi Bersama Kami?</p>
                 <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-white tracking-tight">Ingin Hasil Seperti Ini Untuk Timmu?</h2>
-                <p class="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-white/60">
-                    Konsultasi gratis dengan kami — no design, detail bahan, model, dan estimasi harga sesuai kebutuhanmu.
+                <p class="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-red-100/90">
+                    Konsultasi gratis bersama kami — mockup desain, spesifikasi bahan, model, dan estimasi harga terbaik sesuai kebutuhan Anda.
                 </p>
                 <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
                     <a href="{{ $waConsult }}" target="_blank" rel="noopener noreferrer"
-                        class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#b91c1c] px-5 py-3 text-sm font-bold text-white hover:bg-white hover:text-[#0a0a0a] transition-colors">
-                        <i class="fa-brands fa-whatsapp text-base"></i> Konsultasi via Whatsapp
+                        class="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-bold text-brand-red hover:bg-red-50 transition-colors shadow-lg">
+                        <i class="fa-brands fa-whatsapp text-base text-green-600"></i> Konsultasi via Whatsapp
                     </a>
                     <a href="https://www.instagram.com/zipzap.cloth/" target="_blank" rel="noopener noreferrer"
-                        class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/20 px-5 py-3 text-sm font-bold text-white hover:border-white hover:bg-white hover:text-[#0a0a0a] transition-colors">
+                        class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/25 px-5 py-3 text-sm font-bold text-white hover:border-white hover:bg-white/15 transition-colors">
                         <i class="fa-brands fa-instagram text-base"></i> Lihat Shop ZipZap
                     </a>
                 </div>

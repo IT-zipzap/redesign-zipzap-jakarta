@@ -1,9 +1,10 @@
-  <!-- ==================== 4. TENTANG KAMI & LOKASI (CARD MEMBULAT DENGAN LATAR MERAH-PUTIH-HITAM) ==================== -->
+  <!-- ==================== 4. TENTANG KAMI & LOKASI (CARD MEMBULAT DENGAN LATAR MERAH LOGO & MAROON) ==================== -->
   <section id="tentang-kami" class="py-10 sm:py-12 lg:py-20 bg-white relative">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="relative overflow-hidden rounded-[24px] sm:rounded-[32px] lg:rounded-[38px] p-4 sm:p-8 lg:p-12 section-brand-blend shadow-2xl border border-black/10">
+      <div class="relative overflow-hidden rounded-[24px] sm:rounded-[32px] lg:rounded-[38px] p-4 sm:p-8 lg:p-12 section-brand-blend shadow-2xl border border-white/15">
         <div class="pointer-events-none absolute -top-24 -left-24 w-80 h-80 rounded-full bg-white/15 blur-3xl"></div>
-        <div class="pointer-events-none absolute -bottom-24 -right-24 w-80 h-80 rounded-full bg-black/30 blur-3xl"></div>
+        <div class="pointer-events-none absolute -bottom-24 -right-24 w-80 h-80 rounded-full bg-[#5C0609]/60 blur-3xl"></div>
+        <div class="pointer-events-none absolute top-1/2 left-1/3 -translate-y-1/2 w-72 h-72 rounded-full bg-brand-red/25 blur-3xl"></div>
         <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
         
         <!-- Kiri: Image Carousel dengan Partial Peek Slide Kanan & Badge 18+ Tahun -->
@@ -85,7 +86,7 @@
             Tentang Kami &amp; Lokasi
           </span>
           <h2 class="mt-3 text-2xl sm:text-3xl lg:text-[34px] font-extrabold text-white leading-tight tracking-tight">
-            Spesialis Konveksi Kaos &amp; Polo dengan <span class="inline-block bg-[#111827] text-white px-2.5 py-0.5 rounded-lg shadow-sm">Standar Kualitas Korporat</span>
+            Spesialis Konveksi Kaos &amp; Polo dengan <span class="inline-block bg-[#5C0609]/80 border border-white/20 text-white px-2.5 py-0.5 rounded-lg shadow-sm">Standar Kualitas Korporat</span>
           </h2>
           <p class="mt-3.5 text-white/90 text-sm sm:text-base leading-relaxed text-justify hyphens-auto">
             Lebih dari 18 tahun menghadirkan seragam, kaos, dan merchandise premium dengan kapasitas besar dan hasil presisi.

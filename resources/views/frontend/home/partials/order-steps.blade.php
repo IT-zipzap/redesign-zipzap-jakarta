@@ -1,16 +1,17 @@
-  <!-- ==================== 7. ALUR PEMESANAN MUDAH (CARD MEMBULAT DENGAN LATAR MERAH-PUTIH-HITAM) ==================== -->
+  <!-- ==================== 7. ALUR PEMESANAN MUDAH (CARD MEMBULAT DENGAN LATAR MERAH LOGO & MAROON) ==================== -->
   <section class="py-10 sm:py-12 lg:py-20 bg-white relative">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="relative overflow-hidden rounded-[24px] sm:rounded-[32px] lg:rounded-[38px] p-4 sm:p-8 lg:p-12 section-brand-blend shadow-2xl border border-black/10">
+      <div class="relative overflow-hidden rounded-[24px] sm:rounded-[32px] lg:rounded-[38px] p-4 sm:p-8 lg:p-12 section-brand-blend shadow-2xl border border-white/15">
         <div class="pointer-events-none absolute -top-24 -left-24 w-80 h-80 rounded-full bg-white/15 blur-3xl"></div>
-        <div class="pointer-events-none absolute -bottom-24 -right-24 w-80 h-80 rounded-full bg-black/30 blur-3xl"></div>
+        <div class="pointer-events-none absolute -bottom-24 -right-24 w-80 h-80 rounded-full bg-[#5C0609]/60 blur-3xl"></div>
+        <div class="pointer-events-none absolute top-1/2 left-1/3 -translate-y-1/2 w-72 h-72 rounded-full bg-brand-red/25 blur-3xl"></div>
         <div class="relative z-10">
       <div class="text-center max-w-2xl mx-auto">
         <span class="inline-flex items-center px-4 py-1.5 rounded-full bg-white text-[#EB1B21] text-xs font-extrabold tracking-[0.16em] uppercase mb-3 shadow-xs">
           PROSES KERJA TRANSPARAN
         </span>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-white">
-          4 Langkah Mudah <span class="inline-block bg-[#111827] text-white px-3 py-0.5 rounded-xl shadow-sm">Pesan di ZIPZAP</span>
+          4 Langkah Mudah <span class="inline-block bg-[#5C0609]/80 border border-white/20 text-white px-3 py-0.5 rounded-xl shadow-sm">Pesan di ZIPZAP</span>
         </h2>
       </div>
 

@@ -66,7 +66,7 @@
 @else
   <!-- ==================== CLIENT TRUST & SOCIAL BAR (INFINITE MARQUEE) ==================== -->
   <section class="bg-white py-8 border-b border-gray-200/80 shadow-xs relative z-20">
-    <div class="w-full max-w-[1536px] mx-auto px-6 sm:px-8 lg:px-12 xl:px-14">
+    <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-center gap-4 mb-5">
         <span class="h-px w-12 sm:w-24 bg-gray-300"></span>
         <p class="text-[11px] sm:text-xs font-extrabold tracking-[0.16em] text-gray-800 uppercase text-center">
