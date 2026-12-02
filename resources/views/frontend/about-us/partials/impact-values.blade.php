@@ -26,16 +26,10 @@
         <!-- I - Integrity -->
         <div class="group relative bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
           <div class="h-1.5 w-full bg-gradient-to-r from-brand-red via-red-500 to-brand-deepRed"></div>
-          <span class="pointer-events-none absolute top-4 right-6 text-7xl font-black text-slate-100 group-hover:text-red-100/80 transition-colors select-none leading-none">I</span>
           <div class="relative p-7 sm:p-8 flex-1 flex flex-col justify-between">
             <div>
-              <div class="flex items-center justify-between gap-3 mb-5">
-                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-red to-brand-deepRed text-white flex items-center justify-center text-lg shadow-red-soft group-hover:scale-105 transition-transform">
-                  <i class="fa-solid fa-shield-halved"></i>
-                </div>
-                <span class="px-2.5 py-1 rounded-full bg-brand-lightRed text-brand-red text-[10px] font-extrabold uppercase tracking-wider border border-red-100">
-                  Pilar 01 &bull; I
-                </span>
+              <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-red to-brand-deepRed text-white flex items-center justify-center text-2xl font-black shadow-red-soft mb-5 group-hover:scale-105 transition-transform">
+                I
               </div>
               <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5 group-hover:text-brand-red transition-colors">
                 <span class="text-brand-red">I</span>ntegrity
@@ -54,16 +48,10 @@
         <!-- M - Market & Customer Focus -->
         <div class="group relative bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
           <div class="h-1.5 w-full bg-gradient-to-r from-neutral-900 via-brand-red to-red-500"></div>
-          <span class="pointer-events-none absolute top-4 right-6 text-7xl font-black text-slate-100 group-hover:text-red-100/80 transition-colors select-none leading-none">M</span>
           <div class="relative p-7 sm:p-8 flex-1 flex flex-col justify-between">
             <div>
-              <div class="flex items-center justify-between gap-3 mb-5">
-                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-dark to-neutral-700 text-white flex items-center justify-center text-lg shadow-md group-hover:scale-105 transition-transform">
-                  <i class="fa-solid fa-user-check"></i>
-                </div>
-                <span class="px-2.5 py-1 rounded-full bg-slate-100 text-brand-dark text-[10px] font-extrabold uppercase tracking-wider border border-gray-200">
-                  Pilar 02 &bull; M
-                </span>
+              <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-neutral-900 to-neutral-700 text-white flex items-center justify-center text-2xl font-black shadow-md mb-5 group-hover:scale-105 transition-transform">
+                M
               </div>
               <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5 group-hover:text-brand-red transition-colors">
                 <span class="text-brand-red">M</span>arket &amp; Customer Focus
@@ -82,16 +70,10 @@
         <!-- P - Professional Excellence -->
         <div class="group relative bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
           <div class="h-1.5 w-full bg-gradient-to-r from-brand-red via-red-500 to-brand-deepRed"></div>
-          <span class="pointer-events-none absolute top-4 right-6 text-7xl font-black text-slate-100 group-hover:text-red-100/80 transition-colors select-none leading-none">P</span>
           <div class="relative p-7 sm:p-8 flex-1 flex flex-col justify-between">
             <div>
-              <div class="flex items-center justify-between gap-3 mb-5">
-                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-red to-brand-deepRed text-white flex items-center justify-center text-lg shadow-red-soft group-hover:scale-105 transition-transform">
-                  <i class="fa-solid fa-award"></i>
-                </div>
-                <span class="px-2.5 py-1 rounded-full bg-brand-lightRed text-brand-red text-[10px] font-extrabold uppercase tracking-wider border border-red-100">
-                  Pilar 03 &bull; P
-                </span>
+              <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-red to-brand-deepRed text-white flex items-center justify-center text-2xl font-black shadow-red-soft mb-5 group-hover:scale-105 transition-transform">
+                P
               </div>
               <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5 group-hover:text-brand-red transition-colors">
                 <span class="text-brand-red">P</span>rofessional Excellence
@@ -110,16 +92,10 @@
         <!-- A - Attention to Details -->
         <div class="group relative bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
           <div class="h-1.5 w-full bg-gradient-to-r from-neutral-900 via-brand-red to-red-500"></div>
-          <span class="pointer-events-none absolute top-4 right-6 text-7xl font-black text-slate-100 group-hover:text-red-100/80 transition-colors select-none leading-none">A</span>
           <div class="relative p-7 sm:p-8 flex-1 flex flex-col justify-between">
             <div>
-              <div class="flex items-center justify-between gap-3 mb-5">
-                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-dark to-neutral-700 text-white flex items-center justify-center text-lg shadow-md group-hover:scale-105 transition-transform">
-                  <i class="fa-solid fa-magnifying-glass"></i>
-                </div>
-                <span class="px-2.5 py-1 rounded-full bg-slate-100 text-brand-dark text-[10px] font-extrabold uppercase tracking-wider border border-gray-200">
-                  Pilar 04 &bull; A
-                </span>
+              <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-neutral-900 to-neutral-700 text-white flex items-center justify-center text-2xl font-black shadow-md mb-5 group-hover:scale-105 transition-transform">
+                A
               </div>
               <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5 group-hover:text-brand-red transition-colors">
                 <span class="text-brand-red">A</span>ttention to Details
@@ -138,16 +114,10 @@
         <!-- C - Consistency, Speed, Accuracy -->
         <div class="group relative bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
           <div class="h-1.5 w-full bg-gradient-to-r from-brand-red via-red-500 to-brand-deepRed"></div>
-          <span class="pointer-events-none absolute top-4 right-6 text-7xl font-black text-slate-100 group-hover:text-red-100/80 transition-colors select-none leading-none">C</span>
           <div class="relative p-7 sm:p-8 flex-1 flex flex-col justify-between">
             <div>
-              <div class="flex items-center justify-between gap-3 mb-5">
-                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-red to-brand-deepRed text-white flex items-center justify-center text-lg shadow-red-soft group-hover:scale-105 transition-transform">
-                  <i class="fa-solid fa-stopwatch"></i>
-                </div>
-                <span class="px-2.5 py-1 rounded-full bg-brand-lightRed text-brand-red text-[10px] font-extrabold uppercase tracking-wider border border-red-100">
-                  Pilar 05 &bull; C
-                </span>
+              <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-red to-brand-deepRed text-white flex items-center justify-center text-2xl font-black shadow-red-soft mb-5 group-hover:scale-105 transition-transform">
+                C
               </div>
               <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5 group-hover:text-brand-red transition-colors">
                 <span class="text-brand-red">C</span>onsistency, Speed, Accuracy
@@ -166,16 +136,10 @@
         <!-- T - Transformative Growth -->
         <div class="group relative bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
           <div class="h-1.5 w-full bg-gradient-to-r from-neutral-900 via-brand-red to-red-500"></div>
-          <span class="pointer-events-none absolute top-4 right-6 text-7xl font-black text-slate-100 group-hover:text-red-100/80 transition-colors select-none leading-none">T</span>
           <div class="relative p-7 sm:p-8 flex-1 flex flex-col justify-between">
             <div>
-              <div class="flex items-center justify-between gap-3 mb-5">
-                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-dark to-neutral-700 text-white flex items-center justify-center text-lg shadow-md group-hover:scale-105 transition-transform">
-                  <i class="fa-solid fa-chart-line"></i>
-                </div>
-                <span class="px-2.5 py-1 rounded-full bg-slate-100 text-brand-dark text-[10px] font-extrabold uppercase tracking-wider border border-gray-200">
-                  Pilar 06 &bull; T
-                </span>
+              <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-neutral-900 to-neutral-700 text-white flex items-center justify-center text-2xl font-black shadow-md mb-5 group-hover:scale-105 transition-transform">
+                T
               </div>
               <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5 group-hover:text-brand-red transition-colors">
                 <span class="text-brand-red">T</span>ransformative Growth

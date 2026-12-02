@@ -52,7 +52,7 @@
             JASA KONVEKSI &amp; GARMENT
           </span>
 
-          <h1 class="text-3xl sm:text-5xl xl:text-[3.45rem] font-extrabold text-[#0a0a0a] leading-[1.12] tracking-tight">
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0a0a0a] leading-[1.12] tracking-tight">
             Wujudkan Identitas<br>
             Bisnis Anda Lewat<br>
             Garment Terbaik

@@ -121,7 +121,7 @@ class MarketingLandingController extends Controller
      */
     public function layananKaos()
     {
-        return redirect()->to('/kaos');
+        return redirect()->to('/produksi-kaos-custom');
     }
 
     /**
@@ -129,6 +129,6 @@ class MarketingLandingController extends Controller
      */
     public function layananPolo()
     {
-        return redirect()->to('/polo-shirt');
+        return redirect()->to('/produksi-kaos-polo');
     }
 }

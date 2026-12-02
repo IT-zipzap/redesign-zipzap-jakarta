@@ -53,6 +53,12 @@ class KatalogController extends Controller
                 'kategori_label' => 'Polo Shirt',
                 'badge' => 'Best Seller',
                 'gambar' => $img('poloshirt seragam perusahaan lintec.webp'),
+                'galeri' => [
+                    $img('poloshirt seragam perusahaan lintec.webp'),
+                    $img('folded-polo-stack.jpg'),
+                    $img('produk-polo2.jpeg'),
+                    $img('polo-hero-studio.jpg'),
+                ],
                 'deskripsi' => 'Polo shirt korporat berbahan Lacoste CVC berpori, kerah rib kokoh, dan bordir logo presisi untuk seragam perusahaan.',
                 'bahan' => 'Lacoste CVC / Cotton Pique 100% cotton combed, gramasi 200–220 gsm.',
                 'sablon' => 'Bordir komputer presisi untuk logo dada & lengan; opsi sablon plastisol pada area tambahan.',

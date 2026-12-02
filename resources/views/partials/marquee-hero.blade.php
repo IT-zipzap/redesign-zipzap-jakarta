@@ -56,7 +56,7 @@
                     <span class="w-1.5 h-1.5 rounded-full bg-[#b91c1c] animate-pulse"></span> {{ $badge }}
                 </span>
 
-                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight text-[#0a0a0a]">
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.12] tracking-tight text-[#0a0a0a]">
                     {{ $heading }} <span class="text-[#b91c1c]">{{ $headingAccent }}</span>
                 </h1>
 

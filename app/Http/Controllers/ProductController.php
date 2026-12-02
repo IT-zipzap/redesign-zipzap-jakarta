@@ -12,6 +12,7 @@ class ProductController extends Controller
 {
     public function index($category_slug)
     {
+        $category_slug = $this->resolveCategorySlug($category_slug);
         $category = Category::where('slug', $category_slug)->firstOrFail();
         $products = Product::where('category_id', $category->id)
             ->where('is_active', true)
@@ -33,6 +34,7 @@ class ProductController extends Controller
 
     public function show($category_slug, $slug)
     {
+        $category_slug = $this->resolveCategorySlug($category_slug);
         $category = Category::where('slug', $category_slug)->firstOrFail();
         $product = Product::with('category')->where('slug', $slug)->where('category_id', $category->id)->firstOrFail();
         
@@ -43,5 +45,10 @@ class ProductController extends Controller
             ->get();
 
         return view('frontend.product.show', compact('product', 'category', 'relatedProducts'));
+    }
+
+    private function resolveCategorySlug(string $slug): string
+    {
+        return array_search($slug, Category::URL_SLUGS, true) ?: $slug;
     }
 }

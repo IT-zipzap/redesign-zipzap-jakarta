@@ -31,7 +31,7 @@
             TENTANG KAMI
           </span>
 
-          <h1 class="text-3xl sm:text-4xl lg:text-[2.7rem] xl:text-[3rem] font-extrabold leading-[1.15] tracking-tight text-[#111827]">
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.12] tracking-tight text-[#111827]">
             Mengenal Lebih Dekat<br>
             <span class="text-brand-red">Zipzap Clothing Manufacture</span>
           </h1>

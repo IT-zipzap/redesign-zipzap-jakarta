@@ -5,6 +5,12 @@
 @section('light_hero', '1')
 
 @section('content')
-    @include('partials.katalog.hero')
+    @if(!empty($useHero1))
+        @include('partials.katalog.hero-1')
+    @elseif(!empty($useHeroAlt))
+        @include('partials.katalog.hero-alt')
+    @else
+        @include('partials.katalog.hero')
+    @endif
     @include('partials.katalog.grid-produk', ['products' => $products, 'categories' => $categories])
 @endsection

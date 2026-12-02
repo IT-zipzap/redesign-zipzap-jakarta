@@ -1,34 +1,103 @@
-@php
-    $img = fn (string $file) => asset('storage/site-assets/' . rawurlencode($file));
+<section id="kaos-hero" class="relative w-full overflow-hidden bg-slate-50/70 pt-28 pb-16">
+    <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-8">
 
-    $marqueeTop = [
-        $img('produk-kaos1.jpeg'),
-        $img('kaos event jict.webp'),
-        $img('produk-kaos2.jpeg'),
-        $img('kaos gathering labiru tour.webp'),
-        $img('produk-kaos3.jpeg'),
-        $img('kaos merchandise rapid tyres.webp'),
-    ];
+            <!-- Left Column: Copy, CTA, Stats -->
+            <div class="lg:col-span-6 text-left">
+                <p class="text-xs font-extrabold uppercase tracking-widest text-brand-red mb-3">
+                    Produk Kaos Custom
+                </p>
 
-    $marqueeBottom = [
-        $img('kaos1.webp'),
-        $img('kaos acara matari.webp'),
-        $img('kaos2.webp'),
-        $img('kaos3.webp'),
-        $img('kaos4.webp'),
-        $img('kaos5.webp'),
-    ];
-@endphp
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#111827] leading-[1.12] tracking-tight">
+                    Wujudkan Kaos Oblong<br><span class="text-brand-red">Impian untuk Bisnis Anda</span>
+                </h1>
 
-@include('partials.marquee-hero', [
-    'badge' => 'Produk Kaos Custom',
-    'heading' => 'Wujudkan Kaos Oblong',
-    'headingAccent' => 'Impian untuk Bisnis Anda',
-    'lines' => ['Bahan premium Cotton Combed 24s/30s.', 'Sablon DTF & Plastisol presisi, tepat waktu.'],
-    'ctaLabel' => 'Lihat Model Kaos',
-    'ctaHref' => '#model-kaos',
-    'waUrl' => $waUrl ?? 'https://wa.me/6281911377827',
-    'topImages' => $marqueeTop,
-    'bottomImages' => $marqueeBottom,
-    'imageAlt' => 'Produk kaos custom Zip Zap',
-])
+                <p class="mt-5 max-w-lg text-sm sm:text-base text-gray-600 leading-relaxed">
+                    Bahan premium Cotton Combed 24s/30s. Sablon DTF &amp; Plastisol presisi, tepat waktu.
+                </p>
+
+                <div class="mt-7 flex flex-wrap items-center gap-3.5">
+                    <a href="{{ $waUrl ?? 'https://wa.me/6281911377827' }}"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center gap-2.5 rounded-xl bg-brand-red px-6 py-3.5 text-sm font-bold text-white shadow-red-glow transition-all hover:bg-brand-darkRed hover:-translate-y-0.5">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        <span>Pesan Sekarang via WhatsApp</span>
+                    </a>
+                    <a href="#model-kaos"
+                       class="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-gray-900 bg-white px-6 py-3 text-sm font-bold text-gray-900 transition-all hover:bg-gray-900 hover:text-white">
+                        <span>Lihat Model Kaos</span>
+                        <span class="inline-flex h-5 w-5 items-center justify-center rounded-full bg-gray-900 text-white text-[10px]">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- 3 Stats with Dividers -->
+                <div class="mt-10 pt-6 border-t border-gray-200/80 grid grid-cols-3 gap-4 max-w-lg">
+                    <div>
+                        <p class="text-xl sm:text-2xl font-black text-gray-900 leading-none">1,020+</p>
+                        <p class="mt-1.5 text-xs text-gray-500">Ulasan Google</p>
+                    </div>
+                    <div class="border-l border-gray-200 pl-4">
+                        <p class="text-xl sm:text-2xl font-black text-gray-900 leading-none">500,000+</p>
+                        <p class="mt-1.5 text-xs text-gray-500">Project Selesai</p>
+                    </div>
+                    <div class="border-l border-gray-200 pl-4">
+                        <p class="text-xl sm:text-2xl font-black text-gray-900 leading-none">100%</p>
+                        <p class="mt-1.5 text-xs text-gray-500">Seluruh Indonesia</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Visual + Floating Badges -->
+            <div class="lg:col-span-6">
+                <div class="relative mx-auto max-w-lg h-[380px] sm:h-[440px] flex items-center justify-center">
+                    <!-- Decorative Red Circle & Ring -->
+                    <div class="absolute w-72 h-72 sm:w-80 sm:h-80 rounded-full bg-brand-red/90"></div>
+                    <div class="absolute w-80 h-80 sm:w-96 sm:h-96 rounded-full border border-brand-red/30"></div>
+
+                    <!-- Main Cutout Image -->
+                    <img src="{{ asset('storage/site-assets/produksi-kaos.png') }}"
+                         alt="Produk kaos custom Zip Zap"
+                         class="relative z-10 max-h-[360px] sm:max-h-[410px] w-auto object-contain drop-shadow-2xl">
+
+                    <!-- Floating Badge: Top Right -->
+                    <div class="hidden sm:flex absolute -top-2 -right-6 z-20 items-center gap-2 rounded-full bg-white px-3.5 py-2 shadow-lg border border-gray-100">
+                        <span class="flex h-5 w-5 items-center justify-center rounded-full bg-brand-red text-white text-[10px]">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+                        <span class="text-xs font-bold text-gray-800">Workshop Consultation</span>
+                    </div>
+
+                    <!-- Floating Badge: Mid Right -->
+                    <div class="hidden sm:flex absolute top-1/3 -right-2 z-20 items-center gap-2 rounded-full bg-white px-3.5 py-2 shadow-lg border border-gray-100">
+                        <span class="flex h-5 w-5 items-center justify-center rounded-full bg-brand-lightRed text-brand-red text-[10px]">
+                            <i class="fa-solid fa-shirt"></i>
+                        </span>
+                        <span class="text-xs font-bold text-gray-800">100% Cotton</span>
+                    </div>
+
+                    <!-- Floating Badge: Lower Right -->
+                    <div class="hidden sm:flex absolute bottom-20 right-0 z-20 items-center gap-2 rounded-full bg-white px-3.5 py-2 shadow-lg border border-gray-100">
+                        <span class="flex h-5 w-5 items-center justify-center rounded-full bg-brand-red text-white text-[10px]">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+                        <span class="text-xs font-bold text-gray-800">Kustomisasi Bebas</span>
+                    </div>
+
+                    <!-- Fabric Swatch Bottom Left -->
+                    <div class="hidden sm:block absolute bottom-4 left-6 z-20 h-16 w-16 rounded-full overflow-hidden border-4 border-white shadow-lg">
+                        <img src="{{ asset('storage/site-assets/cotton_combed_fabric.png') }}" alt="Bahan Cotton Combed" class="w-full h-full object-cover">
+                    </div>
+
+                    <!-- Fabric Swatch Bottom Right -->
+                    <div class="hidden sm:block absolute bottom-2 right-12 z-20 h-14 w-14 rounded-full overflow-hidden border-4 border-white shadow-lg">
+                        <img src="{{ asset('storage/site-assets/pe_soft_fabric.png') }}" alt="Bahan Kain" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>

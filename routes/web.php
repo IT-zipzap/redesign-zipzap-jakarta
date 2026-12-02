@@ -14,18 +14,24 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/', [HomeController::class, 'index']);
 
-Route::get('/about', function () {
+Route::get('/tentang-kami', function () {
     return view('frontend.about-us.about-us');
 });
 
 Route::get('/katalog', [KatalogController::class, 'index'])->name('katalog.index');
+Route::get('/katalog-1', function () {
+    return app(KatalogController::class)->index()->with('useHeroAlt', true);
+})->name('katalog.alt');
+Route::get('/katalog-2', function () {
+    return app(KatalogController::class)->index()->with('useHero1', true);
+})->name('katalog.hero1');
 
 Route::get('/blog', [BlogController::class, 'index'])->name('blog.index');
 
 Route::get('/blog/{slug}', [BlogController::class, 'show'])->name('blog.detail');
 
-Route::get('/career', [CareerController::class, 'index'])->name('career.index');
-Route::get('/career/{slug}', [CareerController::class, 'show'])->name('career.show');
+Route::get('/karir', [CareerController::class, 'index'])->name('career.index');
+Route::get('/karir/{slug}', [CareerController::class, 'show'])->name('career.show');
 
 
 
@@ -220,18 +226,45 @@ Route::get('/terms-of-service', function () {
 
 // Dynamic Product Routes (Placed at the bottom to avoid route conflicts)
 Route::redirect('/kemeja', '/', 302);
-Route::redirect('/produk-kaos', '/kaos', 301);
-Route::redirect('/produk/kaos', '/kaos', 301);
-Route::redirect('/polo', '/polo-shirt', 301);
-Route::redirect('/produk-polo', '/polo-shirt', 301);
-Route::redirect('/produk/polo', '/polo-shirt', 301);
-Route::redirect('/produk/polo-shirt', '/polo-shirt', 301);
+Route::redirect('/about', '/tentang-kami', 301);
+Route::redirect('/career', '/karir', 301);
+Route::get('/career/{slug}', fn ($slug) => redirect('/karir/' . $slug, 301));
+Route::redirect('/kaos', '/produksi-kaos-custom', 301);
+Route::redirect('/polo-shirt', '/produksi-kaos-polo', 301);
+Route::get('/kaos/{slug}', fn ($slug) => redirect('/produksi-kaos-custom/' . $slug, 301));
+Route::get('/polo-shirt/{slug}', fn ($slug) => redirect('/produksi-kaos-polo/' . $slug, 301));
+Route::redirect('/produk-kaos', '/produksi-kaos-custom', 301);
+Route::redirect('/produk/kaos', '/produksi-kaos-custom', 301);
+Route::redirect('/polo', '/produksi-kaos-polo', 301);
+Route::redirect('/produk-polo', '/produksi-kaos-polo', 301);
+Route::redirect('/produk/polo', '/produksi-kaos-polo', 301);
+Route::redirect('/produk/polo-shirt', '/produksi-kaos-polo', 301);
 
 Route::get('/produk/{slug}', [KatalogController::class, 'show'])->name('produk.show');
 
+Route::get('/kaos-3', function () {
+    request()->merge(['hero' => 'kaos-3']);
+    return app(ProductController::class)->index('kaos');
+})->name('product.kaos.3');
+
+Route::get('/kaos-2', function () {
+    request()->merge(['hero' => 'kaos-2']);
+    return app(ProductController::class)->index('kaos');
+})->name('product.kaos.2');
+
+Route::get('/kaos-1', function () {
+    request()->merge(['hero' => 'kaos-1']);
+    return app(ProductController::class)->index('kaos');
+})->name('product.kaos.1');
+
+Route::get('/kaos-alt', function () {
+    request()->merge(['hero' => 'alt']);
+    return app(ProductController::class)->index('kaos');
+})->name('product.kaos.alt');
+
 Route::get('/{category}', [ProductController::class, 'index'])
-    ->whereIn('category', ['kaos', 'polo-shirt'])
+    ->whereIn('category', ['produksi-kaos-custom', 'produksi-kaos-polo'])
     ->name('product.index');
 Route::get('/{category}/{slug}', [ProductController::class, 'show'])
-    ->whereIn('category', ['kaos', 'polo-shirt'])
+    ->whereIn('category', ['produksi-kaos-custom', 'produksi-kaos-polo'])
     ->name('product.show');

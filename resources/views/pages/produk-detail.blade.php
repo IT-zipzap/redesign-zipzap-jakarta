@@ -28,14 +28,38 @@
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 lg:py-10">
             <div class="grid lg:grid-cols-2 gap-6 lg:gap-10 items-start">
-                <div class="relative overflow-hidden rounded-2xl border border-gray-200 bg-gray-100 aspect-[4/3] lg:aspect-square">
-                    <img src="{{ $product['gambar'] }}"
-                        onerror="this.onerror=null;this.src='https://placehold.co/900x900/0a0a0a/ffffff?text=Zip+Zap';"
-                        alt="{{ $product['nama'] }}"
-                        class="w-full h-full object-cover object-top">
-                    <span class="absolute top-4 left-4 bg-[#b91c1c] text-white text-[11px] font-extrabold uppercase tracking-wider px-3.5 py-1.5 rounded-full shadow-md">
-                        {{ $product['kategori_label'] }}
-                    </span>
+                @php
+                    $gallery = !empty($product['galeri']) && is_array($product['galeri'])
+                        ? $product['galeri']
+                        : [$product['gambar']];
+                @endphp
+                <div x-data="{ activeImage: '{{ $gallery[0] }}' }">
+                    <div class="relative overflow-hidden rounded-2xl border border-gray-200 bg-gray-100 aspect-[4/3] lg:aspect-square">
+                        <img :src="activeImage"
+                            src="{{ $gallery[0] }}"
+                            onerror="this.onerror=null;this.src='https://placehold.co/900x900/0a0a0a/ffffff?text=Zip+Zap';"
+                            alt="{{ $product['nama'] }}"
+                            class="w-full h-full object-cover object-top transition-opacity duration-200">
+                        <span class="absolute top-4 left-4 bg-[#b91c1c] text-white text-[11px] font-extrabold uppercase tracking-wider px-3.5 py-1.5 rounded-full shadow-md">
+                            {{ $product['kategori_label'] }}
+                        </span>
+                    </div>
+
+                    @if (count($gallery) > 1)
+                        <div class="mt-3 grid grid-cols-4 sm:grid-cols-5 gap-2.5">
+                            @foreach ($gallery as $idx => $foto)
+                                <button type="button"
+                                    @click="activeImage = '{{ $foto }}'"
+                                    :class="activeImage === '{{ $foto }}' ? 'ring-2 ring-brand-red border-brand-red opacity-100' : 'border-gray-200 opacity-75 hover:opacity-100'"
+                                    class="relative overflow-hidden rounded-xl border bg-gray-100 aspect-square transition-all focus:outline-none">
+                                    <img src="{{ $foto }}"
+                                        onerror="this.onerror=null;this.src='https://placehold.co/300x300/0a0a0a/ffffff?text=Zip+Zap';"
+                                        alt="{{ $product['nama'] }} - Foto {{ $idx + 1 }}"
+                                        class="w-full h-full object-cover object-top">
+                                </button>
+                            @endforeach
+                        </div>
+                    @endif
                 </div>
 
                 <div>

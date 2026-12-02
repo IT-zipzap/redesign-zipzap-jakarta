@@ -20,7 +20,7 @@
                 </span>
 
                 {{-- Headline --}}
-                <h1 class="mt-5 text-4xl sm:text-5xl lg:text-[3.2rem] font-extrabold leading-[1.1] tracking-tight text-[#0a0a0a]">
+                <h1 class="mt-5 text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.12] tracking-tight text-[#0a0a0a]">
                     Temukan Jalanmu<br>
                     untuk Berinovasi<br>
                     <span class="text-[#b91c1c] italic">&amp; Wujudkan Mimpi</span>
