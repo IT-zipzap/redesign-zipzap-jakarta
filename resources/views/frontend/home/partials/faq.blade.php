@@ -1,42 +1,54 @@
   <!-- ==================== 8B. PERTANYAAN YANG SERING DIAJUKAN (FAQ UMUM) ==================== -->
   @php
-      $homeFaqs = [
+      if (isset($faqs) && $faqs->isNotEmpty()) {
+          $homeFaqs = $faqs->values()->map(function ($faq, $index) {
+              return [
+                  'id' => $faq->id ?? ($index + 1),
+                  'tag' => $faq->category ?? 'FAQ Umum',
+                  'icon' => 'fa-circle-question',
+                  'question' => $faq->question,
+                  'answer' => $faq->answer,
+              ];
+          })->toArray();
+      } else {
+          $homeFaqs = [
           [
               'id' => 1,
               'tag' => 'Layanan & Produk',
               'icon' => 'fa-shirt',
-              'question' => 'Produk konveksi apa saja yang dapat dipesan di PT ZIPZAP GARMENT?',
-              'answer' => 'Kami melayani produksi garmen skala besar untuk kebutuhan korporat, instansi, komunitas, maupun event, meliputi Polo Shirt Korporat (Lacoste CVC & Cotton Pique), Kaos Custom (Oblong, Oversize, Raglan, Lengan Panjang), kaos gathering/outing, hingga merchandise promosi.',
+              'question' => 'Apa saja layanan konveksi yang tersedia di ZIPZAP?',
+              'answer' => 'ZIPZAP melayani produksi berbagai kebutuhan apparel, mulai dari kaos, polo shirt, seragam perusahaan, hingga merchandise custom.',
           ],
           [
               'id' => 2,
               'tag' => 'Cara Pemesanan',
               'icon' => 'fa-comments',
-              'question' => 'Bagaimana alur pemesanan dan berapa minimal ordernya?',
-              'answer' => 'Anda cukup berkonsultasi mengenai model, bahan, jumlah, dan desain melalui WhatsApp atau form konsultasi. Tim kami akan membuatkan mockup desain gratis serta penawaran resmi. Minimal order mulai dari 30–36 pcs untuk polo shirt dan 50 pcs untuk kaos custom.',
+              'question' => 'Berapa minimal pemesanan konveksi di ZIPZAP?',
+              'answer' => 'Minimal pemesanan menyesuaikan jenis produk dan spesifikasi produksi. Hubungi tim kami untuk informasi lebih lanjut.',
           ],
           [
               'id' => 3,
-              'tag' => 'Harga & Pembayaran',
-              'icon' => 'fa-file-invoice-dollar',
-              'question' => 'Apakah mendukung administrasi perusahaan, BUMN, dan faktur pajak?',
-              'answer' => 'Ya. Sebagai vendor konveksi berbadan hukum PT, kami menyediakan surat penawaran resmi (quotation), invoice, serta kelengkapan administrasi pengadaan B2B dan faktur pajak untuk perusahaan swasta, BUMN, maupun instansi pemerintahan.',
+              'tag' => 'Layanan & Produk',
+              'icon' => 'fa-pen-ruler',
+              'question' => 'Apakah ZIPZAP melayani pembuatan seragam custom?',
+              'answer' => 'Ya, kami melayani pembuatan seragam custom dengan pilihan bahan, warna, desain, dan detail sesuai kebutuhan perusahaan.',
           ],
           [
               'id' => 4,
-              'tag' => 'Kualitas & Garansi',
-              'icon' => 'fa-shield-halved',
-              'question' => 'Apakah tersedia sampel bahan dan garansi apabila terdapat cacat produksi?',
-              'answer' => 'Kami menyediakan sampel fisik kain serta digital proofing sebelum produksi massal dimulai. Seluruh hasil produksi melewati Quality Control berlapis dan dilindungi garansi 100% perbaikan atau penggantian bila ditemukan cacat jahitan, sablon, atau bordir dari pihak kami.',
+              'tag' => 'Layanan & Produk',
+              'icon' => 'fa-building',
+              'question' => 'Apakah ZIPZAP melayani produksi untuk perusahaan dan instansi?',
+              'answer' => 'Ya, layanan konveksi ZIPZAP ditujukan untuk memenuhi kebutuhan apparel perusahaan, instansi, komunitas, dan berbagai organisasi.',
           ],
           [
               'id' => 5,
               'tag' => 'Waktu & Pengiriman',
               'icon' => 'fa-truck-fast',
-              'question' => 'Berapa lama waktu produksi dan ke mana saja area pengirimannya?',
-              'answer' => 'Estimasi pengerjaan rata-rata 7 hingga 12 hari kerja tergantung jenis produk dan kuantitas pesanan. Kami melayani pengantaran langsung di wilayah Jabodetabek serta pengiriman kargo darat, laut, dan udara ke seluruh Indonesia dengan jaminan tepat waktu.',
+              'question' => 'Berapa lama proses produksi konveksi berlangsung?',
+              'answer' => 'Durasi produksi bergantung pada jenis produk, jumlah pesanan, dan tingkat kompleksitas desain. Estimasi waktu akan diinformasikan saat konsultasi.',
           ],
-      ];
+          ];
+      }
   @endphp
   @include('frontend.sections.faq', [
       'faqId' => 'faq-beranda',

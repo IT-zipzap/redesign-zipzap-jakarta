@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{{ $settings['seo_about_title'] ?? 'Tentang Kami — PT ZIPZAP GARMENT | Konveksi Kaos & Polo Korporat' }}</title>
-  <meta name="description" content="{{ $settings['seo_about_description'] ?? 'Pelajari profil PT ZIPZAP GARMENT, mitra manufaktur konveksi kaos dan polo berstandar korporat dengan pengalaman lebih dari 18 tahun.' }}" />
+  <title>{{ $settings['seo_about_title'] ?? 'Produsen Kaos Custom Profesional & Berkualitas | ZIPZAP' }}</title>
+  <meta name="description" content="{{ $settings['seo_about_description'] ?? 'ZIPZAP adalah produsen kaos custom profesional untuk kebutuhan perusahaan, komunitas, dan brand dengan pengalaman lebih dari 18 tahun di industri garment.' }}" />
+  <link rel="icon" href="{{ asset('storage/logos/logo_ditabbrowser.webp') }}" type="image/png" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -193,6 +194,13 @@
     }
 
   </style>
+  @include('partials.hero-standard-style')
+  <style>
+    @media (max-width: 1023px) {
+      .overflow-x-auto { scrollbar-width: none; -ms-overflow-style: none; }
+      .overflow-x-auto::-webkit-scrollbar { display: none; }
+    }
+  </style>
 
   <script type="application/ld+json">
   {!! json_encode([
@@ -200,8 +208,8 @@
     '@' . 'graph' => [
       [
         '@' . 'type' => 'AboutPage',
-        '@' . 'id' => url('/about') . '#webpage',
-        'url' => url('/about'),
+        '@' . 'id' => url('/tentang-kami') . '#webpage',
+        'url' => url('/tentang-kami'),
         'name' => 'Tentang Kami — PT ZIPZAP GARMENT',
         'isPartOf' => ['@' . 'id' => url('/') . '#website'],
         'mainEntity' => ['@' . 'id' => url('/') . '#organization']

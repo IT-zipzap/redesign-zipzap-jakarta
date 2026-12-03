@@ -1,8 +1,8 @@
 @extends('layout.frontend')
 
 @section('light_hero', '1')
-@section('title', $settings['seo_career_title'] ?? 'Karir di Zipzap - Bergabung dengan Tim Konveksi Kreatif Kami')
-@section('meta_description', $settings['seo_career_description'] ?? 'Cari lowongan kerja konveksi, bordir, dan mekanik terbaru di Zipzap Corporation Yogyakarta. #MungkinLoCocok kerja bareng tim kami!')
+@section('title', $settings['seo_career_title'] ?? 'Lowongan Pekerjaan di ZIPZAP untuk Berkembang dan Berinovasi | ZIPZAP')
+@section('meta_description', $settings['seo_career_description'] ?? 'Temukan informasi lowongan pekerjaan dan kesempatan berkarir bersama ZIPZAP. Bergabunglah dengan tim kami dan kembangkan kemampuan serta pengalaman profesional Anda.')
 
 @push('meta')
     @php

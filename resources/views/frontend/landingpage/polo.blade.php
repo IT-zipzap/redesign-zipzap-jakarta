@@ -44,7 +44,7 @@
     @endpush
 
     @push('preloads')
-        <link rel="preload" as="image" href="{{ asset('storage/site-assets/produksi-poloshirt.png') }}" fetchpriority="high">
+        <link rel="preload" as="image" href="{{ asset('storage/site-assets/produksi-poloshirt.webp') }}" fetchpriority="high">
     @endpush
 
     @push('css')
@@ -352,7 +352,7 @@
                                     class="w-[85%] h-auto object-contain drop-shadow-[0_20px_35px_rgba(0,0,0,0.15)]"
                                     width="560" height="560" fetchpriority="high" decoding="async">
                             @else
-                                <img src="{{ asset('storage/site-assets/produksi-poloshirt.png') }}"
+                                <img src="{{ asset('storage/site-assets/produksi-poloshirt.webp') }}"
                                     alt="Zipzap Production"
                                     class="w-[85%] h-auto object-contain drop-shadow-[0_20px_35px_rgba(0,0,0,0.15)]"
                                     width="560" height="560" fetchpriority="high" decoding="async">
@@ -538,7 +538,7 @@
                     <!-- Main Hero Image Area -->
                     <div
                         class="relative mx-auto w-full flex items-center justify-center transform hover:scale-[1.02] lg:translate-y-8 transition-transform duration-500">
-                        <img src="{{ asset('storage/site-assets/produksi-poloshirt.png') }}" alt="Zipzap Production"
+                        <img src="{{ asset('storage/site-assets/produksi-poloshirt.webp') }}" alt="Zipzap Production"
                             class="w-full h-auto object-contain drop-shadow-[0_25px_40px_rgba(0,0,0,0.15)]" width="800"
                             height="800" fetchpriority="high" decoding="async">
 

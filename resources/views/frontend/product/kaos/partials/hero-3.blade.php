@@ -9,7 +9,7 @@
 
     $heroCards = [
         [
-            'src' => asset('storage/site-assets/about-hero-workshop.jpg'),
+            'src' => asset('storage/site-assets/about-hero-workshop.webp'),
             'alt' => 'Workshop Konveksi Kaos',
             'rotate' => -22,
             'x' => -240,
@@ -23,21 +23,21 @@
             'z' => 20,
         ],
         [
-            'src' => asset('storage/site-assets/kaos-hero-circle.jpg'),
+            'src' => asset('storage/site-assets/kaos-hero-circle.webp'),
             'alt' => 'Kaos Custom Zipzap',
             'rotate' => 0,
             'x' => 0,
             'z' => 30,
         ],
         [
-            'src' => asset('storage/site-assets/about-hero-team.jpg'),
+            'src' => asset('storage/site-assets/about-hero-team.webp'),
             'alt' => 'Tim Produksi Zipzap',
             'rotate' => 11,
             'x' => 120,
             'z' => 20,
         ],
         [
-            'src' => asset('storage/site-assets/cotton_combed_fabric.png'),
+            'src' => asset('storage/site-assets/cotton_combed_fabric.webp'),
             'alt' => 'Bahan Cotton Combed',
             'rotate' => 22,
             'x' => 240,

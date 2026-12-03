@@ -140,18 +140,18 @@
 
       @php
         $isHome = request()->is('/');
-        $isAbout = request()->is('about*');
-        $isProductDetail = request()->is('produk*') || request()->routeIs('produk.*') || request()->routeIs('product.show');
+        $isAbout = request()->is('tentang-kami*');
+        $isProductDetail = request()->is('produk/*') || request()->routeIs('produk.*') || request()->routeIs('product.show');
         $isKatalog = request()->is('katalog*') || $isProductDetail;
-        $isLayanan = !$isProductDetail && (request()->is('layanan*') || request()->is('kaos*') || request()->is('polo-shirt*'));
+        $isLayanan = !$isProductDetail && (request()->is('layanan*') || request()->is('produksi-kaos-custom*') || request()->is('produksi-kaos-polo*') || request()->is('kaos-*'));
         $isBlog = request()->is('blog*');
-        $isCareer = request()->is('career*');
+        $isCareer = request()->is('karir*');
       @endphp
 
       <!-- Navigasi Desktop -->
       <nav class="hidden lg:flex items-center gap-7 xl:gap-9 ml-auto mr-8 xl:mr-10 whitespace-nowrap">
         <a href="/" class="nav-link-item {{ $isHome ? 'active font-bold' : 'font-semibold' }} text-sm transition-colors whitespace-nowrap">Beranda</a>
-        <a href="/about" class="nav-link-item {{ $isAbout ? 'active font-bold' : 'font-semibold' }} text-sm transition-colors whitespace-nowrap">Tentang Kami</a>
+        <a href="/tentang-kami" class="nav-link-item {{ $isAbout ? 'active font-bold' : 'font-semibold' }} text-sm transition-colors whitespace-nowrap">Tentang Kami</a>
         
         <!-- Dropdown Layanan (Sederhana & Simpel) -->
         <div class="relative group py-2">
@@ -162,10 +162,10 @@
           <!-- Dropdown Menu Bersih & Simpel -->
           <div class="absolute top-full left-0 w-44 pt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 transform translate-y-1 group-hover:translate-y-0 z-50 pointer-events-none group-hover:pointer-events-auto">
             <div class="bg-white rounded-xl shadow-lg border border-gray-100 py-1.5 overflow-hidden">
-              <a href="/kaos" class="block px-4 py-2 text-sm font-medium {{ (request()->is('kaos*') && !$isProductDetail) ? 'text-brand-red bg-red-50/70 font-semibold' : 'text-gray-700 hover:text-brand-red hover:bg-red-50/70' }} transition-colors">
+              <a href="/produksi-kaos-custom" class="block px-4 py-2 text-sm font-medium {{ (request()->is('produksi-kaos-custom*') && !$isProductDetail) ? 'text-brand-red bg-red-50/70 font-semibold' : 'text-gray-700 hover:text-brand-red hover:bg-red-50/70' }} transition-colors">
                 Produk Kaos
               </a>
-              <a href="/polo-shirt" class="block px-4 py-2 text-sm font-medium {{ (request()->is('polo-shirt*') && !$isProductDetail) ? 'text-brand-red bg-red-50/70 font-semibold' : 'text-gray-700 hover:text-brand-red hover:bg-red-50/70' }} transition-colors">
+              <a href="/produksi-kaos-polo" class="block px-4 py-2 text-sm font-medium {{ (request()->is('produksi-kaos-polo*') && !$isProductDetail) ? 'text-brand-red bg-red-50/70 font-semibold' : 'text-gray-700 hover:text-brand-red hover:bg-red-50/70' }} transition-colors">
                 Produk Polo
               </a>
             </div>
@@ -174,7 +174,7 @@
 
         <a href="/katalog" class="nav-link-item {{ $isKatalog ? 'active font-bold' : 'font-semibold' }} text-sm transition-colors whitespace-nowrap">Katalog Produk</a>
         <a href="/blog" class="nav-link-item {{ $isBlog ? 'active font-bold' : 'font-semibold' }} text-sm transition-colors whitespace-nowrap">Blog</a>
-        <a href="/career" class="nav-link-item {{ $isCareer ? 'active font-bold' : 'font-semibold' }} text-sm transition-colors whitespace-nowrap">Karir</a>
+        <a href="/karir" class="nav-link-item {{ $isCareer ? 'active font-bold' : 'font-semibold' }} text-sm transition-colors whitespace-nowrap">Karir</a>
       </nav>
 
       <!-- Tombol CTA Merah & Mobile Menu Toggle -->
@@ -202,7 +202,7 @@
   <!-- Mobile Dropdown Menu (Scrollable & Tap-Friendly) -->
   <div id="mobile-menu" class="hidden lg:hidden bg-white/98 backdrop-blur-md border-t border-gray-100 px-4 pt-3 pb-6 space-y-1.5 shadow-2xl max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain">
     <a href="/" class="mobile-nav-link min-h-[44px] flex items-center px-4 py-2.5 rounded-xl text-sm font-semibold {{ $isHome ? 'text-brand-red bg-brand-lightRed font-bold border-l-4 border-brand-red' : 'text-gray-700 hover:bg-gray-50' }}">Beranda</a>
-    <a href="/about" class="mobile-nav-link min-h-[44px] flex items-center px-4 py-2.5 rounded-xl text-sm font-semibold {{ $isAbout ? 'text-brand-red bg-brand-lightRed font-bold border-l-4 border-brand-red' : 'text-gray-700 hover:bg-gray-50' }}">Tentang Kami</a>
+    <a href="/tentang-kami" class="mobile-nav-link min-h-[44px] flex items-center px-4 py-2.5 rounded-xl text-sm font-semibold {{ $isAbout ? 'text-brand-red bg-brand-lightRed font-bold border-l-4 border-brand-red' : 'text-gray-700 hover:bg-gray-50' }}">Tentang Kami</a>
     
     <!-- Mobile Layanan Submenu (Simpel) -->
     <div class="space-y-1">
@@ -211,11 +211,11 @@
         <i id="mobile-layanan-arrow" class="fa-solid fa-chevron-down text-xs transition-transform duration-200 opacity-70 {{ $isLayanan ? 'rotate-180' : '' }}"></i>
       </button>
       <div id="mobile-layanan-menu" class="{{ $isLayanan ? '' : 'hidden' }} pl-4 pr-1 space-y-1">
-        <a href="/kaos" class="mobile-nav-link min-h-[44px] flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-sm font-medium {{ (request()->is('kaos*') && !$isProductDetail) ? 'text-brand-red bg-red-50/80 font-semibold' : 'text-gray-600 hover:text-brand-red hover:bg-red-50' }} transition-colors">
+        <a href="/produksi-kaos-custom" class="mobile-nav-link min-h-[44px] flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-sm font-medium {{ (request()->is('produksi-kaos-custom*') && !$isProductDetail) ? 'text-brand-red bg-red-50/80 font-semibold' : 'text-gray-600 hover:text-brand-red hover:bg-red-50' }} transition-colors">
           <i class="fa-solid fa-shirt text-xs text-brand-red"></i>
           <span>Produk Kaos</span>
         </a>
-        <a href="/polo-shirt" class="mobile-nav-link min-h-[44px] flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-sm font-medium {{ (request()->is('polo-shirt*') && !$isProductDetail) ? 'text-brand-red bg-red-50/80 font-semibold' : 'text-gray-600 hover:text-brand-red hover:bg-red-50' }} transition-colors">
+        <a href="/produksi-kaos-polo" class="mobile-nav-link min-h-[44px] flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-sm font-medium {{ (request()->is('produksi-kaos-polo*') && !$isProductDetail) ? 'text-brand-red bg-red-50/80 font-semibold' : 'text-gray-600 hover:text-brand-red hover:bg-red-50' }} transition-colors">
           <i class="fa-solid fa-vest text-xs text-brand-red"></i>
           <span>Produk Polo</span>
         </a>
@@ -224,7 +224,7 @@
 
     <a href="/katalog" class="mobile-nav-link min-h-[44px] flex items-center px-4 py-2.5 rounded-xl text-sm font-semibold {{ $isKatalog ? 'text-brand-red bg-brand-lightRed font-bold border-l-4 border-brand-red' : 'text-gray-700 hover:bg-gray-50' }}">Katalog Produk</a>
     <a href="/blog" class="mobile-nav-link min-h-[44px] flex items-center px-4 py-2.5 rounded-xl text-sm font-semibold {{ $isBlog ? 'text-brand-red bg-brand-lightRed font-bold border-l-4 border-brand-red' : 'text-gray-700 hover:bg-gray-50' }}">Blog</a>
-    <a href="/career" class="mobile-nav-link min-h-[44px] flex items-center px-4 py-2.5 rounded-xl text-sm font-semibold {{ $isCareer ? 'text-brand-red bg-brand-lightRed font-bold border-l-4 border-brand-red' : 'text-gray-700 hover:bg-gray-50' }}">Karir</a>
+    <a href="/karir" class="mobile-nav-link min-h-[44px] flex items-center px-4 py-2.5 rounded-xl text-sm font-semibold {{ $isCareer ? 'text-brand-red bg-brand-lightRed font-bold border-l-4 border-brand-red' : 'text-gray-700 hover:bg-gray-50' }}">Karir</a>
     <div class="pt-3 border-t border-gray-100">
       @if ($useOrderModal)
         <button type="button" onclick="openOrderModal('Konsultasi Kebutuhan Seragam Korporat'); document.getElementById('mobile-menu').classList.add('hidden');" class="w-full min-h-[46px] flex items-center justify-center gap-2 bg-gradient-to-r from-brand-red to-brand-darkRed text-white text-sm font-bold px-5 py-3 rounded-xl shadow-md">

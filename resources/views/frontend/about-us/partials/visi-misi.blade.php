@@ -12,7 +12,7 @@
           <span>ARAH &amp; KOMITMEN PERUSAHAAN</span>
         </span>
         <h2 class="text-3xl sm:text-4xl lg:text-[40px] font-extrabold text-brand-dark tracking-tight leading-tight">
-          Visi &amp; <span class="text-brand-red">Misi Zipzap Garment</span>
+          Visi &amp; Misi <span class="text-brand-red">Produsen Kaos Custom ZIPZAP</span>
         </h2>
         <div class="w-24 h-1.5 bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mx-auto mt-4"></div>
       </div>

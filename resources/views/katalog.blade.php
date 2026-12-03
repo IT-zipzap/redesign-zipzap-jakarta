@@ -1,7 +1,7 @@
 @extends('layout.frontend')
 
-@section('title', 'Katalog Produk — Zip Zap Konveksi Jakarta')
-@section('meta_description', 'Jelajahi katalog produk konveksi Zip Zap: polo shirt, kaos custom, kemeja seragam, dan seragam instansi dengan bahan premium serta sablon/bordir presisi.')
+@section('title', 'Referensi Seragam Kerja, Kantor & Perusahaan | ZIPZAP')
+@section('meta_description', 'Temukan referensi seragam kerja, kantor, kaos, dan polo shirt untuk perusahaan. Lihat berbagai model dan hasil produksi ZIPZAP sebagai inspirasi seragam Anda.')
 @section('light_hero', '1')
 
 @section('content')

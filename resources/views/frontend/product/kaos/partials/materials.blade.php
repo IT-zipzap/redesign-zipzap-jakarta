@@ -19,11 +19,11 @@
                         MATERIAL
                     </span>
                     <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-[1.15] tracking-tight mb-4">
-                        Material<br>
-                        <span class="text-brand-red italic">Bahan Kaos</span>
+                        Pilihan Bahan Kaos<br>
+                        <span class="text-brand-red italic">Custom Berkualitas</span>
                     </h2>
                     <p class="text-sm sm:text-base text-gray-300 leading-relaxed font-normal max-w-sm text-justify hyphens-auto">
-                        Kami menyediakan berbagai pilihan bahan kaos sesuai kebutuhan dan budget Anda, tanpa mengorbankan kenyamanan.
+                        Temukan bahan kaos yang tepat untuk kebutuhan Anda. Setiap material memiliki karakteristik berbeda untuk memberikan kenyamanan dan hasil produksi terbaik.
                     </p>
                 </div>
 
@@ -53,7 +53,17 @@
                         ],
                     ];
                 @endphp
-                <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-3 gap-5 sm:gap-6">
+                <style>
+                    @media (max-width: 639px) {
+                        #kaos-materials-grid > div {
+                            width: 74vw !important;
+                            max-width: 260px !important;
+                            flex-shrink: 0 !important;
+                            padding: 1.1rem !important;
+                        }
+                    }
+                </style>
+                <div id="kaos-materials-grid" class="lg:col-span-8 flex overflow-x-auto snap-x snap-mandatory gap-3.5 pb-4 -mx-4 px-4 sm:mx-0 sm:px-0 sm:pb-0 sm:grid sm:grid-cols-3 sm:gap-6 sm:overflow-visible [&>*]:snap-center">
                     @foreach($kaosMaterials as $material)
                         <div class="relative overflow-hidden bg-gradient-to-b from-white via-white to-red-50/70 rounded-3xl p-5 sm:p-6 pt-6 border border-red-200/80 shadow-xl flex flex-col justify-between hover:-translate-y-1.5 hover:border-brand-red hover:shadow-red-glow transition-all duration-300 group">
                             <!-- Aksen Strip Merah Atas -->

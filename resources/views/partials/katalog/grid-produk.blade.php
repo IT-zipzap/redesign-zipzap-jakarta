@@ -11,9 +11,9 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-3xl">
             <p class="text-[11px] font-extrabold uppercase tracking-[0.2em] text-[#b91c1c]">Semua Hasil Produksi</p>
-            <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-[#0a0a0a] tracking-tight">Galeri Portofolio</h2>
+            <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-[#0a0a0a] tracking-tight">Galeri Referensi Seragam &amp; Produk ZIPZAP</h2>
             <p class="mt-3 text-sm sm:text-base text-gray-600 leading-relaxed">
-                Jelajahi koleksi hasil produksi Zip Zap dari kaos, polo shirt, kemeja, hingga seragam instansi. Klik produk untuk melihat detail spesifikasinya.
+                Jelajahi berbagai referensi seragam dan hasil produksi ZIPZAP, mulai dari kaos, polo shirt, kemeja, hingga seragam instansi. Temukan model yang sesuai dengan kebutuhan Anda.
             </p>
         </div>
 
@@ -105,18 +105,14 @@
             <div class="pointer-events-none absolute -bottom-24 -left-24 h-64 w-64 rounded-full bg-[#5C0609]/60 blur-3xl"></div>
             <div class="relative">
                 <p class="text-[11px] font-extrabold uppercase tracking-[0.2em] text-red-200">Siap Produksi Bersama Kami?</p>
-                <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-white tracking-tight">Ingin Hasil Seperti Ini Untuk Timmu?</h2>
+                <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-white tracking-tight">Temukan Referensi Seragam yang Tepat untuk Tim Anda</h2>
                 <p class="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-red-100/90">
-                    Konsultasi gratis bersama kami — mockup desain, spesifikasi bahan, model, dan estimasi harga terbaik sesuai kebutuhan Anda.
+                    Punya referensi desain sendiri atau masih mencari inspirasi? Konsultasikan kebutuhan model, bahan, dan spesifikasi seragam bersama tim ZIPZAP.
                 </p>
                 <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
                     <a href="{{ $waConsult }}" target="_blank" rel="noopener noreferrer"
                         class="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-bold text-brand-red hover:bg-red-50 transition-colors shadow-lg">
-                        <i class="fa-brands fa-whatsapp text-base text-green-600"></i> Konsultasi via Whatsapp
-                    </a>
-                    <a href="https://www.instagram.com/zipzap.cloth/" target="_blank" rel="noopener noreferrer"
-                        class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/25 px-5 py-3 text-sm font-bold text-white hover:border-white hover:bg-white/15 transition-colors">
-                        <i class="fa-brands fa-instagram text-base"></i> Lihat Shop ZipZap
+                        <i class="fa-brands fa-whatsapp text-base text-green-600"></i> Konsultasi via WhatsApp
                     </a>
                 </div>
             </div>

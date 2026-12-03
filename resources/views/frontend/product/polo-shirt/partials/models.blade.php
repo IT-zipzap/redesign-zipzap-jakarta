@@ -2,7 +2,22 @@
          SECTION 2: PILIHAN MODEL POLO TERBAIK (BG-WHITE)
          ======================================================== -->
     @php
-        $poloModels = [
+        if (isset($products) && $products->isNotEmpty()) {
+            $poloModels = $products->values()->map(function ($product, $index) {
+                $specs = is_array($product->specs) ? $product->specs : [];
+                return [
+                    'num' => str_pad((string) ($index + 1), 2, '0', STR_PAD_LEFT),
+                    'title' => $product->title,
+                    'tag' => $index === 0 ? 'Best Seller' : 'Custom',
+                    'tag_dark' => $index % 2 === 1,
+                    'spec' => $specs[0] ?? 'Custom Spesifikasi',
+                    'image' => $product->image ? asset('storage/' . $product->image) : asset('storage/site-assets/model-polo-klasik.jpg'),
+                    'desc' => $product->short_description ?: \Illuminate\Support\Str::limit(strip_tags($product->description ?? ''), 110),
+                    'wa_text' => 'Halo PT ZIPZAP GARMENT, saya tertarik memesan ' . $product->title . '.',
+                ];
+            })->toArray();
+        } else {
+            $poloModels = [
             [
                 'num' => '01',
                 'title' => 'Polo Klasik',
@@ -54,6 +69,7 @@
                 'wa_text' => 'Halo PT ZIPZAP GARMENT, saya tertarik memesan Polo Lengan Panjang.',
             ],
         ];
+        }
     @endphp
     <section id="model-polo" class="py-14 lg:py-20 bg-gradient-to-b from-white via-[#FFF5F5]/65 to-white relative overflow-hidden">
         <!-- Dekorasi Ambient Halus -->
@@ -68,13 +84,22 @@
                     KATALOG MODEL
                 </span>
                 <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight leading-tight">
-                    Berbagai Pilihan <span class="text-brand-red">Model Polo Terbaik</span>
+                    Berbagai Model Kaos Polo Custom <span class="text-brand-red">Sesuai Kebutuhan</span>
                 </h2>
                 <div class="mt-4 h-1.5 w-24 bg-gradient-to-r from-transparent via-brand-red to-transparent mx-auto rounded-full"></div>
             </div>
 
             <!-- Grid 5 Model Polo Shirt -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 sm:gap-6">
+            <style>
+                @media (max-width: 639px) {
+                    #polo-models-grid > div {
+                        min-width: 78vw !important;
+                        max-width: 300px !important;
+                        flex-shrink: 0 !important;
+                    }
+                }
+            </style>
+            <div id="polo-models-grid" class="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-4 -mx-4 px-4 sm:mx-0 sm:px-0 sm:pb-0 sm:grid sm:grid-cols-2 lg:grid-cols-5 sm:gap-6 sm:overflow-visible [&>*]:snap-center">
                 @foreach($poloModels as $model)
                     <div class="group bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
                         <div>

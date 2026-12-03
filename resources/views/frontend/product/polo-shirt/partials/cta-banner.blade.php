@@ -10,13 +10,13 @@
 
             <div class="max-w-2xl text-left relative z-10">
                 <span class="inline-block px-3 py-1 rounded-full bg-white/20 text-white text-xs font-extrabold uppercase tracking-wider mb-3">
-                    KONSULTASI GRATIS SEKARANG
+                    KONSULTASI PRODUKSI KAOS POLO CUSTOM
                 </span>
                 <h3 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight mb-4">
-                    Siap Produksi Polo Shirt Bersama ZIPZAP?
+                    Siap Produksi Kaos Polo Custom Bersama ZIPZAP?
                 </h3>
                 <p class="text-sm sm:text-base text-white/90 leading-relaxed mb-6 font-normal text-justify hyphens-auto">
-                    Tingkatkan citra profesional seragam kantor dan brand Anda dengan polo shirt berkualitas prima. Dapatkan konsultasi desain dan estimasi penawaran harga terbaik hari ini.
+                    Wujudkan kaos polo custom untuk kebutuhan perusahaan dan bisnis Anda. Konsultasikan pilihan model, bahan, desain, serta estimasi biaya bersama tim ZIPZAP.
                 </p>
                 <div class="flex flex-wrap items-center gap-3.5">
                     <a href="{{ $waUrl }}" 
@@ -24,7 +24,7 @@
                        rel="noopener noreferrer" 
                        class="inline-flex items-center gap-2.5 px-7 py-4 rounded-full bg-white text-brand-red hover:bg-gray-100 font-extrabold text-sm shadow-xl transition-all transform hover:-translate-y-0.5">
                         <i class="fa-brands fa-whatsapp text-green-600 text-lg"></i>
-                        <span>Hubungi Kami Via WhatsApp</span>
+                        <span>Hubungi Kami via WhatsApp</span>
                     </a>
                     <a href="{{ $waUrl }}&text={{ urlencode('Halo PT ZIPZAP GARMENT, saya ingin meminta sampel polo shirt gratis.') }}" 
                        target="_blank" 

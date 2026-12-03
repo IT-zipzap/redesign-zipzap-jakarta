@@ -1,7 +1,7 @@
 <!-- ==================== STANDAR FOOTER RESMI PT ZIPZAP GARMENT ==================== -->
-<footer id="hubungi-kami" class="bg-[#121212] text-gray-300 pt-14 pb-8 border-t border-neutral-900 relative z-20">
+<footer id="hubungi-kami" class="bg-[#121212] text-gray-300 pt-10 pb-6 md:pt-14 md:pb-8 border-t border-neutral-900 relative z-20">
   <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-neutral-800">
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-10 pb-8 md:pb-12 border-b border-neutral-800">
 
       <!-- Kolom 1: Brand Info -->
       <div class="md:col-span-4">

@@ -8,34 +8,35 @@
                 'tag' => 'Minimum Order',
                 'icon' => 'fa-box-open',
                 'question' => 'Berapa minimal order pembuatan kaos custom?',
-                'answer' => 'Minimal pemesanan standar mulai dari 50 pcs untuk kaos custom (Oblong, Oversize, Raglan, maupun Lengan Panjang). Anda bebas mengombinasikan berbagai ukuran mulai dari S, M, L, XL, hingga XXL+ dalam satu kali produksi.',
+                'answer' => 'Minimal pemesanan kaos custom menyesuaikan jenis produk dan spesifikasi produksi. Hubungi tim ZIPZAP untuk mendapatkan informasi lebih lanjut.',
             ],
             [
                 'id' => 2,
                 'tag' => 'Bahan & Sablon',
                 'icon' => 'fa-palette',
                 'question' => 'Bahan kaos dan jenis sablon apa saja yang tersedia?',
-                'answer' => 'Kami menyediakan bahan PE Soft, Cotton Combed 24s/30s, hingga Cotton Bamboo. Pilihan sablon meliputi Plastisol, Rubber, DTF full-color, Discharge, serta Bordir Komputer multi-head sesuai kebutuhan desain Anda.',
+                'answer' => 'ZIPZAP menyediakan beberapa pilihan bahan seperti PE Soft, Cotton Combed, dan Cotton Bamboo, serta teknik sablon seperti Plastisol, Rubber, DTF, dan Discharge.',
             ],
             [
                 'id' => 3,
                 'tag' => 'Desain & Waktu',
                 'icon' => 'fa-clock',
                 'question' => 'Apakah tersedia mockup gratis dan berapa lama waktu pengerjaannya?',
-                'answer' => 'Ya! Tim desainer kami siap membuatkan mockup digital gratis sebelum produksi dimulai. Rata-rata waktu pengerjaan berkisar 7 hingga 12 hari kerja tergantung jumlah pesanan dan kerumitan sablon, dengan opsi jalur prioritas untuk event mendesak.',
+                'answer' => 'Konsultasikan kebutuhan desain dan spesifikasi kaos custom bersama tim kami untuk mendapatkan informasi mengenai fasilitas mockup dan estimasi waktu pengerjaan.',
             ],
             [
                 'id' => 4,
                 'tag' => 'Garansi & Pengiriman',
                 'icon' => 'fa-shield-halved',
                 'question' => 'Apakah ada garansi kualitas dan bagaimana pengiriman luar kota?',
-                'answer' => 'Kami memberikan garansi 100% perbaikan atau ganti baru apabila terdapat cacat jahitan atau hasil sablon tidak sesuai mockup yang disetujui. Pengiriman mencakup armada langsung untuk Jabodetabek serta ekspedisi kargo terpercaya ke seluruh Indonesia.',
+                'answer' => 'ZIPZAP menerapkan pemeriksaan kualitas sebelum produk dikirim. Informasi mengenai ketentuan garansi dan pengiriman dapat dikonsultasikan dengan tim kami.',
             ],
         ];
     @endphp
     @include('frontend.sections.faq', [
         'faqId' => 'faq-kaos',
         'badge' => 'FAQ KAOS CUSTOM',
+        'faqHeading' => 'Pertanyaan Seputar Produksi Kaos Custom',
         'consultDesc' => 'Tim konsultan konveksi kami siap membantu pemilihan bahan Cotton Combed atau Bamboo, teknik sablon terbaik, hingga penawaran resmi.',
         'consultPoints' => [
             'Gratis konsultasi & mockup desain',

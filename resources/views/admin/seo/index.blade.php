@@ -48,7 +48,7 @@
                             [
                                 'key' => 'about',
                                 'label' => '📖 About Us',
-                                'url' => '/about',
+                                'url' => '/tentang-kami',
                                 'layout' => 'Website Utama',
                             ],
                             [
@@ -60,20 +60,20 @@
                             [
                                 'key' => 'career',
                                 'label' => '💼 Karir (Daftar)',
-                                'url' => '/career',
+                                'url' => '/karir',
                                 'layout' => 'Website Utama',
                             ],
 
                             [
                                 'key' => 'product_kaos',
                                 'label' => '👕 Produk - Kaos',
-                                'url' => '/kaos',
+                                'url' => '/produksi-kaos-custom',
                                 'layout' => 'Website Utama',
                             ],
                             [
                                 'key' => 'product_polo',
                                 'label' => '👕 Produk - Polo Shirt',
-                                'url' => '/polo-shirt',
+                                'url' => '/produksi-kaos-polo',
                                 'layout' => 'Website Utama',
                             ],
 

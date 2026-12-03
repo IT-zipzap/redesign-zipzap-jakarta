@@ -11,11 +11,11 @@
           PROSES KERJA TRANSPARAN
         </span>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-white">
-          4 Langkah Mudah <span class="inline-block bg-[#5C0609]/80 border border-white/20 text-white px-3 py-0.5 rounded-xl shadow-sm">Pesan di ZIPZAP</span>
+          4 Langkah Mudah <span class="inline-block bg-[#5C0609]/80 border border-white/20 text-white px-3 py-0.5 rounded-xl shadow-sm">Memulai Produksi di Konveksi ZIPZAP</span>
         </h2>
       </div>
 
-      <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 relative">
+      <div class="mt-12 flex overflow-x-auto snap-x snap-mandatory gap-4 pb-4 -mx-4 px-4 sm:mx-0 sm:px-0 sm:pb-0 sm:grid sm:grid-cols-2 lg:grid-cols-4 sm:gap-6 sm:overflow-visible relative [&>*]:w-[80vw] [&>*]:max-w-[300px] [&>*]:shrink-0 [&>*]:snap-center sm:[&>*]:w-auto sm:[&>*]:max-w-none">
         <!-- Step 1 -->
         <div class="relative bg-white rounded-3xl p-6 border border-gray-200 shadow-card hover:border-brand-red transition-all">
           <div class="flex items-center justify-between mb-4">

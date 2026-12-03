@@ -12,11 +12,11 @@
 
         // Update state tombol aktif
         filterButtons.forEach(b => {
-          b.classList.remove('bg-brand-red', 'text-white', 'shadow-red-soft');
-          b.classList.add('bg-white', 'text-gray-700', 'border', 'border-gray-200');
+          b.classList.remove('bg-brand-red', 'text-white', '!text-white', 'shadow-red-soft');
+          b.classList.add('bg-white', 'text-gray-700', 'hover:text-brand-red', 'border', 'border-gray-200');
         });
-        btn.classList.remove('bg-white', 'text-gray-700', 'border', 'border-gray-200');
-        btn.classList.add('bg-brand-red', 'text-white', 'shadow-red-soft');
+        btn.classList.remove('bg-white', 'text-gray-700', 'hover:text-brand-red', 'border', 'border-gray-200');
+        btn.classList.add('bg-brand-red', 'text-white', '!text-white', 'shadow-red-soft');
 
         // Filter kartu produk
         catalogCards.forEach(card => {

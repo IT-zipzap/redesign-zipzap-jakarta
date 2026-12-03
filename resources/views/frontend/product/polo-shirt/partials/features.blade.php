@@ -10,7 +10,7 @@
                     Kelebihan Bordir &amp; Sablon
                 </span>
                 <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight">
-                    Detail yang Membuat Anda Berbeda
+                    Detail Kaos Polo Custom yang Membuat Anda Berbeda
                 </h2>
                 <div class="mt-4 h-1 w-20 bg-brand-red mx-auto rounded-full"></div>
             </div>

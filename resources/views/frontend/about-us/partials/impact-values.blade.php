@@ -15,13 +15,13 @@
           <span class="text-[11px] sm:text-xs font-extrabold tracking-[0.16em] uppercase">NILAI-NILAI PERUSAHAAN</span>
         </span>
         <h2 class="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-brand-dark tracking-tight leading-tight">
-          Budaya Kerja &amp; <span class="text-brand-red">IMPACT Values</span>
+          Budaya Kerja &amp; <span class="text-brand-red">Nilai yang Kami Pegang</span>
         </h2>
         <div class="w-24 h-1.5 bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mx-auto mt-4"></div>
       </div>
 
-      <!-- Grid 6 Kartu IMPACT Values (2 Baris x 3 Kolom) -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
+      <!-- Grid 6 Kartu IMPACT Values (Horizontal Swipe on Mobile) -->
+      <div class="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-4 -mx-4 px-4 sm:mx-0 sm:px-0 sm:pb-0 sm:grid sm:grid-cols-2 lg:grid-cols-3 sm:gap-7 sm:overflow-visible [&>*]:w-[82vw] [&>*]:max-w-[320px] [&>*]:shrink-0 [&>*]:snap-center sm:[&>*]:w-auto sm:[&>*]:max-w-none">
         
         <!-- I - Integrity -->
         <div class="group relative bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">

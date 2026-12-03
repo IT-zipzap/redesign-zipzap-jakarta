@@ -22,10 +22,10 @@
           <span class="text-xs font-extrabold tracking-widest text-white uppercase">Target Market</span>
         </div>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight leading-tight">
-          Siapa yang <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-red-100 to-rose-200">Kami Layani</span>
+          Siapa yang <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-red-100 to-rose-200">Kami Layani?</span>
         </h2>
         <p class="mt-2 text-xs sm:text-sm text-red-100/90 leading-relaxed max-w-xl">
-          Solusi konveksi dan manufaktur garmen terpercaya untuk berbagai segmen korporasi dan institusi.
+          ZIPZAP melayani berbagai kebutuhan produksi kaos custom dan garment untuk perusahaan, instansi, komunitas, hingga penyelenggara acara.
         </p>
       </div>
 
@@ -81,7 +81,7 @@
           <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-black/30 pointer-events-none"></div>
           
           <!-- Logo ZIPZAP GARMENT di Pojok Kiri Atas Foto -->
-          <div class="absolute top-5 left-5 z-20">
+          <div class="hidden sm:block absolute top-5 left-5 z-20">
             <div class="px-3.5 py-1.5 rounded-2xl bg-white/95 backdrop-blur-md shadow-md inline-flex items-center gap-2">
               <span class="text-base font-black text-brand-red italic tracking-tight">ZIPZAP</span>
               <span class="text-[9px] font-extrabold text-gray-900 uppercase tracking-widest border-l border-gray-300 pl-2">GARMENT</span>

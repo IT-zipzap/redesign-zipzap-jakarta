@@ -13,9 +13,16 @@
                     ALUR PRODUKSI TERSTRUKTUR
                 </span>
                 <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight leading-tight">
-                    Alur Produksi Terstruktur, <br><span class="text-brand-red">Hasil Lebih Terjamin</span>
+                    @if(!empty($flowHeading))
+                        {{ $flowHeading }}
+                    @else
+                        Alur Produksi Terstruktur, <br><span class="text-brand-red">Hasil Lebih Terjamin</span>
+                    @endif
                 </h2>
                 <div class="mt-4 h-1.5 w-24 bg-gradient-to-r from-transparent via-brand-red to-transparent mx-auto rounded-full"></div>
+                @if(!empty($flowDescription))
+                    <p class="mt-4 text-sm sm:text-base text-gray-600 leading-relaxed max-w-2xl mx-auto">{{ $flowDescription }}</p>
+                @endif
             </div>
 
             <!-- 5 Langkah Alur Produksi Terhubung -->
@@ -23,7 +30,16 @@
                 <!-- Garis Penghubung Gradien Desktop -->
                 <div class="hidden lg:block absolute top-[46px] left-[10%] right-[10%] h-0.5 bg-gradient-to-r from-red-200 via-brand-red/50 to-brand-red z-0"></div>
 
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 sm:gap-6 relative z-10">
+                <style>
+                    @media (max-width: 639px) {
+                        #production-flow-grid > div {
+                            min-width: 82vw !important;
+                            max-width: 320px !important;
+                            flex-shrink: 0 !important;
+                        }
+                    }
+                </style>
+                <div id="production-flow-grid" class="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-4 -mx-4 px-4 sm:mx-0 sm:px-0 sm:pb-0 sm:grid sm:grid-cols-2 lg:grid-cols-5 sm:gap-6 sm:overflow-visible relative z-10 [&>*]:snap-center">
                     @foreach($steps as $step)
                         <div class="group relative rounded-3xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 {{ $step['highlight'] ? 'bg-gradient-to-br from-brand-red via-brand-darkRed to-neutral-950 text-white border border-red-400/40 shadow-red-glow' : 'bg-white text-gray-900 border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200' }}">
                             <!-- Bar Aksen Atas -->

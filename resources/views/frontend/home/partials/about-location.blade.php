@@ -5,7 +5,7 @@
         <div class="pointer-events-none absolute -top-24 -left-24 w-80 h-80 rounded-full bg-white/15 blur-3xl"></div>
         <div class="pointer-events-none absolute -bottom-24 -right-24 w-80 h-80 rounded-full bg-[#5C0609]/60 blur-3xl"></div>
         <div class="pointer-events-none absolute top-1/2 left-1/3 -translate-y-1/2 w-72 h-72 rounded-full bg-brand-red/25 blur-3xl"></div>
-        <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-12 items-center">
         
         <!-- Kiri: Image Carousel dengan Partial Peek Slide Kanan & Badge 18+ Tahun -->
         <div class="lg:col-span-5 relative">
@@ -86,14 +86,14 @@
             Tentang Kami &amp; Lokasi
           </span>
           <h2 class="mt-3 text-2xl sm:text-3xl lg:text-[34px] font-extrabold text-white leading-tight tracking-tight">
-            Spesialis Konveksi Kaos &amp; Polo dengan <span class="inline-block bg-[#5C0609]/80 border border-white/20 text-white px-2.5 py-0.5 rounded-lg shadow-sm">Standar Kualitas Korporat</span>
+            Partner Konveksi Kaos dan Polo untuk <span class="inline-block bg-[#5C0609]/80 border border-white/20 text-white px-2.5 py-0.5 rounded-lg shadow-sm">Kebutuhan Korporat</span>
           </h2>
           <p class="mt-3.5 text-white/90 text-sm sm:text-base leading-relaxed text-justify hyphens-auto">
-            Lebih dari 18 tahun menghadirkan seragam, kaos, dan merchandise premium dengan kapasitas besar dan hasil presisi.
+            Dengan pengalaman lebih dari 18 tahun di industri garment, ZIPZAP menghadirkan solusi konveksi kaos dan polo yang mengutamakan standar kualitas, konsistensi produksi, dan kebutuhan perusahaan.
           </p>
 
           <!-- 2 Kartu Lokasi Berdampingan Sesuai Mockup Gambar -->
-          <div class="mt-7 grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+          <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-5">
             
             <!-- Kartu 1: Office Representative -->
             <div class="rounded-2xl border border-gray-200 bg-white shadow-xs overflow-hidden flex flex-col justify-between hover:shadow-md transition-shadow">

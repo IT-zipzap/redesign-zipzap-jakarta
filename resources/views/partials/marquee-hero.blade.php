@@ -45,7 +45,7 @@
     }
 </style>
 
-<section class="relative min-h-screen flex items-center overflow-hidden bg-white pt-28 pb-16 sm:pt-32">
+<section class="hero-standard relative min-h-screen flex items-center overflow-hidden bg-white pt-28 pb-16 sm:pt-32">
     <div class="pointer-events-none absolute -top-24 right-0 h-72 w-72 rounded-full bg-[#b91c1c]/10 blur-3xl"></div>
     <div class="pointer-events-none absolute bottom-0 left-1/4 h-56 w-56 rounded-full bg-[#0a0a0a]/5 blur-3xl"></div>
 

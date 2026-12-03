@@ -8,7 +8,7 @@
           <span class="w-1.5 h-1.5 rounded-full bg-brand-red animate-pulse"></span> Layanan &amp; Katalog Produk
         </span>
         <h2 class="mt-4 text-3xl sm:text-4xl font-extrabold text-brand-dark leading-tight">
-          Solusi Garmen Lengkap untuk <span class="text-brand-red">Kebutuhan Instansi Anda</span>
+          Solusi Konveksi Lengkap untuk <span class="text-brand-red">Berbagai Kebutuhan Apparel Anda</span>
         </h2>
         <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-3.5"></div>
       </div>
@@ -29,8 +29,8 @@
         </button>
       </div>
 
-      <!-- Grid Kartu Produk -->
-      <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="catalog-grid">
+      <!-- Grid Kartu Produk (Horizontal Swipe on Mobile) -->
+      <div class="mt-10 flex overflow-x-auto snap-x snap-mandatory gap-4 pb-4 -mx-4 px-4 sm:mx-0 sm:px-0 sm:pb-0 sm:grid sm:grid-cols-2 lg:grid-cols-4 sm:gap-6 sm:overflow-visible [&>*]:w-[80vw] [&>*]:max-w-[300px] [&>*]:shrink-0 [&>*]:snap-center sm:[&>*]:w-auto sm:[&>*]:max-w-none" id="catalog-grid">
         
         <!-- Produk 1: Polo Shirt Korporat (Lacoste CVC/Pique) -->
         <div class="catalog-card bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group" data-category="polo">

@@ -1,19 +1,19 @@
-<section id="kaos-hero" class="relative w-full overflow-hidden bg-slate-50/70 pt-28 pb-16">
+<section id="kaos-hero" class="hero-standard relative w-full overflow-hidden bg-slate-50/70 pt-28 pb-16">
     <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-8">
 
             <!-- Left Column: Copy, CTA, Stats -->
             <div class="lg:col-span-6 text-left">
                 <p class="text-xs font-extrabold uppercase tracking-widest text-brand-red mb-3">
-                    Produk Kaos Custom
+                    PRODUKSI KAOS CUSTOM
                 </p>
 
                 <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#111827] leading-[1.12] tracking-tight">
-                    Wujudkan Kaos Oblong<br><span class="text-brand-red">Impian untuk Bisnis Anda</span>
+                    Kaos Custom Berkualitas untuk<br><span class="text-brand-red">Kebutuhan Bisnis dan Komunitas Anda</span>
                 </h1>
 
                 <p class="mt-5 max-w-lg text-sm sm:text-base text-gray-600 leading-relaxed">
-                    Bahan premium Cotton Combed 24s/30s. Sablon DTF &amp; Plastisol presisi, tepat waktu.
+                    Wujudkan kaos custom sesuai kebutuhan dengan pilihan bahan, desain, dan teknik sablon berkualitas. Didukung proses produksi profesional untuk hasil yang nyaman dan tahan lama.
                 </p>
 
                 <div class="mt-7 flex flex-wrap items-center gap-3.5">
@@ -22,7 +22,7 @@
                        rel="noopener noreferrer"
                        class="inline-flex items-center justify-center gap-2.5 rounded-xl bg-brand-red px-6 py-3.5 text-sm font-bold text-white shadow-red-glow transition-all hover:bg-brand-darkRed hover:-translate-y-0.5">
                         <i class="fa-brands fa-whatsapp text-base"></i>
-                        <span>Pesan Sekarang via WhatsApp</span>
+                        <span>Konsultasi Kaos Custom</span>
                     </a>
                     <a href="#model-kaos"
                        class="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-gray-900 bg-white px-6 py-3 text-sm font-bold text-gray-900 transition-all hover:bg-gray-900 hover:text-white">
@@ -58,7 +58,7 @@
                     <div class="absolute w-80 h-80 sm:w-96 sm:h-96 rounded-full border border-brand-red/30"></div>
 
                     <!-- Main Cutout Image -->
-                    <img src="{{ asset('storage/site-assets/produksi-kaos.png') }}"
+                    <img src="{{ asset('storage/site-assets/produksi-kaos.webp') }}"
                          alt="Produk kaos custom Zip Zap"
                          class="relative z-10 max-h-[360px] sm:max-h-[410px] w-auto object-contain drop-shadow-2xl">
 
@@ -88,12 +88,12 @@
 
                     <!-- Fabric Swatch Bottom Left -->
                     <div class="hidden sm:block absolute bottom-4 left-6 z-20 h-16 w-16 rounded-full overflow-hidden border-4 border-white shadow-lg">
-                        <img src="{{ asset('storage/site-assets/cotton_combed_fabric.png') }}" alt="Bahan Cotton Combed" class="w-full h-full object-cover">
+                        <img src="{{ asset('storage/site-assets/cotton_combed_fabric.webp') }}" alt="Bahan Cotton Combed" class="w-full h-full object-cover">
                     </div>
 
                     <!-- Fabric Swatch Bottom Right -->
                     <div class="hidden sm:block absolute bottom-2 right-12 z-20 h-14 w-14 rounded-full overflow-hidden border-4 border-white shadow-lg">
-                        <img src="{{ asset('storage/site-assets/pe_soft_fabric.png') }}" alt="Bahan Kain" class="w-full h-full object-cover">
+                        <img src="{{ asset('storage/site-assets/pe_soft_fabric.webp') }}" alt="Bahan Kain" class="w-full h-full object-cover">
                     </div>
                 </div>
             </div>

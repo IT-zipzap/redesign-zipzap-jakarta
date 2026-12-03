@@ -9,17 +9,17 @@
 
             <div class="max-w-2xl text-left relative z-10">
                 <span class="inline-block px-3 py-1 rounded-full bg-white/20 text-white text-xs font-extrabold uppercase tracking-wider mb-3">
-                    KONSULTASI GRATIS SEKARANG
+                    KONSULTASI PRODUKSI KAOS CUSTOM
                 </span>
                 <h3 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight mb-4">
                     Siap Produksi Kaos Custom untuk Kebutuhan Anda?
                 </h3>
                 <p class="text-sm sm:text-base text-white/90 leading-relaxed mb-6 font-normal text-justify hyphens-auto">
-                    Bikin kaos custom berkualitas untuk perusahaan, event, dan brand dengan kapasitas produksi besar dan hasil presisi. Konsultasikan desain &amp; dapatkan penawaran harga terbaik hari ini.
+                    Wujudkan kaos custom dengan desain dan kualitas sesuai kebutuhan Anda. Konsultasikan spesifikasi, pilihan bahan, dan estimasi biaya bersama tim ZIPZAP.
                 </p>
                 <a href="{{ $waUrl }}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-7 py-4 rounded-xl bg-white text-brand-red hover:bg-gray-100 font-extrabold text-sm shadow-xl transition-all transform hover:-translate-y-0.5">
                     <i class="fa-brands fa-whatsapp text-green-600 text-lg"></i>
-                    <span>Hubungi WhatsApp Kami &rarr;</span>
+                    <span>Konsultasi Sekarang</span>
                 </a>
             </div>
 

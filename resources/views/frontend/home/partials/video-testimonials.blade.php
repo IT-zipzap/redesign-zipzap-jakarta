@@ -1,5 +1,5 @@
   <!-- ==================== 3B. TESTIMONI & STUDI KASUS KLIEN ==================== -->
-  <section class="relative py-12 sm:py-16 lg:py-24 bg-white border-b border-gray-200/80 overflow-hidden">
+  <section class="relative py-12 sm:py-16 lg:py-24 bg-slate-50 border-t border-b border-gray-200/70 overflow-hidden" style="background-color: #f8fafc;">
 
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 z-10">
       
@@ -9,14 +9,14 @@
           <span class="w-1.5 h-1.5 rounded-full bg-brand-red animate-pulse"></span> Testimoni Klien
         </span>
         <h2 class="mt-4 text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-dark leading-tight">
-          Mengapa Perusahaan Besar Memilih <span class="text-brand-red">Zipzap Garment</span>
+          {!! $settings['video_section_title'] ?? 'Mengapa Banyak Perusahaan Memilih <span class="text-brand-red">ZIPZAP</span> sebagai Partner Konveksi?' !!}
         </h2>
         <!-- Garis Aksen Gradasi Merah di Bawah Judul -->
         <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
       </div>
 
-      <!-- Video Grid -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+      <!-- Video Grid (Horizontal Swipe on Mobile) -->
+      <div class="flex overflow-x-auto snap-x snap-mandatory gap-5 pb-4 -mx-4 px-4 md:mx-0 md:px-0 md:pb-0 md:grid md:grid-cols-3 md:gap-7 md:overflow-visible [&>*]:w-[85vw] [&>*]:max-w-[340px] [&>*]:shrink-0 [&>*]:snap-center md:[&>*]:w-auto md:[&>*]:max-w-none">
         
         <!-- Testimoni Video 1 -->
         <div class="bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-md hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col group">

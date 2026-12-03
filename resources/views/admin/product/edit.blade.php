@@ -166,7 +166,7 @@
                                 </div>
                                 @endforeach
                             </div>
-                            <p x-show="galleryPreviews.length > 0" class="text-[9px] text-zipzap-red font-black uppercase tracking-widest animate-pulse">Foto lama akan diganti dengan yang baru jika disimpan.</p>
+                            <p x-show="galleryPreviews.length > 0" class="text-[9px] text-emerald-600 font-black uppercase tracking-widest animate-pulse">Foto baru akan ditambahkan ke galeri jika disimpan.</p>
                         </div>
                         @endif
                     </div>

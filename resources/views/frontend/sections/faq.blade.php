@@ -8,6 +8,8 @@
         'Dukungan administrasi & faktur B2B',
     ];
     $faqItems = $faqItems ?? [];
+    $faqHeading = $faqHeading ?? null;
+    $faqDescription = $faqDescription ?? null;
     $waNumber = preg_replace('/[^0-9]/', '', $settings['whatsapp'] ?? '6281911377827');
     if (str_starts_with($waNumber, '0')) {
         $waNumber = '62' . substr($waNumber, 1);
@@ -22,29 +24,36 @@
     <!-- ========================================================
          SECTION: PERTANYAAN YANG SERING DIAJUKAN (FAQ ACCORDION)
          ======================================================== -->
-    <section id="{{ $faqId }}" class="py-14 lg:py-20 bg-gradient-to-b from-[#FFF5F5]/65 via-white to-white relative overflow-hidden border-t border-gray-100"
+    <section id="{{ $faqId }}" class="py-10 lg:py-20 bg-gradient-to-b from-[#FFF5F5]/65 via-white to-white relative overflow-hidden border-t border-gray-100"
              data-faq-accordion>
         <!-- Dekorasi Background Halus -->
         <div class="pointer-events-none absolute -top-24 right-0 w-[420px] h-[240px] bg-red-500/5 blur-3xl rounded-full"></div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             
-            <div class="text-center max-w-3xl mx-auto mb-10 lg:mb-12">
+            <div class="text-center max-w-3xl mx-auto mb-8 lg:mb-12">
                 <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-lightRed border border-red-200/80 text-brand-red text-xs font-extrabold tracking-wider uppercase mb-3.5 shadow-xs">
                     <span class="w-1.5 h-1.5 rounded-full bg-brand-red animate-pulse"></span>
                     {{ $badge }}
                 </span>
                 <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight leading-tight">
-                    Pertanyaan yang <span class="text-brand-red">Sering Diajukan</span>
+                    @if(!empty($faqHeading))
+                        {{ $faqHeading }}
+                    @else
+                        Pertanyaan yang <span class="text-brand-red">Sering Diajukan</span>
+                    @endif
                 </h2>
                 <div class="mt-4 h-1.5 w-24 bg-gradient-to-r from-transparent via-brand-red to-transparent mx-auto rounded-full"></div>
+                @if(!empty($faqDescription))
+                    <p class="mt-4 text-sm sm:text-base text-gray-600 leading-relaxed max-w-2xl mx-auto">{{ $faqDescription }}</p>
+                @endif
             </div>
 
             <!-- Split Layout: Kartu Bantuan Cepat (Kiri) + Accordion Interaktif (Kanan) -->
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-8 items-start">
                 
                 <!-- Kolom Kiri: Kartu Dukungan Konsultasi (Latar Merah Logo & Maroon Blend) -->
-                <div class="lg:col-span-4 bg-gradient-to-br from-[#9E0D13] via-[#610509] to-[#2E0204] text-white rounded-3xl p-6 sm:p-7 shadow-2xl border border-white/15 relative overflow-hidden">
+                <div class="order-2 lg:order-1 lg:col-span-4 bg-gradient-to-br from-[#9E0D13] via-[#610509] to-[#2E0204] text-white rounded-3xl p-5 sm:p-7 shadow-2xl border border-white/15 relative overflow-hidden">
                     <div class="pointer-events-none absolute inset-0 opacity-15" style="background-image: radial-gradient(rgba(255,255,255,0.4) 1px, transparent 1px); background-size: 18px 18px;"></div>
                     <div class="pointer-events-none absolute -bottom-16 -right-16 w-48 h-48 rounded-full bg-[#5C0609]/60 blur-2xl"></div>
                     <div class="pointer-events-none absolute -top-16 -left-16 w-48 h-48 rounded-full bg-brand-red/35 blur-2xl"></div>
@@ -79,7 +88,7 @@
                 </div>
 
                 <!-- Kolom Kanan: Accordion FAQ Interaktif -->
-                <div class="lg:col-span-8 space-y-3.5">
+                <div class="order-1 lg:order-2 lg:col-span-8 space-y-3">
                     @foreach($faqItems as $faq)
                         @php $isOpen = ($faq['id'] === $defaultOpenId); @endphp
                         <div data-faq-item="{{ $faq['id'] }}"

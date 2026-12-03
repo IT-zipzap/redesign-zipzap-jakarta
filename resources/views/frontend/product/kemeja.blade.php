@@ -123,7 +123,7 @@
 
 
     <!-- Section 1: Hero (Tinggi & Ruang Vertikal Sama Persis dengan Beranda) -->
-    <section class="relative w-full min-h-[85vh] lg:min-h-[750px] xl:min-h-[780px] flex items-center bg-white overflow-hidden pt-28 pb-16 lg:py-32"
+    <section class="hero-standard relative w-full min-h-[85vh] lg:min-h-[750px] xl:min-h-[780px] flex items-center bg-white overflow-hidden pt-28 pb-16 lg:py-32"
             x-data="{
                 showModal: false,
                 activeSource: '',

@@ -55,10 +55,10 @@
                     GALERI KLIEN
                 </span>
                 <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-neutral-900 tracking-tight">
-                    Dokumentasi <span class="text-brand-red">Hasil Produksi Kami</span>
+                    Dokumentasi Hasil Produksi <span class="text-brand-red">Kaos Custom ZIPZAP</span>
                 </h2>
                 <p class="mt-3.5 text-sm sm:text-base text-gray-600 leading-relaxed max-w-2xl mx-auto">
-                    Dipercaya oleh perusahaan BUMN, swasta nasional, instansi pemerintahan, hingga acara gathering berskala ratusan hingga ribuan peserta.
+                    Lihat berbagai hasil produksi kaos custom ZIPZAP untuk kebutuhan perusahaan, komunitas, dan berbagai kegiatan event.
                 </p>
             </div>
 

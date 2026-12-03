@@ -78,21 +78,21 @@
 
                 <!-- Image 1 (Main Top-Left) -->
                 <div class="absolute left-0 top-2 z-10 h-56 w-[58%] rounded-2xl bg-white p-1.5 shadow-xl border border-gray-100 sm:h-64 transition-transform duration-300 hover:scale-[1.02]">
-                    <img src="{{ asset('storage/site-assets/kaos-hero-circle.jpg') }}"
+                    <img src="{{ asset('storage/site-assets/kaos-hero-circle.webp') }}"
                          alt="Produksi Kaos Custom Zipzap"
                          class="h-full w-full rounded-xl object-cover">
                 </div>
 
                 <!-- Image 2 (Top-Right) -->
                 <div class="absolute right-0 top-14 z-20 h-48 w-[48%] rounded-2xl bg-white p-1.5 shadow-xl border border-gray-100 sm:h-56 transition-transform duration-300 hover:scale-[1.02]">
-                    <img src="{{ asset('storage/site-assets/about-hero-workshop.jpg') }}"
+                    <img src="{{ asset('storage/site-assets/about-hero-workshop.webp') }}"
                          alt="Workshop Konveksi Kaos"
                          class="h-full w-full rounded-xl object-cover">
                 </div>
 
                 <!-- Image 3 (Bottom-Center) -->
                 <div class="absolute bottom-0 left-[18%] z-30 h-44 w-[52%] rounded-2xl bg-white p-1.5 shadow-2xl border border-gray-100 sm:h-52 transition-transform duration-300 hover:scale-[1.02]">
-                    <img src="{{ asset('storage/site-assets/cotton_combed_fabric.png') }}"
+                    <img src="{{ asset('storage/site-assets/cotton_combed_fabric.webp') }}"
                          alt="Bahan Kain Cotton Combed"
                          class="h-full w-full rounded-xl object-cover">
                 </div>

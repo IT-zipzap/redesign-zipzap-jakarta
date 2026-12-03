@@ -11,10 +11,10 @@
             SIAP BERKOLABORASI
           </span>
           <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold leading-tight">
-            Wujudkan Seragam &amp; Kaos Terbaik untuk Identitas Perusahaan Anda
+            Wujudkan Kaos Custom Berkualitas Bersama ZIPZAP
           </h2>
           <p class="mt-3 text-sm sm:text-base text-red-100 leading-relaxed text-justify hyphens-auto">
-            Dapatkan konsultasi pemilihan bahan, sampel fisik, serta penawaran harga grosir terbaik langsung dari tim ahli PT ZIPZAP GARMENT.
+            Punya kebutuhan produksi kaos custom untuk perusahaan atau brand Anda? Konsultasikan kebutuhan Anda bersama tim ZIPZAP.
           </p>
         </div>
 

@@ -19,12 +19,11 @@
                         Spesialisasi
                     </span>
                     <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-[1.15] tracking-tight mb-4">
-                        Material Terbaik<br>
-                        untuk <span class="text-brand-red italic">Kenyamanan</span><br>
-                        <span class="text-brand-red italic">Maksimal</span>
+                        Pilihan Bahan Kaos Polo<br>
+                        <span class="text-brand-red italic">Custom Berkualitas</span>
                     </h2>
                     <p class="text-sm sm:text-base text-gray-300 leading-relaxed font-normal max-w-sm text-justify hyphens-auto">
-                        Tingkatkan wibawa tim dan brand Anda dengan polo shirt berkualitas dan bordir tajam.
+                        Pilih material terbaik untuk menghasilkan kaos polo custom yang nyaman digunakan, memiliki tampilan profesional, dan sesuai kebutuhan aktivitas Anda.
                     </p>
                 </div>
 

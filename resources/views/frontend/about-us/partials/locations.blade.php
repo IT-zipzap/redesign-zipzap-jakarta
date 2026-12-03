@@ -8,10 +8,10 @@
           JARINGAN OPERASIONAL &amp; LOKASI KAMI
         </span>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark tracking-tight leading-tight">
-          Kantor Perwakilan &amp; <span class="text-brand-red">Pusat Produksi Terintegrasi</span>
+          Kantor Perwakilan &amp; <span class="text-brand-red">Pusat Produksi ZIPZAP</span>
         </h2>
         <p class="mt-3 text-sm sm:text-base text-gray-600">
-          Kunjungi kantor perwakilan kami di wilayah Jabodetabek untuk konsultasi sampel bahan maupun fasilitas produksi utama kami di Yogyakarta.
+          Didukung kantor perwakilan dan fasilitas produksi yang terintegrasi, ZIPZAP siap memenuhi kebutuhan produksi kaos custom dan garment dengan proses yang terkoordinasi
         </p>
       </div>
 

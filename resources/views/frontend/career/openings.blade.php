@@ -2,7 +2,7 @@
     $fallbackImages = [
         'career_hero.png',
         'career_culture.webp',
-        'about-hero-team.jpg',
+        'about-hero-team.webp',
         'target-market-team.webp',
         'growth-self.jpeg',
     ];
@@ -11,9 +11,12 @@
 <section id="openings" class="bg-slate-50/70 py-16 sm:py-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center">
-            <p class="text-xs font-extrabold uppercase tracking-[0.2em] text-[#b91c1c]">Peluang Karir</p>
-            <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight text-[#0a0a0a]">Lowongan Pekerjaan</h2>
+            <p class="text-xs font-extrabold uppercase tracking-[0.2em] text-[#b91c1c]">PELUANG KARIR ZIPZAP</p>
+            <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight text-[#0a0a0a]">Temukan Lowongan Pekerjaan yang Sesuai dengan Potensimu</h2>
             <div class="mx-auto mt-4 h-1 w-20 rounded-full bg-[#b91c1c]"></div>
+            <p class="mx-auto mt-4 max-w-2xl text-sm sm:text-base leading-relaxed text-gray-600">
+                Jelajahi berbagai lowongan pekerjaan di ZIPZAP dan temukan posisi yang sesuai dengan keahlian, pengalaman, serta minat karirmu. Jadilah bagian dari tim yang terus berkembang.
+            </p>
         </div>
 
         <div class="mt-10 grid grid-cols-1 lg:grid-cols-[1fr_230px] gap-6 lg:gap-8 items-start"

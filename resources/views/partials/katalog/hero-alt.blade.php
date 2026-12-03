@@ -33,7 +33,7 @@
                 <div class="relative mx-auto max-w-lg grid grid-cols-2 gap-4 items-center">
                     <!-- Left Tall Image -->
                     <div class="relative h-80 sm:h-96 rounded-3xl overflow-hidden shadow-xl border-4 border-white">
-                        <img src="{{ asset('storage/site-assets/about-hero-workshop.jpg') }}"
+                        <img src="{{ asset('storage/site-assets/about-hero-workshop.webp') }}"
                              alt="Workshop Jahit Zipzap Garment"
                              class="w-full h-full object-cover">
                     </div>
@@ -46,7 +46,7 @@
                                  class="w-full h-full object-cover">
                         </div>
                         <div class="h-44 sm:h-52 rounded-3xl overflow-hidden shadow-lg border-4 border-white">
-                            <img src="{{ asset('storage/site-assets/about-hero-team.jpg') }}"
+                            <img src="{{ asset('storage/site-assets/about-hero-team.webp') }}"
                                  alt="Tim Produksi Zipzap"
                                  class="w-full h-full object-cover">
                         </div>

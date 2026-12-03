@@ -47,7 +47,7 @@
                 GALERI POLO KLIEN
             </span>
             <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-neutral-900 tracking-tight">
-                Beberapa Hasil <span class="text-brand-red">Produksi Kami</span>
+                Hasil Produksi <span class="text-brand-red">Kaos Polo Custom ZIPZAP</span>
             </h2>
             <div class="mt-4 h-1.5 w-24 bg-gradient-to-r from-transparent via-brand-red to-transparent mx-auto rounded-full"></div>
         </div>

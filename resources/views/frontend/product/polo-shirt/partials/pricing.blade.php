@@ -14,13 +14,13 @@
                     PAKET ESTIMASI
                 </span>
                 <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">
-                    Harga Produksi <span class="text-brand-red">Polo Shirt</span>
+                    Harga Produksi <span class="text-brand-red">Kaos Polo Custom</span>
                 </h2>
                 <div class="mt-4 h-1 w-20 bg-brand-red mx-auto rounded-full"></div>
             </div>
 
-            <!-- 3 Kartu Paket Harga Berdampingan -->
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch max-w-6xl mx-auto">
+            <!-- 3 Kartu Paket Harga Berdampingan (Horizontal Swipe on Mobile) -->
+            <div id="polo-pricing-grid" class="flex overflow-x-auto snap-x snap-mandatory gap-4 pt-4 pb-4 -mx-4 px-4 lg:mx-0 lg:px-0 lg:pt-0 lg:pb-0 lg:grid lg:grid-cols-3 lg:gap-8 lg:overflow-visible items-stretch max-w-6xl lg:mx-auto [&>*]:snap-center">
                 
                 <!-- Paket 1: Paket Standar -->
                 <div class="bg-[#3B0508]/90 backdrop-blur-md rounded-3xl p-8 border border-white/15 shadow-xl flex flex-col justify-between hover:border-white/30 transition-all">
@@ -159,3 +159,35 @@
             </div>
         </div>
     </section>
+    <style>
+        @media (max-width: 1023px) {
+            #polo-pricing-grid > div {
+                width: 85vw !important;
+                max-width: 340px !important;
+                flex-shrink: 0 !important;
+                padding: 1.25rem !important;
+            }
+            #polo-pricing-grid > div p {
+                font-size: 0.75rem !important;
+                line-height: 1.4 !important;
+                margin-bottom: 0.75rem !important;
+            }
+            #polo-pricing-grid > div ul {
+                font-size: 0.75rem !important;
+                margin-bottom: 1rem !important;
+            }
+            #polo-pricing-grid > div a {
+                padding: 0.65rem 1rem !important;
+                font-size: 0.75rem !important;
+            }
+        }
+    </style>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const grid = document.getElementById('polo-pricing-grid');
+            if (grid && window.innerWidth < 1024 && grid.children[1]) {
+                const card = grid.children[1];
+                grid.scrollLeft = card.offsetLeft - (grid.clientWidth - card.clientWidth) / 2;
+            }
+        });
+    </script>

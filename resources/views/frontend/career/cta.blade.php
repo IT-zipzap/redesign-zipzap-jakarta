@@ -12,11 +12,11 @@
             <div class="pointer-events-none absolute -top-20 -right-10 h-56 w-56 rounded-full bg-red-500/20 blur-3xl"></div>
             <div class="relative flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
                 <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
-                    Siap Berkembang Bersama Kami?
+                    Siap Memulai Perjalanan Karirmu Bersama ZIPZAP?
                 </h2>
                 <a href="https://wa.me/{{ $waNumber }}?text={{ urlencode($waText) }}" target="_blank" rel="noopener noreferrer"
                     class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#b91c1c] px-6 py-3.5 text-xs font-extrabold uppercase tracking-wider text-white hover:bg-white hover:text-[#0a0a0a] transition-colors">
-                    Join ZIPZAP Teams <i class="fa-solid fa-arrow-right text-xs"></i>
+                    JOIN ZIPZAP TEAMS <i class="fa-solid fa-arrow-right text-xs"></i>
                 </a>
             </div>
         </div>

@@ -45,4 +45,8 @@
             ],
         ];
     @endphp
-    @include('frontend.sections.production-flow', ['steps' => $productionSteps])
+    @include('frontend.sections.production-flow', [
+        'steps' => $productionSteps,
+        'flowHeading' => 'Proses Produksi Kaos Custom yang Terstruktur dan Transparan',
+        'flowDescription' => 'Setiap pesanan diproses melalui tahapan yang terencana untuk memastikan kualitas produk dan ketepatan waktu pengerjaan.',
+    ])

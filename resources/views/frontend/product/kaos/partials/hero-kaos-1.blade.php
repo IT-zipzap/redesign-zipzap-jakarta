@@ -68,7 +68,7 @@
                     <div class="absolute w-80 h-80 sm:w-96 sm:h-96 rounded-full border border-brand-red/30"></div>
 
                     <!-- Main Cutout Image -->
-                    <img src="{{ asset('storage/site-assets/produksi-kaos.png') }}"
+                    <img src="{{ asset('storage/site-assets/produksi-kaos.webp') }}"
                          alt="T-Shirt Manufacture Zipzap"
                          class="relative z-10 max-h-[360px] sm:max-h-[410px] w-auto object-contain drop-shadow-2xl">
 
@@ -98,12 +98,12 @@
 
                     <!-- Fabric Swatch Bottom Left -->
                     <div class="hidden sm:block absolute bottom-4 left-6 z-20 h-16 w-16 rounded-full overflow-hidden border-4 border-white shadow-lg">
-                        <img src="{{ asset('storage/site-assets/cotton_combed_fabric.png') }}" alt="Bahan Cotton Combed" class="w-full h-full object-cover">
+                        <img src="{{ asset('storage/site-assets/cotton_combed_fabric.webp') }}" alt="Bahan Cotton Combed" class="w-full h-full object-cover">
                     </div>
 
                     <!-- Fabric Swatch Bottom Right -->
                     <div class="hidden sm:block absolute bottom-2 right-12 z-20 h-14 w-14 rounded-full overflow-hidden border-4 border-white shadow-lg">
-                        <img src="{{ asset('storage/site-assets/pe_soft_fabric.png') }}" alt="Bahan Kain" class="w-full h-full object-cover">
+                        <img src="{{ asset('storage/site-assets/pe_soft_fabric.webp') }}" alt="Bahan Kain" class="w-full h-full object-cover">
                     </div>
                 </div>
             </div>

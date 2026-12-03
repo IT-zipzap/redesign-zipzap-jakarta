@@ -12,7 +12,7 @@
       ]);
   @endphp
 
-  <section id="beranda" class="relative w-full overflow-hidden bg-white pt-24 pb-10 sm:pt-28 sm:pb-14 lg:min-h-[88vh] lg:flex lg:items-center">
+  <section id="beranda" class="hero-standard relative w-full overflow-hidden bg-white pt-24 pb-10 sm:pt-28 sm:pb-14 lg:min-h-[88vh] lg:flex lg:items-center">
     <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-4">
 
@@ -36,7 +36,7 @@
             <!-- Foto Cutout Model Kiri (Terpotong Rapi di Bawah Lingkaran) -->
             <div class="relative z-10 flex h-[395px] w-full items-end justify-center overflow-hidden rounded-b-full">
               <img
-                src="{{ asset('storage/site-assets/hero-model-left.png') }}"
+                src="{{ asset('storage/site-assets/hero-model-left.webp') }}"
                 alt="Model Kaos Merah PT ZIPZAP GARMENT"
                 class="h-[385px] w-auto object-contain object-bottom drop-shadow-[0_14px_24px_rgba(0,0,0,0.18)]"
                 fetchpriority="high"
@@ -52,55 +52,79 @@
             JASA KONVEKSI &amp; GARMENT
           </span>
 
+          @php
+              $heroTitle = $settings['hero_title'] ?? 'Konveksi Profesional untuk Kebutuhan <span class="text-brand-red" style="color: #b91c1c;">Apparel Perusahaan</span>';
+              $heroTitle = trim(preg_replace('/\s{2,}/', ' ', preg_replace('/\s*\bjakarta\b/i', '', $heroTitle)));
+              if (!str_contains($heroTitle, 'text-brand-red') && !str_contains($heroTitle, '<span')) {
+                  $words = explode(' ', $heroTitle);
+                  if (count($words) > 2) {
+                      $heroTitle = implode(' ', array_slice($words, 0, -2)) . ' <span class="text-brand-red" style="color: #b91c1c;">' . implode(' ', array_slice($words, -2)) . '</span>';
+                  } else {
+                      $heroTitle = '<span class="text-brand-red" style="color: #b91c1c;">' . $heroTitle . '</span>';
+                  }
+              }
+          @endphp
+
           <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0a0a0a] leading-[1.12] tracking-tight">
-            Wujudkan Identitas<br>
-            Bisnis Anda Lewat<br>
-            Garment Terbaik
+            {!! $heroTitle !!}
           </h1>
+          <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
 
           <p class="mt-4 sm:mt-5 text-sm sm:text-base text-gray-600 leading-relaxed max-w-xl mx-auto">
-            Kami memproduksi seragam kerja, kaos polo, dan garment custom berkualitas tinggi untuk perusahaan, instansi, dan brand Anda dengan standar terbaik.
+            {{ $settings['hero_subtitle'] ?? 'Solusi produksi kaos, polo shirt, dan seragam perusahaan dengan kualitas terstandar dan kapasitas produksi terpercaya.' }}
           </p>
 
+          <!-- Highlight Badges: Quality First & Fast Production -->
+          <div class="mt-5 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm font-semibold text-[#0a0a0a]">
+            <span class="inline-flex items-center gap-1.5">
+              <i class="fa-solid fa-shield-halved text-brand-red" style="color: #b91c1c;"></i>
+              Quality First
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <i class="fa-solid fa-bolt text-brand-red" style="color: #b91c1c;"></i>
+              Fast Production
+            </span>
+          </div>
+
           <!-- 3 Kartu Statistik (Menggantikan Tombol CTA) -->
-          <div id="hero-stats" class="mt-7 grid grid-cols-2 sm:grid-cols-3 gap-2.5 sm:gap-3 w-full max-w-2xl mx-auto text-left">
+          <div id="hero-stats" class="mt-5 grid grid-cols-3 gap-2 sm:gap-3 w-full max-w-2xl mx-auto">
 
             <!-- Stat 1: 9.521+ Perusahaan -->
-            <div class="bg-white/95 backdrop-blur-md rounded-xl px-3 py-2.5 sm:px-3.5 sm:py-2.5 shadow-lg border border-gray-200/80 border-b-[3px] border-b-brand-red flex items-center gap-2 sm:gap-2.5 transition-transform hover:-translate-y-0.5 min-h-[60px]">
-              <div class="w-8 h-8 rounded-lg bg-brand-lightRed text-brand-red flex items-center justify-center shrink-0">
+            <div class="bg-white/95 backdrop-blur-md rounded-xl px-2 py-2.5 sm:px-3.5 sm:py-2.5 shadow-lg border border-gray-200/80 border-b-[3px] border-b-brand-red flex flex-col sm:flex-row items-center text-center sm:text-left gap-1.5 sm:gap-2.5 transition-transform hover:-translate-y-0.5 min-h-[60px]">
+              <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-brand-lightRed text-brand-red flex items-center justify-center shrink-0">
                 <i class="fa-solid fa-building text-xs text-brand-red"></i>
               </div>
               <div class="min-w-0 flex-1">
-                <div class="text-sm sm:text-base lg:text-lg font-extrabold text-brand-dark leading-none tracking-tight whitespace-nowrap">
+                <div class="text-xs sm:text-base lg:text-lg font-extrabold text-brand-dark leading-none tracking-tight whitespace-nowrap">
                   <span class="stat-counter" data-target="9521" data-suffix="+">0</span>
                 </div>
-                <div class="text-[10px] sm:text-[11px] font-bold text-gray-500 mt-1 leading-tight whitespace-nowrap">Perusahaan</div>
+                <div class="text-[10px] sm:text-[11px] font-bold text-gray-500 mt-1 leading-tight">Perusahaan</div>
               </div>
             </div>
 
             <!-- Stat 2: 2.932.173+ Seragam -->
-            <div class="bg-white/95 backdrop-blur-md rounded-xl px-3 py-2.5 sm:px-3.5 sm:py-2.5 shadow-lg border border-gray-200/80 border-b-[3px] border-b-brand-red flex items-center gap-2 sm:gap-2.5 transition-transform hover:-translate-y-0.5 min-h-[60px]">
-              <div class="w-8 h-8 rounded-lg bg-brand-lightRed text-brand-red flex items-center justify-center shrink-0">
+            <div class="bg-white/95 backdrop-blur-md rounded-xl px-2 py-2.5 sm:px-3.5 sm:py-2.5 shadow-lg border border-gray-200/80 border-b-[3px] border-b-brand-red flex flex-col sm:flex-row items-center text-center sm:text-left gap-1.5 sm:gap-2.5 transition-transform hover:-translate-y-0.5 min-h-[60px]">
+              <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-brand-lightRed text-brand-red flex items-center justify-center shrink-0">
                 <i class="fa-solid fa-shirt text-xs text-brand-red"></i>
               </div>
               <div class="min-w-0 flex-1">
-                <div class="text-sm sm:text-base lg:text-lg font-extrabold text-brand-dark leading-none tracking-tight whitespace-nowrap">
+                <div class="text-xs sm:text-base lg:text-lg font-extrabold text-brand-dark leading-none tracking-tight whitespace-nowrap">
                   <span class="stat-counter" data-target="2932173" data-suffix="+">0</span>
                 </div>
-                <div class="text-[10px] sm:text-[11px] font-bold text-gray-500 mt-1 leading-tight whitespace-nowrap">Seragam</div>
+                <div class="text-[10px] sm:text-[11px] font-bold text-gray-500 mt-1 leading-tight">Seragam</div>
               </div>
             </div>
 
             <!-- Stat 3: 18+ Tahun Pengalaman -->
-            <div class="col-span-2 sm:col-span-1 bg-white/95 backdrop-blur-md rounded-xl px-3 py-2.5 sm:px-3.5 sm:py-2.5 shadow-lg border border-gray-200/80 border-b-[3px] border-b-brand-red flex items-center gap-2 sm:gap-2.5 transition-transform hover:-translate-y-0.5 min-h-[60px]">
-              <div class="w-8 h-8 rounded-lg bg-brand-lightRed text-brand-red flex items-center justify-center shrink-0">
+            <div class="bg-white/95 backdrop-blur-md rounded-xl px-2 py-2.5 sm:px-3.5 sm:py-2.5 shadow-lg border border-gray-200/80 border-b-[3px] border-b-brand-red flex flex-col sm:flex-row items-center text-center sm:text-left gap-1.5 sm:gap-2.5 transition-transform hover:-translate-y-0.5 min-h-[60px]">
+              <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-brand-lightRed text-brand-red flex items-center justify-center shrink-0">
                 <i class="fa-solid fa-award text-xs text-brand-red"></i>
               </div>
               <div class="min-w-0 flex-1">
-                <div class="text-sm sm:text-base lg:text-lg font-extrabold text-brand-dark leading-none tracking-tight whitespace-nowrap">
+                <div class="text-xs sm:text-base lg:text-lg font-extrabold text-brand-dark leading-none tracking-tight whitespace-nowrap">
                   <span class="stat-counter" data-target="18" data-suffix="+">0</span>
                 </div>
-                <div class="text-[10px] sm:text-[11px] font-bold text-gray-500 mt-1 leading-tight whitespace-nowrap">Tahun Pengalaman</div>
+                <div class="text-[10px] sm:text-[11px] font-bold text-gray-500 mt-1 leading-tight">Tahun Pengalaman</div>
               </div>
             </div>
 
@@ -111,7 +135,7 @@
             <div class="relative h-44 sm:h-52 rounded-2xl bg-gradient-to-br from-red-50 to-white border border-gray-200/80 overflow-hidden flex items-end justify-center pt-3 shadow-sm">
               <div class="absolute bottom-2 h-24 w-24 sm:h-28 sm:w-28 rounded-full bg-gradient-to-br from-[#f87171] via-[#ef4444]/85 to-[#b91c1c]"></div>
               <img
-                src="{{ asset('storage/site-assets/hero-model-left.png') }}"
+                src="{{ asset('storage/site-assets/hero-model-left.webp') }}"
                 alt="Model Kaos Merah PT ZIPZAP GARMENT"
                 class="relative z-10 h-40 sm:h-48 w-auto object-contain object-bottom"
                 loading="lazy"
@@ -123,13 +147,13 @@
 
             <div class="relative h-44 sm:h-52 rounded-2xl bg-gradient-to-br from-neutral-900 via-[#1c0709] to-[#b91c1c] overflow-hidden flex items-end justify-center pt-3 shadow-sm">
               <img
-                src="{{ asset('storage/site-assets/hero-model-right.png') }}"
+                src="{{ asset('storage/site-assets/hero-model-right.webp') }}"
                 alt="Konsultan Polo Shirt Hitam PT ZIPZAP GARMENT"
                 class="relative z-10 h-40 sm:h-48 w-auto object-contain object-bottom"
                 loading="lazy"
               />
               <span class="absolute top-2 right-2 z-20 rounded-full bg-white/95 px-2 py-0.5 text-[10px] font-extrabold text-[#b91c1c] shadow-xs">
-                200+ Pesanan
+                Custom Pilihan Warna
               </span>
             </div>
           </div>
@@ -191,20 +215,20 @@
               <i class="fa-solid fa-scroll text-xl text-[#b91c1c]"></i>
             </div>
 
-            <!-- Floating Card Kanan: 200+ Pesanan -->
-            <div class="absolute top-16 right-0 z-20 flex items-center gap-2.5 rounded-2xl border border-gray-100 bg-white px-3.5 py-2.5 shadow-[0_12px_28px_rgba(17,24,39,0.12)]">
+            <!-- Floating Card Kanan: Custom Pilihan Warna -->
+            <div class="absolute bottom-16 -right-2 z-20 flex items-center gap-2.5 rounded-2xl border border-gray-100 bg-white px-3.5 py-2.5 shadow-[0_12px_28px_rgba(17,24,39,0.12)]">
               <span class="flex h-8 w-8 items-center justify-center rounded-xl bg-red-50 text-[#b91c1c]">
-                <i class="fa-solid fa-layer-group text-sm"></i>
+                <i class="fa-solid fa-palette text-sm"></i>
               </span>
               <div class="text-left leading-tight">
-                <span class="block text-sm font-extrabold text-[#0a0a0a]">200+</span>
-                <span class="block text-[10px] font-semibold text-gray-500">Pesanan</span>
+                <span class="block text-sm font-extrabold text-[#0a0a0a]">Custom</span>
+                <span class="block text-[10px] font-semibold text-gray-500">Pilihan Warna</span>
               </div>
             </div>
 
             <!-- Foto Cutout Model Kanan -->
             <img
-              src="{{ asset('storage/site-assets/hero-model-right.png') }}"
+              src="{{ asset('storage/site-assets/hero-model-right.webp') }}"
               alt="Konsultan Polo Shirt Hitam PT ZIPZAP GARMENT"
               class="relative z-10 h-[395px] w-auto object-contain object-bottom drop-shadow-[0_16px_26px_rgba(0,0,0,0.22)]"
               fetchpriority="high"

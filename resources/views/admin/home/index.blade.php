@@ -45,6 +45,11 @@
                 class="px-6 py-2.5 rounded-xl font-bold text-xs uppercase tracking-widest transition-all">
                 Review Google
             </button>
+            <button @click="activeTab = 'sections'"
+                :class="activeTab === 'sections' ? 'bg-slate-900 text-white shadow-lg' : 'text-slate-500 hover:bg-slate-50'"
+                class="px-6 py-2.5 rounded-xl font-bold text-xs uppercase tracking-widest transition-all">
+                Section Lainnya
+            </button>
         </div>
 
         <!-- Tab Contents -->
@@ -584,6 +589,45 @@
                     </form>
                 </div>
             </div>
+        </div>
+
+        <!-- Tab: Section Lainnya (Video, Langkah Pemesanan, Tentang Kami, Konsultasi) -->
+        <div x-show="activeTab === 'sections'" x-cloak class="bg-white rounded-[32px] p-8 border border-slate-100 shadow-sm">
+            <form action="{{ route('admin.home.settings.update') }}" method="POST" class="space-y-6">
+                @csrf
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs font-black uppercase tracking-widest text-slate-400 mb-2">Judul Section Video Testimoni</label>
+                        <input type="text" name="video_section_title" value="{{ $settings['video_section_title'] ?? 'Mengapa Banyak Perusahaan Memilih ZIPZAP sebagai Partner Konveksi?' }}"
+                            class="w-full bg-slate-50 border-none rounded-2xl p-4 text-sm font-bold text-slate-900 focus:ring-2 focus:ring-zipzap-red transition-all">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-black uppercase tracking-widest text-slate-400 mb-2">Judul Section 4 Langkah Pemesanan</label>
+                        <input type="text" name="order_steps_title" value="{{ $settings['order_steps_title'] ?? 'Proses Pemesanan Mudah & Terstruktur' }}"
+                            class="w-full bg-slate-50 border-none rounded-2xl p-4 text-sm font-bold text-slate-900 focus:ring-2 focus:ring-zipzap-red transition-all">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-black uppercase tracking-widest text-slate-400 mb-2">Judul Section Tentang Kami &amp; Lokasi</label>
+                        <input type="text" name="about_section_title" value="{{ $settings['about_section_title'] ?? 'Partner Konveksi Kaos dan Polo untuk Kebutuhan Korporat' }}"
+                            class="w-full bg-slate-50 border-none rounded-2xl p-4 text-sm font-bold text-slate-900 focus:ring-2 focus:ring-zipzap-red transition-all">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-black uppercase tracking-widest text-slate-400 mb-2">Judul Section Konsultasi Mockup</label>
+                        <input type="text" name="consultation_title" value="{{ $settings['consultation_title'] ?? 'Wujudkan Kebutuhan Konveksi Perusahaan Anda Bersama ZIPZAP' }}"
+                            class="w-full bg-slate-50 border-none rounded-2xl p-4 text-sm font-bold text-slate-900 focus:ring-2 focus:ring-zipzap-red transition-all">
+                    </div>
+                    <div class="md:col-span-2">
+                        <label class="block text-xs font-black uppercase tracking-widest text-slate-400 mb-2">Deskripsi Konsultasi Mockup</label>
+                        <textarea name="consultation_desc" rows="3"
+                            class="w-full bg-slate-50 border-none rounded-2xl p-4 text-sm font-medium text-slate-700 focus:ring-2 focus:ring-zipzap-red transition-all">{{ $settings['consultation_desc'] ?? 'Konsultasikan kebutuhan seragam dan apparel perusahaan Anda bersama tim ZIPZAP. Dapatkan rekomendasi bahan, estimasi biaya, dan solusi produksi yang sesuai dengan kebutuhan bisnis Anda.' }}</textarea>
+                    </div>
+                </div>
+                <div class="pt-4 border-t border-slate-100 flex justify-end">
+                    <button type="submit" class="bg-slate-900 text-white px-8 py-4 rounded-2xl font-black text-xs uppercase tracking-widest hover:bg-zipzap-red transition-all shadow-lg">
+                        Simpan Pengaturan Section
+                    </button>
+                </div>
+            </form>
         </div>
 
     </div>

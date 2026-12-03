@@ -8,13 +8,13 @@
                     TEKNOLOGI SABLON &amp; BORDIR
                 </span>
                 <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight">
-                    Hasil Tajam dan Tidak Mudah Pudar
+                    Pilihan Teknik Sablon Kaos Custom Berkualitas
                 </h2>
                 <div class="mt-4 h-1 w-20 bg-brand-red mx-auto rounded-full"></div>
             </div>
 
             <!-- Grid 5 Teknik Sablon & Bordir -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 sm:gap-7">
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-5">
                 
                 <!-- Teknik 1: Plastisol -->
                 <div class="bg-slate-50 rounded-2xl p-4 border border-gray-100 hover:border-brand-red hover:bg-white hover:shadow-xl transition-all duration-300 group">

@@ -12,32 +12,25 @@
       ]);
   @endphp
 
-  <section id="profil-hero" class="relative w-full bg-white pt-20 sm:pt-28 pb-8 sm:pb-12 overflow-hidden">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-      <!-- Breadcrumb -->
-      <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs sm:text-sm font-medium text-gray-500 mb-5 sm:mb-9">
-        <a href="/" class="hover:text-brand-dark transition-colors">Beranda</a>
-        <span class="text-gray-400">/</span>
-        <span class="text-brand-red font-semibold">Tentang Kami</span>
-      </nav>
+  <section id="profil-hero" class="hero-standard relative w-full bg-white pt-20 sm:pt-28 pb-8 sm:pb-12 overflow-hidden">
+    <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
       <!-- Main Grid (Kiri Teks & Statistik, Kanan Split Photo Workshop & Tim) -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-10 items-center">
 
         <!-- Kolom Kiri -->
-        <div class="lg:col-span-6 text-left">
-          <span class="inline-block rounded-full bg-brand-red px-4 py-1 text-[11px] font-extrabold uppercase tracking-[0.14em] text-white mb-4 shadow-xs">
+        <div class="lg:col-span-6 text-left pt-4">
+          <p class="text-xs font-extrabold uppercase tracking-widest text-brand-red mb-3">
             TENTANG KAMI
-          </span>
+          </p>
 
           <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.12] tracking-tight text-[#111827]">
-            Mengenal Lebih Dekat<br>
-            <span class="text-brand-red">Zipzap Clothing Manufacture</span>
+            Produsen Kaos Custom Profesional<br>
+            <span class="text-brand-red">untuk Kebutuhan Bisnis Anda</span>
           </h1>
 
           <p class="mt-4 text-sm sm:text-[15px] text-gray-600 leading-relaxed max-w-xl text-justify hyphens-auto">
-            Sejak didirikan, kami berkomitmen menjadi mitra terpercaya dalam memproduksi pakaian dan seragam berkualitas tinggi. Dengan memadukan tenaga ahli, teknologi modern, dan standar kualitas ketat, kami siap mewujudkan setiap kebutuhan identitas brand dan instansi Anda di seluruh Indonesia.
+            ZIPZAP merupakan produsen kaos custom dan garment yang menghadirkan produk berkualitas untuk kebutuhan perusahaan, komunitas, dan brand dengan dukungan pengalaman serta fasilitas produksi profesional.
           </p>
 
           <!-- 2 Kartu Statistik Aksentuasi Merah -->
@@ -78,7 +71,7 @@
             <div class="relative z-10 grid grid-cols-2 rounded-[22px] border-2 border-[#111827] bg-white overflow-hidden shadow-xl h-[270px] sm:h-[330px] lg:h-[350px]">
               <div class="relative h-full overflow-hidden border-r border-white/20">
                 <img
-                  src="{{ asset('storage/site-assets/about-hero-workshop.jpg') }}"
+                  src="{{ asset('storage/site-assets/about-hero-workshop.webp') }}"
                   alt="Workshop Jahit & Produksi PT ZIPZAP GARMENT"
                   class="w-full h-full object-cover object-center"
                   fetchpriority="high"
@@ -87,7 +80,7 @@
               </div>
               <div class="relative h-full overflow-hidden">
                 <img
-                  src="{{ asset('storage/site-assets/about-hero-team.jpg') }}"
+                  src="{{ asset('storage/site-assets/about-hero-team.webp') }}"
                   alt="Tim Profesional PT ZIPZAP GARMENT"
                   class="w-full h-full object-cover object-center"
                   fetchpriority="high"

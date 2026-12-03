@@ -94,12 +94,7 @@ class ProductController extends Controller
         }
 
         if ($request->hasFile('gallery')) {
-            if ($product->gallery) {
-                foreach ($product->gallery as $oldImg) {
-                    Storage::disk('public')->delete($oldImg);
-                }
-            }
-            $gallery = [];
+            $gallery = is_array($product->gallery) ? $product->gallery : [];
             foreach ($request->file('gallery') as $file) {
                 $gallery[] = $file->store('products/gallery', 'public');
             }

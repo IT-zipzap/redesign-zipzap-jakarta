@@ -2,6 +2,9 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Product;
+use Illuminate\Support\Str;
+
 class KatalogController extends Controller
 {
     public function index()
@@ -43,6 +46,47 @@ class KatalogController extends Controller
 
     private function products(): array
     {
+        $dbProducts = Product::with('category')
+            ->where('is_active', true)
+            ->latest()
+            ->get();
+
+        if ($dbProducts->isNotEmpty()) {
+            return $dbProducts->map(function (Product $product, int $index) {
+                $categorySlug = $product->category->slug ?? 'kaos';
+                $kategoriKey = match ($categorySlug) {
+                    'polo-shirt' => 'polo',
+                    'kemeja' => 'kemeja',
+                    'seragam' => 'seragam',
+                    default => 'kaos',
+                };
+                $specs = is_array($product->specs) ? $product->specs : [];
+                $mainImage = $product->image
+                    ? asset('storage/' . $product->image)
+                    : asset('storage/site-assets/' . rawurlencode('poloshirt seragam perusahaan lintec.webp'));
+                $gallery = is_array($product->gallery) && count($product->gallery) > 0
+                    ? array_map(fn ($img) => asset('storage/' . $img), $product->gallery)
+                    : [$mainImage];
+
+                return [
+                    'nama' => $product->title,
+                    'slug' => $product->slug,
+                    'kategori' => $kategoriKey,
+                    'kategori_label' => $product->category->name ?? 'Kaos',
+                    'badge' => $index === 0 ? 'Best Seller' : 'Custom',
+                    'gambar' => $mainImage,
+                    'galeri' => $gallery,
+                    'deskripsi' => $product->short_description ?: Str::limit(strip_tags($product->description ?? ''), 140),
+                    'bahan' => $specs[0] ?? 'Bahan premium sesuai kebutuhan produksi.',
+                    'sablon' => $specs[1] ?? 'Sablon / bordir komputer presisi.',
+                    'jahitan' => $specs[2] ?? 'Jahitan rapi standar konveksi profesional.',
+                    'ukuran' => ['S', 'M', 'L', 'XL', 'XXL', 'Custom'],
+                    'min_order' => '50 pcs',
+                    'estimasi' => '7–14 hari kerja',
+                ];
+            })->all();
+        }
+
         $img = fn (string $file) => asset('storage/site-assets/' . rawurlencode($file));
 
         return [

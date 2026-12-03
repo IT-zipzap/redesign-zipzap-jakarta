@@ -22,15 +22,15 @@
           <span class="text-xs font-extrabold tracking-widest text-white uppercase">LAYANAN UTAMA</span>
         </div>
         <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight leading-tight">
-          Fokus Produk <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-red-100 to-rose-200">ZIPZAP GARMENT</span>
+          Produk Unggulan <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-red-100 to-rose-200">Produsen Kaos Custom ZIPZAP</span>
         </h2>
         <p class="mt-2.5 text-xs sm:text-sm text-red-100/90 leading-relaxed max-w-xl mx-auto">
-          Dua lini manufaktur utama dengan spesialisasi kapasitas produksi masal dan presisi standar korporat.
+          Kami menghadirkan solusi produksi kaos dan polo custom dengan pilihan bahan, desain, serta spesifikasi yang dapat disesuaikan dengan kebutuhan bisnis Anda.
         </p>
       </div>
 
-      <!-- Desain 2 Kartu Kontras (Dual-Tone) dengan Tampilan Foto Full & Elegan -->
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-7 items-stretch">
+      <!-- Desain 2 Kartu Kontras (Horizontal Swipe on Mobile) -->
+      <div class="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-4 -mx-4 px-4 sm:mx-0 sm:px-0 sm:pb-0 lg:grid lg:grid-cols-2 lg:gap-7 lg:overflow-visible items-stretch [&>*]:w-[85vw] [&>*]:max-w-[360px] [&>*]:shrink-0 [&>*]:snap-center lg:[&>*]:w-auto lg:[&>*]:max-w-none">
         
         <!-- Kartu Kiri — Kaos Custom (CORE VOLUME PRODUCT) -->
         <div class="group relative bg-white rounded-3xl border border-white/10 shadow-2xl shadow-black/50 hover:shadow-red-900/25 hover:-translate-y-1.5 transition-all duration-300 overflow-hidden flex flex-col sm:flex-row items-stretch gap-5 sm:gap-6 p-5 sm:p-6">
@@ -74,7 +74,7 @@
                 Kaos Custom &amp; Event
               </h3>
               <p class="mt-2 text-xs sm:text-[13px] text-gray-600 leading-relaxed font-normal text-justify hyphens-auto">
-                Spesialis produksi skala masal untuk kaos gathering, seragam komunitas, event nasional, hingga merchandise berkualitas dengan kerapatan benang stabil dan hasil cetak tahan lama.
+                Produksi kaos custom untuk kebutuhan perusahaan, komunitas, merchandise, dan berbagai kegiatan event.
               </p>
             </div>
 
@@ -134,7 +134,7 @@
                 Polo Shirt Korporat
               </h3>
               <p class="mt-2 text-xs sm:text-[13px] text-red-100 leading-relaxed font-normal text-justify hyphens-auto">
-                Pilihan utama busana korporat eksekutif, seragam kerja harian kantor, dan front-liner dengan konstruksi kerah kokoh, potongan proporsional, serta aura profesionalitas tinggi.
+                Produksi polo shirt profesional untuk kebutuhan seragam perusahaan dengan pilihan bahan dan desain sesuai identitas brand.
               </p>
             </div>
 

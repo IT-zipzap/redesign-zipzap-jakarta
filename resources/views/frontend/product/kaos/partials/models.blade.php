@@ -2,11 +2,32 @@
          SECTION 2: PILIHAN MODEL KAOS (RAK GANTUNGAN / CLOTHES RAIL)
          Sesuai visual referensi: Pipa Besi + 5 Baju Interaktif Otomatis Timbul
          ======================================================== -->
+    @php
+        $dynamicKaosModels = null;
+        if (isset($products) && $products->isNotEmpty()) {
+            $dynamicKaosModels = $products->values()->mapWithKeys(function ($product) {
+                $specs = is_array($product->specs) && count($product->specs) > 0
+                    ? $product->specs
+                    : ['Bahan: Cotton Combed 24s / 30s Soft', 'Jahitan: Rantai standar distro'];
+                return [
+                    $product->slug => [
+                        'key' => $product->slug,
+                        'title' => $product->title,
+                        'tag' => strtoupper($product->title),
+                        'img' => $product->image ? asset('storage/' . $product->image) : asset('storage/site-assets/hanger-oblong.png'),
+                        'desc' => $product->short_description ?: \Illuminate\Support\Str::limit(strip_tags($product->description ?? ''), 180),
+                        'specs' => $specs,
+                        'minOrder' => 'Min. Order: 50 pcs',
+                    ]
+                ];
+            })->toArray();
+        }
+    @endphp
     <section id="model-kaos" class="py-12 lg:py-16 bg-white relative overflow-hidden" 
              x-data="{ 
                  selectedModel: 'polo',
                  activeModel: null,
-                 models: {
+                 models: @if($dynamicKaosModels) {{ \Illuminate\Support\Js::from($dynamicKaosModels) }}, @else {
                      'oblong': {
                          key: 'oblong',
                          title: 'Kaos Oblong (Crewneck Classic)',
@@ -52,7 +73,7 @@
                          specs: ['Pilihan Ujung Lengan: Rib karet elastis atau Polos lurus', 'Bahan: Cotton Combed 24s/30s serat alami adem', 'Area cetak sablon lebih luas (hingga kedua lengan)', 'Melindungi dari paparan terik matahari & debu'],
                          minOrder: 'Min. Order: 50 pcs'
                      }
-                 }
+                 }@endif
              }">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             
@@ -62,7 +83,7 @@
                     PILIHAN MODEL
                 </span>
                 <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight leading-tight">
-                    Berbagai Model Kaos Sesuai<br class="hidden sm:inline"> Kebutuhan
+                    Beragam Model Kaos Custom<br class="hidden sm:inline"> Sesuai Kebutuhan Anda
                 </h2>
                 <div class="mt-4 h-1 w-16 bg-brand-red mx-auto rounded-full"></div>
             </div>

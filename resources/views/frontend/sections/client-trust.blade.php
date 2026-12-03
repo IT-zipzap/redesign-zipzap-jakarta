@@ -21,7 +21,7 @@
       <div class="flex items-center justify-center gap-4 mb-6">
         <span class="h-px w-12 sm:w-24 bg-gray-200"></span>
         <p class="text-[11px] sm:text-xs font-extrabold tracking-[0.2em] text-gray-800 uppercase text-center">
-          SEBAGIAN KLIEN YANG TELAH KAMI LAYANI
+          Dipercaya oleh Berbagai Perusahaan dan Brand
         </p>
         <span class="h-px w-12 sm:w-24 bg-gray-200"></span>
       </div>

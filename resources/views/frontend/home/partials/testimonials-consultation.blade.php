@@ -1,5 +1,5 @@
   <!-- ==================== 8. TESTIMONI KLIEN & CTA BANNER ==================== -->
-  <section class="py-16 lg:py-20 bg-white border-t border-gray-200/70">
+  <section class="py-16 lg:py-20 bg-slate-50 border-t border-gray-200/70" style="background-color: #f8fafc;">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <!-- Testimoni Klien -->
@@ -8,11 +8,40 @@
           KATA MEREKA TENTANG KAMI
         </span>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark">
-          Kepercayaan dari <span class="text-brand-red">Mitra Korporat</span>
+          Dipercaya Berbagai Perusahaan untuk <span class="text-brand-red">Kebutuhan Konveksi</span>
         </h2>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+      <div class="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-4 -mx-4 px-4 md:mx-0 md:px-0 md:pb-0 md:grid md:grid-cols-3 md:gap-6 md:overflow-visible mb-16 [&>*]:w-[85vw] [&>*]:max-w-[340px] [&>*]:shrink-0 [&>*]:snap-center md:[&>*]:w-auto md:[&>*]:max-w-none">
+        @if(isset($testimonials) && $testimonials->isNotEmpty())
+          @foreach($testimonials->take(3) as $item)
+            @php
+              $initials = collect(explode(' ', trim($item->name ?? 'ZP')))->map(fn($w) => strtoupper(substr($w, 0, 1)))->take(2)->implode('');
+              $rating = (int) ($item->rating ?? 5);
+            @endphp
+            <div class="bg-white rounded-3xl p-6 border border-gray-200/80 shadow-card flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-1 text-amber-400 text-xs mb-3">
+                  @for($i = 0; $i < $rating; $i++)
+                    <i class="fa-solid fa-star"></i>
+                  @endfor
+                </div>
+                <p class="text-sm text-gray-600 italic leading-relaxed text-justify hyphens-auto">
+                  "{{ $item->content }}"
+                </p>
+              </div>
+              <div class="mt-5 pt-4 border-t border-gray-100 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-brand-red text-white font-bold flex items-center justify-center text-sm shrink-0">{{ $initials ?: 'ZP' }}</div>
+                <div>
+                  <h4 class="text-sm font-extrabold text-brand-dark">{{ $item->name }}</h4>
+                  @if(!empty($item->role))
+                    <p class="text-xs text-gray-500">{{ $item->role }}</p>
+                  @endif
+                </div>
+              </div>
+            </div>
+          @endforeach
+        @else
         <!-- Testimoni 1 -->
         <div class="bg-white rounded-3xl p-6 border border-gray-200/80 shadow-card">
           <div class="flex items-center gap-1 text-amber-400 text-xs mb-3">
@@ -63,6 +92,7 @@
             </div>
           </div>
         </div>
+        @endif
       </div>
 
       <!-- CTA Banner & Form Konsultasi & Mockup Desain Gratis (Latar Merah Logo & Maroon Blend) -->
@@ -82,13 +112,13 @@
               Konsultasi &amp; Mockup Desain Gratis
             </span>
             <h2 class="text-xl sm:text-2xl lg:text-[28px] font-extrabold leading-tight tracking-tight">
-              Siap Mewujudkan Seragam Terbaik untuk Perusahaan Anda?
+              {{ $settings['consultation_title'] ?? 'Wujudkan Kebutuhan Konveksi Perusahaan Anda Bersama ZIPZAP' }}
             </h2>
             <p class="mt-2.5 text-xs sm:text-sm text-red-100/95 leading-relaxed text-justify hyphens-auto">
-              Konsultasikan spesifikasi bahan, estimasi harga grosir, dan jadwal produksi bersama tim konsultan PT Zipzap Garment sekarang juga.
+              {{ $settings['consultation_desc'] ?? 'Konsultasikan kebutuhan seragam dan apparel perusahaan Anda bersama tim ZIPZAP. Dapatkan rekomendasi bahan, estimasi biaya, dan solusi produksi yang sesuai dengan kebutuhan bisnis Anda.' }}
             </p>
 
-            <div class="mt-4 space-y-2 text-left max-w-md mx-auto lg:mx-0">
+            <div class="hidden sm:block mt-4 space-y-2 text-left max-w-md mx-auto lg:mx-0">
               <div class="flex items-center gap-3 rounded-xl bg-white/10 backdrop-blur-xs border border-white/15 px-3.5 py-2 text-xs sm:text-sm text-red-50">
                 <span class="w-6 h-6 rounded-lg bg-white text-brand-red flex items-center justify-center shrink-0 shadow-xs">
                   <i class="fa-solid fa-pen-ruler text-[11px]"></i>
@@ -127,7 +157,7 @@
 
                 <form id="consultation-form" class="space-y-2.5" novalidate>
                   @csrf
-                  <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-2.5">
+                  <div class="grid grid-cols-2 xl:grid-cols-3 gap-2.5">
                     <div>
                       <label for="consult-name" class="block text-[11px] font-bold text-gray-700 mb-1">Nama Lengkap / PIC <span class="text-brand-red">*</span></label>
                       <input type="text" id="consult-name" name="name" required placeholder="Contoh: Budi Santoso" class="w-full rounded-xl border border-gray-200 bg-slate-50 px-3 py-2 text-xs sm:text-sm text-brand-dark placeholder:text-gray-400 focus:bg-white focus:border-brand-red focus:ring-2 focus:ring-brand-red/15 focus:outline-none transition-all" />

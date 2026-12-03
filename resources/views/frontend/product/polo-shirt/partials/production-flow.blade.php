@@ -45,4 +45,7 @@
             ],
         ];
     @endphp
-    @include('frontend.sections.production-flow', ['steps' => $poloProductionSteps])
+    @include('frontend.sections.production-flow', [
+        'steps' => $poloProductionSteps,
+        'flowHeading' => 'Proses Produksi Kaos Polo Custom yang Terstruktur dan Terjamin',
+    ])

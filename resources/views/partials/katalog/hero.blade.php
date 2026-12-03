@@ -27,10 +27,10 @@
 @endphp
 
 @include('partials.marquee-hero', [
-    'badge' => 'Katalog Produk',
-    'heading' => 'Produk Konveksi Custom yang',
-    'headingAccent' => 'Rapi & Tepat Waktu',
-    'lines' => ['Satu pesanan. Satu standar kualitas.', 'Harga jelas, dikerjakan sesuai brief.'],
+    'badge' => 'REFERENSI SERAGAM & APPAREL',
+    'heading' => 'Referensi Seragam Custom untuk',
+    'headingAccent' => 'Berbagai Kebutuhan Perusahaan',
+    'lines' => ['Temukan inspirasi model seragam, kaos, polo shirt, dan kemeja dengan berbagai pilihan desain untuk kebutuhan perusahaan, instansi, maupun komunitas.'],
     'ctaLabel' => 'Jelajahi Katalog',
     'ctaHref' => '#katalog-produk',
     'waUrl' => 'https://wa.me/' . $waNumber . '?text=' . $waMessage,

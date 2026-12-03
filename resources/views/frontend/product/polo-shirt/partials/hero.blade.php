@@ -3,25 +3,25 @@
         [
             'img' => asset('storage/site-assets/' . rawurlencode('poloshirt seragam perusahaan lintec.webp')),
             'alt' => 'Polo Shirt Lacoste Pique',
-            'avatar' => asset('storage/site-assets/about-hero-team.jpg'),
+            'avatar' => asset('storage/site-assets/about-hero-team.webp'),
             'comment' => 'Bahan Lacoste-nya adem dan bordir logo perusahaan kami sangat rapi. Pengiriman tepat waktu!',
         ],
         [
             'img' => asset('storage/site-assets/' . rawurlencode('produk-polo1.jpeg')),
             'alt' => 'Polo Shirt Custom Perusahaan',
-            'avatar' => asset('storage/site-assets/about-hero-workshop.jpg'),
+            'avatar' => asset('storage/site-assets/about-hero-workshop.webp'),
             'comment' => 'Sudah 3 kali repeat order seragam polo kantor di Zipzap, kualitas jahitan dan bordir selalu konsisten.',
         ],
         [
             'img' => asset('storage/site-assets/' . rawurlencode('produk-polo2.jpeg')),
             'alt' => 'Polo Custom Two-Tone',
-            'avatar' => asset('storage/site-assets/about-hero-team.jpg'),
+            'avatar' => asset('storage/site-assets/about-hero-team.webp'),
             'comment' => 'Kombinasi warna seragam sesuai brand guideline perusahaan kami. Sangat direkomendasikan!',
         ],
         [
             'img' => asset('storage/site-assets/' . rawurlencode('poloshirt seragam bank bca.webp')),
             'alt' => 'Polo Seragam Instansi',
-            'avatar' => asset('storage/site-assets/about-hero-workshop.jpg'),
+            'avatar' => asset('storage/site-assets/about-hero-workshop.webp'),
             'comment' => 'Pelayanan CS sangat responsif dari konsultasi bahan sampai barang diterima oleh tim kami.',
         ],
     ];
@@ -37,22 +37,22 @@
                  }, 3500);
              }
          }"
-         class="relative w-full overflow-hidden bg-white pt-28 pb-16 sm:pt-32 sm:pb-24">
+         class="hero-standard relative w-full overflow-hidden bg-white pt-28 pb-16 sm:pt-32 sm:pb-24">
     <div class="mx-auto flex max-w-7xl flex-col gap-12 px-4 sm:px-6 lg:px-8">
 
         <!-- Top Row: Copy + Main Image -->
         <div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-5">
             <div class="flex flex-col justify-center gap-5 lg:col-span-3 text-left items-start">
                 <p class="text-xs font-extrabold uppercase tracking-widest text-brand-red">
-                    Produk Polo Shirt Custom
+                    PRODUKSI KAOS POLO CUSTOM
                 </p>
 
                 <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#111827] leading-[1.12] tracking-tight text-left">
-                    Wujudkan Kaos Polo <span class="text-brand-red">Impian untuk Bisnis Anda</span>
+                    Kaos Polo Custom Berkualitas untuk <span class="text-brand-red">Kebutuhan Bisnis Anda</span>
                 </h1>
 
                 <p class="max-w-xl text-base sm:text-lg text-gray-600 leading-relaxed text-left">
-                    Bahan Lacoste CVC/Pique premium. Bordir komputer presisi, tepat waktu.
+                    Produksi kaos polo custom dengan pilihan model, bahan, dan detail desain sesuai identitas perusahaan Anda. Didukung proses produksi profesional untuk hasil yang nyaman, rapi, dan berkualitas.
                 </p>
 
                 <div class="flex flex-wrap items-center justify-start gap-4 mt-2">

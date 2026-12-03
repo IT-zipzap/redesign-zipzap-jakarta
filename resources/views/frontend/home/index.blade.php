@@ -80,8 +80,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PT ZIPZAP GARMENT â€” Konveksi Kaos & Polo Terpercaya</title>
-  <meta name="description" content="PT ZIPZAP GARMENT adalah mitra produksi konveksi kaos, polo shirt, dan seragam korporat terbaik dengan standar jahitan presisi, kapasitas produksi besar, dan garansi tepat waktu." />
+  <title>Konveksi Profesional untuk Seragam &amp; Apparel | ZIPZAP</title>
+  <meta name="description" content="ZIPZAP menyediakan layanan konveksi profesional untuk kaos, polo shirt, seragam perusahaan, dan apparel custom dengan standar kualitas korporat." />
   <meta name="keywords" content="konveksi kaos jakarta, konveksi polo shirt, vendor seragam kerja, kaos gathering combed, polo pique, pt zipzap garment" />
   <link rel="canonical" href="{{ url()->current() }}" />
   <link rel="icon" href="{{ asset('storage/logos/logo_ditabbrowser.webp') }}" type="image/png" />
@@ -201,6 +201,13 @@
         linear-gradient(125deg, #EB1B21 0%, #C4141A 28%, #8A0A0F 62%, #420407 100%);
     }
   </style>
+  @include('partials.hero-standard-style')
+  <style>
+    @media (max-width: 1023px) {
+      .overflow-x-auto { scrollbar-width: none; -ms-overflow-style: none; }
+      .overflow-x-auto::-webkit-scrollbar { display: none; }
+    }
+  </style>
 
   <!-- Schema.org JSON-LD -->
   <script type="application/ld+json">
@@ -216,6 +223,7 @@
   @include('frontend.home.partials.hero')
   @include('frontend.home.partials.video-testimonials')
   @include('frontend.home.partials.catalog')
+  @include('frontend.home.partials.gallery')
   @include('frontend.home.partials.order-steps')
   @include('frontend.home.partials.testimonials-consultation')
   @include('frontend.home.partials.faq')

@@ -47,7 +47,7 @@
     <!-- Dynamic Career Pages -->
     @foreach($careers as $career)
     <url>
-        <loc>{{ url('/career/' . $career->slug) }}</loc>
+        <loc>{{ url('/karir/' . $career->slug) }}</loc>
         <priority>0.6</priority>
         <changefreq>weekly</changefreq>
         <lastmod>{{ $career->updated_at->format('Y-m-d\TH:i:sP') }}</lastmod>

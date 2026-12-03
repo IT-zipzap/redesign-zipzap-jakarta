@@ -1,8 +1,8 @@
 @extends('layout.frontend')
 
 @section('light_hero', '1')
-@section('title', $settings['seo_blog_title'] ?? 'Blog & Edukasi - Zipzap Custom Clothing')
-@section('meta_description', $settings['seo_blog_description'] ?? 'Baca kumpulan artikel menarik seputar dunia fashion, tips memilih bahan kaos, tren konveksi terbaru, dan update dari Zipzap Corporation.')
+@section('title', $settings['seo_blog_title'] ?? 'Artikel Produksi Kaos: Tips, Panduan, dan Informasi Garment | ZIPZAP')
+@section('meta_description', $settings['seo_blog_description'] ?? 'Baca artikel produksi kaos dari ZIPZAP yang membahas tips memilih bahan, proses pembuatan, teknik sablon dan bordir, serta panduan seragam untuk kebutuhan bisnis.')
 
 @push('meta')
 @php
@@ -46,7 +46,7 @@
 
 @section('content')
     <!-- Blog Hero Section & Search -->
-    <section class="relative w-full lg:min-h-[680px] flex items-center bg-slate-50 pt-24 pb-10 sm:pt-28 sm:pb-14 lg:py-28 border-b border-slate-200 overflow-hidden">
+    <section class="hero-standard relative w-full lg:min-h-[680px] flex items-center bg-slate-50 pt-24 pb-10 sm:pt-28 sm:pb-14 lg:py-28 border-b border-slate-200 overflow-hidden">
         <!-- Background Decor like About Us -->
         <div class="absolute inset-x-0 top-0 h-96 bg-gradient-to-b from-white to-transparent opacity-80 pointer-events-none">
         </div>

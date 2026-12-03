@@ -1,4 +1,4 @@
-<section class="relative overflow-hidden bg-white pt-24 pb-10 sm:pt-28 sm:pb-14 lg:pt-32 lg:pb-16">
+<section class="hero-standard relative overflow-hidden bg-white pt-24 pb-10 sm:pt-28 sm:pb-14 lg:pt-32 lg:pb-16">
 
     {{-- Subtle BG gradient blobs --}}
     <div class="pointer-events-none absolute -top-28 -left-28 h-72 w-72 rounded-full bg-red-100/50 blur-3xl"></div>
@@ -16,26 +16,25 @@
                         <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                         <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
                     </span>
-                    Peluang Karir Terbuka
+                    PELUANG KARIR ZIPZAP
                 </span>
 
                 {{-- Headline --}}
                 <h1 class="mt-5 text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.12] tracking-tight text-[#0a0a0a]">
-                    Temukan Jalanmu<br>
-                    untuk Berinovasi<br>
-                    <span class="text-[#b91c1c] italic">&amp; Wujudkan Mimpi</span>
+                    Lowongan Pekerjaan di ZIPZAP<br>
+                    untuk <span class="text-[#b91c1c] italic">Berkembang dan Berinovasi</span>
                 </h1>
 
                 {{-- Sub --}}
                 <p class="mt-5 max-w-md text-sm sm:text-base leading-relaxed text-gray-500">
-                    Jelajahi dan temukan arah kariermu bersama Zipzap. Jadilah bagian dari tim yang saling menginspirasi dan terus berkembang.
+                    Temukan peluang karir dan lowongan pekerjaan di ZIPZAP. Bergabunglah dengan tim yang kolaboratif, kembangkan potensimu, dan tumbuh bersama lingkungan kerja yang mendukung.
                 </p>
 
                 {{-- CTAs --}}
                 <div class="mt-7 flex flex-wrap items-center gap-4">
                     <a href="#openings"
                         class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#b91c1c] px-6 py-3.5 text-xs font-extrabold uppercase tracking-wider text-white shadow-md hover:bg-[#0a0a0a] transition-colors">
-                        Cari Karir
+                        Lihat Lowongan
                         <i class="fa-solid fa-arrow-right text-xs"></i>
                     </a>
                     <a href="https://www.tiktok.com/@zipzapcloth" target="_blank" rel="noopener noreferrer"

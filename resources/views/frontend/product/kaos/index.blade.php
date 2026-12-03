@@ -1,8 +1,8 @@
 @extends('layout.frontend')
 
 @section('light_hero', '1')
-@section('title', $settings['seo_product_kaos_title'] ?? 'Produksi Kaos Custom Skala Besar untuk Korporat & Event - PT ZIPZAP GARMENT')
-@section('meta_description', $settings['seo_product_kaos_description'] ?? 'Mitra konveksi kaos custom skala besar di Jakarta untuk perusahaan, event, dan brand. Bahan premium Cotton Combed 24s/30s, sablon DTF & Plastisol bergaransi tepat waktu.')
+@section('title', $settings['seo_product_kaos_title'] ?? 'Kaos Custom Berkualitas untuk Bisnis & Komunitas | ZIPZAP')
+@section('meta_description', $settings['seo_product_kaos_description'] ?? 'Pesan kaos custom berkualitas di ZIPZAP. Tersedia pilihan bahan, model, dan teknik sablon untuk kebutuhan perusahaan, komunitas, dan event.')
 @section('meta_keywords', 'produksi kaos custom, konveksi kaos jakarta, vendor kaos sablon, bikin kaos partai besar, kaos event perusahaan')
 
 @php

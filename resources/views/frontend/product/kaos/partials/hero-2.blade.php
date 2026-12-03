@@ -46,14 +46,14 @@
                 <div class="relative mx-auto max-w-lg flex items-center justify-center" style="height: 450px;">
                     <!-- Main Large Circle Image -->
                     <div class="relative rounded-full overflow-hidden shadow-2xl border-8 border-slate-50" style="width: 370px; height: 370px; z-index: 10;">
-                        <img src="{{ asset('storage/site-assets/kaos-hero-circle.jpg') }}"
+                        <img src="{{ asset('storage/site-assets/kaos-hero-circle.webp') }}"
                              alt="Produksi Kaos Custom Zipzap"
                              class="w-full h-full object-cover">
                     </div>
 
                     <!-- Top-Right Circular Inset (agak nempel) -->
                     <div class="hidden sm:block absolute rounded-full overflow-hidden border-4 border-white shadow-xl" style="width: 145px; height: 145px; top: 14px; right: 24px; z-index: 20;">
-                        <img src="{{ asset('storage/site-assets/about-hero-workshop.jpg') }}"
+                        <img src="{{ asset('storage/site-assets/about-hero-workshop.webp') }}"
                              alt="Workshop Konveksi Zipzap"
                              class="w-full h-full object-cover">
                     </div>
@@ -67,7 +67,7 @@
 
                     <!-- Floating Expert Card (Top Left) -->
                     <div class="hidden sm:flex absolute items-center gap-3 rounded-2xl bg-white px-4 py-3 shadow-xl border border-gray-100" style="top: 44px; left: 8px; z-index: 30;">
-                        <img src="{{ asset('storage/site-assets/about-hero-team.jpg') }}"
+                        <img src="{{ asset('storage/site-assets/about-hero-team.webp') }}"
                              alt="Tailoring Expert"
                              class="w-9 h-9 rounded-full object-cover">
                         <div>
@@ -80,9 +80,9 @@
                     <div class="hidden sm:block absolute rounded-2xl bg-white px-4 py-3 shadow-xl border border-gray-100" style="bottom: 18px; right: 20px; z-index: 30;">
                         <p class="text-xs font-extrabold text-gray-900">200+ Pesanan</p>
                         <div class="mt-2 flex items-center">
-                            <img src="{{ asset('storage/site-assets/about-hero-team.jpg') }}" alt="Klien 1" class="rounded-full object-cover border-2 border-white" style="width: 26px; height: 26px;">
-                            <img src="{{ asset('storage/site-assets/kaos-hero-circle.jpg') }}" alt="Klien 2" class="rounded-full object-cover border-2 border-white" style="width: 26px; height: 26px; margin-left: -8px;">
-                            <img src="{{ asset('storage/site-assets/about-hero-workshop.jpg') }}" alt="Klien 3" class="rounded-full object-cover border-2 border-white" style="width: 26px; height: 26px; margin-left: -8px;">
+                            <img src="{{ asset('storage/site-assets/about-hero-team.webp') }}" alt="Klien 1" class="rounded-full object-cover border-2 border-white" style="width: 26px; height: 26px;">
+                            <img src="{{ asset('storage/site-assets/kaos-hero-circle.webp') }}" alt="Klien 2" class="rounded-full object-cover border-2 border-white" style="width: 26px; height: 26px; margin-left: -8px;">
+                            <img src="{{ asset('storage/site-assets/about-hero-workshop.webp') }}" alt="Klien 3" class="rounded-full object-cover border-2 border-white" style="width: 26px; height: 26px; margin-left: -8px;">
                             <span class="inline-flex items-center justify-center rounded-full border-2 border-white text-[10px] font-bold text-white" style="width: 26px; height: 26px; margin-left: -8px; background-color: #EB1B21;">+</span>
                         </div>
                     </div>
