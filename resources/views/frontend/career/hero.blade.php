@@ -35,7 +35,7 @@
                     <a href="#openings"
                         class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#b91c1c] px-6 py-3.5 text-xs font-extrabold uppercase tracking-wider text-white shadow-md hover:bg-[#0a0a0a] transition-colors">
                         Lihat Lowongan
-                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                        
                     </a>
                     <a href="https://www.tiktok.com/@zipzapcloth" target="_blank" rel="noopener noreferrer"
                         class="group inline-flex items-center gap-3 text-sm font-bold text-[#0a0a0a] hover:text-[#b91c1c] transition-colors">

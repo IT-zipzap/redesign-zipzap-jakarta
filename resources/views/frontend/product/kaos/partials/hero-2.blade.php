@@ -32,7 +32,7 @@
                        rel="noopener noreferrer"
                        class="inline-flex items-center justify-center gap-2 rounded-full bg-brand-red px-7 py-3.5 text-sm font-bold text-white shadow-red-glow transition-all hover:bg-brand-darkRed hover:-translate-y-0.5">
                         <span>Pesan Sekarang</span>
-                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                        
                     </a>
                     <a href="/katalog"
                        class="inline-flex items-center justify-center rounded-full border border-gray-200 bg-white px-7 py-3.5 text-sm font-bold text-gray-800 shadow-sm transition-all hover:bg-gray-50 hover:border-gray-300">

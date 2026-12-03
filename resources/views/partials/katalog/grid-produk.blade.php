@@ -39,7 +39,7 @@
                     <p class="mt-1.5 text-xs leading-relaxed text-gray-500">Kami siap mewujudkan desain yang kamu butuhkan.</p>
                     <a href="{{ $waConsult }}" target="_blank" rel="noopener noreferrer"
                         class="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#b91c1c] px-4 py-2.5 text-xs font-bold text-white hover:bg-[#0a0a0a] transition-colors">
-                        Konsultasi Seragam <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        Konsultasi Seragam
                     </a>
                 </div>
 
@@ -91,7 +91,7 @@
                                 <p class="text-[10px] font-bold uppercase tracking-wider text-[#b91c1c]">{{ $product['kategori_label'] }}</p>
                                 <h3 class="mt-0.5 text-sm font-extrabold text-[#0a0a0a] leading-snug line-clamp-2">{{ $product['nama'] }}</h3>
                                 <span class="mt-auto pt-2.5 inline-flex w-full items-center justify-center gap-1.5 rounded-lg border border-gray-200 px-3 py-2 text-[11px] font-bold text-[#0a0a0a] group-hover:border-[#b91c1c] group-hover:text-[#b91c1c] transition-colors">
-                                    Lihat Detail Produk <i class="fa-solid fa-arrow-right text-[9px]"></i>
+                                    Lihat Detail Produk
                                 </span>
                             </div>
                         </a>

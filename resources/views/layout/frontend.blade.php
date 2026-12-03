@@ -241,6 +241,58 @@
 
     });
     </script>
+    <!-- Instant Navigation: Speculation Rules (Chrome/Edge) + Hover/Touch Prefetch Fallback -->
+    <script type="speculationrules">
+    {
+        "prerender": [
+            {
+                "where": {
+                    "and": [
+                        { "href_matches": "/*" },
+                        { "not": { "href_matches": "/admin*" } },
+                        { "not": { "href_matches": "/logout*" } }
+                    ]
+                },
+                "eagerness": "moderate"
+            }
+        ]
+    }
+    </script>
+    <script>
+    (function () {
+        if (HTMLScriptElement.supports && HTMLScriptElement.supports('speculationrules')) return;
+        var prefetched = new Set();
+        var origin = window.location.origin;
+
+        function prefetch(url) {
+            if (!url || prefetched.has(url)) return;
+            prefetched.add(url);
+            var link = document.createElement('link');
+            link.rel = 'prefetch';
+            link.href = url;
+            link.as = 'document';
+            document.head.appendChild(link);
+        }
+
+        function handleLink(e) {
+            var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+            if (!a) return;
+            var href = a.getAttribute('href');
+            if (!href || href.startsWith('#') || href.startsWith('javascript:') || href.startsWith('mailto:') || href.startsWith('tel:')) return;
+            if (a.target === '_blank' || a.hasAttribute('download')) return;
+            try {
+                var parsed = new URL(a.href, origin);
+                if (parsed.origin !== origin) return;
+                if (parsed.pathname === window.location.pathname && parsed.search === window.location.search) return;
+                if (parsed.pathname.startsWith('/admin') || parsed.pathname.startsWith('/logout')) return;
+                prefetch(parsed.href);
+            } catch (_) {}
+        }
+
+        document.addEventListener('pointerenter', handleLink, { capture: true, passive: true });
+        document.addEventListener('touchstart', handleLink, { capture: true, passive: true });
+    })();
+    </script>
 </body>
 
 </html>

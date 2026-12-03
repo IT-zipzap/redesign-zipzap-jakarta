@@ -61,7 +61,7 @@
                        rel="noopener noreferrer"
                        class="inline-flex items-center gap-2 rounded-full bg-brand-red px-7 py-3.5 text-sm font-bold text-white shadow-red-glow transition-all hover:bg-brand-darkRed hover:-translate-y-0.5">
                         <span>Pesan Sekarang</span>
-                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                        
                     </a>
                     <a href="#model-polo"
                        class="inline-flex items-center gap-2 rounded-full bg-brand-lightRed px-7 py-3.5 text-sm font-bold text-brand-red transition-all hover:bg-brand-lightRed">

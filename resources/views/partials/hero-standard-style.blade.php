@@ -1,9 +1,9 @@
 <style>
     .hero-standard {
         width: 100% !important;
-        height: 680px !important;
-        min-height: 680px !important;
-        max-height: 680px !important;
+        height: auto !important;
+        min-height: 95vh !important;
+        max-height: none !important;
         padding-top: 8.5rem !important;
         padding-bottom: 4rem !important;
         display: flex !important;
@@ -16,7 +16,7 @@
     @media (max-width: 1023px) {
         .hero-standard {
             height: auto !important;
-            min-height: 520px !important;
+            min-height: 90vh !important;
             max-height: none !important;
             padding-top: 7.5rem !important;
             padding-bottom: 3rem !important;

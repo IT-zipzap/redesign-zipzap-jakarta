@@ -16,7 +16,7 @@
                 </h2>
                 <a href="https://wa.me/{{ $waNumber }}?text={{ urlencode($waText) }}" target="_blank" rel="noopener noreferrer"
                     class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#b91c1c] px-6 py-3.5 text-xs font-extrabold uppercase tracking-wider text-white hover:bg-white hover:text-[#0a0a0a] transition-colors">
-                    JOIN ZIPZAP TEAMS <i class="fa-solid fa-arrow-right text-xs"></i>
+                    JOIN ZIPZAP TEAMS
                 </a>
             </div>
         </div>

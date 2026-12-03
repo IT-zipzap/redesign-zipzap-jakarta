@@ -19,10 +19,10 @@
         </div>
 
         <div class="relative z-10 shrink-0">
-          <button onclick="openOrderModal('Konsultasi Kebutuhan Seragam Korporat')" class="inline-flex items-center gap-3 bg-white text-brand-red hover:bg-gray-50 font-extrabold text-sm sm:text-base px-7 py-4 rounded-2xl shadow-xl transition-all transform hover:-translate-y-0.5 cursor-pointer">
+          <a href="https://wa.me/{{ $waNumber ?? '6281111111031' }}?text={{ urlencode('Halo Zipzap, saya ingin konsultasi kebutuhan seragam korporat.') }}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 bg-white text-brand-red hover:bg-gray-50 font-extrabold text-sm sm:text-base px-7 py-4 rounded-2xl shadow-xl transition-all transform hover:-translate-y-0.5 cursor-pointer">
             <i class="fa-brands fa-whatsapp text-xl"></i>
             <span>Konsultasikan Kebutuhan Seragam Anda</span>
-          </button>
+          </a>
         </div>
       </div>
     </div>

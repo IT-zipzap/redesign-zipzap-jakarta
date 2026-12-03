@@ -50,7 +50,7 @@
                                 {{ $career->title }}
                             </h3>
                             <span class="mt-3 inline-flex items-center gap-1.5 text-xs font-bold text-[#b91c1c]">
-                                Lihat Detail <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                                Lihat Detail
                             </span>
                         </div>
                     </a>

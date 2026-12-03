@@ -147,7 +147,7 @@
                                rel="noopener noreferrer"
                                class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-slate-100 group-hover:bg-gradient-to-r group-hover:from-brand-red group-hover:to-brand-darkRed text-gray-800 group-hover:text-white text-xs font-extrabold transition-all shadow-xs group-hover:shadow-red-soft">
                                 <span>Pilih Model</span>
-                                <i class="fa-solid fa-arrow-right text-[11px] group-hover:translate-x-0.5 transition-transform"></i>
+                                
                             </a>
                         </div>
                     </div>

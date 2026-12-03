@@ -179,16 +179,9 @@
 
       <!-- Tombol CTA Merah & Mobile Menu Toggle -->
       <div class="flex items-center gap-3 shrink-0">
-        @if ($useOrderModal)
-          <button type="button" onclick="openOrderModal('Konsultasi Kebutuhan Seragam Korporat')" class="hidden sm:inline-flex items-center gap-2 bg-gradient-to-r from-brand-red to-brand-darkRed hover:from-brand-darkRed hover:to-brand-red text-white text-sm font-bold px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl shadow-red-glow hover:shadow-lg transition-all transform hover:-translate-y-0.5 cursor-pointer whitespace-nowrap">
-            <span>Pesan Sekarang</span>
-            <span aria-hidden="true">&rarr;</span>
-          </button>
-        @else
-          <a href="{{ $waUrl }}" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 bg-gradient-to-r from-brand-red to-brand-darkRed hover:from-brand-darkRed hover:to-brand-red text-white text-sm font-bold px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl shadow-red-glow hover:shadow-lg transition-all transform hover:-translate-y-0.5 cursor-pointer whitespace-nowrap">
-            <span>Pesan Sekarang &rarr;</span>
-          </a>
-        @endif
+        <a href="{{ $waUrl }}" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 bg-gradient-to-r from-brand-red to-brand-darkRed hover:from-brand-darkRed hover:to-brand-red text-white text-sm font-bold px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl shadow-red-glow hover:shadow-lg transition-all transform hover:-translate-y-0.5 cursor-pointer whitespace-nowrap">
+          <span>Pesan Sekarang</span>
+        </a>
 
         <!-- Hamburger Button Mobile (44px+ Tap Target + Label) -->
         <button id="mobile-menu-btn" type="button" aria-label="Buka Menu" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden min-h-[44px] min-w-[44px] inline-flex items-center justify-center gap-2 px-3 py-2 rounded-xl border border-current/15 transition-colors cursor-pointer">
@@ -226,15 +219,9 @@
     <a href="/blog" class="mobile-nav-link min-h-[44px] flex items-center px-4 py-2.5 rounded-xl text-sm font-semibold {{ $isBlog ? 'text-brand-red bg-brand-lightRed font-bold border-l-4 border-brand-red' : 'text-gray-700 hover:bg-gray-50' }}">Blog</a>
     <a href="/karir" class="mobile-nav-link min-h-[44px] flex items-center px-4 py-2.5 rounded-xl text-sm font-semibold {{ $isCareer ? 'text-brand-red bg-brand-lightRed font-bold border-l-4 border-brand-red' : 'text-gray-700 hover:bg-gray-50' }}">Karir</a>
     <div class="pt-3 border-t border-gray-100">
-      @if ($useOrderModal)
-        <button type="button" onclick="openOrderModal('Konsultasi Kebutuhan Seragam Korporat'); document.getElementById('mobile-menu').classList.add('hidden');" class="w-full min-h-[46px] flex items-center justify-center gap-2 bg-gradient-to-r from-brand-red to-brand-darkRed text-white text-sm font-bold px-5 py-3 rounded-xl shadow-md">
-          <span>Pesan Sekarang &rarr;</span>
-        </button>
-      @else
-        <a href="{{ $waUrl }}" target="_blank" rel="noopener noreferrer" class="w-full min-h-[46px] flex items-center justify-center gap-2 bg-gradient-to-r from-brand-red to-brand-darkRed text-white text-sm font-bold px-5 py-3 rounded-xl shadow-md">
-          <span>Pesan Sekarang &rarr;</span>
-        </a>
-      @endif
+      <a href="{{ $waUrl }}" target="_blank" rel="noopener noreferrer" onclick="document.getElementById('mobile-menu').classList.add('hidden');" class="w-full min-h-[46px] flex items-center justify-center gap-2 bg-gradient-to-r from-brand-red to-brand-darkRed text-white text-sm font-bold px-5 py-3 rounded-xl shadow-md">
+        <span>Pesan Sekarang</span>
+      </a>
     </div>
   </div>
 </header>

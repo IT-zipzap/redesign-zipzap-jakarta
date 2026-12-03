@@ -64,7 +64,7 @@
                rel="noopener noreferrer"
                class="inline-flex items-center gap-2.5 rounded-full bg-brand-red px-8 py-3.5 text-sm font-bold text-white shadow-red-glow transition-all hover:bg-brand-darkRed hover:-translate-y-0.5">
                 <span>Pesan Sekarang</span>
-                <i class="fa-solid fa-arrow-right text-xs"></i>
+                
             </a>
         </div>
 

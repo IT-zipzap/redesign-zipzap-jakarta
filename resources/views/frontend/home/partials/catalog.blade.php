@@ -63,10 +63,10 @@
               </div>
             </div>
             <div class="mt-5 pt-4 border-t border-gray-100">
-              <button type="button" onclick="openOrderModal('Polo Shirt Lacoste Pique')" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-brand-red to-brand-darkRed hover:from-brand-darkRed hover:to-brand-red text-white text-xs font-bold shadow-red-soft hover:shadow-red-glow transition-all cursor-pointer">
+              <a href="https://wa.me/{{ $waNumber ?? '6281111111031' }}?text={{ urlencode('Halo Zipzap, saya ingin pesan cepat Polo Shirt Lacoste Pique.') }}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-brand-red to-brand-darkRed hover:from-brand-darkRed hover:to-brand-red text-white text-xs font-bold shadow-red-soft hover:shadow-red-glow transition-all cursor-pointer">
                 <span>Pesan Cepat</span>
-                <i class="fa-solid fa-arrow-right text-[11px]"></i>
-              </button>
+                
+              </a>
             </div>
           </div>
         </div>
@@ -102,10 +102,10 @@
               </div>
             </div>
             <div class="mt-5 pt-4 border-t border-gray-100">
-              <button type="button" onclick="openOrderModal('Polo Custom Two-Tone')" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-brand-red to-brand-darkRed hover:from-brand-darkRed hover:to-brand-red text-white text-xs font-bold shadow-red-soft hover:shadow-red-glow transition-all cursor-pointer">
+              <a href="https://wa.me/{{ $waNumber ?? '6281111111031' }}?text={{ urlencode('Halo Zipzap, saya ingin pesan cepat Polo Custom Two-Tone.') }}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-brand-red to-brand-darkRed hover:from-brand-darkRed hover:to-brand-red text-white text-xs font-bold shadow-red-soft hover:shadow-red-glow transition-all cursor-pointer">
                 <span>Pesan Cepat</span>
-                <i class="fa-solid fa-arrow-right text-[11px]"></i>
-              </button>
+                
+              </a>
             </div>
           </div>
         </div>
@@ -141,10 +141,10 @@
               </div>
             </div>
             <div class="mt-5 pt-4 border-t border-gray-100">
-              <button type="button" onclick="openOrderModal('Kaos Gathering Combed 24s/30s')" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-brand-red to-brand-darkRed hover:from-brand-darkRed hover:to-brand-red text-white text-xs font-bold shadow-red-soft hover:shadow-red-glow transition-all cursor-pointer">
+              <a href="https://wa.me/{{ $waNumber ?? '6281111111031' }}?text={{ urlencode('Halo Zipzap, saya ingin pesan cepat Kaos Gathering Combed 24s/30s.') }}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-brand-red to-brand-darkRed hover:from-brand-darkRed hover:to-brand-red text-white text-xs font-bold shadow-red-soft hover:shadow-red-glow transition-all cursor-pointer">
                 <span>Pesan Cepat</span>
-                <i class="fa-solid fa-arrow-right text-[11px]"></i>
-              </button>
+                
+              </a>
             </div>
           </div>
         </div>
@@ -180,10 +180,10 @@
               </div>
             </div>
             <div class="mt-5 pt-4 border-t border-gray-100">
-              <button type="button" onclick="openOrderModal('Kaos Merchandise & Promosi')" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-brand-red to-brand-darkRed hover:from-brand-darkRed hover:to-brand-red text-white text-xs font-bold shadow-red-soft hover:shadow-red-glow transition-all cursor-pointer">
+              <a href="https://wa.me/{{ $waNumber ?? '6281111111031' }}?text={{ urlencode('Halo Zipzap, saya ingin pesan cepat Kaos Merchandise & Promosi.') }}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-brand-red to-brand-darkRed hover:from-brand-darkRed hover:to-brand-red text-white text-xs font-bold shadow-red-soft hover:shadow-red-glow transition-all cursor-pointer">
                 <span>Pesan Cepat</span>
-                <i class="fa-solid fa-arrow-right text-[11px]"></i>
-              </button>
+                
+              </a>
             </div>
           </div>
         </div>
