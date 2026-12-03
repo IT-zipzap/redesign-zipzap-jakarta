@@ -74,17 +74,7 @@
 
 @section('content')
 
-    @if (request('hero') === 'kaos-3')
-        @include('frontend.product.kaos.partials.hero-3')
-    @elseif (request('hero') === 'kaos-2')
-        @include('frontend.product.kaos.partials.hero-2')
-    @elseif (request('hero') === 'kaos-1')
-        @include('frontend.product.kaos.partials.hero-kaos-1')
-    @elseif (request('hero') === 'alt')
-        @include('frontend.product.kaos.partials.hero-alt')
-    @else
-        @include('frontend.product.kaos.partials.hero')
-    @endif
+    @include('frontend.product.kaos.partials.hero')
     @include('frontend.product.kaos.partials.models')
     @include('frontend.product.kaos.partials.materials')
     @include('frontend.product.kaos.partials.printing-techniques')

@@ -33,29 +33,44 @@
             ZIPZAP merupakan produsen kaos custom dan garment yang menghadirkan produk berkualitas untuk kebutuhan perusahaan, komunitas, dan brand dengan dukungan pengalaman serta fasilitas produksi profesional.
           </p>
 
-          <!-- 2 Kartu Statistik Aksentuasi Merah -->
-          <div id="about-stats-bar" class="mt-6 sm:mt-7 grid grid-cols-2 gap-3 sm:gap-5 max-w-full sm:max-w-[430px]">
-            <!-- Card 1: 18+ Tahun Pengalaman -->
-            <div class="relative pt-1 pr-1.5 pb-1.5 group">
-              <div class="absolute inset-0 top-2 left-1.5 rounded-2xl bg-brand-red transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5"></div>
-              <div class="relative bg-white rounded-2xl border-[1.5px] border-[#111827] px-4 py-4 text-center shadow-xs">
-                <span class="pointer-events-none absolute -top-1.5 right-3 h-2.5 w-11 rounded-full bg-[#111827]"></span>
-                <div class="text-2xl sm:text-[1.75rem] font-extrabold text-brand-red leading-none tracking-tight">
-                  <span class="about-counter" data-target="18" data-suffix="+">0</span>
+          <!-- 3 Kartu Statistik (Sama seperti Hero Beranda) -->
+          <div id="about-stats-bar" class="mt-6 sm:mt-7 grid grid-cols-3 gap-2 sm:gap-3 w-full max-w-2xl">
+            <!-- Stat 1: 9.521+ Perusahaan -->
+            <div class="bg-white/95 backdrop-blur-md rounded-xl px-2 py-2.5 sm:px-3.5 sm:py-2.5 shadow-lg border border-gray-200/80 border-b-[3px] border-b-brand-red flex flex-col sm:flex-row items-center text-center sm:text-left gap-1.5 sm:gap-2.5 transition-transform hover:-translate-y-0.5 min-h-[60px]">
+              <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-brand-lightRed text-brand-red flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-building text-xs text-brand-red"></i>
+              </div>
+              <div class="min-w-0 flex-1">
+                <div class="text-xs sm:text-base lg:text-lg font-extrabold text-brand-dark leading-none tracking-tight whitespace-nowrap">
+                  <span class="about-counter" data-target="9521" data-suffix="+">0</span>
                 </div>
-                <div class="text-xs font-semibold text-gray-700 mt-1.5">Tahun Pengalaman</div>
+                <div class="text-[10px] sm:text-[11px] font-bold text-gray-500 mt-1 leading-tight">Perusahaan</div>
               </div>
             </div>
 
-            <!-- Card 2: 2.9M+ Garment Diproduksi -->
-            <div class="relative pt-1 pr-1.5 pb-1.5 group">
-              <div class="absolute inset-0 top-2 left-1.5 rounded-2xl bg-brand-red transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5"></div>
-              <div class="relative bg-white rounded-2xl border-[1.5px] border-[#111827] px-4 py-4 text-center shadow-xs">
-                <span class="pointer-events-none absolute -top-1.5 right-3 h-2.5 w-11 rounded-full bg-[#111827]"></span>
-                <div class="text-2xl sm:text-[1.75rem] font-extrabold text-brand-red leading-none tracking-tight">
-                  <span class="about-counter" data-target="2.9" data-decimals="1" data-suffix="M+">0</span>
+            <!-- Stat 2: 2.932.173+ Seragam -->
+            <div class="bg-white/95 backdrop-blur-md rounded-xl px-2 py-2.5 sm:px-3.5 sm:py-2.5 shadow-lg border border-gray-200/80 border-b-[3px] border-b-brand-red flex flex-col sm:flex-row items-center text-center sm:text-left gap-1.5 sm:gap-2.5 transition-transform hover:-translate-y-0.5 min-h-[60px]">
+              <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-brand-lightRed text-brand-red flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-shirt text-xs text-brand-red"></i>
+              </div>
+              <div class="min-w-0 flex-1">
+                <div class="text-xs sm:text-base lg:text-lg font-extrabold text-brand-dark leading-none tracking-tight whitespace-nowrap">
+                  <span class="about-counter" data-target="2932173" data-suffix="+">0</span>
                 </div>
-                <div class="text-xs font-semibold text-gray-700 mt-1.5">Garment Diproduksi</div>
+                <div class="text-[10px] sm:text-[11px] font-bold text-gray-500 mt-1 leading-tight">Seragam</div>
+              </div>
+            </div>
+
+            <!-- Stat 3: 18+ Tahun Pengalaman -->
+            <div class="bg-white/95 backdrop-blur-md rounded-xl px-2 py-2.5 sm:px-3.5 sm:py-2.5 shadow-lg border border-gray-200/80 border-b-[3px] border-b-brand-red flex flex-col sm:flex-row items-center text-center sm:text-left gap-1.5 sm:gap-2.5 transition-transform hover:-translate-y-0.5 min-h-[60px]">
+              <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-brand-lightRed text-brand-red flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-award text-xs text-brand-red"></i>
+              </div>
+              <div class="min-w-0 flex-1">
+                <div class="text-xs sm:text-base lg:text-lg font-extrabold text-brand-dark leading-none tracking-tight whitespace-nowrap">
+                  <span class="about-counter" data-target="18" data-suffix="+">0</span>
+                </div>
+                <div class="text-[10px] sm:text-[11px] font-bold text-gray-500 mt-1 leading-tight">Tahun Pengalaman</div>
               </div>
             </div>
           </div>

@@ -2,22 +2,7 @@
          SECTION 2: PILIHAN MODEL POLO TERBAIK (BG-WHITE)
          ======================================================== -->
     @php
-        if (isset($products) && $products->isNotEmpty()) {
-            $poloModels = $products->values()->map(function ($product, $index) {
-                $specs = is_array($product->specs) ? $product->specs : [];
-                return [
-                    'num' => str_pad((string) ($index + 1), 2, '0', STR_PAD_LEFT),
-                    'title' => $product->title,
-                    'tag' => $index === 0 ? 'Best Seller' : 'Custom',
-                    'tag_dark' => $index % 2 === 1,
-                    'spec' => $specs[0] ?? 'Custom Spesifikasi',
-                    'image' => $product->image ? asset('storage/' . $product->image) : asset('storage/site-assets/model-polo-klasik.jpg'),
-                    'desc' => $product->short_description ?: \Illuminate\Support\Str::limit(strip_tags($product->description ?? ''), 110),
-                    'wa_text' => 'Halo PT ZIPZAP GARMENT, saya tertarik memesan ' . $product->title . '.',
-                ];
-            })->toArray();
-        } else {
-            $poloModels = [
+        $poloModels = [
             [
                 'num' => '01',
                 'title' => 'Polo Klasik',
@@ -69,7 +54,6 @@
                 'wa_text' => 'Halo PT ZIPZAP GARMENT, saya tertarik memesan Polo Lengan Panjang.',
             ],
         ];
-        }
     @endphp
     <section id="model-polo" class="py-14 lg:py-20 bg-gradient-to-b from-white via-[#FFF5F5]/65 to-white relative overflow-hidden">
         <!-- Dekorasi Ambient Halus -->

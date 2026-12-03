@@ -55,17 +55,20 @@
                     Produksi kaos polo custom dengan pilihan model, bahan, dan detail desain sesuai identitas perusahaan Anda. Didukung proses produksi profesional untuk hasil yang nyaman, rapi, dan berkualitas.
                 </p>
 
-                <div class="flex flex-wrap items-center justify-start gap-4 mt-2">
+                <div class="flex flex-wrap items-center justify-start gap-3.5 mt-2">
                     <a href="{{ $waUrl ?? 'https://wa.me/6281911377827' }}"
                        target="_blank"
                        rel="noopener noreferrer"
-                       class="inline-flex items-center gap-2 rounded-full bg-brand-red px-7 py-3.5 text-sm font-bold text-white shadow-red-glow transition-all hover:bg-brand-darkRed hover:-translate-y-0.5">
-                        <span>Pesan Sekarang</span>
-                        
+                       class="inline-flex items-center justify-center gap-2.5 rounded-xl bg-brand-red px-6 py-3.5 text-sm font-bold text-white shadow-red-glow transition-all hover:bg-brand-darkRed hover:-translate-y-0.5">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        <span>Konsultasi Polo Custom</span>
                     </a>
                     <a href="#model-polo"
-                       class="inline-flex items-center gap-2 rounded-full bg-brand-lightRed px-7 py-3.5 text-sm font-bold text-brand-red transition-all hover:bg-brand-lightRed">
+                       class="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-gray-900 bg-white px-6 py-3 text-sm font-bold text-gray-900 transition-all hover:bg-gray-900 hover:text-white">
                         <span>Lihat Model Polo</span>
+                        <span class="inline-flex h-5 w-5 items-center justify-center rounded-full bg-gray-900 text-white text-[10px]">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </span>
                     </a>
                 </div>
             </div>

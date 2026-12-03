@@ -104,9 +104,7 @@ Route::middleware(['auth', 'verified'])->prefix('admin')->group(function () {
     })->name('admin.dashboard');
 
     Route::middleware('role:admin')->group(function () {
-        Route::get('/home', [\App\Http\Controllers\Admin\LandingController::class, 'index'])->name('admin.home');
-        Route::post('/home/settings', [\App\Http\Controllers\Admin\LandingController::class, 'updateSettings'])->name('admin.home.settings.update');
-        Route::post('/home/featured-categories', [\App\Http\Controllers\Admin\LandingController::class, 'updateFeaturedCategories'])->name('admin.home.categories.update');
+
 
         Route::post('/product/upload', [AdminProductController::class, 'upload'])->name('admin.product.upload');
         Route::resource('products', AdminProductController::class)->names([

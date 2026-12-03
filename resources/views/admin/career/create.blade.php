@@ -56,6 +56,16 @@
     <form action="{{ route('admin.career.store') }}" method="POST" enctype="multipart/form-data" class="space-y-8 pb-20">
         @csrf
 
+        @if ($errors->any())
+            <div class="p-4 rounded-2xl bg-red-50 border border-red-200 text-red-700 text-sm font-semibold">
+                <ul class="list-disc list-inside space-y-1">
+                    @foreach ($errors->all() as $error)
+                        <li>{{ $error }}</li>
+                    @endforeach
+                </ul>
+            </div>
+        @endif
+
         <!-- Main Content Card -->
         <div class="bg-white rounded-[2.5rem] border border-slate-200 shadow-sm p-8 space-y-8">
             <!-- Title -->

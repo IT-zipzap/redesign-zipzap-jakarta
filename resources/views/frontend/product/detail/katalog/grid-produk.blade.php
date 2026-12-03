@@ -90,7 +90,9 @@
                             <div class="flex flex-1 flex-col p-3.5">
                                 <p class="text-[10px] font-bold uppercase tracking-wider text-[#b91c1c]">{{ $product['kategori_label'] }}</p>
                                 <h3 class="mt-0.5 text-sm font-extrabold text-[#0a0a0a] leading-snug line-clamp-2">{{ $product['nama'] }}</h3>
-                                <span class="mt-auto pt-2.5 inline-flex w-full items-center justify-center gap-1.5 rounded-lg border border-gray-200 px-3 py-2 text-[11px] font-bold text-[#0a0a0a] group-hover:border-[#b91c1c] group-hover:text-[#b91c1c] transition-colors">
+                                <span class="btn-detail-produk mt-auto inline-flex w-full items-center justify-center gap-1.5 rounded-lg border border-gray-200 px-3 py-2 text-[11px] font-bold text-[#0a0a0a] transition-colors"
+                                      onmouseenter="this.style.backgroundColor='#b91c1c';this.style.borderColor='#b91c1c';this.style.color='#ffffff';"
+                                      onmouseleave="this.style.backgroundColor='';this.style.borderColor='';this.style.color='';">
                                     Lihat Detail Produk
                                 </span>
                             </div>

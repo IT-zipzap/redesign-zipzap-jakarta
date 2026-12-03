@@ -63,21 +63,7 @@
                 </div>
                 @endif
                 
-                <!-- Beranda (Multi-Section) -->
-                @if(Auth::user()->role === 'admin')
-                <a href="/admin/home" class="flex items-center p-3 text-sm font-bold rounded-xl transition-all {{ Request::is('admin/home*') ? 'bg-red-50 text-zipzap-red shadow-sm' : 'text-slate-500 hover:bg-slate-50 hover:text-zipzap-red' }}">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
-                    <span class="ml-3" x-show="sidebarOpen">Beranda</span>
-                </a>
-                @endif
 
-                <!-- Landing Page -->
-                @if(Auth::user()->role === 'admin')
-                <a href="{{ route('admin.landing-page.edit', 'kaos') }}" class="flex items-center p-3 text-sm font-bold rounded-xl transition-all {{ Request::is('admin/landing-page*') ? 'bg-red-50 text-zipzap-red shadow-sm' : 'text-slate-500 hover:bg-slate-50 hover:text-zipzap-red' }}">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>
-                    <span class="ml-3" x-show="sidebarOpen">Landing Page</span>
-                </a>
-                @endif
 
                 <!-- Produk -->
                 @if(Auth::user()->role === 'admin')

@@ -6,11 +6,11 @@
 
 @section('content')
     @if(!empty($useHero1))
-        @include('partials.katalog.hero-1')
+        @include('frontend.product.detail.katalog.hero-1')
     @elseif(!empty($useHeroAlt))
-        @include('partials.katalog.hero-alt')
+        @include('frontend.product.detail.katalog.hero-alt')
     @else
-        @include('partials.katalog.hero')
+        @include('frontend.product.detail.katalog.hero')
     @endif
-    @include('partials.katalog.grid-produk', ['products' => $products, 'categories' => $categories])
+    @include('frontend.product.detail.katalog.grid-produk', ['products' => $products, 'categories' => $categories])
 @endsection

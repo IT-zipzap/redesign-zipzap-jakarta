@@ -1,17 +1,6 @@
   <!-- ==================== 8B. PERTANYAAN YANG SERING DIAJUKAN (FAQ UMUM) ==================== -->
   @php
-      if (isset($faqs) && $faqs->isNotEmpty()) {
-          $homeFaqs = $faqs->values()->map(function ($faq, $index) {
-              return [
-                  'id' => $faq->id ?? ($index + 1),
-                  'tag' => $faq->category ?? 'FAQ Umum',
-                  'icon' => 'fa-circle-question',
-                  'question' => $faq->question,
-                  'answer' => $faq->answer,
-              ];
-          })->toArray();
-      } else {
-          $homeFaqs = [
+      $homeFaqs = [
           [
               'id' => 1,
               'tag' => 'Layanan & Produk',
@@ -48,7 +37,6 @@
               'answer' => 'Durasi produksi bergantung pada jenis produk, jumlah pesanan, dan tingkat kompleksitas desain. Estimasi waktu akan diinformasikan saat konsultasi.',
           ],
           ];
-      }
   @endphp
   @include('frontend.sections.faq', [
       'faqId' => 'faq-beranda',

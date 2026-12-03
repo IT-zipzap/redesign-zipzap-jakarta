@@ -36,16 +36,16 @@ class CareerController extends Controller
         $request->validate([
             'title' => 'required|string|max:255',
             'location' => 'required|string|max:255',
-            'image' => 'nullable|image|mimes:jpeg,png,jpg,webp|max:2048',
+            'image' => 'nullable|image|mimes:jpeg,png,jpg,webp|max:10240',
             'status' => 'required|in:open,closed',
-            'is_active' => 'boolean',
-            'description' => 'required',
+            'is_active' => 'nullable',
+            'description' => 'nullable|string',
             'salary' => 'nullable|string|max:255',
             'employment_type' => 'nullable|string|max:255',
             'experience' => 'nullable|string|max:255',
             'education' => 'nullable|string|max:255',
             'skills' => 'nullable|string',
-            'apply_link' => 'nullable|url|max:255',
+            'apply_link' => 'nullable|string|max:255',
         ]);
 
         $slug = Str::slug($request->title);
@@ -99,16 +99,16 @@ class CareerController extends Controller
         $request->validate([
             'title' => 'required|string|max:255',
             'location' => 'required|string|max:255',
-            'image' => 'nullable|image|mimes:jpeg,png,jpg,webp|max:2048',
+            'image' => 'nullable|image|mimes:jpeg,png,jpg,webp|max:10240',
             'status' => 'required|in:open,closed',
-            'is_active' => 'boolean',
-            'description' => 'required',
+            'is_active' => 'nullable',
+            'description' => 'nullable|string',
             'salary' => 'nullable|string|max:255',
             'employment_type' => 'nullable|string|max:255',
             'experience' => 'nullable|string|max:255',
             'education' => 'nullable|string|max:255',
             'skills' => 'nullable|string',
-            'apply_link' => 'nullable|url|max:255',
+            'apply_link' => 'nullable|string|max:255',
         ]);
 
         if ($request->title !== $career->title) {
