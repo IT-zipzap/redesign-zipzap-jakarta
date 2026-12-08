@@ -20,6 +20,56 @@
         <lastmod>{{ date('Y-m-d') }}</lastmod>
     </url>
 
+    <!-- Main Pages -->
+    <url>
+        <loc>{{ url('/tentang-kami') }}</loc>
+        <priority>0.8</priority>
+        <changefreq>monthly</changefreq>
+        <lastmod>{{ date('Y-m-d') }}</lastmod>
+    </url>
+    <url>
+        <loc>{{ route('katalog.index') }}</loc>
+        <priority>0.9</priority>
+        <changefreq>weekly</changefreq>
+        <lastmod>{{ date('Y-m-d') }}</lastmod>
+    </url>
+    <url>
+        <loc>{{ route('blog.index') }}</loc>
+        <priority>0.8</priority>
+        <changefreq>weekly</changefreq>
+        <lastmod>{{ date('Y-m-d') }}</lastmod>
+    </url>
+    <url>
+        <loc>{{ route('career.index') }}</loc>
+        <priority>0.8</priority>
+        <changefreq>weekly</changefreq>
+        <lastmod>{{ date('Y-m-d') }}</lastmod>
+    </url>
+    <url>
+        <loc>{{ route('pages.cara-pemesanan') }}</loc>
+        <priority>0.7</priority>
+        <changefreq>monthly</changefreq>
+        <lastmod>{{ date('Y-m-d') }}</lastmod>
+    </url>
+    <url>
+        <loc>{{ route('pages.panduan-ukuran') }}</loc>
+        <priority>0.7</priority>
+        <changefreq>monthly</changefreq>
+        <lastmod>{{ date('Y-m-d') }}</lastmod>
+    </url>
+    <url>
+        <loc>{{ route('pages.faq') }}</loc>
+        <priority>0.7</priority>
+        <changefreq>monthly</changefreq>
+        <lastmod>{{ date('Y-m-d') }}</lastmod>
+    </url>
+    <url>
+        <loc>{{ route('pages.kontak') }}</loc>
+        <priority>0.7</priority>
+        <changefreq>monthly</changefreq>
+        <lastmod>{{ date('Y-m-d') }}</lastmod>
+    </url>
+
     <!-- Legal Pages (Low Priority) -->
     <url>
         <loc>{{ route('legal.privacy') }}</loc>

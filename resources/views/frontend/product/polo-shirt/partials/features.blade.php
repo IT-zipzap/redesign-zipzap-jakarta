@@ -75,7 +75,7 @@
                 </div>
 
                 <!-- Detail 5: Kerah Anti-Melipat -->
-                <div class="bg-neutral-900 rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 group col-span-2 sm:col-span-1">
+                <div class="bg-neutral-900 rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 group">
                     <div class="aspect-[4/3] bg-red-800 relative overflow-hidden flex items-center justify-center p-3">
                         <img src="{{ asset('storage/site-assets/model-polo-panjang.jpg') }}" 
                              alt="Kerah Anti-Melipat" 

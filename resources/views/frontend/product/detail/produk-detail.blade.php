@@ -11,6 +11,10 @@
             $waNumber = '62' . substr($waNumber, 1);
         }
         $waText = 'Halo Zip Zap Konveksi, saya ingin konsultasi produk ' . $product['nama'] . ' (' . $product['kategori_label'] . '). Mohon info harga, bahan, dan estimasi produksi.';
+        $sizeCategory = in_array($product['kategori'], ['kaos', 'polo', 'kemeja'], true) ? $product['kategori'] : null;
+        $sizeChartUrl = $sizeCategory
+            ? route('pages.panduan-ukuran', ['kategori' => $sizeCategory])
+            : route('pages.panduan-ukuran');
     @endphp
 
     <div class="bg-white">
@@ -98,6 +102,11 @@
                                     <span class="text-[11px] font-bold text-[#0a0a0a] bg-white border border-gray-200 px-2.5 py-1 rounded-lg">{{ $size }}</span>
                                 @endforeach
                             </div>
+                            <a href="{{ $sizeChartUrl }}" class="mt-2.5 inline-flex items-center gap-1.5 text-[11px] font-bold text-[#b91c1c] hover:text-[#0a0a0a] transition-colors">
+                                <i class="fa-solid fa-ruler-combined"></i>
+                                Panduan Ukuran
+                                <i class="fa-solid fa-arrow-right text-[9px]"></i>
+                            </a>
                         </div>
                     </div>
 

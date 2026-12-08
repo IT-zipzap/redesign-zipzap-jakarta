@@ -72,6 +72,14 @@
           </p>
         </div>
       </div>
+
+      <div class="mt-8 text-center">
+        <a href="{{ route('pages.cara-pemesanan') }}" class="inline-flex items-center gap-2 rounded-xl bg-white px-5 py-3 text-xs font-extrabold uppercase tracking-wider text-brand-red shadow-sm hover:bg-red-50 transition-colors">
+          <i class="fa-solid fa-list-check"></i>
+          Panduan Cara Pemesanan
+          <i class="fa-solid fa-arrow-right text-[10px]"></i>
+        </a>
+      </div>
         </div>
       </div>
     </div>

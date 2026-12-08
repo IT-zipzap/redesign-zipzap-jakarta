@@ -2,7 +2,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
             <div>
-                <p class="text-xs font-extrabold uppercase tracking-[0.2em] text-[#b91c1c]">MENGAPA BERGABUNG DENGAN ZIPZAP?</p>
+                <p class="text-xs font-extrabold uppercase tracking-[0.2em] text-[#b91c1c]">BUDAYA &amp; LINGKUNGAN KERJA ZIPZAP</p>
                 <h2 class="mt-3 text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-[#0a0a0a]">
                     Berkembang Bersama,<br><span class="text-[#b91c1c]">Bertumbuh Setiap Hari</span>
                 </h2>

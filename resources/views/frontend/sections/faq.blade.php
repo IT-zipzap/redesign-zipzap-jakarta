@@ -10,6 +10,10 @@
     $faqItems = $faqItems ?? [];
     $faqHeading = $faqHeading ?? null;
     $faqDescription = $faqDescription ?? null;
+    $faqCategories = $faqCategories ?? [];
+    $faqFilterable = $faqFilterable ?? false;
+    $faqSearchable = $faqSearchable ?? false;
+    $faqAllUrl = $faqAllUrl ?? null;
     $waNumber = preg_replace('/[^0-9]/', '', $settings['whatsapp'] ?? '6281911377827');
     if (str_starts_with($waNumber, '0')) {
         $waNumber = '62' . substr($waNumber, 1);
@@ -49,6 +53,37 @@
                 @endif
             </div>
 
+            @if($faqFilterable || $faqSearchable)
+                <div class="mb-7 lg:mb-9 rounded-2xl border border-gray-200 bg-white/90 backdrop-blur-sm p-4 sm:p-5 shadow-xs">
+                    <div class="flex flex-col lg:flex-row lg:items-center gap-3 lg:gap-5">
+                        @if($faqSearchable)
+                            <div class="relative flex-1">
+                                <label for="{{ $faqId }}-search" class="sr-only">Cari pertanyaan</label>
+                                <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-sm text-gray-400"></i>
+                                <input id="{{ $faqId }}-search" type="search" data-faq-search
+                                    placeholder="Cari pertanyaan atau topik..."
+                                    class="w-full rounded-xl border border-gray-200 bg-gray-50 py-3 pl-11 pr-4 text-sm text-gray-800 outline-none transition-all placeholder:text-gray-400 focus:border-brand-red focus:bg-white focus:ring-2 focus:ring-red-100">
+                            </div>
+                        @endif
+
+                        @if($faqFilterable && count($faqCategories))
+                            <div class="flex flex-wrap gap-2" data-faq-filters>
+                                <button type="button" data-faq-filter="all"
+                                    class="rounded-full border border-brand-red bg-brand-red px-3.5 py-2 text-[11px] font-extrabold uppercase tracking-wide text-white transition-colors">
+                                    Semua
+                                </button>
+                                @foreach($faqCategories as $category)
+                                    <button type="button" data-faq-filter="{{ \Illuminate\Support\Str::lower($category) }}"
+                                        class="rounded-full border border-gray-200 bg-white px-3.5 py-2 text-[11px] font-extrabold uppercase tracking-wide text-gray-600 transition-colors hover:border-brand-red hover:text-brand-red">
+                                        {{ $category }}
+                                    </button>
+                                @endforeach
+                            </div>
+                        @endif
+                    </div>
+                </div>
+            @endif
+
             <!-- Split Layout: Kartu Bantuan Cepat (Kiri) + Accordion Interaktif (Kanan) -->
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-8 items-start">
                 
@@ -84,6 +119,14 @@
                             <i class="fa-brands fa-whatsapp text-green-600 text-base"></i>
                             <span>Tanya CS via WhatsApp</span>
                         </a>
+
+                        @if($faqAllUrl)
+                            <a href="{{ $faqAllUrl }}"
+                               class="mt-3 w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl border border-white/20 bg-white/5 hover:bg-white/10 text-white font-bold text-xs transition-colors">
+                                <i class="fa-solid fa-circle-question text-red-300"></i>
+                                <span>Lihat Semua FAQ</span>
+                            </a>
+                        @endif
                     </div>
                 </div>
 
@@ -92,6 +135,8 @@
                     @foreach($faqItems as $faq)
                         @php $isOpen = ($faq['id'] === $defaultOpenId); @endphp
                         <div data-faq-item="{{ $faq['id'] }}"
+                             data-faq-tag="{{ \Illuminate\Support\Str::lower($faq['tag']) }}"
+                             data-faq-text="{{ \Illuminate\Support\Str::lower($faq['question'] . ' ' . strip_tags($faq['answer'])) }}"
                              class="rounded-2xl border overflow-hidden transition-all duration-300 {{ $isOpen ? 'bg-white border-brand-red/60 shadow-red-soft ring-1 ring-brand-red/15' : 'bg-white border-gray-200/90 shadow-xs hover:border-red-200 hover:shadow-md' }}">
                             <button type="button"
                                     data-faq-trigger="{{ $faq['id'] }}"
@@ -128,6 +173,14 @@
                             </div>
                         </div>
                     @endforeach
+
+                    <div data-faq-empty class="hidden rounded-2xl border border-dashed border-gray-300 bg-white/80 px-5 py-10 text-center">
+                        <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-lightRed text-brand-red">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                        <p class="mt-3 text-sm font-extrabold text-gray-900">Pertanyaan tidak ditemukan</p>
+                        <p class="mt-1 text-xs text-gray-500">Coba kata kunci lain atau tanyakan langsung ke tim kami.</p>
+                    </div>
                 </div>
 
             </div>
@@ -184,5 +237,50 @@
             items.forEach((other) => setItemState(other, other === item ? !isCurrentlyOpen : false));
           });
         });
+
+        const searchInput = root.querySelector('[data-faq-search]');
+        const filterButtons = root.querySelectorAll('[data-faq-filter]');
+        const emptyState = root.querySelector('[data-faq-empty]');
+
+        if (searchInput || filterButtons.length) {
+          let activeFilter = 'all';
+          const activeFilterClasses = ['bg-brand-red', 'text-white', 'border-brand-red'];
+          const inactiveFilterClasses = ['bg-white', 'text-gray-600', 'border-gray-200', 'hover:border-brand-red', 'hover:text-brand-red'];
+
+          function applyFaqFilter() {
+            const query = (searchInput ? searchInput.value : '').toLowerCase().trim();
+            let visibleCount = 0;
+
+            items.forEach((item) => {
+              const matchesCategory = activeFilter === 'all' || item.dataset.faqTag === activeFilter;
+              const matchesQuery = query === '' || (item.dataset.faqText || '').includes(query);
+              const isVisible = matchesCategory && matchesQuery;
+              item.classList.toggle('hidden', !isVisible);
+              if (isVisible) visibleCount++;
+            });
+
+            if (emptyState) {
+              emptyState.classList.toggle('hidden', visibleCount > 0);
+            }
+          }
+
+          filterButtons.forEach((button) => {
+            button.addEventListener('click', () => {
+              activeFilter = button.dataset.faqFilter || 'all';
+              filterButtons.forEach((other) => {
+                const isActive = other === button;
+                other.classList.remove(...activeFilterClasses, ...inactiveFilterClasses);
+                other.classList.add(...(isActive ? activeFilterClasses : inactiveFilterClasses));
+              });
+              applyFaqFilter();
+            });
+          });
+
+          if (searchInput) {
+            searchInput.addEventListener('input', applyFaqFilter);
+          }
+
+          applyFaqFilter();
+        }
       })();
     </script>

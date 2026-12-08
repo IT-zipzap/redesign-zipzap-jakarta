@@ -8,14 +8,14 @@
         <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-12 items-center">
         
         <!-- Kiri: Image Carousel dengan Partial Peek Slide Kanan & Badge 18+ Tahun -->
-        <div class="lg:col-span-5 relative">
+        <div class="hidden lg:block lg:col-span-5 relative">
           <!-- Frame Carousel dengan Sudut Membulat -->
           <div class="relative overflow-hidden rounded-[28px] bg-gray-50 border border-gray-100 shadow-sm">
             <!-- Track Slides (Geser Mulus dengan Gap) -->
             <div id="about-carousel-track" class="flex gap-3 transition-transform duration-500 ease-out select-none">
               
               <!-- Slide 1: Polo Shirts on Hanger (Brown, Red, White, Gray, Black) -->
-              <div class="w-[84%] shrink-0 aspect-[4/5] rounded-[24px] overflow-hidden bg-gray-100">
+              <div class="w-full sm:w-[84%] shrink-0 aspect-[4/3] sm:aspect-[4/5] rounded-[24px] overflow-hidden bg-gray-100">
                 <img 
                   src="https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?auto=format&fit=crop&w=900&q=80" 
                   onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=900&q=80';"
@@ -25,7 +25,7 @@
               </div>
 
               <!-- Slide 2: Workshop & Sewing Facility (Workers Sewing Polo Garment) -->
-              <div class="w-[84%] shrink-0 aspect-[4/5] rounded-[24px] overflow-hidden bg-gray-100">
+              <div class="w-full sm:w-[84%] shrink-0 aspect-[4/3] sm:aspect-[4/5] rounded-[24px] overflow-hidden bg-gray-100">
                 <img 
                   src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=80" 
                   onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1604014237800-1c9102c219da?auto=format&fit=crop&w=900&q=80';"
@@ -35,7 +35,7 @@
               </div>
 
               <!-- Slide 3: Bahan Kain Lacoste CVC & Bordir Presisi -->
-              <div class="w-[84%] shrink-0 aspect-[4/5] rounded-[24px] overflow-hidden bg-gray-100">
+              <div class="w-full sm:w-[84%] shrink-0 aspect-[4/3] sm:aspect-[4/5] rounded-[24px] overflow-hidden bg-gray-100">
                 <img 
                   src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=900&q=80" 
                   alt="Quality Control dan Pemilihan Bahan Kain Premium" 
@@ -182,6 +182,14 @@
               </div>
             </div>
 
+          </div>
+
+          <div class="mt-5">
+            <a href="{{ route('pages.kontak') }}" class="inline-flex items-center gap-2 rounded-xl bg-white px-5 py-3 text-xs font-extrabold uppercase tracking-wider text-brand-red shadow-sm hover:bg-red-50 transition-colors">
+              <i class="fa-solid fa-location-dot"></i>
+              Lokasi &amp; Kontak Lengkap
+              <i class="fa-solid fa-arrow-right text-[10px]"></i>
+            </a>
           </div>
         </div>
 

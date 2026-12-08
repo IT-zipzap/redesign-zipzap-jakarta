@@ -49,4 +49,5 @@
       ],
       'waText' => 'Halo PT ZIPZAP GARMENT, saya ingin konsultasi pemesanan seragam & konveksi.',
       'faqItems' => $homeFaqs,
+      'faqAllUrl' => route('pages.faq'),
   ])

@@ -45,5 +45,6 @@
     @include('frontend.career.hero')
     @include('frontend.career.why-zipzap')
     @include('frontend.career.openings')
+    @include('frontend.career.recruitment-flow')
     @include('frontend.career.cta')
 @endsection

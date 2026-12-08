@@ -22,8 +22,26 @@
         </p>
       </div>
 
-      <!-- Kolom 2: Hubungi Kami -->
-      <div class="md:col-span-4">
+      <!-- Kolom 2: Menu -->
+      <div class="md:col-span-2">
+        <h4 class="text-sm font-bold text-white mb-4">Menu</h4>
+        <ul class="space-y-2 text-sm text-gray-400">
+          <li><a href="{{ url('/') }}" class="hover:text-white transition-colors">Beranda</a></li>
+          <li><a href="{{ url('/tentang-kami') }}" class="hover:text-white transition-colors">Tentang Kami</a></li>
+          <li><a href="{{ url('/produksi-kaos-custom') }}" class="hover:text-white transition-colors">Produk Kaos</a></li>
+          <li><a href="{{ url('/produksi-kaos-polo') }}" class="hover:text-white transition-colors">Produk Polo</a></li>
+          <li><a href="{{ route('katalog.index') }}" class="hover:text-white transition-colors">Katalog</a></li>
+          <li><a href="{{ route('pages.cara-pemesanan') }}" class="hover:text-white transition-colors">Cara Pemesanan</a></li>
+          <li><a href="{{ route('pages.panduan-ukuran') }}" class="hover:text-white transition-colors">Panduan Ukuran</a></li>
+          <li><a href="{{ route('pages.faq') }}" class="hover:text-white transition-colors">FAQ</a></li>
+          <li><a href="{{ route('blog.index') }}" class="hover:text-white transition-colors">Blog</a></li>
+          <li><a href="{{ route('career.index') }}" class="hover:text-white transition-colors">Karir</a></li>
+          <li><a href="{{ route('pages.kontak') }}" class="hover:text-white transition-colors">Kontak</a></li>
+        </ul>
+      </div>
+
+      <!-- Kolom 3: Hubungi Kami -->
+      <div class="md:col-span-3">
         <h4 class="text-sm font-bold text-white mb-4">Hubungi Kami</h4>
         <ul class="space-y-2.5 text-sm text-gray-400">
           <li>
@@ -37,8 +55,8 @@
         </ul>
       </div>
 
-      <!-- Kolom 3: Lokasi Kantor -->
-      <div class="md:col-span-4">
+      <!-- Kolom 4: Lokasi Kantor -->
+      <div class="md:col-span-3">
         <h4 class="text-sm font-bold text-white mb-4">Lokasi Kantor</h4>
         <div class="space-y-4 text-sm text-gray-400">
           <div>

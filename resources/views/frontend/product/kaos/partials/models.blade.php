@@ -4,24 +4,6 @@
          ======================================================== -->
     @php
         $dynamicKaosModels = null;
-        if (isset($products) && $products->isNotEmpty()) {
-            $dynamicKaosModels = $products->values()->mapWithKeys(function ($product) {
-                $specs = is_array($product->specs) && count($product->specs) > 0
-                    ? $product->specs
-                    : ['Bahan: Cotton Combed 24s / 30s Soft', 'Jahitan: Rantai standar distro'];
-                return [
-                    $product->slug => [
-                        'key' => $product->slug,
-                        'title' => $product->title,
-                        'tag' => strtoupper($product->title),
-                        'img' => $product->image ? asset('storage/' . $product->image) : asset('storage/site-assets/hanger-oblong.png'),
-                        'desc' => $product->short_description ?: \Illuminate\Support\Str::limit(strip_tags($product->description ?? ''), 180),
-                        'specs' => $specs,
-                        'minOrder' => 'Min. Order: 50 pcs',
-                    ]
-                ];
-            })->toArray();
-        }
     @endphp
     <section id="model-kaos" class="py-12 lg:py-16 bg-white relative overflow-hidden" 
              x-data="{ 
@@ -222,7 +204,7 @@
              ======================================================== -->
         <div x-show="activeModel !== null" 
              x-cloak
-             style="display: none;"
+             @click.self="activeModel = null"
              x-transition:enter="transition ease-out duration-300"
              x-transition:enter-start="opacity-0"
              x-transition:enter-end="opacity-100"
@@ -231,8 +213,7 @@
              x-transition:leave-end="opacity-0"
              class="fixed inset-0 z-50 overflow-y-auto bg-neutral-950/80 backdrop-blur-sm flex items-center justify-center p-4">
             
-            <div @click.away="activeModel = null"
-                 x-show="activeModel !== null"
+            <div x-show="activeModel !== null"
                  x-transition:enter="transition ease-out duration-300 transform"
                  x-transition:enter-start="opacity-0 translate-y-4 scale-95"
                  x-transition:enter-end="opacity-100 translate-y-0 scale-100"

@@ -45,4 +45,5 @@
         ],
         'waText' => 'Halo PT ZIPZAP GARMENT, saya ingin konsultasi pembuatan kaos custom.',
         'faqItems' => $kaosFaqs,
+        'faqAllUrl' => route('pages.faq'),
     ])

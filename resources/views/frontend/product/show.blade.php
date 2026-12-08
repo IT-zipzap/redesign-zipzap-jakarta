@@ -64,6 +64,18 @@
 @endpush
 
 @section('content')
+    @php
+        $sizeCategory = match ($category->slug ?? '') {
+            'polo-shirt' => 'polo',
+            'kemeja' => 'kemeja',
+            'kaos' => 'kaos',
+            default => null,
+        };
+        $sizeChartUrl = $sizeCategory
+            ? route('pages.panduan-ukuran', ['kategori' => $sizeCategory])
+            : route('pages.panduan-ukuran');
+    @endphp
+
     <!-- Breadcrumb Navigation -->
     <div class="pt-28 pb-0 bg-white relative z-10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -180,6 +192,13 @@
                             @endif
                         </div>
                     </div>
+
+                    <a href="{{ $sizeChartUrl }}"
+                        class="inline-flex items-center gap-2 rounded-xl border border-red-100 bg-red-50/60 px-4 py-3 text-sm font-bold text-zipzap-red hover:bg-red-50 hover:border-red-200 transition-colors">
+                        <i class="fa-solid fa-ruler-combined"></i>
+                        Lihat Panduan Ukuran
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
 
                     <div class="pt-6 border-t border-slate-100">
                         <a href="#contact" 

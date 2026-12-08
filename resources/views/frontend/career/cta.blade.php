@@ -4,6 +4,7 @@
         $waNumber = '62' . substr($waNumber, 1);
     }
     $waText = 'Halo Zip Zap Konveksi, saya tertarik bergabung dengan tim ZIPZAP. Mohon informasi lowongan dan cara melamar.';
+    $recruitmentUrl = 'https://zipzap.co.id/recruitment/';
 @endphp
 
 <section class="bg-white pb-16 sm:pb-24">
@@ -14,10 +15,17 @@
                 <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
                     Siap Memulai Perjalanan Karirmu Bersama ZIPZAP?
                 </h2>
-                <a href="https://wa.me/{{ $waNumber }}?text={{ urlencode($waText) }}" target="_blank" rel="noopener noreferrer"
-                    class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#b91c1c] px-6 py-3.5 text-xs font-extrabold uppercase tracking-wider text-white hover:bg-white hover:text-[#0a0a0a] transition-colors">
-                    JOIN ZIPZAP TEAMS
-                </a>
+                <div class="flex flex-wrap gap-2.5">
+                    <a href="{{ $recruitmentUrl }}" target="_blank" rel="noopener noreferrer"
+                        class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#b91c1c] px-6 py-3.5 text-xs font-extrabold uppercase tracking-wider text-white hover:bg-white hover:text-[#0a0a0a] transition-colors">
+                        Lamar Sekarang
+                    </a>
+                    <a href="https://wa.me/{{ $waNumber }}?text={{ urlencode($waText) }}" target="_blank" rel="noopener noreferrer"
+                        class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/25 bg-white/5 px-6 py-3.5 text-xs font-extrabold uppercase tracking-wider text-white hover:bg-white/10 transition-colors">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        Tanya via WhatsApp
+                    </a>
+                </div>
             </div>
         </div>
     </div>

@@ -51,4 +51,5 @@
             'Dukungan administrasi & faktur B2B',
         ],
         'faqItems' => $poloFaqs,
+        'faqAllUrl' => route('pages.faq'),
     ])
