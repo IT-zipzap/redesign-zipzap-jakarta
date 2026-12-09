@@ -22,10 +22,10 @@
             
             <p>Zipzap Corporation ("kami", "kita", atau "milik kami") mengoperasikan situs web konveksijakarta.co.id (selanjutnya disebut "Layanan"). Halaman ini memberi tahu Anda tentang kebijakan kami terkait pengumpulan, penggunaan, dan pengungkapan data pribadi saat Anda menggunakan Layanan kami.</p>
             
-            <h2 class="text-2xl font-bold text-slate-900 mt-8 mb-4">Pengumpulan Data</h2>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-8 mb-4">Pengumpulan Data</h2>
             <p>Kami mengumpulkan beberapa jenis informasi yang berbeda untuk berbagai tujuan guna menyediakan dan meningkatkan Layanan kami kepada Anda, termasuk informasi kontak seperti nama, alamat email, dan nomor telepon yang Anda berikan secara sukarela melalui formulir konsultasi/kontak.</p>
             
-            <h2 class="text-2xl font-bold text-slate-900 mt-8 mb-4">Penggunaan Data</h2>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-8 mb-4">Penggunaan Data</h2>
             <p>Zipzap Corporation menggunakan data yang dikumpulkan untuk berbagai tujuan:</p>
             <ul class="list-disc list-inside space-y-2 ml-4">
                 <li>Menyediakan layanan pelanggan dan memproses pesanan konveksi Anda.</li>
@@ -33,7 +33,7 @@
                 <li>Memantau penggunaan Layanan untuk keperluan analitik dan pemasaran (termasuk iklan Google Ads/Meta Ads).</li>
             </ul>
 
-            <h2 class="text-2xl font-bold text-slate-900 mt-8 mb-4">Keamanan Data</h2>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-8 mb-4">Keamanan Data</h2>
             <p>Keamanan data Anda penting bagi kami. Kami berkomitmen untuk menjaga kerahasiaan informasi kontak Anda dan tidak akan menjualnya kepada pihak ketiga. Namun, ingatlah bahwa tidak ada metode transmisi melalui Internet atau metode penyimpanan elektronik yang 100% aman.</p>
         </div>
     </div>

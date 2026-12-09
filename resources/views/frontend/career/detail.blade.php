@@ -126,11 +126,11 @@
                 {{-- Tilted Photo --}}
                 @php
                     $heroFallbacks = [
-                        asset('storage/site-assets/hero-karir2.jpeg'),
+                        asset('storage/site-assets/hero-karir2.webp'),
                         asset('storage/site-assets/career_culture.webp'),
-                        asset('storage/site-assets/growth-career.jpeg'),
-                        asset('storage/site-assets/growth-self.jpeg'),
-                        asset('storage/site-assets/growth-impact.jpeg'),
+                        asset('storage/site-assets/growth-career.webp'),
+                        asset('storage/site-assets/growth-self.webp'),
+                        asset('storage/site-assets/growth-impact.webp'),
                     ];
                     $heroImg = $career->image
                         ? asset('storage/' . $career->image)
@@ -265,16 +265,16 @@
         @if($otherCareers->count() > 0)
         @php
             $careerFallbacks = [
-                'storage/site-assets/hero-karir2.jpeg',
+                'storage/site-assets/hero-karir2.webp',
                 'storage/site-assets/career_culture.webp',
-                'storage/site-assets/growth-career.jpeg',
-                'storage/site-assets/growth-self.jpeg',
-                'storage/site-assets/career_hero.png',
+                'storage/site-assets/growth-career.webp',
+                'storage/site-assets/growth-self.webp',
+                'storage/site-assets/career_hero.webp',
             ];
         @endphp
         <div class="mt-16">
             <div class="flex items-center justify-between mb-6">
-                <h2 class="text-2xl sm:text-3xl font-black text-slate-900">
+                <h2 class="text-3xl sm:text-4xl font-extrabold font-black text-slate-900">
                     Lowongan <span class="text-[#b91c1c]">Lainnya</span>
                 </h2>
                 <a href="{{ route('career.index') }}"

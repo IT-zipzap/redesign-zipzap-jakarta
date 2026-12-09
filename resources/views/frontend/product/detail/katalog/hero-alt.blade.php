@@ -41,7 +41,7 @@
                     <!-- Right Stacked 2 Images -->
                     <div class="flex flex-col gap-4">
                         <div class="h-36 sm:h-44 rounded-2xl overflow-hidden shadow-lg border-4 border-white">
-                            <img src="{{ asset('storage/site-assets/folded-polo-stack.jpg') }}"
+                            <img src="{{ asset('storage/site-assets/folded-polo-stack.webp') }}"
                                  alt="Produk Polo & Seragam Zipzap"
                                  class="w-full h-full object-cover">
                         </div>

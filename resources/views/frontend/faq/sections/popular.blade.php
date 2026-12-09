@@ -7,9 +7,10 @@
                             <i class="fa-solid fa-bolt"></i>
                         </span>
                         <div>
-                            <h2 class="text-xl font-extrabold tracking-tight text-gray-900 sm:text-2xl">
+                            <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-gray-900">
                                 Pertanyaan <span class="text-brand-red">Populer</span>
                             </h2>
+                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
                             <p class="text-xs text-gray-500 sm:text-sm">Beberapa pertanyaan yang paling sering diajukan oleh pelanggan ZIPZAP.</p>
                         </div>
                     </div>

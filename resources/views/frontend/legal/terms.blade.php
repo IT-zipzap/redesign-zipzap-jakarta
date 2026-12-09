@@ -22,16 +22,16 @@
             
             <p>Harap baca Syarat dan Ketentuan ("Syarat", "Syarat dan Ketentuan") ini dengan saksama sebelum menggunakan situs web kami.</p>
             
-            <h2 class="text-2xl font-bold text-slate-900 mt-8 mb-4">Akses ke Layanan</h2>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-8 mb-4">Akses ke Layanan</h2>
             <p>Akses Anda ke dan penggunaan Layanan dikondisikan pada penerimaan dan kepatuhan Anda terhadap Syarat ini. Syarat ini berlaku untuk semua pengunjung, pengguna, dan orang lain yang mengakses atau menggunakan Layanan. Dengan mengakses atau menggunakan Layanan, Anda setuju untuk terikat oleh Syarat ini.</p>
             
-            <h2 class="text-2xl font-bold text-slate-900 mt-8 mb-4">Pemesanan dan Produksi</h2>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-8 mb-4">Pemesanan dan Produksi</h2>
             <p>Proses pemesanan, spesifikasi desain, dan estimasi waktu produksi (SLA) tunduk pada kesepakatan tertulis (PO) antara Anda dan tim layanan pelanggan/sales kami. Perubahan spesifikasi setelah produksi berjalan dapat mengakibatkan penyesuaian biaya dan waktu pengerjaan.</p>
 
-            <h2 class="text-2xl font-bold text-slate-900 mt-8 mb-4">Pembayaran</h2>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-8 mb-4">Pembayaran</h2>
             <p>Sistem pembayaran wajib dilakukan sesuai skema termin (DP dan Pelunasan) yang disepakati dan tercantum dalam faktur/invoice resmi dari Zipzap Corporation. Barang tidak akan dikirim sebelum pelunasan diselesaikan, kecuali ada kesepakatan khusus.</p>
 
-            <h2 class="text-2xl font-bold text-slate-900 mt-8 mb-4">Perubahan Kebijakan</h2>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-8 mb-4">Perubahan Kebijakan</h2>
             <p>Kami berhak, atas kebijakan kami sendiri, untuk mengubah atau mengganti Syarat ini kapan saja. Perubahan material akan diberitahukan dan berlaku sejak dipublikasikan di halaman ini.</p>
         </div>
     </div>

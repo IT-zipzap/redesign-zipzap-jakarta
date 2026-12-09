@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{{ $settings['seo_about_title'] ?? 'Produsen Kaos Custom Profesional & Berkualitas | ZIPZAP' }}</title>
-  <meta name="description" content="{{ $settings['seo_about_description'] ?? 'ZIPZAP adalah produsen kaos custom profesional untuk kebutuhan perusahaan, komunitas, dan brand dengan pengalaman lebih dari 18 tahun di industri garment.' }}" />
+  <title>{{ $settings['seo_about_title'] ?? 'Tentang Kami - Produsen Kaos & Polo Shirt Custom Profesional | ZIPZAP' }}</title>
+  <meta name="description" content="{{ $settings['seo_about_description'] ?? 'ZIPZAP Garment adalah produsen kaos custom dan polo shirt custom terpercaya sejak 2015 untuk kebutuhan perusahaan, instansi, dan komunitas dengan fasilitas produksi lengkap.' }}" />
   <link rel="icon" href="{{ asset('storage/logos/logo_ditabbrowser.webp') }}" type="image/png" />
 
   <!-- Tailwind CSS -->
@@ -222,12 +222,12 @@
 
   @include('frontend.sections.navbar', ['settings' => $settings ?? [], 'useOrderModal' => true, 'lightHero' => true])
   @include('frontend.about-us.partials.hero')
+  @include('frontend.about-us.partials.facilities')
+  @include('frontend.about-us.partials.product-focus')
   @include('frontend.about-us.partials.visi-misi')
   @include('frontend.about-us.partials.target-market')
   @include('frontend.about-us.partials.impact-values')
-  @include('frontend.about-us.partials.product-focus')
-  @include('frontend.about-us.partials.locations')
-  @include('frontend.sections.client-trust', ['variant' => 'about', 'clients' => $clients ?? []])
+  @include('frontend.home.partials.about-location')
   @include('frontend.about-us.partials.cta-banner')
 
   <!-- Corporate Footer (4 Columns) -->

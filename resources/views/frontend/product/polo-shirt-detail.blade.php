@@ -27,7 +27,7 @@
                 <!-- Left: Product Gallery -->
                 <div class="lg:col-span-5 space-y-4">
                     <div class="rounded-3xl overflow-hidden shadow-2xl border border-slate-100 bg-slate-50 aspect-square">
-                        <img src="{{ $product->image ? asset('storage/' . $product->image) : asset('storage/site-assets/polo1.jpg') }}" class="w-full h-full object-cover" id="mainImage" alt="{{ $product->title }}">
+                        <img src="{{ $product->image ? asset('storage/' . $product->image) : asset('storage/site-assets/polo1.webp') }}" class="w-full h-full object-cover" id="mainImage" alt="{{ $product->title }}">
                     </div>
                     @if($product->gallery)
                     <div class="grid grid-cols-4 gap-4">
@@ -96,17 +96,17 @@
             <div class="mt-24 border-t border-slate-100 pt-16">
                 <div class="flex justify-between items-end mb-12">
                     <div>
-                        <h2 class="text-2xl font-black text-slate-900 uppercase">Produk Serupa</h2>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold font-black text-slate-900 uppercase">Produk Serupa</h2>
                         <p class="text-slate-400 text-sm mt-1">Mungkin Anda juga membutuhkan produk ini</p>
                     </div>
                 </div>
                 <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
                     @php
                         $related = [
-                            ['title' => 'Kaos Combed 30s', 'img' => 'kaos1.jpg', 'price' => '55.000'],
-                            ['title' => 'Polo Dryfit Athletic', 'img' => 'polo2.jpg', 'price' => '80.000'],
-                            ['title' => 'Kemeja Drill Crew', 'img' => 'kemeja1.jpg', 'price' => '115.000'],
-                            ['title' => 'Kaos Polo Eksklusif', 'img' => 'polo3.jpg', 'price' => '85.000'],
+                            ['title' => 'Kaos Combed 30s', 'img' => 'kaos1.webp', 'price' => '55.000'],
+                            ['title' => 'Polo Dryfit Athletic', 'img' => 'polo2.webp', 'price' => '80.000'],
+                            ['title' => 'Kemeja Drill Crew', 'img' => 'kemeja1.webp', 'price' => '115.000'],
+                            ['title' => 'Kaos Polo Eksklusif', 'img' => 'polo3.webp', 'price' => '85.000'],
                         ];
                     @endphp
                     @foreach ($related as $prod)

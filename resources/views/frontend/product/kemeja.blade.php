@@ -339,17 +339,17 @@
                         <div class="absolute -top-10 -right-10 w-64 h-64 bg-red-100 rounded-full blur-3xl opacity-50 -z-10">
                         </div>
                         <div class="collage-img img-1">
-                            <img src="{{ asset('storage/site-assets/produk-kemeja1.jpeg') }}" class="w-full h-full object-cover"
+                            <img src="{{ asset('storage/site-assets/produk-kemeja1.webp') }}" class="w-full h-full object-cover"
                                 alt="Produksi Kemeja Seragam Zipzap">
                             <div class="img-overlay"></div>
                         </div>
                         <div class="collage-img img-2">
-                            <img src="{{ asset('storage/site-assets/produk-kemeja3.jpeg') }}" class="w-full h-full object-cover"
+                            <img src="{{ asset('storage/site-assets/produk-kemeja3.webp') }}" class="w-full h-full object-cover"
                                 alt="Kemeja Bahan Drill Berkualitas">
                             <div class="img-overlay"></div>
                         </div>
                         <div class="collage-img img-3">
-                            <img src="{{ asset('storage/site-assets/produk-kemeja2.jpeg') }}" class="w-full h-full object-cover"
+                            <img src="{{ asset('storage/site-assets/produk-kemeja2.webp') }}" class="w-full h-full object-cover"
                                 alt="Detail Jahitan Kemeja Rapi">
                             <div class="img-overlay"></div>
                         </div>
@@ -362,7 +362,7 @@
     <!-- Section 2: How Zipzap Supports Your Needs -->
     <section class="py-24 bg-slate-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-2xl sm:text-4xl font-black text-center mb-16 uppercase">
+            <h2 class="text-3xl sm:text-4xl font-extrabold font-black text-center mb-16 uppercase">
                 Bagaimana <span class="text-zipzap-red">Zipzap</span> Mendukung Kebutuhan Anda
             </h2>
 
@@ -370,7 +370,7 @@
                 <!-- Left Support -->
                 <div class="space-y-6">
                     <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
-                        <img src="{{ asset('storage/site-assets/blog-kapasitas-besar.jpeg') }}" class="w-full aspect-video object-cover"
+                        <img src="{{ asset('storage/site-assets/blog-kapasitas-besar.webp') }}" class="w-full aspect-video object-cover"
                             alt="Support Zipzap">
                     </div>
                     <div class="text-center md:text-left px-4">
@@ -387,7 +387,7 @@
                 <!-- Right Support -->
                 <div class="space-y-6">
                     <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
-                        <img src="{{ asset('storage/site-assets/blog-tepat-waktu.jpeg') }}" class="w-full aspect-video object-cover"
+                        <img src="{{ asset('storage/site-assets/blog-tepat-waktu.webp') }}" class="w-full aspect-video object-cover"
                             alt="Production Zipzap">
                     </div>
                     <div class="text-center md:text-left px-4">
@@ -410,7 +410,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-16">
                 <h1 class="text-base text-zipzap-red font-semibold tracking-wide uppercase">Galeri Produk</h1>
-                <h2 class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+                <h2 class="text-3xl sm:text-4xl font-extrabold mt-2 leading-8 tracking-tight text-slate-900">
                     Produk {{ $category->name }} Pilihan
                 </h2>
                 <div class="mt-4 max-w-2xl mx-auto">
@@ -452,7 +452,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="text-center max-w-3xl mx-auto mb-16">
                 <h1 class="text-base text-zipzap-red font-semibold tracking-wide uppercase">Pilihan Harga</h1>
-                <h2 class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+                <h2 class="text-3xl sm:text-4xl font-extrabold mt-2 leading-8 tracking-tight text-slate-900">
                     Daftar Harga Layanan Kami
                 </h2>
                 <div class="mt-4 max-w-2xl mx-auto">
@@ -469,15 +469,15 @@
     <section class="py-24 bg-white" x-data="{
         activePrinting: 0,
         printings: [
-            { id: 0, name: 'Bordir Komputer', img: 'sablon-bordir.jpeg', desc: 'Bordir Komputer menggunakan mesin Jepang, sehingga menghasilkan desain presisi, rapi, and benang yang kuat.' },
-            { id: 1, name: 'Sablon Rubber', img: 'sablon-rubber.jpeg', desc: 'Sablon Rubber merupakan teknik sablon manual dengan jenis tinta dari campuran air and karet. Sablon ini perawatannya mudah, bahkan kita bisa menyetrikanya langsung diatas permukaan sablon.' },
-            { id: 2, name: 'Sablon DTF', img: 'sablon-dtf.jpeg', desc: 'Sablon Direct to Fabric (DTF) merupakan teknik sablon yang mampu mencetak desain model foto and gradasi abstrak.' },
+            { id: 0, name: 'Bordir Komputer', img: 'sablon-bordir.webp', desc: 'Bordir Komputer menggunakan mesin Jepang, sehingga menghasilkan desain presisi, rapi, and benang yang kuat.' },
+            { id: 1, name: 'Sablon Rubber', img: 'sablon-rubber.webp', desc: 'Sablon Rubber merupakan teknik sablon manual dengan jenis tinta dari campuran air and karet. Sablon ini perawatannya mudah, bahkan kita bisa menyetrikanya langsung diatas permukaan sablon.' },
+            { id: 2, name: 'Sablon DTF', img: 'sablon-dtf.webp', desc: 'Sablon Direct to Fabric (DTF) merupakan teknik sablon yang mampu mencetak desain model foto and gradasi abstrak.' },
         ]
     }">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-16">
                 <h1 class="text-base text-zipzap-red font-semibold tracking-wide uppercase">Jenis Sablon</h1>
-                <h2 class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+                <h2 class="text-3xl sm:text-4xl font-extrabold mt-2 leading-8 tracking-tight text-slate-900">
                     Pilihan Sablon Terbaik
                 </h2>
                 <div class="mt-4 max-w-2xl mx-auto">

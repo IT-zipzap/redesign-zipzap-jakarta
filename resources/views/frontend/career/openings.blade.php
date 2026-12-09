@@ -1,19 +1,22 @@
 @php
     $fallbackImages = [
-        'career_hero.png',
+        'career_hero.webp',
         'career_culture.webp',
         'about-hero-team.webp',
         'target-market-team.webp',
-        'growth-self.jpeg',
+        'growth-self.webp',
     ];
 @endphp
 
 <section id="openings" class="bg-slate-50/70 py-16 sm:py-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center">
-            <p class="text-xs font-extrabold uppercase tracking-[0.2em] text-[#b91c1c]">PELUANG KARIR ZIPZAP</p>
-            <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight text-[#0a0a0a]">Temukan Lowongan Pekerjaan yang Sesuai dengan Potensimu</h2>
-            <div class="mx-auto mt-4 h-1 w-20 rounded-full bg-[#b91c1c]"></div>
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-lightRed border border-red-200/80 text-brand-red text-xs font-extrabold tracking-[0.16em] uppercase mb-3.5 shadow-xs">
+                <span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span>
+                PELUANG KARIR ZIPZAP
+            </span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#0a0a0a]">Temukan Lowongan Pekerjaan yang Sesuai dengan Potensimu</h2>
+            <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
             <p class="mx-auto mt-4 max-w-2xl text-sm sm:text-base leading-relaxed text-gray-600">
                 Jelajahi berbagai lowongan pekerjaan di ZIPZAP dan temukan posisi yang sesuai dengan keahlian, pengalaman, serta minat karirmu. Jadilah bagian dari tim yang terus berkembang.
             </p>

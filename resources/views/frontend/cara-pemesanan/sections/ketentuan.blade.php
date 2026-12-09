@@ -3,7 +3,7 @@
             <div class="overflow-hidden rounded-[2rem] border border-gray-200 bg-white shadow-card">
                 <div class="grid lg:grid-cols-[0.95fr_1.05fr]">
                     <div class="relative min-h-[320px] overflow-hidden bg-brand-dark">
-                        <img src="{{ asset('storage/site-assets/folded-polo-stack.jpg') }}"
+                        <img src="{{ asset('storage/site-assets/folded-polo-stack.webp') }}"
                             alt="Tumpukan polo shirt ZIPZAP merah, putih, dan hitam"
                             class="absolute inset-0 h-full w-full object-cover opacity-80"
                             loading="lazy" decoding="async">
@@ -14,7 +14,8 @@
                                     <span class="h-1.5 w-1.5 rounded-full bg-white"></span>
                                     KETENTUAN PEMESANAN
                                 </span>
-                                <h2 class="mt-4 text-2xl font-extrabold tracking-tight text-white sm:text-3xl">Ringkasan Ketentuan</h2>
+                                <h2 class="text-3xl sm:text-4xl font-extrabold mt-4 tracking-tight text-white">Ringkasan Ketentuan</h2>
+                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
                                 <p class="mt-3 max-w-md text-sm leading-relaxed text-red-50">
                                     Ketentuan ini bertujuan untuk memastikan proses pemesanan di ZIPZAP Garment berjalan lancar, aman, dan sesuai kesepakatan.
                                 </p>

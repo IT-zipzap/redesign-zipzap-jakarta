@@ -4,12 +4,13 @@
       
       <!-- Testimoni Klien -->
       <div class="text-center max-w-2xl mx-auto mb-12">
-        <span class="inline-block text-xs font-extrabold tracking-[0.18em] text-brand-red uppercase mb-2">
-          KATA MEREKA TENTANG KAMI
+        <span class="inline-flex items-center gap-2 text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.16em] text-brand-red bg-red-100/70 border border-red-200/60 px-4 py-1.5 rounded-full shadow-xs mb-3.5">
+          <span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span> KATA MEREKA TENTANG KAMI
         </span>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark">
           Dipercaya Berbagai Perusahaan untuk <span class="text-brand-red">Kebutuhan Konveksi</span>
         </h2>
+        <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
       </div>
 
       <div class="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-4 -mx-4 px-4 md:mx-0 md:px-0 md:pb-0 md:grid md:grid-cols-3 md:gap-6 md:overflow-visible mb-16 [&>*]:w-[85vw] [&>*]:max-w-[340px] [&>*]:shrink-0 [&>*]:snap-center md:[&>*]:w-auto md:[&>*]:max-w-none">
@@ -96,7 +97,7 @@
       </div>
 
       <!-- CTA Banner & Form Konsultasi & Mockup Desain Gratis (Latar Merah Logo & Maroon Blend) -->
-      <div id="konsultasi" class="relative rounded-3xl overflow-hidden section-brand-blend text-white p-5 sm:p-7 lg:p-8 shadow-2xl border border-white/15">
+      <div id="konsultasi" class="relative rounded-3xl overflow-hidden section-brand-blend text-white p-5 sm:p-7 lg:p-8 shadow-2xl border border-white/15" style="background: linear-gradient(135deg, #c8102e 0%, #b91c1c 55%, #7f1d1d 100%);">
         <!-- Aksen Dekoratif Halus -->
         <div class="pointer-events-none absolute inset-0 opacity-15" style="background-image: radial-gradient(rgba(255,255,255,0.45) 1px, transparent 1px); background-size: 20px 20px;"></div>
         <div class="pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full bg-brand-red/35 blur-3xl"></div>
@@ -179,11 +180,10 @@
                       <div class="relative">
                         <select id="consult-product" name="product" required class="w-full appearance-none rounded-xl border border-gray-200 bg-slate-50 pl-3 pr-8 py-2 text-xs sm:text-sm text-brand-dark focus:bg-white focus:border-brand-red focus:ring-2 focus:ring-brand-red/15 focus:outline-none transition-all">
                           <option value="" selected disabled>Pilih Produk</option>
-                          <option value="Polo Shirt (Lacoste CVC / Pique)">Polo Shirt (Lacoste CVC / Pique)</option>
-                          <option value="Kaos Custom / Event & Gathering">Kaos Custom / Event &amp; Gathering</option>
-                          <option value="Seragam Kerja / Kemeja PDH">Seragam Kerja / Kemeja PDH</option>
-                          <option value="Kaos Merchandise & Promosi">Kaos Merchandise &amp; Promosi</option>
-                          <option value="Konsultasi & Mockup Desain Lainnya">Konsultasi &amp; Mockup Lainnya</option>
+                          <option value="Kaos">Kaos</option>
+                          <option value="Poloshirt">Poloshirt</option>
+                          <option value="Kemeja">Kemeja</option>
+                          <option value="Produk Lainnya">Produk Lainnya</option>
                         </select>
                         <i class="fa-solid fa-chevron-down pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-[10px] text-gray-400"></i>
                       </div>

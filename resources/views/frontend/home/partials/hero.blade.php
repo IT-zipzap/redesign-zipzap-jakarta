@@ -48,7 +48,8 @@
 
         <!-- Tengah: Label, Judul Utama, Deskripsi, 2 Tombol CTA, & Deretan Logo Klien -->
         <div class="lg:col-span-6 text-center px-1 sm:px-4">
-          <span class="inline-block text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.22em] text-[#b91c1c] mb-3.5">
+          <span class="inline-flex items-center gap-2 rounded-full border border-red-200/80 bg-brand-lightRed px-4 py-1.5 text-xs font-extrabold uppercase tracking-[0.16em] text-brand-red shadow-xs mb-4">
+            <span class="h-1.5 w-1.5 rounded-full bg-brand-red"></span>
             JASA KONVEKSI &amp; GARMENT
           </span>
 
@@ -66,63 +67,63 @@
           @endphp
 
           <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0a0a0a] leading-[1.12] tracking-tight">
-            {!! $heroTitle !!}
+            Konveksi Seragam <span class="text-brand-red" style="color: #b91c1c;">Kaos dan Polo Shirt</span> untuk Perusahaan
           </h1>
           <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
 
           <p class="mt-4 sm:mt-5 text-sm sm:text-base text-gray-600 leading-relaxed max-w-xl mx-auto">
-            {{ $settings['hero_subtitle'] ?? 'Solusi produksi kaos, polo shirt, dan seragam perusahaan dengan kualitas terstandar dan kapasitas produksi terpercaya.' }}
+            Solusi kaos dan polo shirt custom untuk perusahaan, instansi, dan event dengan kapasitas produksi hingga 1.000 pcs per hari, kualitas terjamin, dan pengiriman tepat waktu.
           </p>
 
-          <!-- Highlight Badges: Quality First & Fast Production -->
+          <!-- Highlight Badges: Garansi Produksi & Garansi Tepat Waktu -->
           <div class="mt-5 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm font-semibold text-[#0a0a0a]">
             <span class="inline-flex items-center gap-1.5">
               <i class="fa-solid fa-shield-halved text-brand-red" style="color: #b91c1c;"></i>
-              Quality First
+              Garansi Produksi
             </span>
             <span class="inline-flex items-center gap-1.5">
-              <i class="fa-solid fa-bolt text-brand-red" style="color: #b91c1c;"></i>
-              Fast Production
+              <i class="fa-solid fa-clock text-brand-red" style="color: #b91c1c;"></i>
+              Garansi Tepat Waktu
             </span>
           </div>
 
-          <!-- 3 Kartu Statistik (Menggantikan Tombol CTA) -->
+          <!-- 3 Kartu Statistik -->
           <div id="hero-stats" class="mt-5 grid grid-cols-3 gap-2 sm:gap-3 w-full max-w-2xl mx-auto">
 
-            <!-- Stat 1: 9.521+ Perusahaan -->
+            <!-- Stat 1: 3.000+ Mitra Perusahaan -->
             <div class="bg-white/95 backdrop-blur-md rounded-xl px-2 py-2.5 sm:px-3.5 sm:py-2.5 shadow-lg border border-gray-200/80 border-b-[3px] border-b-brand-red flex flex-col sm:flex-row items-center text-center sm:text-left gap-1.5 sm:gap-2.5 transition-transform hover:-translate-y-0.5 min-h-[60px]">
               <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-brand-lightRed text-brand-red flex items-center justify-center shrink-0">
                 <i class="fa-solid fa-building text-xs text-brand-red"></i>
               </div>
               <div class="min-w-0 flex-1">
                 <div class="text-xs sm:text-base lg:text-lg font-extrabold text-brand-dark leading-none tracking-tight whitespace-nowrap">
-                  <span class="stat-counter" data-target="9521" data-suffix="+">0</span>
+                  <span class="stat-counter" data-target="3000" data-suffix="+">0</span>
                 </div>
-                <div class="text-[10px] sm:text-[11px] font-bold text-gray-500 mt-1 leading-tight">Perusahaan</div>
+                <div class="text-[10px] sm:text-[11px] font-bold text-gray-500 mt-1 leading-tight">Mitra Perusahaan</div>
               </div>
             </div>
 
-            <!-- Stat 2: 2.932.173+ Seragam -->
+            <!-- Stat 2: 300.000+ Seragam Diproduksi -->
             <div class="bg-white/95 backdrop-blur-md rounded-xl px-2 py-2.5 sm:px-3.5 sm:py-2.5 shadow-lg border border-gray-200/80 border-b-[3px] border-b-brand-red flex flex-col sm:flex-row items-center text-center sm:text-left gap-1.5 sm:gap-2.5 transition-transform hover:-translate-y-0.5 min-h-[60px]">
               <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-brand-lightRed text-brand-red flex items-center justify-center shrink-0">
                 <i class="fa-solid fa-shirt text-xs text-brand-red"></i>
               </div>
               <div class="min-w-0 flex-1">
                 <div class="text-xs sm:text-base lg:text-lg font-extrabold text-brand-dark leading-none tracking-tight whitespace-nowrap">
-                  <span class="stat-counter" data-target="2932173" data-suffix="+">0</span>
+                  <span class="stat-counter" data-target="300000" data-suffix="+">0</span>
                 </div>
-                <div class="text-[10px] sm:text-[11px] font-bold text-gray-500 mt-1 leading-tight">Seragam</div>
+                <div class="text-[10px] sm:text-[11px] font-bold text-gray-500 mt-1 leading-tight">Seragam Diproduksi</div>
               </div>
             </div>
 
-            <!-- Stat 3: 18+ Tahun Pengalaman -->
+            <!-- Stat 3: 10+ Tahun Pengalaman -->
             <div class="bg-white/95 backdrop-blur-md rounded-xl px-2 py-2.5 sm:px-3.5 sm:py-2.5 shadow-lg border border-gray-200/80 border-b-[3px] border-b-brand-red flex flex-col sm:flex-row items-center text-center sm:text-left gap-1.5 sm:gap-2.5 transition-transform hover:-translate-y-0.5 min-h-[60px]">
               <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-brand-lightRed text-brand-red flex items-center justify-center shrink-0">
                 <i class="fa-solid fa-award text-xs text-brand-red"></i>
               </div>
               <div class="min-w-0 flex-1">
                 <div class="text-xs sm:text-base lg:text-lg font-extrabold text-brand-dark leading-none tracking-tight whitespace-nowrap">
-                  <span class="stat-counter" data-target="18" data-suffix="+">0</span>
+                  <span class="stat-counter" data-target="10" data-suffix="+">0</span>
                 </div>
                 <div class="text-[10px] sm:text-[11px] font-bold text-gray-500 mt-1 leading-tight">Tahun Pengalaman</div>
               </div>

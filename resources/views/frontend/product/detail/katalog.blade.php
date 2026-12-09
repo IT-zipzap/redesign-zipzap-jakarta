@@ -13,4 +13,5 @@
         @include('frontend.product.detail.katalog.hero')
     @endif
     @include('frontend.product.detail.katalog.grid-produk', ['products' => $products, 'categories' => $categories])
+    @include('frontend.about-us.partials.cta-banner')
 @endsection

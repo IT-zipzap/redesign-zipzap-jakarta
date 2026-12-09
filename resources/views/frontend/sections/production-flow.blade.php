@@ -1,3 +1,12 @@
+@php
+    $steps = [
+        ['num' => '01', 'icon' => 'fa-comments', 'title' => 'Konsultasi', 'desc' => 'Diskusikan kebutuhan model, bahan, jumlah, serta estimasi waktu dan harga bersama tim ZIPZAP.', 'output' => 'Rekomendasi & Penawaran', 'highlight' => false],
+        ['num' => '02', 'icon' => 'fa-file-circle-check', 'title' => 'Pembayaran dan Approval', 'desc' => 'Pembayaran DP dan persetujuan mockup/sampel desain sebelum produksi massal dimulai.', 'output' => 'Desain & DP Disetujui', 'highlight' => false],
+        ['num' => '03', 'icon' => 'fa-gears', 'title' => 'Produksi dan QC', 'desc' => 'Proses produksi terstandar dengan pemeriksaan Quality Control berlapis di setiap tahap.', 'output' => 'Lolos Standar QC', 'highlight' => false],
+        ['num' => '04', 'icon' => 'fa-money-check-dollar', 'title' => 'Pelunasan', 'desc' => 'Konfirmasi hasil produksi yang telah lolos QC dan pelunasan sisa pembayaran.', 'output' => 'Pembayaran Lunas', 'highlight' => false],
+        ['num' => '05', 'icon' => 'fa-truck-fast', 'title' => 'Pengiriman', 'desc' => 'Pengemasan rapi dan pengiriman aman tepat waktu ke seluruh Indonesia.', 'output' => 'Pesanan Diterima', 'highlight' => true],
+    ];
+@endphp
     <!-- ========================================================
          SECTION: ALUR PRODUKSI TERSTRUKTUR (SHARED)
          ======================================================== -->
@@ -12,7 +21,7 @@
                     <span class="w-1.5 h-1.5 rounded-full bg-brand-red animate-pulse"></span>
                     ALUR PRODUKSI TERSTRUKTUR
                 </span>
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight leading-tight">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight leading-tight">
                     @if(!empty($flowHeading))
                         {{ $flowHeading }}
                     @else

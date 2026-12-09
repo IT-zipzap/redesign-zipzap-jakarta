@@ -7,12 +7,13 @@
         <div class="pointer-events-none absolute top-1/2 left-1/3 -translate-y-1/2 w-72 h-72 rounded-full bg-brand-red/25 blur-3xl"></div>
         <div class="relative z-10">
       <div class="text-center max-w-2xl mx-auto">
-        <span class="inline-flex items-center px-4 py-1.5 rounded-full bg-white text-[#EB1B21] text-xs font-extrabold tracking-[0.16em] uppercase mb-3 shadow-xs">
-          PROSES KERJA TRANSPARAN
+        <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white text-[#EB1B21] text-xs font-extrabold tracking-[0.16em] uppercase mb-3.5 shadow-xs">
+          <span class="w-1.5 h-1.5 rounded-full bg-[#EB1B21]"></span> PROSES KERJA TRANSPARAN
         </span>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-white">
           4 Langkah Mudah <span class="inline-block bg-[#5C0609]/80 border border-white/20 text-white px-3 py-0.5 rounded-xl shadow-sm">Memulai Produksi di Konveksi ZIPZAP</span>
         </h2>
+        <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-white/80 to-transparent rounded-full mt-4"></div>
       </div>
 
       <div class="mt-12 flex overflow-x-auto snap-x snap-mandatory gap-4 pb-4 -mx-4 px-4 sm:mx-0 sm:px-0 sm:pb-0 sm:grid sm:grid-cols-2 lg:grid-cols-4 sm:gap-6 sm:overflow-visible relative [&>*]:w-[80vw] [&>*]:max-w-[300px] [&>*]:shrink-0 [&>*]:snap-center sm:[&>*]:w-auto sm:[&>*]:max-w-none">

@@ -24,6 +24,7 @@
         <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight leading-tight">
           Siapa yang <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-red-100 to-rose-200">Kami Layani?</span>
         </h2>
+        <div class="w-24 h-1.5 bg-gradient-to-r from-white/80 via-white/40 to-transparent rounded-full mt-4"></div>
         <p class="mt-2 text-xs sm:text-sm text-red-100/90 leading-relaxed max-w-xl">
           ZIPZAP melayani berbagai kebutuhan produksi kaos custom dan garment untuk perusahaan, instansi, komunitas, hingga penyelenggara acara.
         </p>
@@ -128,7 +129,7 @@
                   <h3 class="tm-card-title text-base sm:text-lg font-extrabold leading-tight text-gray-900 group-hover:text-brand-red transition-colors">
                   Instansi Pemerintah &amp; Swasta
                 </h3>
-                <div class="tm-card-divider w-7 h-1 bg-brand-red rounded-full my-3 transition-colors"></div>
+                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
                 <p class="tm-card-desc text-xs sm:text-[13px] leading-relaxed text-gray-600 font-normal text-justify hyphens-auto">
                     Pengadaan pakaian dinas, kementerian, dinas daerah, BUMN, maupun institusi pendidikan berskala besar.
                   </p>
@@ -146,7 +147,7 @@
                   <h3 class="tm-card-title text-base sm:text-lg font-extrabold leading-tight text-gray-900 group-hover:text-brand-red transition-colors">
                   Event Organizer
                 </h3>
-                <div class="tm-card-divider w-7 h-1 bg-brand-red rounded-full my-3 transition-colors"></div>
+                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
                 <p class="tm-card-desc text-xs sm:text-[13px] leading-relaxed text-gray-600 font-normal text-justify hyphens-auto">
                     Kaos panitia, crew lapangan, festival konser, gathering akbar, hingga official merchandise acara berkapasitas ribuan pcs.
                   </p>
@@ -164,7 +165,7 @@
                   <h3 class="tm-card-title text-base sm:text-lg font-extrabold leading-tight text-gray-900 group-hover:text-brand-red transition-colors">
                   Yayasan &amp; Komunitas
                 </h3>
-                <div class="tm-card-divider w-7 h-1 bg-brand-red rounded-full my-3 transition-colors"></div>
+                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
                 <p class="tm-card-desc text-xs sm:text-[13px] leading-relaxed text-gray-600 font-normal text-justify hyphens-auto">
                     Dresscode family gathering, bakti sosial, paguyuban alumni, klub hobi, dan organisasi nirlaba nasional.
                   </p>
@@ -182,7 +183,7 @@
                   <h3 class="tm-card-title text-base sm:text-lg font-extrabold leading-tight text-gray-900 group-hover:text-brand-red transition-colors">
                   Agency &amp; Vendor
                 </h3>
-                <div class="tm-card-divider w-7 h-1 bg-brand-red rounded-full my-3 transition-colors"></div>
+                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
                 <p class="tm-card-desc text-xs sm:text-[13px] leading-relaxed text-gray-600 font-normal text-justify hyphens-auto">
                     Mitra produksi white-label terpercaya dengan kapasitas masal, pengerjaan cepat, dan jaminan kerahasiaan klien agensi Anda.
                   </p>

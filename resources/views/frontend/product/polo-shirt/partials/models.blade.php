@@ -9,7 +9,7 @@
                 'tag' => 'Best Seller',
                 'tag_dark' => false,
                 'spec' => 'Placket 2–3 Kancing',
-                'image' => asset('storage/site-assets/model-polo-klasik.jpg'),
+                'image' => asset('storage/site-assets/model-polo-klasik.webp'),
                 'desc' => 'Untuk acara semi-formal & promosi, placket standar 2–3 kancing, rib kerah warna senada.',
                 'wa_text' => 'Halo PT ZIPZAP GARMENT, saya tertarik memesan Polo Klasik.',
             ],
@@ -19,7 +19,7 @@
                 'tag' => 'Two-Tone Cut',
                 'tag_dark' => true,
                 'spec' => 'Potongan Serong',
-                'image' => asset('storage/site-assets/model-polo-raglan.jpg'),
+                'image' => asset('storage/site-assets/model-polo-raglan.webp'),
                 'desc' => 'Potongan serong dari kerah ke ketiak, variasi dua warna aktif berkesan dinamis & modern.',
                 'wa_text' => 'Halo PT ZIPZAP GARMENT, saya tertarik memesan Polo Raglan.',
             ],
@@ -29,7 +29,7 @@
                 'tag' => 'Custom Warna',
                 'tag_dark' => false,
                 'spec' => '2–3 Warna Identitas',
-                'image' => asset('storage/site-assets/model-polo-kombinasi.jpg'),
+                'image' => asset('storage/site-assets/model-polo-kombinasi.webp'),
                 'desc' => 'Perpaduan 2–3 warna custom, list kancing senada, aksen modern untuk identitas perusahaan.',
                 'wa_text' => 'Halo PT ZIPZAP GARMENT, saya tertarik memesan Polo Kombinasi.',
             ],
@@ -39,7 +39,7 @@
                 'tag' => 'Active Wear',
                 'tag_dark' => true,
                 'spec' => 'Panel Samping Atletis',
-                'image' => asset('storage/site-assets/model-polo-sport.jpg'),
+                'image' => asset('storage/site-assets/model-polo-sport.webp'),
                 'desc' => 'Desain sporty dengan aksen panel samping, bahan dryfit/lacoste sport adem & elastis.',
                 'wa_text' => 'Halo PT ZIPZAP GARMENT, saya tertarik memesan Polo Sport.',
             ],
@@ -49,7 +49,7 @@
                 'tag' => 'Full Sleeve',
                 'tag_dark' => false,
                 'spec' => 'Manset Rib Rapi',
-                'image' => asset('storage/site-assets/model-polo-panjang.jpg'),
+                'image' => asset('storage/site-assets/model-polo-panjang.webp'),
                 'desc' => 'Polo shirt lengan panjang premium, proteksi cuaca, cocok untuk lapangan & seragam hijabi.',
                 'wa_text' => 'Halo PT ZIPZAP GARMENT, saya tertarik memesan Polo Lengan Panjang.',
             ],
@@ -67,7 +67,7 @@
                     <span class="w-1.5 h-1.5 rounded-full bg-brand-red animate-pulse"></span>
                     KATALOG MODEL
                 </span>
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight leading-tight">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight leading-tight">
                     Berbagai Model Kaos Polo Custom <span class="text-brand-red">Sesuai Kebutuhan</span>
                 </h2>
                 <div class="mt-4 h-1.5 w-24 bg-gradient-to-r from-transparent via-brand-red to-transparent mx-auto rounded-full"></div>

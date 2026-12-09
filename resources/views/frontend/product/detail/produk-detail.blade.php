@@ -77,43 +77,34 @@
                     <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                         <div class="rounded-xl border border-gray-200 bg-gray-50/60 p-4">
                             <span class="flex items-center gap-2 text-[10px] font-extrabold uppercase tracking-wider text-gray-500">
-                                <i class="fa-solid fa-shirt text-[#b91c1c]"></i> Spesifikasi Bahan
+                                <i class="fa-solid fa-shirt text-[#b91c1c]"></i> Jenis Bahan
                             </span>
                             <p class="mt-2 text-xs sm:text-sm font-semibold text-[#0a0a0a] leading-relaxed">{{ $product['bahan'] }}</p>
                         </div>
                         <div class="rounded-xl border border-gray-200 bg-gray-50/60 p-4">
                             <span class="flex items-center gap-2 text-[10px] font-extrabold uppercase tracking-wider text-gray-500">
-                                <i class="fa-solid fa-palette text-[#b91c1c]"></i> Aplikasi Sablon / Bordir
+                                <i class="fa-solid fa-palette text-[#b91c1c]"></i> Jenis Printing / Sablon
                             </span>
                             <p class="mt-2 text-xs sm:text-sm font-semibold text-[#0a0a0a] leading-relaxed">{{ $product['sablon'] }}</p>
                         </div>
                         <div class="rounded-xl border border-gray-200 bg-gray-50/60 p-4">
                             <span class="flex items-center gap-2 text-[10px] font-extrabold uppercase tracking-wider text-gray-500">
-                                <i class="fa-solid fa-scissors text-[#b91c1c]"></i> Detail Jahitan
+                                <i class="fa-solid fa-droplet text-[#b91c1c]"></i> Warna
                             </span>
-                            <p class="mt-2 text-xs sm:text-sm font-semibold text-[#0a0a0a] leading-relaxed">{{ $product['jahitan'] }}</p>
+                            <p class="mt-2 text-xs sm:text-sm font-semibold text-[#0a0a0a] leading-relaxed">{{ $product['warna'] ?? 'Custom Sesuai Identitas Brand' }}</p>
                         </div>
                         <div class="rounded-xl border border-gray-200 bg-gray-50/60 p-4">
                             <span class="flex items-center gap-2 text-[10px] font-extrabold uppercase tracking-wider text-gray-500">
-                                <i class="fa-solid fa-ruler-combined text-[#b91c1c]"></i> Opsi Ukuran
+                                <i class="fa-solid fa-building text-[#b91c1c]"></i> Nama Klien
                             </span>
-                            <div class="mt-2 flex flex-wrap gap-1.5">
-                                @foreach ($product['ukuran'] as $size)
-                                    <span class="text-[11px] font-bold text-[#0a0a0a] bg-white border border-gray-200 px-2.5 py-1 rounded-lg">{{ $size }}</span>
-                                @endforeach
-                            </div>
-                            <a href="{{ $sizeChartUrl }}" class="mt-2.5 inline-flex items-center gap-1.5 text-[11px] font-bold text-[#b91c1c] hover:text-[#0a0a0a] transition-colors">
-                                <i class="fa-solid fa-ruler-combined"></i>
-                                Panduan Ukuran
-                                <i class="fa-solid fa-arrow-right text-[9px]"></i>
-                            </a>
+                            <p class="mt-2 text-xs sm:text-sm font-semibold text-[#0a0a0a] leading-relaxed">{{ $product['klien'] ?? 'Perusahaan & Instansi' }}</p>
                         </div>
                     </div>
 
                     <div class="mt-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 rounded-xl border border-red-100 bg-red-50/60 p-4">
                         <div>
-                            <p class="text-[10px] font-extrabold uppercase tracking-wider text-brand-red">Mulai dari</p>
-                            <p class="text-sm font-bold text-brand-dark">{{ $product['min_order'] }} • harga menyesuaikan spesifikasi</p>
+                            <p class="text-[10px] font-extrabold uppercase tracking-wider text-brand-red">Estimasi Pemesanan</p>
+                            <p class="text-sm font-bold text-brand-dark">Minimal {{ $product['min_order'] }} • Gratis konsultasi desain &amp; bahan</p>
                         </div>
                         <a href="https://wa.me/{{ $waNumber }}?text={{ urlencode($waText) }}"
                             target="_blank" rel="noopener noreferrer"
@@ -128,7 +119,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
             <div class="border-t border-gray-200 pt-8">
                 <div class="flex items-center justify-between gap-4">
-                    <h2 class="text-xl sm:text-2xl font-extrabold text-[#0a0a0a] tracking-tight">Produk Lainnya</h2>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0a0a0a] tracking-tight">Produk Lainnya</h2>
                     <a href="{{ route('katalog.index') }}" class="inline-flex items-center gap-1.5 text-sm font-bold text-[#b91c1c] hover:text-[#0a0a0a] transition-colors">
                         Lihat Semua <i class="fa-solid fa-arrow-right text-xs"></i>
                     </a>
@@ -157,4 +148,6 @@
             </div>
         </div>
     </div>
+
+    @include('frontend.about-us.partials.cta-banner')
 @endsection

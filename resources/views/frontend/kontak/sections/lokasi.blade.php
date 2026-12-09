@@ -8,6 +8,7 @@
                 <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight leading-tight">
                     Office, Production Center &amp; <span class="text-brand-red">Store Jakarta</span>
                 </h2>
+                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
                 <p class="mt-4 text-sm sm:text-base text-gray-600 leading-relaxed">
                     Anda dapat mengunjungi office representatif, melihat proses produksi, atau datang langsung ke store Jakarta.
                 </p>

@@ -12,7 +12,8 @@
                     <div class="flex items-center gap-6">
                         <div class="hidden w-28 shrink-0 sm:block lg:w-32" aria-hidden="true"></div>
                         <div class="max-w-xl">
-                        <h2 class="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">Masih Ragu Menentukan Ukuran?</h2>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">Masih Ragu Menentukan Ukuran?</h2>
+                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
                         <p class="mt-2 text-sm leading-relaxed text-red-50">
                             Tim ZIPZAP siap membantu rekomendasi ukuran sesuai kebutuhan tim Anda.
                         </p>

@@ -54,9 +54,10 @@
                     <span class="w-1.5 h-1.5 rounded-full bg-brand-red animate-pulse"></span>
                     GALERI KLIEN
                 </span>
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-neutral-900 tracking-tight">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-neutral-900 tracking-tight">
                     Dokumentasi Hasil Produksi <span class="text-brand-red">Kaos Custom ZIPZAP</span>
                 </h2>
+                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
                 <p class="mt-3.5 text-sm sm:text-base text-gray-600 leading-relaxed max-w-2xl mx-auto">
                     Lihat berbagai hasil produksi kaos custom ZIPZAP untuk kebutuhan perusahaan, komunitas, dan berbagai kegiatan event.
                 </p>

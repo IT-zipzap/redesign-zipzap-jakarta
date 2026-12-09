@@ -79,9 +79,13 @@
 
     @include('frontend.kontak.sections.info-cards')
 
-    @include('frontend.kontak.sections.form-konsultasi')
+    @include('frontend.home.partials.testimonials-consultation')
 
     @include('frontend.kontak.sections.lokasi')
 
     @include('frontend.kontak.sections.kunjungan')
 @endsection
+
+@push('js')
+    @include('frontend.home.partials.scripts')
+@endpush

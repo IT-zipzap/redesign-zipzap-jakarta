@@ -7,14 +7,15 @@
         <div class="absolute left-1/3 -bottom-20 w-56 h-56 rounded-full bg-[#5C0609]/60 pointer-events-none"></div>
 
         <div class="relative z-10 text-center lg:text-left max-w-2xl">
-          <span class="inline-block px-3.5 py-1 rounded-full bg-white/15 text-white text-xs font-extrabold tracking-widest uppercase mb-3">
-            SIAP BERKOLABORASI
+          <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 border border-white/20 text-white text-xs font-extrabold tracking-widest uppercase mb-3.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-white"></span> SIAP BERKOLABORASI
           </span>
-          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold leading-tight">
-            Wujudkan Kaos Custom Berkualitas Bersama ZIPZAP
+          <h2 class="text-3xl sm:text-4xl font-extrabold leading-tight">
+            Siap Produksi Bersama Kami?
           </h2>
+          <div class="w-24 h-1.5 bg-gradient-to-r from-white/80 via-white/40 to-transparent rounded-full mx-auto lg:mx-0 mt-4"></div>
           <p class="mt-3 text-sm sm:text-base text-red-100 leading-relaxed text-justify hyphens-auto">
-            Punya kebutuhan produksi kaos custom untuk perusahaan atau brand Anda? Konsultasikan kebutuhan Anda bersama tim ZIPZAP.
+            Punya kebutuhan produksi kaos custom dan polo shirt untuk perusahaan, instansi, atau brand Anda? Konsultasikan kebutuhan Anda bersama tim ZIPZAP.
           </p>
         </div>
 

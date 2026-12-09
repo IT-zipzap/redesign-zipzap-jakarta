@@ -5,7 +5,7 @@
 @section('canonical', $blog->canonical_url ?? url()->current())
 
 @section('meta_description', $blog->meta_description ?? ($blog->excerpt ?? Str::limit(strip_tags($blog->content), 160)))
-@section('og_image', $blog->image ? asset('storage/' . $blog->image) : asset('storage/site-assets/kemeja3.jpg'))
+@section('og_image', $blog->image ? asset('storage/' . $blog->image) : asset('storage/site-assets/kemeja3.webp'))
 
 @push('meta')
     @if ($blog->meta_keywords)
@@ -45,7 +45,7 @@
                     '@type' => 'BlogPosting',
                     '@id' => $currentUrl . '#article',
                     'headline' => strip_tags($blog->title ?? 'Judul Artikel'),
-                    'image' => $blog->image ? asset('storage/' . $blog->image) : asset('storage/site-assets/kemeja3.jpg'),
+                    'image' => $blog->image ? asset('storage/' . $blog->image) : asset('storage/site-assets/kemeja3.webp'),
                     'datePublished' => $blog->published_at ? $blog->published_at->toIso8601String() : now()->toIso8601String(),
                     'dateModified' => isset($blog->updated_at) ? $blog->updated_at->toIso8601String() : now()->toIso8601String(),
                     'author' => [
@@ -289,7 +289,7 @@
                 <div class="lg:col-span-6 relative mt-10 lg:mt-0">
                     <div
                         class="relative z-20 rounded-[2.5rem] xl:rounded-[3rem] overflow-hidden shadow-2xl border-[6px] xl:border-8 border-white bg-white w-full aspect-[4/3] lg:aspect-auto lg:h-[450px] transform lg:rotate-2 hover:rotate-0 transition-all duration-700 ease-in-out group">
-                        <img src="{{ $blog->image ? asset('storage/' . $blog->image) : asset('storage/site-assets/kemeja3.jpg') }}"
+                        <img src="{{ $blog->image ? asset('storage/' . $blog->image) : asset('storage/site-assets/kemeja3.webp') }}"
                             alt="{{ $blog->title }}"
                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000">
                         <div
@@ -446,7 +446,7 @@
                                     <a href="{{ route('blog.detail', $r_p->slug) }}"
                                         class="flex gap-4 group cursor-pointer text-left">
                                         <div class="w-20 h-20 rounded-2xl overflow-hidden shrink-0">
-                                            <img src="{{ $r_p->image ? asset('storage/' . $r_p->image) : asset('storage/site-assets/kaos1.png') }}"
+                                            <img src="{{ $r_p->image ? asset('storage/' . $r_p->image) : asset('storage/site-assets/kaos1.webp') }}"
                                                 class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                                         </div>
                                         <div>
@@ -475,7 +475,7 @@
                                     <a href="{{ route('blog.detail', $l_p->slug) }}"
                                         class="flex gap-4 group cursor-pointer text-left">
                                         <div class="w-20 h-20 rounded-2xl overflow-hidden shrink-0">
-                                            <img src="{{ $l_p->image ? asset('storage/' . $l_p->image) : asset('storage/site-assets/kaos1.png') }}"
+                                            <img src="{{ $l_p->image ? asset('storage/' . $l_p->image) : asset('storage/site-assets/kaos1.webp') }}"
                                                 class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                                         </div>
                                         <div>

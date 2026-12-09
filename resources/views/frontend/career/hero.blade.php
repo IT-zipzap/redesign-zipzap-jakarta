@@ -7,18 +7,14 @@
             <div class="flex flex-col">
 
                 {{-- Badge --}}
-                <span class="inline-flex items-center gap-2 self-start rounded-full bg-emerald-50 border border-emerald-200 px-4 py-1.5 text-[11px] sm:text-xs font-extrabold uppercase tracking-wider text-emerald-700">
-                    <span class="relative flex h-2 w-2">
-                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                        <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
-                    </span>
+                <span class="inline-flex items-center gap-2 self-start rounded-full bg-brand-lightRed border border-red-200/80 px-4 py-1.5 text-xs font-extrabold uppercase tracking-[0.16em] text-brand-red shadow-xs">
+                    <span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span>
                     PELUANG KARIR ZIPZAP
                 </span>
 
                 {{-- Headline --}}
                 <h1 class="mt-5 text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.12] tracking-tight text-[#0a0a0a]">
-                    Lowongan Pekerjaan di ZIPZAP<br>
-                    untuk <span class="text-[#b91c1c] italic">Berkembang dan Berinovasi</span>
+                    Lowongan Pekerjaan di ZIPZAP untuk <span class="text-[#b91c1c]">Berkembang dan Berinovasi</span>
                 </h1>
 
                 {{-- Sub --}}
@@ -33,7 +29,7 @@
                         Lihat Lowongan
                         
                     </a>
-                    <a href="https://www.tiktok.com/@zipzapcloth" target="_blank" rel="noopener noreferrer"
+                    <a href="https://www.youtube.com/watch?v=WuunJGiQucE&t=20s" target="_blank" rel="noopener noreferrer"
                         class="group inline-flex items-center gap-3 text-sm font-bold text-[#0a0a0a] hover:text-[#b91c1c] transition-colors">
                         <span class="flex h-11 w-11 items-center justify-center rounded-full border border-gray-300 bg-white text-[#b91c1c] shadow-sm group-hover:border-[#b91c1c] transition-colors">
                             <i class="fa-solid fa-play pl-0.5 text-xs"></i>
@@ -58,7 +54,7 @@
                 <div class="absolute left-0 top-4 w-[62%] h-[90%] z-10"
                      style="transform: rotate(-2deg); transform-origin: bottom left;">
                     <div class="w-full h-full rounded-2xl overflow-hidden shadow-xl ring-4 ring-white group">
-                        <img src="{{ asset('storage/site-assets/hero-karir2.jpeg') }}"
+                        <img src="{{ asset('storage/site-assets/hero-karir2.webp') }}"
                              alt="Tim Zipzap Utama"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     </div>
@@ -77,14 +73,14 @@
 
                     {{-- Small 2 --}}
                     <div class="flex-1 rounded-xl overflow-hidden shadow-lg ring-2 ring-white group">
-                        <img src="{{ asset('storage/site-assets/growth-career.jpeg') }}"
+                        <img src="{{ asset('storage/site-assets/growth-career.webp') }}"
                              alt="Karir Zipzap"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     </div>
 
                     {{-- Small 3 --}}
                     <div class="flex-1 rounded-xl overflow-hidden shadow-lg ring-2 ring-white group">
-                        <img src="{{ asset('storage/site-assets/growth-self.jpeg') }}"
+                        <img src="{{ asset('storage/site-assets/growth-self.webp') }}"
                              alt="Tim Zipzap"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     </div>

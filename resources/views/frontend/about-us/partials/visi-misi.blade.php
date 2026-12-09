@@ -11,8 +11,8 @@
           <span class="w-1.5 h-1.5 rounded-full bg-brand-red animate-pulse"></span>
           <span>ARAH &amp; KOMITMEN PERUSAHAAN</span>
         </span>
-        <h2 class="text-3xl sm:text-4xl lg:text-[40px] font-extrabold text-brand-dark tracking-tight leading-tight">
-          Visi &amp; Misi <span class="text-brand-red">Produsen Kaos Custom ZIPZAP</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark tracking-tight leading-tight">
+          Visi &amp; Misi <span class="text-brand-red">Zipzap Garment</span>
         </h2>
         <div class="w-24 h-1.5 bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mx-auto mt-4"></div>
       </div>
@@ -60,7 +60,7 @@
             </div>
             <div class="flex items-center gap-2.5 text-xs font-semibold text-red-100 pt-1">
               <i class="fa-solid fa-circle-check text-white text-sm shrink-0"></i>
-              <span>Berdedikasi sejak 2008 untuk identitas visual perusahaan Anda</span>
+              <span>Berdedikasi sejak 2015 untuk identitas visual perusahaan Anda</span>
             </div>
           </div>
         </div>

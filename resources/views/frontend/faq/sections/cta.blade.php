@@ -7,9 +7,10 @@
                             <i class="fa-regular fa-comment-dots"></i>
                             Konsultasi Gratis
                         </span>
-                        <h2 class="mt-4 text-2xl font-extrabold tracking-tight text-white sm:text-3xl lg:text-4xl">
+                        <h2 class="text-3xl sm:text-4xl font-extrabold mt-4 tracking-tight text-white">
                             Butuh Jawaban Lebih Detail?
                         </h2>
+                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
                         <p class="mt-2.5 max-w-lg text-sm leading-relaxed text-red-50">
                             Konsultasikan langsung kebutuhan seragam Anda dengan tim ZIPZAP. Gratis, cepat, dan tanpa komitmen.
                         </p>

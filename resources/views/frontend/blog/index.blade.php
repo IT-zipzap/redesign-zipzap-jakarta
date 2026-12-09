@@ -18,7 +18,7 @@
             ];
         }
     }
-    
+
     $schemaBlogIndex = json_encode([
         '@context' => 'https://schema.org',
         '@graph' => [
@@ -38,6 +38,12 @@
             ]
         ]
     ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT);
+
+    $waNumber = preg_replace('/[^0-9]/', '', $settings['whatsapp'] ?? '6281911377827');
+    if (str_starts_with($waNumber, '0')) {
+        $waNumber = '62' . substr($waNumber, 1);
+    }
+    $waUrl = 'https://wa.me/' . $waNumber . '?text=' . urlencode('Halo PT ZIPZAP GARMENT, saya ingin konsultasi kebutuhan seragam & konveksi.');
 @endphp
 <script type="application/ld+json">
 {!! $schemaBlogIndex !!}
@@ -45,154 +51,179 @@
 @endpush
 
 @section('content')
-    <!-- Blog Hero Section & Search -->
-    <section class="hero-standard relative w-full lg:min-h-[680px] flex items-center bg-slate-50 pt-24 pb-10 sm:pt-28 sm:pb-14 lg:py-28 border-b border-slate-200 overflow-hidden">
-        <!-- Background Decor like About Us -->
-        <div class="absolute inset-x-0 top-0 h-96 bg-gradient-to-b from-white to-transparent opacity-80 pointer-events-none">
-        </div>
+    <!-- ==================== 1. BLOG HERO SECTION ==================== -->
+    <section class="hero-standard relative w-full overflow-hidden bg-white pt-24 pb-10 sm:pt-28 sm:pb-14 lg:min-h-[88vh] lg:flex lg:items-center">
+        <div class="relative w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-[1.05fr_0.95fr] gap-10 lg:gap-12 items-center">
+                <div>
+                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-lightRed border border-red-200/80 text-brand-red text-xs font-extrabold tracking-[0.16em] uppercase mb-4 shadow-xs">
+                        <span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span>
+                        BLOG &amp; EDUKASI ZIPZAP
+                    </span>
 
-        <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            
-            <div class="text-center max-w-3xl mx-auto mb-5">
-                <h1 class="text-base text-zipzap-red font-semibold tracking-wide uppercase">Blog & Edukasi</h1>
-                <h2 class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-                    Pilihan Editor
-                </h2>
-                <div class="mt-4 max-w-2xl mx-auto">
-                    <div class="h-1 w-20 bg-zipzap-red mx-auto rounded-full"></div>
-                </div>
-            </div>
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-[1.12] tracking-tight">
+                        Blog &amp; Edukasi <span class="block text-brand-red">Seputar Konveksi &amp; Seragam</span>
+                    </h1>
 
-            @if($featuredPost)
-            <div
-                class="bg-white rounded-[2rem] shadow-lg hover:shadow-xl transition-shadow duration-300 border border-slate-100 overflow-hidden flex flex-col lg:flex-row group">
-                <div class="lg:w-[45%] aspect-video bg-slate-100 relative overflow-hidden">
-                    <img src="{{ $featuredPost->image ? asset('storage/' . $featuredPost->image) : asset('storage/site-assets/kemeja3.jpg') }}" alt="{{ $featuredPost->image_alt ?? $featuredPost->title }}"
-                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    <span
-                        class="absolute top-6 right-6 bg-zipzap-red text-white text-xs font-bold px-4 py-2 rounded-full shrink-0 shadow-sm z-10">{{ $featuredPost->category }}</span>
-                </div>
-                <div class="p-6 lg:p-10 lg:w-[55%] flex flex-col justify-center">
-                    <div class="flex items-center gap-4 text-sm text-slate-400 font-medium mb-4">
-                        <div class="flex items-center gap-2">
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z">
-                                </path>
-                            </svg>
-                            <span>{{ $featuredPost->published_at->format('d M, Y') }}</span>
-                        </div>
-                    </div>
-
-                    <h3 class="text-xl font-bold text-slate-900 mb-3 line-clamp-2">
-                        <a href="{{ route('blog.detail', $featuredPost->slug) }}" class="hover:text-zipzap-red transition-colors">{{ $featuredPost->title }}</a>
-                    </h3>
-
-                    <p class="text-slate-500 mb-6 line-clamp-2">
-                        {{ $featuredPost->excerpt ?? Str::limit(strip_tags($featuredPost->content), 150) }}
+                    <p class="mt-4 text-sm sm:text-base text-gray-600 leading-relaxed max-w-xl">
+                        Temukan berbagai artikel, tips, inspirasi desain, panduan bahan, serta informasi seputar produksi seragam di ZIPZAP.
                     </p>
 
-                    <div>
-                        <a href="{{ route('blog.detail', $featuredPost->slug) }}"
-                            class="inline-flex items-center px-6 py-2.5 border border-transparent text-sm font-bold rounded-xl shadow-sm text-white bg-zipzap-red hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-zipzap-red transition-colors">
-                            Baca Selengkapnya
-                        </a>
+                    <div class="mt-7 grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <div class="flex items-center gap-3 rounded-2xl border border-gray-200 bg-white px-4 py-3 shadow-xs">
+                            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-lightRed text-brand-red">
+                                <i class="fa-solid fa-book-open"></i>
+                            </span>
+                            <span class="text-xs font-extrabold text-gray-900 leading-tight">Panduan<br>Produksi</span>
+                        </div>
+                        <div class="flex items-center gap-3 rounded-2xl border border-gray-200 bg-white px-4 py-3 shadow-xs">
+                            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-lightRed text-brand-red">
+                                <i class="fa-solid fa-lightbulb"></i>
+                            </span>
+                            <span class="text-xs font-extrabold text-gray-900 leading-tight">Tips &amp;<br>Inspirasi</span>
+                        </div>
+                        <div class="flex items-center gap-3 rounded-2xl border border-gray-200 bg-white px-4 py-3 shadow-xs">
+                            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-lightRed text-brand-red">
+                                <i class="fa-solid fa-layer-group"></i>
+                            </span>
+                            <span class="text-xs font-extrabold text-gray-900 leading-tight">Edukasi<br>Bahan &amp; Desain</span>
+                        </div>
                     </div>
                 </div>
+
+                <div class="relative mx-auto w-full max-w-xl lg:max-w-none">
+                    <img
+                        src="{{ asset('storage/gambar_per_menu/blog/blog-hero.webp') }}?v={{ @filemtime(public_path('storage/gambar_per_menu/blog/blog-hero.webp')) ?: 1 }}"
+                        alt="Blog dan Edukasi Konveksi ZIPZAP"
+                        class="w-full h-auto object-contain"
+                        loading="eager"
+                        fetchpriority="high"
+                    >
+                </div>
             </div>
-            @endif
         </div>
     </section>
 
-    <!-- Featured Article Section -->
-    <section class="pt-10 bg-white shrink-0">
+    <!-- ==================== 2. DAFTAR BACAAN & FILTER ==================== -->
+    <section class="py-12 sm:py-16 lg:py-20 bg-white border-t border-gray-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-5">
-                <h2 class="text-base text-zipzap-red font-semibold tracking-wide uppercase">Daftar Bacaan</h2>
-                <h3 class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-                    Semua Blog
-                </h3>
-                <div class="mt-4 max-w-2xl mx-auto">
-                    <div class="h-1 w-20 bg-zipzap-red mx-auto rounded-full"></div>
-                </div>
+
+            <div class="text-center max-w-2xl mx-auto mb-8">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight">
+                    Daftar <span class="text-brand-red">Bacaan</span>
+                </h2>
+                <p class="mt-2.5 text-sm sm:text-base text-gray-600">
+                    Kumpulan artikel, panduan, dan inspirasi terbaru untuk kebutuhan seragam Anda.
+                </p>
+                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
             </div>
 
-            <!-- Search Bar & Filters -->
+            <!-- Search Bar & Category Filters -->
             <div class="max-w-4xl mx-auto mb-10">
-                <!-- Search Input -->
                 <form action="{{ route('blog.index') }}" method="GET"
-                    class="relative mb-6 sm:mb-8 shadow-sm rounded-full overflow-hidden border border-slate-200 bg-white group hover:shadow-md transition-shadow flex items-center p-1.5 pl-4 gap-2">
+                    class="relative mb-6 shadow-sm rounded-full overflow-hidden border border-gray-200 bg-white hover:shadow-md transition-shadow flex items-center p-1.5 pl-4 gap-2">
                     @if(request('category'))
                         <input type="hidden" name="category" value="{{ request('category') }}">
                     @endif
-                    <svg class="w-5 h-5 text-slate-400 group-focus-within:text-zipzap-red transition-colors shrink-0"
-                        fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                            d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
-                    </svg>
+                    <i class="fa-solid fa-magnifying-glass text-gray-400 text-sm shrink-0"></i>
                     <input type="text" name="search" value="{{ request('search') }}"
-                        class="block w-full min-w-0 py-2.5 sm:py-3 border-none text-sm sm:text-base text-slate-800 focus:ring-0 focus:outline-none placeholder-slate-400 bg-transparent flex-1"
-                        placeholder="Cari blog, panduan bahan, tips...">
+                        class="block w-full min-w-0 py-2 border-none text-xs sm:text-sm text-gray-800 focus:ring-0 focus:outline-none placeholder-gray-400 bg-transparent flex-1"
+                        placeholder='Cari artikel, misalnya "jenis bahan", "tips desain", "cara pemesanan"...'>
                     <button type="submit"
-                        class="min-h-[44px] px-5 sm:px-8 py-2.5 sm:py-3 bg-zipzap-red hover:bg-red-700 text-white text-sm font-bold rounded-full transition-colors whitespace-nowrap shadow-sm shrink-0">
+                        class="px-6 py-2.5 bg-brand-red hover:bg-brand-darkRed text-white text-xs sm:text-sm font-bold rounded-full transition-colors whitespace-nowrap shadow-sm shrink-0 cursor-pointer">
                         Cari
                     </button>
                 </form>
 
-                <!-- Category Pills -->
-                <div class="flex flex-wrap justify-center gap-2 sm:gap-3">
+                <div class="flex flex-wrap justify-center gap-2 sm:gap-2.5">
                     <a href="{{ route('blog.index', ['search' => request('search')]) }}"
-                        class="inline-flex items-center min-h-[40px] px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-semibold {{ !request('category') ? 'bg-zipzap-red text-white shadow-sm' : 'bg-white text-slate-600 border border-slate-200 hover:border-zipzap-red hover:text-zipzap-red' }} transition-all">Semua</a>
-                    @foreach(['Edukasi', 'Tips & Trik', 'Inspirasi', 'Corporate', 'Guide'] as $cat)
-                    <a href="{{ route('blog.index', ['category' => $cat, 'search' => request('search')]) }}"
-                        class="inline-flex items-center min-h-[40px] px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-semibold {{ request('category') == $cat ? 'bg-zipzap-red text-white shadow-sm' : 'bg-white text-slate-600 border border-slate-200 hover:border-zipzap-red hover:text-zipzap-red' }} transition-all">{{ $cat }}</a>
+                        class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold {{ !request('category') ? 'bg-brand-red text-white shadow-sm' : 'bg-white text-gray-700 border border-gray-200 hover:border-brand-red hover:text-brand-red' }} transition-all">
+                        Semua
+                    </a>
+                    @foreach([
+                        ['name' => 'Edukasi', 'icon' => 'fa-book-open'],
+                        ['name' => 'Tips & Trik', 'icon' => 'fa-screwdriver-wrench'],
+                        ['name' => 'Inspirasi', 'icon' => 'fa-lightbulb'],
+                        ['name' => 'Corporate', 'icon' => 'fa-building'],
+                        ['name' => 'Guide', 'icon' => 'fa-file-lines'],
+                    ] as $cat)
+                        <a href="{{ route('blog.index', ['category' => $cat['name'], 'search' => request('search')]) }}"
+                            class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold {{ request('category') == $cat['name'] ? 'bg-brand-red text-white shadow-sm' : 'bg-white text-gray-700 border border-gray-200 hover:border-brand-red hover:text-brand-red' }} transition-all">
+                            <i class="fa-solid {{ $cat['icon'] }} {{ request('category') == $cat['name'] ? 'text-white' : 'text-brand-red' }}"></i>
+                            <span>{{ $cat['name'] }}</span>
+                        </a>
                     @endforeach
                 </div>
             </div>
 
-            <!-- Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Article Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 @forelse($blogs as $post)
-                <div
-                    class="group bg-white rounded-[2rem] hover:shadow-xl transition-shadow duration-300 border border-slate-100 overflow-hidden flex flex-col">
-                    <div class="aspect-video bg-slate-100 relative overflow-hidden">
-                        <img src="{{ $post->image ? asset('storage/' . $post->image) : asset('storage/site-assets/kaos1.png') }}" alt="{{ $post->image_alt ?? $post->title }}"
-                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                        <span
-                            class="absolute top-4 right-4 bg-white/90 backdrop-blur text-zipzap-red text-xs font-bold px-3 py-1.5 rounded-full">{{ $post->category }}</span>
-                    </div>
-                    <div class="p-8 flex-1 flex flex-col">
-                        <h3 class="text-xl font-bold text-slate-900 mb-3 line-clamp-2">
-                            <a href="{{ route('blog.detail', $post->slug) }}" class="hover:text-zipzap-red transition-colors">{{ $post->title }}</a>
-                        </h3>
-                        <p class="text-slate-500 mb-6 line-clamp-2">{{ $post->excerpt ?? Str::limit(strip_tags($post->content), 100) }}</p>
-                        <div
-                            class="mt-auto flex items-center gap-4 text-sm text-slate-400 font-medium border-t border-slate-50 pt-6">
-                            <div class="flex items-center gap-2">
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z">
-                                    </path>
-                                </svg>
-                                <span>{{ $post->published_at->format('d M, Y') }}</span>
+                    <article class="group bg-white rounded-2xl border border-gray-200 hover:border-red-200 hover:shadow-lg transition-all duration-300 overflow-hidden flex flex-col">
+                        <a href="{{ route('blog.detail', $post->slug) }}" class="aspect-[16/10] bg-slate-100 relative overflow-hidden block">
+                            <img src="{{ $post->image ? asset('storage/' . $post->image) : asset('storage/site-assets/kaos1.webp') }}"
+                                alt="{{ $post->image_alt ?? $post->title }}"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                loading="lazy">
+                            <span class="absolute top-3 left-3 bg-white/95 backdrop-blur text-gray-800 text-[11px] font-bold px-3 py-1 rounded-full shadow-xs">
+                                {{ $post->category }}
+                            </span>
+                        </a>
+                        <div class="p-5 flex-1 flex flex-col">
+                            <h3 class="text-base font-extrabold text-gray-900 mb-2 line-clamp-2 leading-snug">
+                                <a href="{{ route('blog.detail', $post->slug) }}" class="hover:text-brand-red transition-colors">
+                                    {{ $post->title }}
+                                </a>
+                            </h3>
+                            <p class="text-xs text-gray-600 mb-5 line-clamp-2 leading-relaxed">
+                                {{ $post->excerpt ?? Str::limit(strip_tags($post->content), 110) }}
+                            </p>
+                            <div class="mt-auto flex items-center justify-between text-xs text-gray-500 border-t border-gray-100 pt-3.5">
+                                <div class="flex items-center gap-1.5">
+                                    <i class="fa-regular fa-calendar text-gray-400"></i>
+                                    <span>{{ $post->published_at ? $post->published_at->format('d M, Y') : '' }}</span>
+                                </div>
+                                <a href="{{ route('blog.detail', $post->slug) }}"
+                                    aria-label="Baca {{ $post->title }}"
+                                    class="flex h-7 w-7 items-center justify-center rounded-full border border-red-200 text-brand-red group-hover:bg-brand-red group-hover:text-white transition-colors">
+                                    <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                                </a>
                             </div>
                         </div>
-                    </div>
-                </div>
+                    </article>
                 @empty
-                <div class="col-span-full py-20 text-center">
-                    <p class="text-slate-400 font-bold">Belum ada artikel yang diterbitkan untuk kategori ini.</p>
-                </div>
+                    <div class="col-span-full py-16 text-center">
+                        <p class="text-gray-500 font-bold">Belum ada artikel yang diterbitkan untuk kategori ini.</p>
+                    </div>
                 @endforelse
             </div>
 
             <!-- Pagination -->
-            <div class="mt-12 pb-12 flex justify-center">
-                {{ $blogs->links('vendor.pagination.tailwind_custom') }}
+            <div class="mt-10 flex justify-center">
+                {{ $blogs->links() }}
+            </div>
+
+            <!-- Bottom Red CTA Banner -->
+            <div class="mt-14 rounded-3xl p-6 sm:p-8 lg:px-10 lg:py-8 shadow-xl flex flex-col lg:flex-row items-center justify-between gap-6"
+                 style="background: linear-gradient(135deg, #c8102e 0%, #b91c1c 55%, #991b1b 100%);">
+                <div class="flex items-center gap-4 text-white">
+                    <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-white/15 border border-white/20 text-2xl">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl sm:text-2xl font-extrabold tracking-tight">Masih Punya Pertanyaan?</h3>
+                        <p class="mt-1 text-xs sm:text-sm text-red-100">
+                            Tim ZIPZAP siap membantu kebutuhan seragam, produksi, desain, hingga konsultasi bahan.
+                        </p>
+                    </div>
+                </div>
+                <a href="{{ $waUrl }}" target="_blank" rel="noopener noreferrer"
+                    class="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-6 py-3.5 text-xs sm:text-sm font-extrabold text-gray-900 hover:bg-red-50 transition-colors shadow-lg shrink-0">
+                    <i class="fa-brands fa-whatsapp text-green-600 text-base"></i>
+                    <span>Konsultasi Sekarang</span>
+                    <i class="fa-solid fa-arrow-right text-xs text-brand-red"></i>
+                </a>
             </div>
         </div>
     </section>
-
-     @include('components.section.contact-cs1')
-
 @endsection

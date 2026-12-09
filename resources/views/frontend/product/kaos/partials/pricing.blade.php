@@ -28,35 +28,39 @@
                 <!-- Paket 1: Paket Sersan -->
                 <div class="bg-[#3B0508]/90 backdrop-blur-md rounded-3xl p-8 border border-white/15 shadow-xl flex flex-col justify-between hover:border-white/30 transition-all">
                     <div>
-                        <div class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Paket Sersan</div>
+                        <div class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Kaos Promosi</div>
                         <div class="flex items-baseline gap-1 mb-6">
-                            <span class="text-3xl sm:text-4xl font-extrabold text-white">Rp 55.000</span>
+                            <span class="text-3xl sm:text-4xl font-extrabold text-white">Rp 59.000</span>
                             <span class="text-xs text-gray-400">/ pcs</span>
                         </div>
-                        <p class="text-xs text-gray-400 mb-6 text-justify hyphens-auto">Pilihan ekonomis terbaik untuk event skala besar, gathering akbar, &amp; merchandise umum.</p>
+                        <p class="text-xs text-gray-400 mb-6 text-justify hyphens-auto">Bahan PE Soft 30s, 24s. Ideal untuk kebutuhan promosi &amp; event massal.</p>
                         
                         <div class="space-y-3.5 text-xs text-gray-300 border-t border-white/10 pt-6">
                             <div class="flex items-center gap-2.5">
                                 <i class="fa-solid fa-check text-brand-red text-sm"></i>
-                                <span>Bahan Cotton Combed 30s Standar</span>
+                                <span>Bahan Polyester</span>
                             </div>
                             <div class="flex items-center gap-2.5">
                                 <i class="fa-solid fa-check text-brand-red text-sm"></i>
-                                <span>Sablon Rubber / Plastisol 2 Warna</span>
+                                <span>Sablon DTF</span>
                             </div>
                             <div class="flex items-center gap-2.5">
                                 <i class="fa-solid fa-check text-brand-red text-sm"></i>
-                                <span>Free Packing Plastik Rapi</span>
+                                <span>1 Titik Sablon</span>
                             </div>
                             <div class="flex items-center gap-2.5">
                                 <i class="fa-solid fa-check text-brand-red text-sm"></i>
-                                <span>Minimal Order 50 pcs</span>
+                                <span>Gratis Desain</span>
+                            </div>
+                            <div class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-check text-brand-red text-sm"></i>
+                                <span>Gratis Packing</span>
                             </div>
                         </div>
                     </div>
 
                     <a href="{{ $waUrl }}" target="_blank" rel="noopener noreferrer" class="mt-8 block w-full py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-center text-xs tracking-wider uppercase transition-all">
-                        Konsultasi Paket Sersan
+                        Konsultasi Sekarang
                     </a>
                 </div>
 
@@ -71,74 +75,78 @@
                     </div>
 
                     <div class="relative z-10">
-                        <div class="text-xs font-extrabold text-red-100 uppercase tracking-widest mb-2 mt-1">Paket Komandan</div>
+                        <div class="text-xs font-extrabold text-red-100 uppercase tracking-widest mb-2 mt-1">Kaos Event</div>
                         <div class="flex items-baseline gap-1 mb-6">
                             <span class="text-3xl sm:text-4xl font-extrabold text-white">Rp 79.000</span>
                             <span class="text-xs text-red-100/80">/ pcs</span>
                         </div>
-                        <p class="text-xs text-red-50/90 mb-6 font-medium text-justify hyphens-auto">Pilihan paling direkomendasikan untuk seragam kantor, event premium, &amp; merchandise eksklusif.</p>
+                        <p class="text-xs text-red-50/90 mb-6 font-medium text-justify hyphens-auto">Bahan Cotton Combed 30s, 24s, 20s, 16s. Pilihan favorit untuk event perusahaan &amp; gathering.</p>
                         
                         <div class="space-y-3.5 text-xs text-white border-t border-white/25 pt-6">
                             <div class="flex items-center gap-2.5">
                                 <i class="fa-solid fa-circle-check text-white text-sm"></i>
-                                <span class="font-bold">Bahan Cotton Combed 24s Premium</span>
+                                <span class="font-bold">Bahan Cotton Combed</span>
                             </div>
                             <div class="flex items-center gap-2.5">
                                 <i class="fa-solid fa-circle-check text-white text-sm"></i>
-                                <span class="font-bold">Sablon DTF Full Color / Plastisol HD</span>
+                                <span class="font-bold">Sablon DTF</span>
                             </div>
                             <div class="flex items-center gap-2.5">
                                 <i class="fa-solid fa-circle-check text-white text-sm"></i>
-                                <span>Free Digital Proofing &amp; Approval Sample</span>
+                                <span>2 Titik Sablon</span>
                             </div>
                             <div class="flex items-center gap-2.5">
                                 <i class="fa-solid fa-circle-check text-white text-sm"></i>
-                                <span>Free Polybag Satuan &amp; Sorting Size</span>
+                                <span>Gratis Desain</span>
                             </div>
                             <div class="flex items-center gap-2.5">
                                 <i class="fa-solid fa-circle-check text-white text-sm"></i>
-                                <span class="font-extrabold text-white">Garansi Tepat Waktu 100%</span>
+                                <span class="font-extrabold text-white">Gratis Packing</span>
                             </div>
                         </div>
                     </div>
 
                     <a href="{{ $waUrl }}" target="_blank" rel="noopener noreferrer" class="relative z-10 mt-8 block w-full py-4 rounded-xl bg-white hover:bg-red-50 text-brand-red font-extrabold text-center text-xs tracking-wider uppercase shadow-xl transition-all transform hover:-translate-y-0.5">
-                        Pesan Paket Komandan Sekarang
+                        Konsultasi Sekarang
                     </a>
                 </div>
 
                 <!-- Paket 3: Paket Jenderal -->
                 <div class="bg-[#3B0508]/90 backdrop-blur-md rounded-3xl p-8 border border-white/15 shadow-xl flex flex-col justify-between hover:border-white/30 transition-all">
                     <div>
-                        <div class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Paket Jenderal</div>
+                        <div class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Kaos Merchandise</div>
                         <div class="flex items-baseline gap-1 mb-6">
                             <span class="text-3xl sm:text-4xl font-extrabold text-white">Rp 89.000</span>
                             <span class="text-xs text-gray-400">/ pcs</span>
                         </div>
-                        <p class="text-xs text-gray-400 mb-6 text-justify hyphens-auto">Kualitas ultra luxury untuk brand apparel premium, seragam VIP korporat, &amp; eksekutif.</p>
+                        <p class="text-xs text-gray-400 mb-6 text-justify hyphens-auto">Bahan Cotton Bamboo 30s, 24s. Cocok untuk merchandise premium dan branding.</p>
                         
                         <div class="space-y-3.5 text-xs text-gray-300 border-t border-white/10 pt-6">
                             <div class="flex items-center gap-2.5">
                                 <i class="fa-solid fa-check text-brand-red text-sm"></i>
-                                <span>Bahan Cotton Bamboo Super Soft / Heavyweight</span>
+                                <span>Bahan Cotton Bamboo</span>
                             </div>
                             <div class="flex items-center gap-2.5">
                                 <i class="fa-solid fa-check text-brand-red text-sm"></i>
-                                <span>Sablon Discharge / Bordir Komputer Timbul</span>
+                                <span>Sablon Rubber</span>
                             </div>
                             <div class="flex items-center gap-2.5">
                                 <i class="fa-solid fa-check text-brand-red text-sm"></i>
-                                <span>Custom Woven Label &amp; Hangtag Eksklusif</span>
+                                <span>2 Titik Sablon</span>
                             </div>
                             <div class="flex items-center gap-2.5">
                                 <i class="fa-solid fa-check text-brand-red text-sm"></i>
-                                <span>Garansi Kepuasan &amp; Kualitas Total</span>
+                                <span>Gratis Desain</span>
+                            </div>
+                            <div class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-check text-brand-red text-sm"></i>
+                                <span>Gratis Packing</span>
                             </div>
                         </div>
                     </div>
 
                     <a href="{{ $waUrl }}" target="_blank" rel="noopener noreferrer" class="mt-8 block w-full py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-center text-xs tracking-wider uppercase transition-all">
-                        Konsultasi Paket Jenderal
+                        Konsultasi Sekarang
                     </a>
                 </div>
 

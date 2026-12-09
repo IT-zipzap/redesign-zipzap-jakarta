@@ -2,12 +2,12 @@
         <div class="relative w-full mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div class="grid items-center gap-10 lg:grid-cols-2">
                 <div>
-                    <span class="inline-flex items-center gap-2 rounded-full border border-red-200/80 bg-brand-lightRed px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-wider text-brand-red sm:text-xs">
+                    <span class="inline-flex items-center gap-2 rounded-full border border-red-200/80 bg-brand-lightRed px-4 py-1.5 text-xs font-extrabold uppercase tracking-[0.16em] text-brand-red shadow-xs">
                         <span class="h-1.5 w-1.5 rounded-full bg-brand-red"></span>
                         FAQ KONVEKSI ZIPZAP
                     </span>
 
-                    <h1 class="mt-4 max-w-xl text-4xl font-extrabold leading-[1.06] tracking-tight text-gray-900 sm:text-5xl lg:text-[3.4rem]">
+                    <h1 class="mt-4 max-w-xl text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.12] tracking-tight text-gray-900">
                         Pertanyaan yang
                         <span class="block text-brand-red">Sering Diajukan</span>
                     </h1>
@@ -26,7 +26,7 @@
                 </div>
 
                 <div class="relative mx-auto w-full max-w-xl lg:max-w-none">
-                    <img src="{{ asset('storage/site-assets/faq-hero.png') }}"
+                    <img src="{{ asset('storage/site-assets/faq-hero.webp') }}"
                         alt="Panduan FAQ ZIPZAP: Pemesanan, Produksi, Produk & Bahan, dan Pengiriman"
                         class="h-auto w-full object-contain mix-blend-multiply"
                         loading="eager" fetchpriority="high">

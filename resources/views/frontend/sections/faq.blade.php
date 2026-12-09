@@ -40,7 +40,7 @@
                     <span class="w-1.5 h-1.5 rounded-full bg-brand-red animate-pulse"></span>
                     {{ $badge }}
                 </span>
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight leading-tight">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight leading-tight">
                     @if(!empty($faqHeading))
                         {{ $faqHeading }}
                     @else

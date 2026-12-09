@@ -21,9 +21,10 @@
           <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
           <span class="text-xs font-extrabold tracking-widest text-white uppercase">LAYANAN UTAMA</span>
         </div>
-        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight leading-tight">
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight leading-tight">
           Produk Unggulan <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-red-100 to-rose-200">Produsen Kaos Custom ZIPZAP</span>
         </h2>
+        <div class="w-24 h-1.5 bg-gradient-to-r from-transparent via-white/80 to-transparent rounded-full mx-auto mt-4"></div>
         <p class="mt-2.5 text-xs sm:text-sm text-red-100/90 leading-relaxed max-w-xl mx-auto">
           Kami menghadirkan solusi produksi kaos dan polo custom dengan pilihan bahan, desain, serta spesifikasi yang dapat disesuaikan dengan kebutuhan bisnis Anda.
         </p>

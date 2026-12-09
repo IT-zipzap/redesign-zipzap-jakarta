@@ -4,12 +4,13 @@
 
             <!-- Left Column: Copy, CTA, Stats -->
             <div class="lg:col-span-6 text-left">
-                <p class="text-xs font-extrabold uppercase tracking-widest text-brand-red mb-3">
+                <span class="inline-flex items-center gap-2 rounded-full border border-red-200/80 bg-brand-lightRed px-4 py-1.5 text-xs font-extrabold uppercase tracking-[0.16em] text-brand-red shadow-xs mb-4">
+                    <span class="h-1.5 w-1.5 rounded-full bg-brand-red"></span>
                     PRODUKSI KAOS CUSTOM
-                </p>
+                </span>
 
                 <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#111827] leading-[1.12] tracking-tight">
-                    Kaos Custom Berkualitas untuk<br><span class="text-brand-red">Kebutuhan Bisnis dan Komunitas Anda</span>
+                    Kaos Custom Berkualitas untuk <span class="text-brand-red">Kebutuhan Bisnis dan Komunitas Anda</span>
                 </h1>
 
                 <p class="mt-5 max-w-lg text-sm sm:text-base text-gray-600 leading-relaxed">
@@ -17,13 +18,6 @@
                 </p>
 
                 <div class="mt-7 flex flex-wrap items-center gap-3.5">
-                    <a href="{{ $waUrl ?? 'https://wa.me/6281911377827' }}"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="inline-flex items-center justify-center gap-2.5 rounded-xl bg-brand-red px-6 py-3.5 text-sm font-bold text-white shadow-red-glow transition-all hover:bg-brand-darkRed hover:-translate-y-0.5">
-                        <i class="fa-brands fa-whatsapp text-base"></i>
-                        <span>Konsultasi Kaos Custom</span>
-                    </a>
                     <a href="#model-kaos"
                        class="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-gray-900 bg-white px-6 py-3 text-sm font-bold text-gray-900 transition-all hover:bg-gray-900 hover:text-white">
                         <span>Lihat Model Kaos</span>
@@ -33,19 +27,23 @@
                     </a>
                 </div>
 
-                <!-- 3 Stats with Dividers -->
-                <div class="mt-10 pt-6 border-t border-gray-200/80 grid grid-cols-3 gap-4 max-w-lg">
+                <!-- 4 Stats with Dividers -->
+                <div class="mt-10 pt-6 border-t border-gray-200/80 grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-2xl">
                     <div>
-                        <p class="text-xl sm:text-2xl font-black text-gray-900 leading-none">1,020+</p>
+                        <p class="text-xl sm:text-2xl font-black text-gray-900 leading-none">1.020+</p>
                         <p class="mt-1.5 text-xs text-gray-500">Ulasan Google</p>
                     </div>
-                    <div class="border-l border-gray-200 pl-4">
-                        <p class="text-xl sm:text-2xl font-black text-gray-900 leading-none">500,000+</p>
-                        <p class="mt-1.5 text-xs text-gray-500">Project Selesai</p>
+                    <div class="sm:border-l sm:border-gray-200 sm:pl-4">
+                        <p class="text-xl sm:text-2xl font-black text-gray-900 leading-none">3.000+</p>
+                        <p class="mt-1.5 text-xs text-gray-500">Mitra Perusahaan</p>
                     </div>
-                    <div class="border-l border-gray-200 pl-4">
-                        <p class="text-xl sm:text-2xl font-black text-gray-900 leading-none">100%</p>
-                        <p class="mt-1.5 text-xs text-gray-500">Seluruh Indonesia</p>
+                    <div class="sm:border-l sm:border-gray-200 sm:pl-4">
+                        <p class="text-xl sm:text-2xl font-black text-gray-900 leading-none">300.000+</p>
+                        <p class="mt-1.5 text-xs text-gray-500">Seragam Diproduksi</p>
+                    </div>
+                    <div class="sm:border-l sm:border-gray-200 sm:pl-4">
+                        <p class="text-xl sm:text-2xl font-black text-gray-900 leading-none">10+</p>
+                        <p class="mt-1.5 text-xs text-gray-500">Tahun Pengalaman</p>
                     </div>
                 </div>
             </div>

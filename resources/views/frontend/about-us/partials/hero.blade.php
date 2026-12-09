@@ -20,55 +20,55 @@
 
         <!-- Kolom Kiri -->
         <div class="lg:col-span-6 text-left pt-4">
-          <p class="text-xs font-extrabold uppercase tracking-widest text-brand-red mb-3">
+          <span class="inline-flex items-center gap-2 rounded-full border border-red-200/80 bg-brand-lightRed px-4 py-1.5 text-xs font-extrabold uppercase tracking-[0.16em] text-brand-red shadow-xs mb-4">
+            <span class="h-1.5 w-1.5 rounded-full bg-brand-red"></span>
             TENTANG KAMI
-          </p>
+          </span>
 
           <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.12] tracking-tight text-[#111827]">
-            Produsen Kaos Custom Profesional<br>
-            <span class="text-brand-red">untuk Kebutuhan Bisnis Anda</span>
+            Produsen Kaos Custom Profesional <span class="text-brand-red">untuk Kebutuhan Bisnis Anda</span>
           </h1>
 
           <p class="mt-4 text-sm sm:text-[15px] text-gray-600 leading-relaxed max-w-xl text-justify hyphens-auto">
-            ZIPZAP merupakan produsen kaos custom dan garment yang menghadirkan produk berkualitas untuk kebutuhan perusahaan, komunitas, dan brand dengan dukungan pengalaman serta fasilitas produksi profesional.
+            ZIPZAP merupakan produsen kaos custom dan polo shirt custom yang menghadirkan produk berkualitas untuk kebutuhan perusahaan, komunitas, dan brand dengan dukungan pengalaman serta fasilitas produksi profesional.
           </p>
 
           <!-- 3 Kartu Statistik (Sama seperti Hero Beranda) -->
           <div id="about-stats-bar" class="mt-6 sm:mt-7 grid grid-cols-3 gap-2 sm:gap-3 w-full max-w-2xl">
-            <!-- Stat 1: 9.521+ Perusahaan -->
+            <!-- Stat 1: 3.000+ Mitra Perusahaan -->
             <div class="bg-white/95 backdrop-blur-md rounded-xl px-2 py-2.5 sm:px-3.5 sm:py-2.5 shadow-lg border border-gray-200/80 border-b-[3px] border-b-brand-red flex flex-col sm:flex-row items-center text-center sm:text-left gap-1.5 sm:gap-2.5 transition-transform hover:-translate-y-0.5 min-h-[60px]">
               <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-brand-lightRed text-brand-red flex items-center justify-center shrink-0">
                 <i class="fa-solid fa-building text-xs text-brand-red"></i>
               </div>
               <div class="min-w-0 flex-1">
                 <div class="text-xs sm:text-base lg:text-lg font-extrabold text-brand-dark leading-none tracking-tight whitespace-nowrap">
-                  <span class="about-counter" data-target="9521" data-suffix="+">0</span>
+                  <span class="about-counter" data-target="3000" data-suffix="+">0</span>
                 </div>
-                <div class="text-[10px] sm:text-[11px] font-bold text-gray-500 mt-1 leading-tight">Perusahaan</div>
+                <div class="text-[10px] sm:text-[11px] font-bold text-gray-500 mt-1 leading-tight">Mitra Perusahaan</div>
               </div>
             </div>
 
-            <!-- Stat 2: 2.932.173+ Seragam -->
+            <!-- Stat 2: 300.000+ Seragam Diproduksi -->
             <div class="bg-white/95 backdrop-blur-md rounded-xl px-2 py-2.5 sm:px-3.5 sm:py-2.5 shadow-lg border border-gray-200/80 border-b-[3px] border-b-brand-red flex flex-col sm:flex-row items-center text-center sm:text-left gap-1.5 sm:gap-2.5 transition-transform hover:-translate-y-0.5 min-h-[60px]">
               <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-brand-lightRed text-brand-red flex items-center justify-center shrink-0">
                 <i class="fa-solid fa-shirt text-xs text-brand-red"></i>
               </div>
               <div class="min-w-0 flex-1">
                 <div class="text-xs sm:text-base lg:text-lg font-extrabold text-brand-dark leading-none tracking-tight whitespace-nowrap">
-                  <span class="about-counter" data-target="2932173" data-suffix="+">0</span>
+                  <span class="about-counter" data-target="300000" data-suffix="+">0</span>
                 </div>
-                <div class="text-[10px] sm:text-[11px] font-bold text-gray-500 mt-1 leading-tight">Seragam</div>
+                <div class="text-[10px] sm:text-[11px] font-bold text-gray-500 mt-1 leading-tight">Seragam Diproduksi</div>
               </div>
             </div>
 
-            <!-- Stat 3: 18+ Tahun Pengalaman -->
+            <!-- Stat 3: 10+ Tahun Pengalaman -->
             <div class="bg-white/95 backdrop-blur-md rounded-xl px-2 py-2.5 sm:px-3.5 sm:py-2.5 shadow-lg border border-gray-200/80 border-b-[3px] border-b-brand-red flex flex-col sm:flex-row items-center text-center sm:text-left gap-1.5 sm:gap-2.5 transition-transform hover:-translate-y-0.5 min-h-[60px]">
               <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-brand-lightRed text-brand-red flex items-center justify-center shrink-0">
                 <i class="fa-solid fa-award text-xs text-brand-red"></i>
               </div>
               <div class="min-w-0 flex-1">
                 <div class="text-xs sm:text-base lg:text-lg font-extrabold text-brand-dark leading-none tracking-tight whitespace-nowrap">
-                  <span class="about-counter" data-target="18" data-suffix="+">0</span>
+                  <span class="about-counter" data-target="10" data-suffix="+">0</span>
                 </div>
                 <div class="text-[10px] sm:text-[11px] font-bold text-gray-500 mt-1 leading-tight">Tahun Pengalaman</div>
               </div>

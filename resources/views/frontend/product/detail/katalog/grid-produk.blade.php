@@ -9,10 +9,14 @@
 <section id="katalog-produk" class="relative bg-white py-14 sm:py-16 lg:py-20 border-t border-gray-100"
     x-data="{ filter: 'all', setFilter(key) { this.filter = key; } }">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="max-w-3xl">
-            <p class="text-[11px] font-extrabold uppercase tracking-[0.2em] text-[#b91c1c]">Semua Hasil Produksi</p>
-            <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-[#0a0a0a] tracking-tight">Galeri Referensi Seragam &amp; Produk ZIPZAP</h2>
-            <p class="mt-3 text-sm sm:text-base text-gray-600 leading-relaxed">
+        <div class="max-w-3xl mx-auto text-center">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-lightRed border border-red-200/80 text-brand-red text-xs font-extrabold tracking-[0.16em] uppercase mb-3.5 shadow-xs">
+                <span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span>
+                SEMUA HASIL PRODUKSI
+            </span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0a0a0a] tracking-tight">Galeri Referensi Seragam &amp; Produk ZIPZAP</h2>
+            <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
+            <p class="mt-4 text-sm sm:text-base text-gray-600 leading-relaxed">
                 Jelajahi berbagai referensi seragam dan hasil produksi ZIPZAP, mulai dari kaos, polo shirt, kemeja, hingga seragam instansi. Temukan model yang sesuai dengan kebutuhan Anda.
             </p>
         </div>
@@ -80,7 +84,7 @@
                         <a href="{{ route('produk.show', $product['slug']) }}"
                             x-show="filter === 'all' || filter === '{{ $product['kategori'] }}'"
                             class="group flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300">
-                            <div class="aspect-[4/3] overflow-hidden bg-gray-100">
+                            <div class="aspect-[3/4] overflow-hidden bg-gray-100">
                                 <img src="{{ $product['gambar'] }}"
                                     onerror="this.onerror=null;this.src='https://placehold.co/600x450/0a0a0a/ffffff?text=Zip+Zap';"
                                     alt="{{ $product['nama'] }}"
@@ -98,24 +102,6 @@
                             </div>
                         </a>
                     @endforeach
-                </div>
-            </div>
-        </div>
-
-        <div class="relative mt-14 overflow-hidden rounded-3xl bg-gradient-to-br from-[#9E0D13] via-[#610509] to-[#2E0204] px-6 py-10 sm:px-12 sm:py-12 text-center border border-white/15 shadow-2xl">
-            <div class="pointer-events-none absolute -top-24 -right-24 h-64 w-64 rounded-full bg-brand-red/35 blur-3xl"></div>
-            <div class="pointer-events-none absolute -bottom-24 -left-24 h-64 w-64 rounded-full bg-[#5C0609]/60 blur-3xl"></div>
-            <div class="relative">
-                <p class="text-[11px] font-extrabold uppercase tracking-[0.2em] text-red-200">Siap Produksi Bersama Kami?</p>
-                <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-white tracking-tight">Temukan Referensi Seragam yang Tepat untuk Tim Anda</h2>
-                <p class="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-red-100/90">
-                    Punya referensi desain sendiri atau masih mencari inspirasi? Konsultasikan kebutuhan model, bahan, dan spesifikasi seragam bersama tim ZIPZAP.
-                </p>
-                <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
-                    <a href="{{ $waConsult }}" target="_blank" rel="noopener noreferrer"
-                        class="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-bold text-brand-red hover:bg-red-50 transition-colors shadow-lg">
-                        <i class="fa-brands fa-whatsapp text-base text-green-600"></i> Konsultasi via WhatsApp
-                    </a>
                 </div>
             </div>
         </div>

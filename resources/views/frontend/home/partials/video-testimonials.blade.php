@@ -8,7 +8,7 @@
         <span class="inline-flex items-center gap-2 text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.16em] text-brand-red bg-red-100/70 border border-red-200/60 px-4 py-1.5 rounded-full shadow-xs">
           <span class="w-1.5 h-1.5 rounded-full bg-brand-red animate-pulse"></span> Testimoni Klien
         </span>
-        <h2 class="mt-4 text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-dark leading-tight">
+        <h2 class="mt-4 text-3xl sm:text-4xl font-extrabold text-brand-dark leading-tight">
           {!! $settings['video_section_title'] ?? 'Mengapa Banyak Perusahaan Memilih <span class="text-brand-red">ZIPZAP</span> sebagai Partner Konveksi?' !!}
         </h2>
         <!-- Garis Aksen Gradasi Merah di Bawah Judul -->

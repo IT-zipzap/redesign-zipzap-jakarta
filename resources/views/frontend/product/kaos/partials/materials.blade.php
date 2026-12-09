@@ -18,10 +18,11 @@
                     <span class="inline-block px-4 py-1 rounded-full bg-red-500/15 border border-red-500/30 text-red-400 text-xs font-extrabold tracking-wider uppercase mb-4 shadow-sm">
                         MATERIAL
                     </span>
-                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-[1.15] tracking-tight mb-4">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white leading-[1.15] tracking-tight mb-4">
                         Pilihan Bahan Kaos<br>
                         <span class="text-brand-red italic">Custom Berkualitas</span>
                     </h2>
+                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
                     <p class="text-sm sm:text-base text-gray-300 leading-relaxed font-normal max-w-sm text-justify hyphens-auto">
                         Temukan bahan kaos yang tepat untuk kebutuhan Anda. Setiap material memiliki karakteristik berbeda untuk memberikan kenyamanan dan hasil produksi terbaik.
                     </p>

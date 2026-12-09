@@ -35,7 +35,7 @@
         <!-- Produk 1: Polo Shirt Korporat (Lacoste CVC/Pique) -->
         <div class="catalog-card bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group" data-category="polo">
           <div class="h-1 w-full bg-gradient-to-r from-brand-red via-red-500 to-brand-darkRed"></div>
-          <div class="relative h-64 bg-gradient-to-b from-slate-100 to-slate-200/70 overflow-hidden">
+          <div class="relative h-80 bg-gradient-to-b from-slate-100 to-slate-200/70 overflow-hidden">
             <img 
               src="{{ asset('storage/site-assets/' . rawurlencode('poloshirt seragam perusahaan lintec.webp')) }}" 
               onerror="this.onerror=null;this.src='https://placehold.co/500x400/111827/FFFFFF?text=Polo+Shirt+Korporat';"
@@ -44,18 +44,12 @@
               loading="lazy"
             />
             <div class="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/20 to-transparent"></div>
-            <span class="absolute top-3 left-3 bg-brand-red text-white text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow-md">
-              Best Seller
-            </span>
           </div>
           <div class="p-5 flex-1 flex flex-col justify-between">
             <div>
-              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold text-brand-red uppercase tracking-wider">
-                <span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span> Seragam Perusahaan / Polo
-              </span>
-              <h3 class="mt-1.5 text-lg font-extrabold text-brand-dark group-hover:text-brand-red transition-colors">Polo Shirt Lacoste Pique</h3>
-              <p class="mt-2 text-xs text-gray-600 leading-relaxed text-justify hyphens-auto">
-                Bahan <strong>Lacoste CVC / Cotton Pique</strong> berpori sejuk, kerah rib kokoh, kombinasi list kerah &amp; manset, serta bordir komputer presisi.
+              <h3 class="text-lg font-extrabold text-brand-dark group-hover:text-brand-red transition-colors">Polo Shirt Lacoste Pique</h3>
+              <p class="mt-2 text-xs text-gray-600 leading-relaxed">
+                Bahan Lacoste CVC/Pique sejuk dengan kerah kokoh dan bordir komputer presisi.
               </p>
               <div class="mt-3.5 flex flex-wrap gap-1.5">
                 <span class="text-[10px] font-semibold bg-gray-100 text-gray-700 px-2.5 py-1 rounded-lg border border-gray-200/70">Lacoste CVC/Pique</span>
@@ -74,27 +68,21 @@
         <!-- Produk 2: Polo Shirt Kombinasi Raglan / Sporty -->
         <div class="catalog-card bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group" data-category="polo">
           <div class="h-1 w-full bg-gradient-to-r from-brand-red via-red-500 to-brand-darkRed"></div>
-          <div class="relative h-64 bg-gradient-to-b from-slate-100 to-slate-200/70 overflow-hidden">
+          <div class="relative h-80 bg-gradient-to-b from-slate-100 to-slate-200/70 overflow-hidden">
             <img 
-              src="{{ asset('storage/site-assets/produk-polo2.jpeg') }}" 
+              src="{{ asset('storage/site-assets/produk-polo2.webp') }}" 
               onerror="this.onerror=null;this.src='https://placehold.co/9B0A21/FFFFFF?text=Polo+Custom+Two-Tone';"
               alt="Seragam Polo Kombinasi Warna Perusahaan" 
               class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
               loading="lazy"
             />
             <div class="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/20 to-transparent"></div>
-            <span class="absolute top-3 left-3 bg-neutral-900/85 backdrop-blur-xs text-white text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow-md">
-              Custom Warna
-            </span>
           </div>
           <div class="p-5 flex-1 flex flex-col justify-between">
             <div>
-              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold text-brand-red uppercase tracking-wider">
-                <span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span> Seragam Perusahaan / Polo
-              </span>
-              <h3 class="mt-1.5 text-lg font-extrabold text-brand-dark group-hover:text-brand-red transition-colors">Polo Custom Two-Tone</h3>
-              <p class="mt-2 text-xs text-gray-600 leading-relaxed text-justify hyphens-auto">
-                Desain kombinasi 2–3 warna identitas perusahaan berbahan <strong>Lacoste Cotton Pique</strong> lembut, tidak mudah melar atau pudar.
+              <h3 class="text-lg font-extrabold text-brand-dark group-hover:text-brand-red transition-colors">Polo Custom Two-Tone</h3>
+              <p class="mt-2 text-xs text-gray-600 leading-relaxed">
+                Kombinasi 2–3 warna identitas perusahaan berbahan Cotton Pique lembut dan awet.
               </p>
               <div class="mt-3.5 flex flex-wrap gap-1.5">
                 <span class="text-[10px] font-semibold bg-gray-100 text-gray-700 px-2.5 py-1 rounded-lg border border-gray-200/70">Cotton Pique</span>
@@ -113,7 +101,7 @@
         <!-- Produk 3: Kaos Event & Gathering (Cotton Combed 24s / 30s) -->
         <div class="catalog-card bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group" data-category="gathering">
           <div class="h-1 w-full bg-gradient-to-r from-brand-red via-red-500 to-brand-darkRed"></div>
-          <div class="relative h-64 bg-gradient-to-b from-slate-100 to-slate-200/70 overflow-hidden">
+          <div class="relative h-80 bg-gradient-to-b from-slate-100 to-slate-200/70 overflow-hidden">
             <img 
               src="{{ asset('storage/site-assets/' . rawurlencode('kaos gathering labiru tour.webp')) }}" 
               onerror="this.onerror=null;this.src='https://placehold.co/C8102E/FFFFFF?text=Kaos+Gathering+Combed';"
@@ -122,18 +110,12 @@
               loading="lazy"
             />
             <div class="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/20 to-transparent"></div>
-            <span class="absolute top-3 left-3 bg-brand-dark text-white text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow-md">
-              Favorit Gathering
-            </span>
           </div>
           <div class="p-5 flex-1 flex flex-col justify-between">
             <div>
-              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold text-brand-red uppercase tracking-wider">
-                <span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span> Kaos Event &amp; Gathering
-              </span>
-              <h3 class="mt-1.5 text-lg font-extrabold text-brand-dark group-hover:text-brand-red transition-colors">Kaos Gathering Combed 24s/30s</h3>
-              <p class="mt-2 text-xs text-gray-600 leading-relaxed text-justify hyphens-auto">
-                100% <strong>Cotton Combed 24s / 30s</strong> super adem untuk aktivitas outdoor maupun family gathering. Sablon Plastisol / DTF tajam.
+              <h3 class="text-lg font-extrabold text-brand-dark group-hover:text-brand-red transition-colors">Kaos Gathering Combed 24s/30s</h3>
+              <p class="mt-2 text-xs text-gray-600 leading-relaxed">
+                100% Cotton Combed adem untuk aktivitas outdoor dan gathering, dengan sablon tajam.
               </p>
               <div class="mt-3.5 flex flex-wrap gap-1.5">
                 <span class="text-[10px] font-semibold bg-gray-100 text-gray-700 px-2.5 py-1 rounded-lg border border-gray-200/70">Combed 24s/30s</span>
@@ -152,7 +134,7 @@
         <!-- Produk 4: Merchandise & Sablon Perusahaan -->
         <div class="catalog-card bg-white rounded-3xl overflow-hidden border border-gray-200/90 shadow-card hover:shadow-2xl hover:border-red-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group" data-category="merchandise">
           <div class="h-1 w-full bg-gradient-to-r from-brand-red via-red-500 to-brand-darkRed"></div>
-          <div class="relative h-64 bg-gradient-to-b from-slate-100 to-slate-200/70 overflow-hidden">
+          <div class="relative h-80 bg-gradient-to-b from-slate-100 to-slate-200/70 overflow-hidden">
             <img 
               src="{{ asset('storage/site-assets/' . rawurlencode('kaos merchandise rapid tyres.webp')) }}" 
               onerror="this.onerror=null;this.src='https://placehold.co/1F2937/FFFFFF?text=Merchandise+dan+Sablon';"
@@ -161,18 +143,12 @@
               loading="lazy"
             />
             <div class="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/20 to-transparent"></div>
-            <span class="absolute top-3 left-3 bg-neutral-900/85 backdrop-blur-xs text-white text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow-md">
-              Sablon Presisi
-            </span>
           </div>
           <div class="p-5 flex-1 flex flex-col justify-between">
             <div>
-              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold text-brand-red uppercase tracking-wider">
-                <span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span> Merchandise &amp; Sablon
-              </span>
-              <h3 class="mt-1.5 text-lg font-extrabold text-brand-dark group-hover:text-brand-red transition-colors">Kaos Merchandise &amp; Promosi</h3>
-              <p class="mt-2 text-xs text-gray-600 leading-relaxed text-justify hyphens-auto">
-                Pilihan <strong>Cotton Combed 30s</strong> atau CVC dengan kemasan polybag individual, hangtag custom, dan sablon full-color presisi tinggi.
+              <h3 class="text-lg font-extrabold text-brand-dark group-hover:text-brand-red transition-colors">Kaos Merchandise &amp; Promosi</h3>
+              <p class="mt-2 text-xs text-gray-600 leading-relaxed">
+                Cotton Combed 30s atau CVC dengan sablon full-color presisi dan kemasan rapi.
               </p>
               <div class="mt-3.5 flex flex-wrap gap-1.5">
                 <span class="text-[10px] font-semibold bg-gray-100 text-gray-700 px-2.5 py-1 rounded-lg border border-gray-200/70">Custom Packaging</span>

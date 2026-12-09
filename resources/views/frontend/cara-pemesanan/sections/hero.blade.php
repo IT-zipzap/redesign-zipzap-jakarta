@@ -1,14 +1,15 @@
-    <section class="hero-standard relative w-full overflow-hidden bg-white pt-24 pb-10 sm:pt-28 sm:pb-14 lg:min-h-[88vh] lg:flex lg:items-center">
+    <section class="hero-standard relative w-full overflow-hidden bg-white pt-24 pb-10 sm:pt-28 sm:pb-14 lg:min-h-[88vh] lg:flex lg:items-center"
+             style="background-image: radial-gradient(circle at 12% 20%, rgba(235, 27, 33, 0.06) 0%, transparent 45%), radial-gradient(circle at 88% 75%, rgba(235, 27, 33, 0.05) 0%, transparent 45%);">
 
         <div class="relative w-full mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div class="grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
                 <div>
-                    <span class="inline-flex items-center gap-2 rounded-full border border-red-200/80 bg-brand-lightRed px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-wider text-brand-red sm:text-xs">
+                    <span class="inline-flex items-center gap-2 rounded-full border border-red-200/80 bg-brand-lightRed px-4 py-1.5 text-xs font-extrabold uppercase tracking-[0.16em] text-brand-red shadow-xs">
                         <span class="h-1.5 w-1.5 rounded-full bg-brand-red"></span>
                         PANDUAN PEMESANAN
                     </span>
 
-                    <h1 class="mt-4 text-4xl font-extrabold leading-[1.05] tracking-tight text-gray-900 sm:text-5xl lg:text-6xl">
+                    <h1 class="mt-4 text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.12] tracking-tight text-gray-900">
                         <span class="block">Cara Pemesanan</span>
                         <span class="block text-brand-red">Konveksi ZIPZAP</span>
                     </h1>
@@ -32,7 +33,7 @@
                 </div>
 
                 <div class="relative mx-auto w-full max-w-xl lg:max-w-none">
-                    <img src="{{ asset('storage/site-assets/cara-pemesanan-hero.png') }}?v={{ @filemtime(storage_path('site-assets/cara-pemesanan-hero.png')) ?: 1 }}"
+                    <img src="{{ asset('storage/site-assets/cara-pemesanan-hero.webp') }}?v={{ @filemtime(storage_path('site-assets/cara-pemesanan-hero.webp')) ?: 1 }}"
                         alt="Alur 5 langkah cara pemesanan konveksi ZIPZAP: konsultasi, pilih produk & bahan, konfirmasi desain & detail, produksi & quality control, serta pengiriman"
                         class="h-auto w-full object-contain"
                         loading="eager" fetchpriority="high">

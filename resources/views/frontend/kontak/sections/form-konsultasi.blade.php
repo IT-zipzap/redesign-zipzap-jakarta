@@ -10,9 +10,10 @@
                         KONSULTASI CEPAT
                     </span>
 
-                    <h2 class="mt-4 text-2xl sm:text-3xl font-extrabold leading-tight tracking-tight">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold mt-4 leading-tight tracking-tight">
                         Konsultasi Produksi<br>Sekarang Juga!
                     </h2>
+                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
 
                     <p class="mt-3 text-sm sm:text-base text-red-100 leading-relaxed max-w-md">
                         Sampaikan kebutuhan Anda, tim ZIPZAP siap memberikan rekomendasi dan penawaran terbaik.

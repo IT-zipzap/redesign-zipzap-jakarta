@@ -21,13 +21,13 @@
             'comment' => 'Sudah 3 kali repeat order kaos event kantor di Zipzap, kualitas jahitan dan sablon selalu konsisten.',
         ],
         [
-            'img' => asset('storage/site-assets/folded-polo-stack.jpg'),
+            'img' => asset('storage/site-assets/folded-polo-stack.webp'),
             'alt' => 'Seragam Kerja & Gathering',
             'avatar' => asset('storage/site-assets/about-hero-team.webp'),
             'comment' => 'Pelayanan CS sangat responsif dari konsultasi bahan sampai barang diterima oleh tim kami.',
         ],
         [
-            'img' => asset('storage/site-assets/produk-polo2.jpeg'),
+            'img' => asset('storage/site-assets/produk-polo2.webp'),
             'alt' => 'Polo Custom Two-Tone',
             'avatar' => asset('storage/site-assets/about-hero-workshop.webp'),
             'comment' => 'Kombinasi warna seragam sesuai brand guideline perusahaan kami. Sangat direkomendasikan!',

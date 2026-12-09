@@ -24,17 +24,17 @@
                 'caption' => 'Bakti BCA — Polo Lengan Panjang Kombinasi Batik',
             ],
             [
-                'src' => asset('storage/site-assets/produk-polo1.jpeg'),
+                'src' => asset('storage/site-assets/produk-polo1.webp'),
                 'alt' => 'Polo Shirt Seragam Medical Clinic PT GPM',
                 'caption' => 'Medical Clinic PT GPM — Polo Maroon Kerah Kontras',
             ],
             [
-                'src' => asset('storage/site-assets/produk-polo2.jpeg'),
+                'src' => asset('storage/site-assets/produk-polo2.webp'),
                 'alt' => 'Polo Shirt Custom Two-Tone PT Goodhope',
                 'caption' => 'PT Goodhope — Polo Custom Two-Tone Diagonal',
             ],
             [
-                'src' => asset('storage/site-assets/produk-polo3.jpeg'),
+                'src' => asset('storage/site-assets/produk-polo3.webp'),
                 'alt' => 'Polo Shirt Kombinasi 3 Warna JIC',
                 'caption' => 'Seragam Korporat — Polo Lengan Panjang 3 Warna',
             ],
@@ -46,10 +46,10 @@
                 <span class="w-1.5 h-1.5 rounded-full bg-brand-red animate-pulse"></span>
                 GALERI POLO KLIEN
             </span>
-            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-neutral-900 tracking-tight">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-neutral-900 tracking-tight">
                 Hasil Produksi <span class="text-brand-red">Kaos Polo Custom ZIPZAP</span>
             </h2>
-            <div class="mt-4 h-1.5 w-24 bg-gradient-to-r from-transparent via-brand-red to-transparent mx-auto rounded-full"></div>
+                <div class="mt-4 h-1.5 w-24 bg-gradient-to-r from-transparent via-brand-red to-transparent mx-auto rounded-full"></div>
         </div>
 
         <div class="swiper polo-coverflow-swiper px-4">

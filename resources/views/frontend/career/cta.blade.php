@@ -12,7 +12,7 @@
         <div class="relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#4A0000] to-[#2D0000] px-6 py-8 sm:px-10 sm:py-10">
             <div class="pointer-events-none absolute -top-20 -right-10 h-56 w-56 rounded-full bg-red-500/20 blur-3xl"></div>
             <div class="relative flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
-                <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
+                <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
                     Siap Memulai Perjalanan Karirmu Bersama ZIPZAP?
                 </h2>
                 <div class="flex flex-wrap gap-2.5">

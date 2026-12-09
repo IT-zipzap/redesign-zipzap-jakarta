@@ -4,12 +4,13 @@
       
       <!-- Header Section -->
       <div class="text-center max-w-2xl mx-auto mb-12">
-        <span class="inline-block px-3.5 py-1 rounded-full bg-brand-lightRed text-brand-red text-xs font-extrabold tracking-[0.18em] uppercase mb-3">
-          JARINGAN OPERASIONAL &amp; LOKASI KAMI
+        <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-lightRed border border-red-200/80 text-brand-red text-xs font-extrabold tracking-[0.16em] uppercase mb-3.5 shadow-xs">
+          <span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span> JARINGAN OPERASIONAL &amp; LOKASI KAMI
         </span>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark tracking-tight leading-tight">
           Kantor Perwakilan &amp; <span class="text-brand-red">Pusat Produksi ZIPZAP</span>
         </h2>
+        <div class="w-24 h-1.5 bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mx-auto mt-4"></div>
         <p class="mt-3 text-sm sm:text-base text-gray-600">
           Didukung kantor perwakilan dan fasilitas produksi yang terintegrasi, ZIPZAP siap memenuhi kebutuhan produksi kaos custom dan garment dengan proses yang terkoordinasi
         </p>

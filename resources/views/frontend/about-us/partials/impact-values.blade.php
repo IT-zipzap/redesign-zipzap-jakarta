@@ -14,7 +14,7 @@
           <span class="w-1.5 h-1.5 rounded-full bg-brand-red animate-pulse"></span>
           <span class="text-[11px] sm:text-xs font-extrabold tracking-[0.16em] uppercase">NILAI-NILAI PERUSAHAAN</span>
         </span>
-        <h2 class="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-brand-dark tracking-tight leading-tight">
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark tracking-tight leading-tight">
           Budaya Kerja &amp; <span class="text-brand-red">Nilai yang Kami Pegang</span>
         </h2>
         <div class="w-24 h-1.5 bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mx-auto mt-4"></div>

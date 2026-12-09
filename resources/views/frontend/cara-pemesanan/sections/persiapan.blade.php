@@ -5,7 +5,7 @@
                     <div class="relative order-2 lg:order-1">
                         <div class="absolute -left-4 top-8 h-40 w-40 rounded-full bg-brand-red/10 blur-2xl"></div>
                         <div class="relative overflow-hidden rounded-[1.75rem] border border-white bg-white shadow-xl">
-                            <img src="{{ asset('storage/site-assets/kaos-hero-studio.jpg') }}"
+                            <img src="{{ asset('storage/site-assets/kaos-hero-studio.webp') }}"
                                 alt="Tim ZIPZAP menyiapkan data ukuran dan kebutuhan seragam"
                                 class="h-[300px] w-full object-cover object-[65%_center] sm:h-[420px] lg:h-[520px]"
                                 loading="lazy" decoding="async">
@@ -21,9 +21,10 @@
                             <span class="h-1.5 w-1.5 rounded-full bg-brand-red"></span>
                             PERSIAPAN PEMESANAN
                         </span>
-                        <h2 class="mt-3.5 text-3xl font-extrabold leading-tight tracking-tight text-gray-900 sm:text-4xl">
+                        <h2 class="text-3xl sm:text-4xl font-extrabold mt-3.5 leading-tight tracking-tight text-gray-900">
                             Siapkan Data Ini Sebelum <span class="text-brand-red">Menghubungi Kami</span>
                         </h2>
+                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
                         <p class="mt-4 text-sm leading-relaxed text-gray-600">
                             Informasi yang lengkap membantu tim menyusun rekomendasi bahan, estimasi biaya, dan jadwal produksi yang lebih cepat.
                         </p>

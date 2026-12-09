@@ -14,7 +14,7 @@
                          key: 'oblong',
                          title: 'Kaos Oblong (Crewneck Classic)',
                          tag: 'KAOS OBLONG',
-                         img: '{{ asset('storage/site-assets/hanger-oblong.png') }}',
+                         img: '{{ asset('storage/site-assets/hanger-oblong.webp') }}',
                          desc: 'Model kaos oblong standar leher O-neck paling fleksibel dan populer. Sangat ideal untuk seragam event, kaos merchandise, gathering perusahaan, hingga seragam komunitas harian.',
                          specs: ['Bahan: Cotton Combed 24s / 30s Soft', 'Jahitan: Rantai standar distro 3 jarum', 'Rib leher spandek elastis & anti-melar', 'Kompatibel Sablon DTF, Plastisol, & Rubber'],
                          minOrder: 'Min. Order: 50 pcs'
@@ -23,7 +23,7 @@
                          key: 'oversize',
                          title: 'Kaos Oversize (Drop Shoulder Streetwear)',
                          tag: 'KAOS OVERSIZE',
-                         img: '{{ asset('storage/site-assets/hanger-oversize.png') }}',
+                         img: '{{ asset('storage/site-assets/hanger-oversize.webp') }}',
                          desc: 'Siluet modern boxy fit dengan potongan bahu turun (drop shoulder). Sangat diminati generasi muda, brand clothing lokal, creative agency, startup, dan event kekinian.',
                          specs: ['Bahan: Cotton Combed 20s / 24s Heavyweight', 'Fitting: Boxy Cut dengan jahitan bahu turun', 'Rib leher tebal 2.5 - 3 cm kokoh', 'Tekstur jatuh sempurna & tidak menerawang'],
                          minOrder: 'Min. Order: 50 pcs'
@@ -32,7 +32,7 @@
                          key: 'raglan',
                          title: 'Kaos Raglan (Sporty Two-Tone)',
                          tag: 'KAOS RAGLAN',
-                         img: '{{ asset('storage/site-assets/hanger-raglan.png') }}',
+                         img: '{{ asset('storage/site-assets/hanger-raglan.webp') }}',
                          desc: 'Karakteristik sambungan pola lengan diagonal dari leher hingga ketiak dengan perpaduan dua warna kontras yang dinamis. Memberikan kesan kasual, aktif, dan sporty.',
                          specs: ['Pilihan Lengan: 3/4 atau Lengan Panjang', 'Kombinasi warna badan & lengan bebas kustom', 'Bahan: Cotton Combed 24s/30s adem', 'Sangat cocok untuk seragam outbound & gathering'],
                          minOrder: 'Min. Order: 50 pcs'
@@ -41,7 +41,7 @@
                          key: 'polo',
                          title: 'Kaos Polo (Collared Shirt Semi-Formal)',
                          tag: 'KAOS POLO',
-                         img: '{{ asset('storage/site-assets/hanger-polo.png') }}',
+                         img: '{{ asset('storage/site-assets/hanger-polo.webp') }}',
                          desc: 'Kaos berkerah rapi dengan placket 2-3 kancing yang memadukan kenyamanan kaos harian dan wibawa profesional kemeja untuk seragam kantor, BUMN, dan pameran bisnis.',
                          specs: ['Bahan: Lacoste Pique CVC / Cotton Pique Premium', 'Kerah rajut tenun kencang anti-keriting', 'Aplikasi Bordir Komputer presisi tinggi', 'Belahan samping (side vent) rapi'],
                          minOrder: 'Min. Order: 36 pcs'
@@ -50,7 +50,7 @@
                          key: 'panjang',
                          title: 'Kaos Lengan Panjang (Long Sleeve Protection)',
                          tag: 'LENGAN PANJANG',
-                         img: '{{ asset('storage/site-assets/hanger-panjang.png') }}',
+                         img: '{{ asset('storage/site-assets/hanger-panjang.webp') }}',
                          desc: 'Kaos lengan panjang dengan kenyamanan tinggi untuk kebutuhan seragam kerja lapangan, event outdoor malam, kru broadcast, seragam berkendara, atau tim berhijab.',
                          specs: ['Pilihan Ujung Lengan: Rib karet elastis atau Polos lurus', 'Bahan: Cotton Combed 24s/30s serat alami adem', 'Area cetak sablon lebih luas (hingga kedua lengan)', 'Melindungi dari paparan terik matahari & debu'],
                          minOrder: 'Min. Order: 50 pcs'
@@ -64,10 +64,10 @@
                 <span class="inline-block px-4 py-1 rounded-full bg-red-50 text-brand-red text-xs font-extrabold tracking-wider uppercase mb-3 border border-red-100">
                     PILIHAN MODEL
                 </span>
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight leading-tight">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight leading-tight">
                     Beragam Model Kaos Custom<br class="hidden sm:inline"> Sesuai Kebutuhan Anda
                 </h2>
-                <div class="mt-4 h-1 w-16 bg-brand-red mx-auto rounded-full"></div>
+                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
             </div>
 
             <!-- Rak Gantungan Baju Interaktif (Desktop/Tablet) + Kartu Pilihan Grid (Mobile) -->
@@ -100,7 +100,7 @@
                         
                         <!-- Gambar Utuh Rak Gantungan Besi + 5 Kaos (Visual Asli Mulus Tanpa Teks Dobel) -->
                         <div class="relative w-full select-none">
-                            <img src="{{ asset('storage/site-assets/rack-kaos-models.png') }}" 
+                            <img src="{{ asset('storage/site-assets/rack-kaos-models.webp') }}" 
                                  alt="Rak Gantungan Model Kaos PT ZIPZAP GARMENT" 
                                  class="w-full h-auto object-contain mx-auto block pointer-events-none select-none"
                                  loading="lazy">
@@ -183,7 +183,7 @@
                 <div class="text-center mt-4 sm:mt-6">
                     <p class="text-xs sm:text-base text-gray-600 font-medium mb-4">
                         <span class="sm:hidden">Tap salah satu model di atas untuk melihat spesifikasi lengkapnya.</span>
-                        <span class="hidden sm:inline">Geser hanger untuk melihat detail model, atau pilih varian sesuai kebutuhan.</span>
+                        <span class="hidden sm:inline">Lihat Detail Model</span>
                     </p>
 
                     <!-- Tombol Pill Merah Sesuai Gambar Asli -->

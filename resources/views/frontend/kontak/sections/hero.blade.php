@@ -2,7 +2,7 @@
     <div class="relative w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
             <div>
-                <span class="inline-flex items-center gap-2 rounded-full border border-red-200/80 bg-brand-lightRed px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-wider text-brand-red sm:text-xs">
+                <span class="inline-flex items-center gap-2 rounded-full border border-red-200/80 bg-brand-lightRed px-4 py-1.5 text-xs font-extrabold uppercase tracking-[0.16em] text-brand-red shadow-xs">
                     <span class="h-1.5 w-1.5 rounded-full bg-brand-red"></span>
                     HUBUNGI KAMI
                 </span>
@@ -31,7 +31,7 @@
 
             <div class="relative mx-auto w-full max-w-xl lg:max-w-none">
                 <img
-                    src="{{ asset('storage/cara_pemesanan/faq-hero.png') }}?v={{ @filemtime(storage_path('cara_pemesanan/faq-hero.png')) ?: 1 }}"
+                    src="{{ asset('storage/cara_pemesanan/faq-hero.webp') }}?v={{ @filemtime(storage_path('cara_pemesanan/faq-hero.webp')) ?: 1 }}"
                     alt="Tim Customer Service ZIPZAP: Konsultasi Produk, Bantuan Desain, dan Info Produksi & Pengiriman"
                     class="h-auto w-full object-contain"
                     loading="eager"

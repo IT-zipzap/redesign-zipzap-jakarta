@@ -45,7 +45,7 @@
                 '@type' => 'Product',
                 '@id' => $currentUrl . '#product',
                 'name' => strip_tags($product->title ?? 'Produk Konveksi'),
-                'image' => $product->image ? asset('storage/' . $product->image) : asset('storage/site-assets/kemeja3.jpg'),
+                'image' => $product->image ? asset('storage/' . $product->image) : asset('storage/site-assets/kemeja3.webp'),
                 'description' => strip_tags($product->short_description ?? 'Produk konveksi berkualitas dari Zipzap Corporation.'),
                 'brand' => [ '@id' => 'https://konveksijakarta.co.id/#organization' ],
                 'offers' => [
@@ -98,7 +98,7 @@
 
                 <!-- Left: Product Gallery -->
                 <div class="lg:col-span-5 space-y-4" x-data="{ 
-                    mainImage: '{{ $product->image ? asset('storage/' . $product->image) : asset('storage/site-assets/kaos1.jpg') }}',
+                    mainImage: '{{ $product->image ? asset('storage/' . $product->image) : asset('storage/site-assets/kaos1.webp') }}',
                     images: @js(collect([$product->image])->merge($product->gallery ?? [])->filter()->values()->all())
                 }">
                     <div class="rounded-3xl overflow-hidden shadow-2xl border border-slate-100 bg-slate-50 aspect-square">
@@ -219,7 +219,7 @@
             <div class="mt-24 border-t border-slate-100 pt-16">
                 <div class="flex justify-between items-end mb-12">
                     <div>
-                        <h2 class="text-2xl font-black text-slate-900 uppercase">Produk Serupa</h2>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold font-black text-slate-900 uppercase">Produk Serupa</h2>
                         <p class="text-slate-400 text-sm mt-1">Mungkin Anda juga membutuhkan produk {{ $category->name }} ini</p>
                     </div>
                 </div>
@@ -229,7 +229,7 @@
                         <a href="{{ route('product.show', [$category->public_slug, $rel->slug]) }}" class="group">
                             <div class="bg-slate-50 rounded-2xl overflow-hidden mb-4 border border-slate-100 relative">
                                 <div class="aspect-square">
-                                    <img src="{{ $rel->image ? asset('storage/' . $rel->image) : asset('storage/site-assets/kaos1.jpg') }}"
+                                    <img src="{{ $rel->image ? asset('storage/' . $rel->image) : asset('storage/site-assets/kaos1.webp') }}"
                                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="{{ $rel->title }}">
                                 </div>
                                 <div class="absolute top-2 right-2">

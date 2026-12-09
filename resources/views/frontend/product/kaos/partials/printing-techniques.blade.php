@@ -7,10 +7,10 @@
                 <span class="inline-block px-3.5 py-1 rounded-full bg-red-50 text-brand-red text-xs font-extrabold tracking-wider uppercase mb-3">
                     TEKNOLOGI SABLON &amp; BORDIR
                 </span>
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight">
                     Pilihan Teknik Sablon Kaos Custom Berkualitas
                 </h2>
-                <div class="mt-4 h-1 w-20 bg-brand-red mx-auto rounded-full"></div>
+                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
             </div>
 
             <!-- Grid 5 Teknik Sablon & Bordir -->
@@ -19,7 +19,7 @@
                 <!-- Teknik 1: Plastisol -->
                 <div class="bg-slate-50 rounded-2xl p-4 border border-gray-100 hover:border-brand-red hover:bg-white hover:shadow-xl transition-all duration-300 group">
                     <div class="aspect-[4/3] rounded-xl overflow-hidden mb-4 bg-gray-200">
-                        <img src="{{ asset('storage/site-assets/sablon-plastisol.jpeg') }}" alt="Sablon Plastisol" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        <img src="{{ asset('storage/site-assets/sablon-plastisol.webp') }}" alt="Sablon Plastisol" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <h3 class="text-base font-bold text-gray-900 group-hover:text-brand-red transition-colors mb-1">
                         Plastisol
@@ -32,7 +32,7 @@
                 <!-- Teknik 2: Rubber -->
                 <div class="bg-slate-50 rounded-2xl p-4 border border-gray-100 hover:border-brand-red hover:bg-white hover:shadow-xl transition-all duration-300 group">
                     <div class="aspect-[4/3] rounded-xl overflow-hidden mb-4 bg-gray-200">
-                        <img src="{{ asset('storage/site-assets/sablon-rubber.jpeg') }}" alt="Sablon Rubber" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        <img src="{{ asset('storage/site-assets/sablon-rubber.webp') }}" alt="Sablon Rubber" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <h3 class="text-base font-bold text-gray-900 group-hover:text-brand-red transition-colors mb-1">
                         Rubber
@@ -45,7 +45,7 @@
                 <!-- Teknik 3: DTF (Direct to Film) -->
                 <div class="bg-slate-50 rounded-2xl p-4 border border-gray-100 hover:border-brand-red hover:bg-white hover:shadow-xl transition-all duration-300 group">
                     <div class="aspect-[4/3] rounded-xl overflow-hidden mb-4 bg-gray-200">
-                        <img src="{{ asset('storage/site-assets/sablon-dtf.jpeg') }}" alt="Sablon DTF" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        <img src="{{ asset('storage/site-assets/sablon-dtf.webp') }}" alt="Sablon DTF" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <h3 class="text-base font-bold text-gray-900 group-hover:text-brand-red transition-colors mb-1">
                         DTF (Direct to Film)
@@ -58,7 +58,7 @@
                 <!-- Teknik 4: Bordir Komputer -->
                 <div class="bg-slate-50 rounded-2xl p-4 border border-gray-100 hover:border-brand-red hover:bg-white hover:shadow-xl transition-all duration-300 group">
                     <div class="aspect-[4/3] rounded-xl overflow-hidden mb-4 bg-gray-200">
-                        <img src="{{ asset('storage/site-assets/sablon-bordir.jpeg') }}" alt="Bordir Komputer" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        <img src="{{ asset('storage/site-assets/sablon-bordir.webp') }}" alt="Bordir Komputer" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <h3 class="text-base font-bold text-gray-900 group-hover:text-brand-red transition-colors mb-1">
                         Bordir Komputer
@@ -71,7 +71,7 @@
                 <!-- Teknik 5: Discharge -->
                 <div class="bg-slate-50 rounded-2xl p-4 border border-gray-100 hover:border-brand-red hover:bg-white hover:shadow-xl transition-all duration-300 group">
                     <div class="aspect-[4/3] rounded-xl overflow-hidden mb-4 bg-gray-200">
-                        <img src="{{ asset('storage/site-assets/sablon-discharge.jpeg') }}" alt="Sablon Discharge" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        <img src="{{ asset('storage/site-assets/sablon-discharge.webp') }}" alt="Sablon Discharge" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <h3 class="text-base font-bold text-gray-900 group-hover:text-brand-red transition-colors mb-1">
                         Discharge

@@ -13,10 +13,10 @@
                 <span class="inline-block px-3.5 py-1 rounded-full bg-white/10 border border-white/20 text-brand-red text-xs font-extrabold tracking-wider uppercase mb-3">
                     PAKET ESTIMASI
                 </span>
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
                     Harga Produksi <span class="text-brand-red">Kaos Polo Custom</span>
                 </h2>
-                <div class="mt-4 h-1 w-20 bg-brand-red mx-auto rounded-full"></div>
+                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
             </div>
 
             <!-- 3 Kartu Paket Harga Berdampingan (Horizontal Swipe on Mobile) -->

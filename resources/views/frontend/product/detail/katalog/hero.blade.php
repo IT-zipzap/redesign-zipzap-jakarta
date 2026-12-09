@@ -9,19 +9,19 @@
 
     $marqueeTop = [
         $img('poloshirt seragam perusahaan lintec.webp'),
-        $img('produk-polo2.jpeg'),
+        $img('produk-polo2.webp'),
         $img('kaos gathering labiru tour.webp'),
         $img('kaos merchandise rapid tyres.webp'),
-        $img('model-polo-klasik.jpg'),
+        $img('model-polo-klasik.webp'),
         $img('kaos event jict.webp'),
     ];
 
     $marqueeBottom = [
-        $img('produk-kemeja1.jpeg'),
-        $img('produk-kemeja2.jpeg'),
+        $img('produk-kemeja1.webp'),
+        $img('produk-kemeja2.webp'),
         $img('poloshirt seragam bank bca.webp'),
         $img('poloshirt seragam kantor ormat.webp'),
-        $img('model-polo-raglan.jpg'),
+        $img('model-polo-raglan.webp'),
         $img('kaos acara matari.webp'),
     ];
 @endphp

@@ -5,9 +5,10 @@
                     <i class="fa-solid fa-lightbulb"></i>
                     Tips Pengukuran
                 </span>
-                <h2 class="mt-3.5 text-3xl font-extrabold leading-tight tracking-tight text-gray-900 sm:text-4xl">
+                <h2 class="text-3xl sm:text-4xl font-extrabold mt-3.5 leading-tight tracking-tight text-gray-900">
                     Ukur dengan Benar, <span class="text-brand-red">Hasil Lebih Nyaman</span>
                 </h2>
+                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
                 <p class="mt-4 text-sm leading-relaxed text-gray-600 sm:text-base">
                     Gunakan meteran kain dan ukur pakaian yang sudah pas di badan. Jangan mengukur langsung di tubuh dengan pakaian tebal.
                 </p>
@@ -17,7 +18,7 @@
                 @foreach($guides as $guide)
                     <article class="group overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-red-200 hover:shadow-xl">
                         <div class="relative h-40 overflow-hidden bg-gray-100">
-                            <img src="{{ asset('storage/panduanukuran/' . $guide['image']) }}"
+                            <img src="{{ asset('storage/gambar_per_menu/panduan-ukuran/' . $guide['image']) }}"
                                 alt="{{ $guide['title'] }} - panduan ukuran ZIPZAP"
                                 class="h-full w-full object-cover {{ $guide['position'] }} transition-transform duration-700 group-hover:scale-105"
                                 loading="lazy" decoding="async">

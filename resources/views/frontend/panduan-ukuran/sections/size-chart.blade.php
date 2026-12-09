@@ -9,7 +9,8 @@
                                 <div class="flex flex-col gap-3 border-b border-gray-100 px-5 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-6">
                                     <div>
                                         <p class="text-[10px] font-extrabold uppercase tracking-[0.2em] text-brand-red">Size Chart Resmi</p>
-                                        <h2 class="mt-1 text-2xl font-extrabold tracking-tight text-gray-900 sm:text-3xl">{{ $chart['label'] }}</h2>
+                                        <h2 class="text-3xl sm:text-4xl font-extrabold mt-1 tracking-tight text-gray-900">{{ $chart['label'] }}</h2>
+                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
                                     </div>
                                     <div class="flex flex-wrap items-center gap-2">
                                         <span class="inline-flex w-max items-center gap-1.5 rounded-full border border-red-100 bg-brand-lightRed px-3 py-1.5 text-[11px] font-bold text-brand-red">
@@ -66,13 +67,14 @@
                 <aside class="lg:sticky lg:top-24">
                     <div class="overflow-hidden rounded-[2rem] border border-gray-200 bg-white shadow-card">
                         <div class="inline-block rounded-br-2xl bg-brand-red px-6 py-3 text-white shadow-sm">
-                            <h2 class="text-lg font-extrabold tracking-tight sm:text-xl">Cara Mengukur Ukuran</h2>
+                            <h2 class="text-3xl sm:text-4xl font-extrabold text-lg tracking-tight">Cara Mengukur Ukuran</h2>
+                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
                         </div>
 
                         <div class="px-5 pt-4 pb-2 sm:px-6">
                             <div class="overflow-hidden rounded-2xl border border-gray-100 bg-gray-50">
                                 @foreach($charts as $key => $chart)
-                                    <img src="{{ asset($chart['image']) }}"
+                                    <img src="{{ asset('storage/gambar_per_menu/panduan-ukuran/size-chart-' . $key . '.webp') }}"
                                         alt="Panduan ukuran dan cara mengukur {{ $chart['label'] }} ZIPZAP"
                                         data-size-image="{{ $key }}"
                                         class="h-auto w-full object-contain {{ $active === $key ? '' : 'hidden' }}"

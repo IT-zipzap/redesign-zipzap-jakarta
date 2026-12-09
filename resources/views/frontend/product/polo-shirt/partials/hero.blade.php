@@ -7,13 +7,13 @@
             'comment' => 'Bahan Lacoste-nya adem dan bordir logo perusahaan kami sangat rapi. Pengiriman tepat waktu!',
         ],
         [
-            'img' => asset('storage/site-assets/' . rawurlencode('produk-polo1.jpeg')),
+            'img' => asset('storage/site-assets/' . rawurlencode('produk-polo1.webp')),
             'alt' => 'Polo Shirt Custom Perusahaan',
             'avatar' => asset('storage/site-assets/about-hero-workshop.webp'),
             'comment' => 'Sudah 3 kali repeat order seragam polo kantor di Zipzap, kualitas jahitan dan bordir selalu konsisten.',
         ],
         [
-            'img' => asset('storage/site-assets/' . rawurlencode('produk-polo2.jpeg')),
+            'img' => asset('storage/site-assets/' . rawurlencode('produk-polo2.webp')),
             'alt' => 'Polo Custom Two-Tone',
             'avatar' => asset('storage/site-assets/about-hero-team.webp'),
             'comment' => 'Kombinasi warna seragam sesuai brand guideline perusahaan kami. Sangat direkomendasikan!',
@@ -43,9 +43,10 @@
         <!-- Top Row: Copy + Main Image -->
         <div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-5">
             <div class="flex flex-col justify-center gap-5 lg:col-span-3 text-left items-start">
-                <p class="text-xs font-extrabold uppercase tracking-widest text-brand-red">
+                <span class="inline-flex items-center gap-2 rounded-full border border-red-200/80 bg-brand-lightRed px-4 py-1.5 text-xs font-extrabold uppercase tracking-[0.16em] text-brand-red shadow-xs">
+                    <span class="h-1.5 w-1.5 rounded-full bg-brand-red"></span>
                     PRODUKSI KAOS POLO CUSTOM
-                </p>
+                </span>
 
                 <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#111827] leading-[1.12] tracking-tight text-left">
                     Kaos Polo Custom Berkualitas untuk <span class="text-brand-red">Kebutuhan Bisnis Anda</span>
@@ -56,13 +57,6 @@
                 </p>
 
                 <div class="flex flex-wrap items-center justify-start gap-3.5 mt-2">
-                    <a href="{{ $waUrl ?? 'https://wa.me/6281911377827' }}"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="inline-flex items-center justify-center gap-2.5 rounded-xl bg-brand-red px-6 py-3.5 text-sm font-bold text-white shadow-red-glow transition-all hover:bg-brand-darkRed hover:-translate-y-0.5">
-                        <i class="fa-brands fa-whatsapp text-base"></i>
-                        <span>Konsultasi Polo Custom</span>
-                    </a>
                     <a href="#model-polo"
                        class="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-gray-900 bg-white px-6 py-3 text-sm font-bold text-gray-900 transition-all hover:bg-gray-900 hover:text-white">
                         <span>Lihat Model Polo</span>
@@ -70,6 +64,26 @@
                             <i class="fa-solid fa-chevron-right"></i>
                         </span>
                     </a>
+                </div>
+
+                <!-- 4 Stats with Dividers -->
+                <div class="mt-8 pt-6 border-t border-gray-200/80 grid grid-cols-2 sm:grid-cols-4 gap-4 w-full max-w-2xl">
+                    <div>
+                        <p class="text-xl sm:text-2xl font-black text-gray-900 leading-none">1.020+</p>
+                        <p class="mt-1.5 text-xs text-gray-500">Ulasan Google</p>
+                    </div>
+                    <div class="sm:border-l sm:border-gray-200 sm:pl-4">
+                        <p class="text-xl sm:text-2xl font-black text-gray-900 leading-none">3.000+</p>
+                        <p class="mt-1.5 text-xs text-gray-500">Mitra Perusahaan</p>
+                    </div>
+                    <div class="sm:border-l sm:border-gray-200 sm:pl-4">
+                        <p class="text-xl sm:text-2xl font-black text-gray-900 leading-none">300.000+</p>
+                        <p class="mt-1.5 text-xs text-gray-500">Seragam Diproduksi</p>
+                    </div>
+                    <div class="sm:border-l sm:border-gray-200 sm:pl-4">
+                        <p class="text-xl sm:text-2xl font-black text-gray-900 leading-none">10+</p>
+                        <p class="mt-1.5 text-xs text-gray-500">Tahun Pengalaman</p>
+                    </div>
                 </div>
             </div>
 

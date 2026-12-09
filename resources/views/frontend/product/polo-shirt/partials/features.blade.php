@@ -9,10 +9,10 @@
                 <span class="inline-block px-3.5 py-1 rounded-full bg-red-50 text-brand-red text-xs font-extrabold tracking-wider uppercase mb-3">
                     Kelebihan Bordir &amp; Sablon
                 </span>
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight">
                     Detail Kaos Polo Custom yang Membuat Anda Berbeda
                 </h2>
-                <div class="mt-4 h-1 w-20 bg-brand-red mx-auto rounded-full"></div>
+                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
             </div>
 
             <!-- 5 Kartu Detail Sesuai Gambar Referensi -->
@@ -21,7 +21,7 @@
                 <!-- Detail 1: Bordir Komputer Padat -->
                 <div class="bg-neutral-900 rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 group">
                     <div class="aspect-[4/3] bg-red-800 relative overflow-hidden flex items-center justify-center p-3">
-                        <img src="{{ asset('storage/site-assets/sablon-bordir.jpeg') }}" 
+                        <img src="{{ asset('storage/site-assets/sablon-bordir.webp') }}" 
                              alt="Bordir Komputer Padat" 
                              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
@@ -35,7 +35,7 @@
                 <!-- Detail 2: Sablon Premium -->
                 <div class="bg-neutral-900 rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 group">
                     <div class="aspect-[4/3] bg-neutral-900 relative overflow-hidden flex items-center justify-center p-3">
-                        <img src="{{ asset('storage/site-assets/sablon-dtf.jpeg') }}" 
+                        <img src="{{ asset('storage/site-assets/sablon-dtf.webp') }}" 
                              alt="Sablon Premium" 
                              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
@@ -49,7 +49,7 @@
                 <!-- Detail 3: Detail Kancing Custom -->
                 <div class="bg-neutral-900 rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 group">
                     <div class="aspect-[4/3] bg-red-900 relative overflow-hidden flex items-center justify-center p-3">
-                        <img src="{{ asset('storage/site-assets/model-polo-klasik.jpg') }}" 
+                        <img src="{{ asset('storage/site-assets/model-polo-klasik.webp') }}" 
                              alt="Detail Kancing Custom" 
                              class="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
@@ -63,7 +63,7 @@
                 <!-- Detail 4: Jahitan Double Stitch -->
                 <div class="bg-neutral-900 rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 group">
                     <div class="aspect-[4/3] bg-neutral-800 relative overflow-hidden flex items-center justify-center p-3">
-                        <img src="{{ asset('storage/site-assets/sablon-plastisol.jpeg') }}" 
+                        <img src="{{ asset('storage/site-assets/sablon-plastisol.webp') }}" 
                              alt="Jahitan Double Stitch" 
                              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
@@ -77,7 +77,7 @@
                 <!-- Detail 5: Kerah Anti-Melipat -->
                 <div class="bg-neutral-900 rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 group">
                     <div class="aspect-[4/3] bg-red-800 relative overflow-hidden flex items-center justify-center p-3">
-                        <img src="{{ asset('storage/site-assets/model-polo-panjang.jpg') }}" 
+                        <img src="{{ asset('storage/site-assets/model-polo-panjang.webp') }}" 
                              alt="Kerah Anti-Melipat" 
                              class="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>

@@ -715,7 +715,7 @@
                     class="inline-flex items-center rounded-full bg-red-50 border border-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-zipzap-red uppercase mb-4">
                     Tantangan Produksi Polo Shirt Seragam Kantor
                 </span>
-                <h2 class="font-black text-slate-900 tracking-tight"
+                <h2 class="text-3xl sm:text-4xl font-extrabold font-black text-slate-900 tracking-tight"
                     style="font-size: clamp(24px, 3.2vw, 42px); line-height: 1.2;">
                     Hasilkan Polo Shirt Seragam Skala Besar <span class="text-zipzap-red italic">Tanpa Drama</span>
                 </h2>
@@ -914,7 +914,7 @@
                             class="inline-flex items-center rounded-full bg-red-50 border border-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-zipzap-red uppercase mb-4">
                             Tentang Kami
                         </span>
-                        <h2 class="font-black text-slate-900 tracking-tight"
+                        <h2 class="text-3xl sm:text-4xl font-extrabold font-black text-slate-900 tracking-tight"
                             style="font-size: clamp(24px, 3.2vw, 42px); line-height: 1.2;">
                             Partner Produksi Polo Shirt<br> Custom yang Fokus pada<br> <span
                                 class="text-zipzap-red italic">Kualitas & Ketepatan</span>
@@ -1025,7 +1025,7 @@
                             </svg>
                             <span>Lebih Tenang Bersama Kami</span>
                         </div>
-                        <h2 class="font-black text-slate-900 tracking-tight leading-[1.1]"
+                        <h2 class="text-3xl sm:text-4xl font-extrabold font-black text-slate-900 tracking-tight leading-[1.1]"
                             style="font-size: clamp(24px, 3.2vw, 42px);">
                             Produksi Polo Shirt
                             <span style="color: #E01F26;">Lebih Aman dengan Garansi yang Jelas</span>
@@ -1132,7 +1132,7 @@
                     class="inline-flex items-center rounded-full bg-red-50 border border-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-zipzap-red uppercase mb-4">
                     Portofolio Pilihan
                 </span>
-                <h2 class="font-black text-slate-900 tracking-tight"
+                <h2 class="text-3xl sm:text-4xl font-extrabold font-black text-slate-900 tracking-tight"
                     style="font-size: clamp(24px, 3.2vw, 42px); line-height: 1.2;">
                     Berbagai <span class="text-zipzap-red italic">Hasil Produksi</span> <br>Polo Shirt Custom dari Kami
                 </h2>
@@ -1394,7 +1394,7 @@
                     class="inline-flex items-center rounded-full bg-red-50 border border-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-zipzap-red uppercase mb-4">
                     Pilihan Harga
                 </span>
-                <h2 class="font-black text-slate-900 tracking-tight"
+                <h2 class="text-3xl sm:text-4xl font-extrabold font-black text-slate-900 tracking-tight"
                     style="font-size: clamp(24px, 3.2vw, 42px); line-height: 1.2;">
                     Price List {{ $category->name ?? 'Polo Shirt' }} Custom <span
                         class="text-zipzap-red italic">Terbaik</span>
@@ -1559,7 +1559,7 @@
                             class="inline-flex items-center rounded-full bg-red-50 border border-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-zipzap-red uppercase mb-6">
                             Material
                         </span>
-                        <h2 class="font-black text-slate-900 tracking-tight mb-6"
+                        <h2 class="text-3xl sm:text-4xl font-extrabold font-black text-slate-900 tracking-tight mb-6"
                             style="font-size: clamp(24px, 3.2vw, 42px); line-height: 1.2;">
                             Material <br> <span class="text-zipzap-red italic">Bahan Polo Shirt</span>
                         </h2>
@@ -1689,7 +1689,7 @@
                     class="inline-flex items-center rounded-full bg-red-50 border border-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-zipzap-red uppercase mb-4">
                     Alur Pemesanan
                 </span>
-                <h2 class="font-black text-slate-900 tracking-tight"
+                <h2 class="text-3xl sm:text-4xl font-extrabold font-black text-slate-900 tracking-tight"
                     style="font-size: clamp(24px, 3.2vw, 42px); line-height: 1.2;">
                     Proses Pemesanan yang<br> <span class="text-zipzap-red italic">Mudah & Terstruktur</span>
                 </h2>
@@ -1784,7 +1784,7 @@
                         class="inline-flex items-center rounded-full bg-red-50 border border-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-zipzap-red uppercase mb-4">
                         Testimoni Client
                     </span>
-                    <h2 class="font-black text-slate-900 tracking-tight"
+                    <h2 class="text-3xl sm:text-4xl font-extrabold font-black text-slate-900 tracking-tight"
                         style="font-size: clamp(24px, 3.2vw, 42px); line-height: 1.2;">
                         Apa <span class="text-zipzap-red italic">Kata Client?</span>
                     </h2>
@@ -2009,7 +2009,7 @@
                     <!-- Gallery Item 1 -->
                     <div class="shrink-0 w-[22rem] bg-white p-4 rounded-3xl border border-slate-100 group">
                         <div class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative">
-                            <img src="{{ asset('storage/site-assets/setda-diy.png') }}" alt="Setda DIY"
+                            <img src="{{ asset('storage/site-assets/setda-diy.webp') }}" alt="Setda DIY"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                 width="400" height="300" loading="lazy" decoding="async">
                         </div>
@@ -2029,7 +2029,7 @@
                     <!-- Gallery Item 2 -->
                     <div class="shrink-0 w-[22rem] bg-white p-4 rounded-3xl border border-slate-100 group">
                         <div class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative">
-                            <img src="{{ asset('storage/site-assets/wika.png') }}" alt="Event Run"
+                            <img src="{{ asset('storage/site-assets/wika.webp') }}" alt="Event Run"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                 width="400" height="300" loading="lazy" decoding="async">
                         </div>
@@ -2049,7 +2049,7 @@
                     <!-- Gallery Item 3 -->
                     <div class="shrink-0 w-[22rem] bg-white p-4 rounded-3xl border border-slate-100 group">
                         <div class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative">
-                            <img src="{{ asset('storage/site-assets/kemenkes-binomika.png') }}" alt="Kemenkes Binomika"
+                            <img src="{{ asset('storage/site-assets/kemenkes-binomika.webp') }}" alt="Kemenkes Binomika"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                 width="400" height="300" loading="lazy" decoding="async">
                         </div>
@@ -2069,7 +2069,7 @@
                     <!-- Gallery Item 4 -->
                     <div class="shrink-0 w-[22rem] bg-white p-4 rounded-3xl border border-slate-100 group">
                         <div class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative">
-                            <img src="{{ asset('storage/site-assets/mts-rembang.png') }}" alt="MTS Rembang"
+                            <img src="{{ asset('storage/site-assets/mts-rembang.webp') }}" alt="MTS Rembang"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                 width="400" height="300" loading="lazy" decoding="async">
                         </div>
@@ -2089,7 +2089,7 @@
                     <!-- Gallery Item 5 -->
                     <div class="shrink-0 w-[22rem] bg-white p-4 rounded-3xl border border-slate-100 group">
                         <div class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative">
-                            <img src="{{ asset('storage/site-assets/hijrah-food.png') }}" alt="Hijrah Food"
+                            <img src="{{ asset('storage/site-assets/hijrah-food.webp') }}" alt="Hijrah Food"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                 width="400" height="300" loading="lazy" decoding="async">
                         </div>
@@ -2109,7 +2109,7 @@
                     <!-- Gallery Item 6 -->
                     <div class="w-[22rem] flex-shrink-0 bg-white p-4 rounded-3xl border border-slate-100 group">
                         <div class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative">
-                            <img src="{{ asset('storage/site-assets/zeodda-indonesia.png') }}" alt="Zeodda Indonesia"
+                            <img src="{{ asset('storage/site-assets/zeodda-indonesia.webp') }}" alt="Zeodda Indonesia"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                 width="400" height="300" loading="lazy" decoding="async">
                         </div>
@@ -2132,7 +2132,7 @@
                         aria-hidden="true">
                         <div
                             class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative pointer-events-none">
-                            <img src="{{ asset('storage/site-assets/setda-diy.png') }}" alt="Setda DIY"
+                            <img src="{{ asset('storage/site-assets/setda-diy.webp') }}" alt="Setda DIY"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                 loading="lazy">
                         </div>
@@ -2154,7 +2154,7 @@
                         aria-hidden="true">
                         <div
                             class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative pointer-events-none">
-                            <img src="{{ asset('storage/site-assets/wika.png') }}" alt="Event Run"
+                            <img src="{{ asset('storage/site-assets/wika.webp') }}" alt="Event Run"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         </div>
                         <div class="flex items-center gap-3 px-2">
@@ -2175,7 +2175,7 @@
                         aria-hidden="true">
                         <div
                             class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative pointer-events-none">
-                            <img src="{{ asset('storage/site-assets/iapmo.png') }}" alt="IAPMO Indonesia"
+                            <img src="{{ asset('storage/site-assets/iapmo.webp') }}" alt="IAPMO Indonesia"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         </div>
                         <div class="flex items-center gap-3 px-2">
@@ -2196,7 +2196,7 @@
                         aria-hidden="true">
                         <div
                             class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative pointer-events-none">
-                            <img src="{{ asset('storage/site-assets/kemenkes-binomika.png') }}" alt="Kemenkes Binomika"
+                            <img src="{{ asset('storage/site-assets/kemenkes-binomika.webp') }}" alt="Kemenkes Binomika"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                 loading="lazy">
                         </div>
@@ -2217,7 +2217,7 @@
                         aria-hidden="true">
                         <div
                             class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative pointer-events-none">
-                            <img src="{{ asset('storage/site-assets/hijrah-food.png') }}" alt="Hijrah Food"
+                            <img src="{{ asset('storage/site-assets/hijrah-food.webp') }}" alt="Hijrah Food"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                 loading="lazy">
                         </div>
@@ -2239,7 +2239,7 @@
                         aria-hidden="true">
                         <div
                             class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative pointer-events-none">
-                            <img src="{{ asset('storage/site-assets/zeodda-indonesia.png') }}" alt="Customer Result 6"
+                            <img src="{{ asset('storage/site-assets/zeodda-indonesia.webp') }}" alt="Customer Result 6"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         </div>
                         <div class="flex items-center gap-3 px-2">
@@ -2275,7 +2275,7 @@
                     class="inline-flex items-center rounded-full bg-red-50 border border-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-zipzap-red uppercase mb-4">
                     Pertanyaan Populer
                 </span>
-                <h2 class="font-black text-slate-900 tracking-tight"
+                <h2 class="text-3xl sm:text-4xl font-extrabold font-black text-slate-900 tracking-tight"
                     style="font-size: clamp(24px, 3.2vw, 42px); line-height: 1.2;">
                     Frequently Asked <span class="text-zipzap-red italic">Questions</span>
                 </h2>
@@ -2504,7 +2504,7 @@
                         style="background: rgba(255, 255, 255, 0.08); color: #f87171;">
                         Konsultasi Sekarang
                     </span>
-                    <h2 class="font-black tracking-tight mb-6"
+                    <h2 class="text-3xl sm:text-4xl font-extrabold font-black tracking-tight mb-6"
                         style="font-size: clamp(24px, 3.2vw, 42px); line-height: 1.2; color: #ffffff;">
                         Temukan Produsen Polo Shirt Seragam yang Siap Menjadi <span class="text-zipzap-red italic">Partner
                             Anda</span>
@@ -2536,7 +2536,7 @@
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 border-b border-slate-800 pb-8 mb-8">
                 <!-- Column 1: Logo & Brief Description -->
                 <div class="text-center md:text-left">
-                    <img src="{{ asset('storage/site-assets/logo-zipzap.png') }}" alt="Zipzap Logo"
+                    <img src="{{ asset('storage/site-assets/logo-zipzap.webp') }}" alt="Zipzap Logo"
                         class="w-12 h-12 mx-auto md:mx-0 brightness-0 invert">
                     <p class="text-slate-400 text-xs mt-4 leading-relaxed mx-auto md:mx-0">
                         Zipzap Corporation berdiri sejak 2015 sebagai spesialis pakaian seragam custom berkualitas tinggi di Indonesia. Kami memproduksi polo shirt seragam, seragam kantor/komunitas, polo shirt promosi, dan merchandise custom premium dengan jaminan garansi tepat waktu.

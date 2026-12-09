@@ -706,8 +706,7 @@
                             class="inline-flex items-center rounded-full bg-red-50 px-4 py-1.5 text-xs font-bold tracking-widest text-zipzap-red uppercase mb-4">
                             Tentang Kami
                         </span>
-                        <h2
-                            class="text-3xl lg:text-5xl font-black text-slate-900 leading-tight uppercase tracking-tighter">
+                        <h2 class="text-3xl sm:text-4xl font-extrabold font-black text-slate-900 leading-tight uppercase tracking-tighter">
                             Zipzap <span class="text-zipzap-red italic">Corporation</span>
                         </h2>
                     </div>
@@ -801,7 +800,7 @@
                     class="inline-flex items-center rounded-full bg-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-red-700 uppercase mb-4">
                     Our Guarantees
                 </span>
-                <h2 class="text-3xl lg:text-4xl font-black text-slate-900 leading-tight uppercase tracking-tighter">
+                <h2 class="text-3xl sm:text-4xl font-extrabold font-black text-slate-900 leading-tight uppercase tracking-tighter">
                     Mengapa Harus <span class="text-zipzap-red italic">Zipzap?</span>
                 </h2>
             </div>
@@ -901,7 +900,7 @@
                     class="inline-flex items-center rounded-full bg-red-50 px-4 py-1.5 text-xs font-bold tracking-widest text-zipzap-red uppercase mb-4">
                     Solusi Produksi
                 </span>
-                <h2 class="text-3xl lg:text-4xl font-black text-slate-900 leading-tight uppercase tracking-tighter">
+                <h2 class="text-3xl sm:text-4xl font-extrabold font-black text-slate-900 leading-tight uppercase tracking-tighter">
                     Hasilkan Seragam Premium <span class="text-zipzap-red italic">Tanpa Drama</span>
                 </h2>
             </div>
@@ -1117,7 +1116,7 @@
                     class="inline-flex items-center rounded-full bg-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-red-700 uppercase mb-4">
                     Hasil Produksi
                 </span>
-                <h2 class="text-3xl lg:text-5xl font-black text-slate-900 leading-tight uppercase tracking-tighter">
+                <h2 class="text-3xl sm:text-4xl font-extrabold font-black text-slate-900 leading-tight uppercase tracking-tighter">
                     Katalog Polo <span class="text-zipzap-red italic">Pilihan</span>
                 </h2>
                 <p class="mt-4 text-slate-600 font-medium text-sm">Inilah beberapa hasil produksi terbaik kami yang telah
@@ -1283,7 +1282,7 @@
                     class="inline-flex items-center rounded-full bg-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-red-700 uppercase mb-4">
                     Pilihan Harga
                 </span>
-                <h2 class="text-3xl lg:text-5xl font-black text-slate-900 leading-tight uppercase tracking-tighter">
+                <h2 class="text-3xl sm:text-4xl font-extrabold font-black text-slate-900 leading-tight uppercase tracking-tighter">
                     Price List {{ $category->name ?? 'Polo Shirt' }} <span class="text-zipzap-red italic">Terbaik</span>
                 </h2>
             </div>
@@ -1444,7 +1443,7 @@
                         class="inline-flex items-center rounded-full bg-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-red-700 uppercase mb-4">
                         Testimoni Pelanggan
                     </span>
-                    <h2 class="text-3xl lg:text-5xl font-black text-slate-900 leading-tight uppercase tracking-tighter">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold font-black text-slate-900 leading-tight uppercase tracking-tighter">
                         Apa Kata <span class="text-zipzap-red italic">Customer?</span>
                     </h2>
                     <p class="mt-4 text-lg text-slate-600">
@@ -1743,7 +1742,7 @@
                     <!-- Gallery Item 1 -->
                     <div class="shrink-0 w-[22rem] bg-white p-4 rounded-3xl border border-slate-100 group">
                         <div class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative">
-                            <img src="{{ asset('storage/site-assets/setda-diy.png') }}" alt="Setda DIY"
+                            <img src="{{ asset('storage/site-assets/setda-diy.webp') }}" alt="Setda DIY"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                 width="400" height="300" loading="lazy" decoding="async">
                         </div>
@@ -1763,7 +1762,7 @@
                     <!-- Gallery Item 2 -->
                     <div class="shrink-0 w-[22rem] bg-white p-4 rounded-3xl border border-slate-100 group">
                         <div class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative">
-                            <img src="{{ asset('storage/site-assets/wika.png') }}" alt="Event Run"
+                            <img src="{{ asset('storage/site-assets/wika.webp') }}" alt="Event Run"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                 width="400" height="300" loading="lazy" decoding="async">
                         </div>
@@ -1783,7 +1782,7 @@
                     <!-- Gallery Item 3 -->
                     <div class="shrink-0 w-[22rem] bg-white p-4 rounded-3xl border border-slate-100 group">
                         <div class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative">
-                            <img src="{{ asset('storage/site-assets/kemenkes-binomika.png') }}" alt="Kemenkes Binomika"
+                            <img src="{{ asset('storage/site-assets/kemenkes-binomika.webp') }}" alt="Kemenkes Binomika"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                 width="400" height="300" loading="lazy" decoding="async">
                         </div>
@@ -1803,7 +1802,7 @@
                     <!-- Gallery Item 4 -->
                     <div class="shrink-0 w-[22rem] bg-white p-4 rounded-3xl border border-slate-100 group">
                         <div class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative">
-                            <img src="{{ asset('storage/site-assets/mts-rembang.png') }}" alt="MTS Rembang"
+                            <img src="{{ asset('storage/site-assets/mts-rembang.webp') }}" alt="MTS Rembang"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                 width="400" height="300" loading="lazy" decoding="async">
                         </div>
@@ -1823,7 +1822,7 @@
                     <!-- Gallery Item 5 -->
                     <div class="shrink-0 w-[22rem] bg-white p-4 rounded-3xl border border-slate-100 group">
                         <div class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative">
-                            <img src="{{ asset('storage/site-assets/hijrah-food.png') }}" alt="Hijrah Food"
+                            <img src="{{ asset('storage/site-assets/hijrah-food.webp') }}" alt="Hijrah Food"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                 width="400" height="300" loading="lazy" decoding="async">
                         </div>
@@ -1843,7 +1842,7 @@
                     <!-- Gallery Item 6 -->
                     <div class="w-[22rem] flex-shrink-0 bg-white p-4 rounded-3xl border border-slate-100 group">
                         <div class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative">
-                            <img src="{{ asset('storage/site-assets/zeodda-indonesia.png') }}" alt="Zeodda Indonesia"
+                            <img src="{{ asset('storage/site-assets/zeodda-indonesia.webp') }}" alt="Zeodda Indonesia"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                 width="400" height="300" loading="lazy" decoding="async">
                         </div>
@@ -1866,7 +1865,7 @@
                         aria-hidden="true">
                         <div
                             class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative pointer-events-none">
-                            <img src="{{ asset('storage/site-assets/setda-diy.png') }}" alt="Setda DIY"
+                            <img src="{{ asset('storage/site-assets/setda-diy.webp') }}" alt="Setda DIY"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                 loading="lazy">
                         </div>
@@ -1888,7 +1887,7 @@
                         aria-hidden="true">
                         <div
                             class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative pointer-events-none">
-                            <img src="{{ asset('storage/site-assets/wika.png') }}" alt="Event Run"
+                            <img src="{{ asset('storage/site-assets/wika.webp') }}" alt="Event Run"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         </div>
                         <div class="flex items-center gap-3 px-2">
@@ -1909,7 +1908,7 @@
                         aria-hidden="true">
                         <div
                             class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative pointer-events-none">
-                            <img src="{{ asset('storage/site-assets/iapmo.png') }}" alt="IAPMO Indonesia"
+                            <img src="{{ asset('storage/site-assets/iapmo.webp') }}" alt="IAPMO Indonesia"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         </div>
                         <div class="flex items-center gap-3 px-2">
@@ -1930,7 +1929,7 @@
                         aria-hidden="true">
                         <div
                             class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative pointer-events-none">
-                            <img src="{{ asset('storage/site-assets/kemenkes-binomika.png') }}" alt="Kemenkes Binomika"
+                            <img src="{{ asset('storage/site-assets/kemenkes-binomika.webp') }}" alt="Kemenkes Binomika"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                 loading="lazy">
                         </div>
@@ -1951,7 +1950,7 @@
                         aria-hidden="true">
                         <div
                             class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative pointer-events-none">
-                            <img src="{{ asset('storage/site-assets/hijrah-food.png') }}" alt="Hijrah Food"
+                            <img src="{{ asset('storage/site-assets/hijrah-food.webp') }}" alt="Hijrah Food"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                 loading="lazy">
                         </div>
@@ -1973,7 +1972,7 @@
                         aria-hidden="true">
                         <div
                             class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 bg-slate-100 relative pointer-events-none">
-                            <img src="{{ asset('storage/site-assets/zeodda-indonesia.png') }}" alt="Customer Result 6"
+                            <img src="{{ asset('storage/site-assets/zeodda-indonesia.webp') }}" alt="Customer Result 6"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         </div>
                         <div class="flex items-center gap-3 px-2">
@@ -2009,7 +2008,7 @@
                     class="inline-flex items-center rounded-full bg-red-100/50 px-4 py-1.5 text-xs font-bold tracking-widest text-red-700 uppercase mb-4">
                     Pertanyaan Populer
                 </span>
-                <h2 class="text-3xl lg:text-5xl font-black text-slate-900 leading-tight uppercase tracking-tighter">
+                <h2 class="text-3xl sm:text-4xl font-extrabold font-black text-slate-900 leading-tight uppercase tracking-tighter">
                     Frequently Asked <span class="text-zipzap-red italic">Questions</span>
                 </h2>
             </div>
