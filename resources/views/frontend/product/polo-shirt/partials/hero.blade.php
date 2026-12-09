@@ -37,8 +37,8 @@
                  }, 3500);
              }
          }"
-         class="hero-standard relative w-full overflow-hidden bg-white pt-28 pb-16 sm:pt-32 sm:pb-24">
-    <div class="mx-auto flex max-w-7xl flex-col gap-12 px-4 sm:px-6 lg:px-8">
+         class="hero-standard relative w-full overflow-hidden bg-white pt-24 pb-10 sm:pt-28 sm:pb-14 lg:min-h-[88vh] lg:flex lg:items-center">
+    <div class="w-full mx-auto flex max-w-7xl flex-col gap-12 px-4 sm:px-6 lg:px-8">
 
         <!-- Top Row: Copy + Main Image -->
         <div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-5">

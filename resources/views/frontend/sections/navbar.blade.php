@@ -146,8 +146,7 @@
         $isLayanan = !$isProductDetail && (request()->is('layanan*') || request()->is('produksi-kaos-custom*') || request()->is('produksi-kaos-polo*') || request()->is('kaos-*'));
         $isBlog = request()->is('blog*');
         $isCareer = request()->is('karir*');
-        $isPanduan = request()->is('cara-pemesanan*') || request()->is('panduan-ukuran*') || request()->is('faq*');
-        $isContact = request()->is('kontak*');
+        $isPanduan = request()->is('cara-pemesanan*') || request()->is('panduan-ukuran*') || request()->is('faq*') || request()->is('kontak*');
       @endphp
 
       <!-- Navigasi Desktop -->
@@ -176,13 +175,16 @@
 
         <a href="/katalog" class="nav-link-item {{ $isKatalog ? 'active font-bold' : 'font-semibold' }} text-sm transition-colors whitespace-nowrap">Katalog Produk</a>
 
-        <!-- Dropdown Panduan -->
+        <a href="/blog" class="nav-link-item {{ $isBlog ? 'active font-bold' : 'font-semibold' }} text-sm transition-colors whitespace-nowrap">Blog</a>
+        <a href="/karir" class="nav-link-item {{ $isCareer ? 'active font-bold' : 'font-semibold' }} text-sm transition-colors whitespace-nowrap">Karir</a>
+
+        <!-- Dropdown Panduan (paling kanan) -->
         <div class="relative group py-2">
           <button type="button" class="nav-link-item {{ $isPanduan ? 'active font-bold' : 'font-semibold' }} flex items-center gap-1.5 text-sm transition-colors focus:outline-none cursor-pointer whitespace-nowrap">
             <span>Panduan</span>
             <i class="fa-solid fa-chevron-down text-[10px] transition-transform duration-200 group-hover:rotate-180 opacity-70"></i>
           </button>
-          <div class="absolute top-full left-0 w-52 pt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 transform translate-y-1 group-hover:translate-y-0 z-50 pointer-events-none group-hover:pointer-events-auto">
+          <div class="absolute top-full right-0 w-52 pt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 transform translate-y-1 group-hover:translate-y-0 z-50 pointer-events-none group-hover:pointer-events-auto">
             <div class="bg-white rounded-xl shadow-lg border border-gray-100 py-1.5 overflow-hidden">
               <a href="{{ route('pages.cara-pemesanan') }}" class="block px-4 py-2 text-sm font-medium {{ request()->routeIs('pages.cara-pemesanan') ? 'text-brand-red bg-red-50/70 font-semibold' : 'text-gray-700 hover:text-brand-red hover:bg-red-50/70' }} transition-colors">
                 Cara Pemesanan
@@ -193,13 +195,12 @@
               <a href="{{ route('pages.faq') }}" class="block px-4 py-2 text-sm font-medium {{ request()->routeIs('pages.faq') ? 'text-brand-red bg-red-50/70 font-semibold' : 'text-gray-700 hover:text-brand-red hover:bg-red-50/70' }} transition-colors">
                 FAQ
               </a>
+              <a href="{{ route('pages.kontak') }}" class="block px-4 py-2 text-sm font-medium {{ request()->routeIs('pages.kontak') ? 'text-brand-red bg-red-50/70 font-semibold' : 'text-gray-700 hover:text-brand-red hover:bg-red-50/70' }} transition-colors">
+                Kontak
+              </a>
             </div>
           </div>
         </div>
-
-        <a href="/blog" class="nav-link-item {{ $isBlog ? 'active font-bold' : 'font-semibold' }} text-sm transition-colors whitespace-nowrap">Blog</a>
-        <a href="/karir" class="nav-link-item {{ $isCareer ? 'active font-bold' : 'font-semibold' }} text-sm transition-colors whitespace-nowrap">Karir</a>
-        <a href="{{ route('pages.kontak') }}" class="nav-link-item {{ $isContact ? 'active font-bold' : 'font-semibold' }} text-sm transition-colors whitespace-nowrap">Kontak</a>
       </nav>
 
       <!-- Tombol CTA Merah & Mobile Menu Toggle -->
@@ -242,7 +243,10 @@
 
     <a href="/katalog" class="mobile-nav-link min-h-[44px] flex items-center px-4 py-2.5 rounded-xl text-sm font-semibold {{ $isKatalog ? 'text-brand-red bg-brand-lightRed font-bold border-l-4 border-brand-red' : 'text-gray-700 hover:bg-gray-50' }}">Katalog Produk</a>
 
-    <!-- Mobile Panduan Submenu -->
+    <a href="/blog" class="mobile-nav-link min-h-[44px] flex items-center px-4 py-2.5 rounded-xl text-sm font-semibold {{ $isBlog ? 'text-brand-red bg-brand-lightRed font-bold border-l-4 border-brand-red' : 'text-gray-700 hover:bg-gray-50' }}">Blog</a>
+    <a href="/karir" class="mobile-nav-link min-h-[44px] flex items-center px-4 py-2.5 rounded-xl text-sm font-semibold {{ $isCareer ? 'text-brand-red bg-brand-lightRed font-bold border-l-4 border-brand-red' : 'text-gray-700 hover:bg-gray-50' }}">Karir</a>
+
+    <!-- Mobile Panduan Submenu (paling kanan) -->
     <div class="space-y-1">
       <button type="button" onclick="document.getElementById('mobile-panduan-menu').classList.toggle('hidden'); document.getElementById('mobile-panduan-arrow').classList.toggle('rotate-180');" class="w-full min-h-[44px] flex items-center justify-between px-4 py-2.5 rounded-xl text-sm font-semibold {{ $isPanduan ? 'text-brand-red bg-brand-lightRed font-bold' : 'text-gray-700 hover:bg-gray-50' }}">
         <span>Panduan</span>
@@ -261,12 +265,13 @@
           <i class="fa-solid fa-circle-question text-xs text-brand-red"></i>
           <span>FAQ</span>
         </a>
+        <a href="{{ route('pages.kontak') }}" class="mobile-nav-link min-h-[44px] flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-sm font-medium {{ request()->routeIs('pages.kontak') ? 'text-brand-red bg-red-50/80 font-semibold' : 'text-gray-600 hover:text-brand-red hover:bg-red-50' }} transition-colors">
+          <i class="fa-solid fa-address-book text-xs text-brand-red"></i>
+          <span>Kontak</span>
+        </a>
       </div>
     </div>
 
-    <a href="/blog" class="mobile-nav-link min-h-[44px] flex items-center px-4 py-2.5 rounded-xl text-sm font-semibold {{ $isBlog ? 'text-brand-red bg-brand-lightRed font-bold border-l-4 border-brand-red' : 'text-gray-700 hover:bg-gray-50' }}">Blog</a>
-    <a href="/karir" class="mobile-nav-link min-h-[44px] flex items-center px-4 py-2.5 rounded-xl text-sm font-semibold {{ $isCareer ? 'text-brand-red bg-brand-lightRed font-bold border-l-4 border-brand-red' : 'text-gray-700 hover:bg-gray-50' }}">Karir</a>
-    <a href="{{ route('pages.kontak') }}" class="mobile-nav-link min-h-[44px] flex items-center px-4 py-2.5 rounded-xl text-sm font-semibold {{ $isContact ? 'text-brand-red bg-brand-lightRed font-bold border-l-4 border-brand-red' : 'text-gray-700 hover:bg-gray-50' }}">Kontak</a>
     <div class="pt-3 border-t border-gray-100">
       <a href="{{ $waUrl }}" target="_blank" rel="noopener noreferrer" onclick="document.getElementById('mobile-menu').classList.add('hidden');" class="w-full min-h-[46px] flex items-center justify-center gap-2 bg-gradient-to-r from-brand-red to-brand-darkRed text-white text-sm font-bold px-5 py-3 rounded-xl shadow-md">
         <span>Konsultasi</span>

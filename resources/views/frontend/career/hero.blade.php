@@ -1,10 +1,6 @@
-<section class="hero-standard relative overflow-hidden bg-white pt-24 pb-10 sm:pt-28 sm:pb-14 lg:pt-32 lg:pb-16">
+<section class="hero-standard relative w-full overflow-hidden bg-white pt-24 pb-10 sm:pt-28 sm:pb-14 lg:min-h-[88vh] lg:flex lg:items-center">
 
-    {{-- Subtle BG gradient blobs --}}
-    <div class="pointer-events-none absolute -top-28 -left-28 h-72 w-72 rounded-full bg-red-100/50 blur-3xl"></div>
-    <div class="pointer-events-none absolute bottom-0 right-0 h-64 w-64 rounded-full bg-rose-50/60 blur-3xl"></div>
-
-    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="relative w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
 
             {{-- ===== LEFT: Copy ===== --}}

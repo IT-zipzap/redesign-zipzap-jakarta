@@ -35,7 +35,7 @@
                                 </span>
                                 <i class="fa-solid fa-arrow-right text-xs text-brand-red transition-transform group-hover:translate-x-1"></i>
                             </div>
-                            <h3 class="mt-4 text-sm font-extrabold text-gray-900">{{ $popular['title'] }}</h3>
+                            <p class="mt-4 text-sm font-extrabold text-gray-900">{{ $popular['title'] }}</p>
                             <p class="mt-1.5 text-xs leading-relaxed text-gray-600">{{ $popular['desc'] }}</p>
                         </a>
                     @endforeach

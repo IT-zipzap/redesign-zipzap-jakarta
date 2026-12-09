@@ -151,10 +151,10 @@
                                         <span class="inline-block text-[10px] font-extrabold uppercase tracking-wider text-brand-red mb-0.5">
                                             {{ $faq['tag'] }}
                                         </span>
-                                        <h3 data-faq-title
+                                        <p data-faq-title
                                             class="text-sm sm:text-base font-extrabold leading-snug transition-colors {{ $isOpen ? 'text-brand-red' : 'text-gray-900' }}">
                                             {{ $faq['question'] }}
-                                        </h3>
+                                        </p>
                                     </div>
                                 </div>
 

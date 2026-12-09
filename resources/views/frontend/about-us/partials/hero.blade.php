@@ -12,7 +12,7 @@
       ]);
   @endphp
 
-  <section id="profil-hero" class="hero-standard relative w-full bg-white pt-20 sm:pt-28 pb-8 sm:pb-12 overflow-hidden">
+  <section id="profil-hero" class="hero-standard relative w-full bg-white pt-24 pb-10 sm:pt-28 sm:pb-14 lg:min-h-[88vh] lg:flex lg:items-center overflow-hidden">
     <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
       <!-- Main Grid (Kiri Teks & Statistik, Kanan Split Photo Workshop & Tim) -->

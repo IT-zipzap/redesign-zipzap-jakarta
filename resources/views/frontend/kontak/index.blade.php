@@ -75,19 +75,11 @@
         $waUrl = 'https://wa.me/' . $waNumber . '?text=' . urlencode('Halo PT ZIPZAP GARMENT, saya ingin konsultasi kebutuhan konveksi.');
     @endphp
 
-    @include('frontend.sections.page-hero', [
-        'badge' => 'KONTAK ZIPZAP',
-        'title' => 'Hubungi',
-        'titleHighlight' => 'Tim Zipzap',
-        'breadcrumbLabel' => 'Kontak',
-        'description' => 'Konsultasikan kebutuhan kaos, polo, kemeja, dan seragam perusahaan Anda. Tim kami siap membantu rekomendasi bahan, estimasi produksi, hingga penawaran resmi.',
-        'ctaText' => 'Konsultasi via WhatsApp',
-        'ctaUrl' => $waUrl,
-    ])
+    @include('frontend.kontak.sections.hero')
 
     @include('frontend.kontak.sections.info-cards')
 
-    @include('components.section.contact-cs1')
+    @include('frontend.kontak.sections.form-konsultasi')
 
     @include('frontend.kontak.sections.lokasi')
 

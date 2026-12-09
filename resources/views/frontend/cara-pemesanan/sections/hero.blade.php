@@ -1,15 +1,7 @@
-    <section class="relative overflow-hidden bg-white pt-28 pb-12 sm:pt-32 lg:pb-20">
+    <section class="hero-standard relative w-full overflow-hidden bg-white pt-24 pb-10 sm:pt-28 sm:pb-14 lg:min-h-[88vh] lg:flex lg:items-center">
 
-        <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <nav aria-label="Breadcrumb" class="text-xs text-gray-500 sm:text-sm">
-                <ol class="flex flex-wrap items-center gap-1.5">
-                    <li><a href="{{ url('/') }}" class="transition-colors hover:text-brand-red">Beranda</a></li>
-                    <li aria-hidden="true" class="text-gray-300">/</li>
-                    <li class="font-semibold text-gray-800" aria-current="page">Cara Pemesanan</li>
-                </ol>
-            </nav>
-
-            <div class="mt-6 grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
+        <div class="relative w-full mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
                 <div>
                     <span class="inline-flex items-center gap-2 rounded-full border border-red-200/80 bg-brand-lightRed px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-wider text-brand-red sm:text-xs">
                         <span class="h-1.5 w-1.5 rounded-full bg-brand-red"></span>
@@ -40,12 +32,10 @@
                 </div>
 
                 <div class="relative mx-auto w-full max-w-xl lg:max-w-none">
-                    <div class="relative overflow-hidden rounded-[2rem] border-4 border-white bg-white shadow-[0_25px_60px_-20px_rgba(235,27,33,0.25)]">
-                        <img src="{{ asset('storage/site-assets/cara-pemesanan-hero.png') }}"
-                            alt="Polo shirt custom ZIPZAP, lipatan kain, meteran, dan kemasan box"
-                            class="h-auto w-full object-contain"
-                            loading="eager" fetchpriority="high">
-                    </div>
+                    <img src="{{ asset('storage/site-assets/cara-pemesanan-hero.png') }}?v={{ @filemtime(storage_path('site-assets/cara-pemesanan-hero.png')) ?: 1 }}"
+                        alt="Alur 5 langkah cara pemesanan konveksi ZIPZAP: konsultasi, pilih produk & bahan, konfirmasi desain & detail, produksi & quality control, serta pengiriman"
+                        class="h-auto w-full object-contain"
+                        loading="eager" fetchpriority="high">
                 </div>
             </div>
         </div>
