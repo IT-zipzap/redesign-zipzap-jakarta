@@ -17,20 +17,28 @@
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
         @foreach([
-            ['step' => '01', 'icon' => 'fa-scissors', 'title' => 'Cutting', 'desc' => 'Pemotongan pola presisi sesuai size chart dan spesifikasi pesanan menggunakan mesin potong terstandar.'],
-            ['step' => '02', 'icon' => 'fa-shirt', 'title' => 'Sewing', 'desc' => 'Penjahitan rapi dengan mesin jahit, obras, dan overdeck oleh penjahit berpengalaman.'],
-            ['step' => '03', 'icon' => 'fa-palette', 'title' => 'Sablon & Bordir', 'desc' => 'Aplikasi sablon Plastisol, DTF, maupun bordir komputer dengan warna tajam dan tahan lama.'],
-            ['step' => '04', 'icon' => 'fa-clipboard-check', 'title' => 'Quality Control', 'desc' => 'Pemeriksaan menyeluruh pada jahitan, ukuran, dan hasil sablon sebelum pengemasan dan pengiriman.'],
+            ['step' => '01', 'icon' => 'fa-scissors', 'title' => 'Cutting', 'img' => 'cutting.webp', 'desc' => 'Pemotongan pola presisi sesuai size chart dan spesifikasi pesanan menggunakan mesin potong terstandar.'],
+            ['step' => '02', 'icon' => 'fa-shirt', 'title' => 'Sewing', 'img' => 'sewing.webp', 'desc' => 'Penjahitan rapi dengan mesin jahit, obras, dan overdeck oleh penjahit berpengalaman.'],
+            ['step' => '03', 'icon' => 'fa-palette', 'title' => 'Sablon & Bordir', 'img' => 'sablonbordir.webp', 'desc' => 'Aplikasi sablon Plastisol, DTF, maupun bordir komputer dengan warna tajam dan tahan lama.'],
+            ['step' => '04', 'icon' => 'fa-clipboard-check', 'title' => 'Quality Control', 'img' => 'qualitycontrol.webp', 'desc' => 'Pemeriksaan menyeluruh pada jahitan, ukuran, dan hasil sablon sebelum pengemasan dan pengiriman.'],
         ] as $fac)
-          <div class="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm hover:border-red-200 hover:shadow-lg transition-all">
-            <div class="flex items-center justify-between mb-4">
-              <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-lightRed text-brand-red text-lg group-hover:bg-brand-red group-hover:text-white transition-colors">
-                <i class="fa-solid {{ $fac['icon'] }}"></i>
-              </div>
-              <span class="text-xs font-extrabold tracking-widest text-gray-300">{{ $fac['step'] }}</span>
+          <div class="group rounded-2xl border border-gray-200 bg-white overflow-hidden shadow-sm hover:border-red-200 hover:shadow-lg transition-all flex flex-col">
+            <div class="relative aspect-[16/10] w-full overflow-hidden bg-gray-100">
+              <img src="{{ asset('storage/gambar_per_menu/about-us/' . $fac['img']) }}"
+                   alt="{{ $fac['title'] }} - Standar Produksi ZIPZAP"
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                   loading="lazy">
+              <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/90 backdrop-blur-xs text-[11px] font-extrabold tracking-widest text-brand-dark shadow-xs">{{ $fac['step'] }}</span>
             </div>
-            <h3 class="text-lg font-extrabold text-brand-dark">{{ $fac['title'] }}</h3>
-            <p class="mt-2 text-xs sm:text-sm text-gray-600 leading-relaxed">{{ $fac['desc'] }}</p>
+            <div class="p-6 flex-1">
+              <div class="flex items-center gap-3 mb-3">
+                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-lightRed text-brand-red text-base group-hover:bg-brand-red group-hover:text-white transition-colors">
+                  <i class="fa-solid {{ $fac['icon'] }}"></i>
+                </div>
+                <h3 class="text-lg font-extrabold text-brand-dark">{{ $fac['title'] }}</h3>
+              </div>
+              <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">{{ $fac['desc'] }}</p>
+            </div>
           </div>
         @endforeach
       </div>

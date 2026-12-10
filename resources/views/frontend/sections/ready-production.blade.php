@@ -14,14 +14,10 @@
       <div class="relative overflow-hidden rounded-[2rem] bg-gradient-to-r from-brand-red via-brand-red to-brand-darkRed shadow-red-glow">
         <div class="grid items-center lg:grid-cols-2">
           <div class="relative z-10 p-6 sm:p-8 lg:p-8">
-            <span class="eyebrow-std eyebrow-std--light">
-              <span class="dot"></span> SIAP BERKOLABORASI
-            </span>
-            <h2 class="text-3xl sm:text-4xl font-extrabold mt-3 tracking-tight text-white">
+            <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
               Siap Berkolaborasi Bersama Kami?
             </h2>
-            <div class="h2-underline h2-underline--light h2-underline-left"></div>
-            <p class="mt-2.5 max-w-lg text-sm leading-relaxed text-red-50">
+            <p class="mt-3 max-w-lg text-sm leading-relaxed text-red-50">
               Wujudkan kebutuhan seragam kaos dan polo shirt custom perusahaan Anda bersama Zipzap Garment.
             </p>
             <a href="https://wa.me/{{ $waNumber }}?text={{ urlencode('Halo Zipzap, saya ingin konsultasi kebutuhan seragam kaos & polo shirt.') }}"

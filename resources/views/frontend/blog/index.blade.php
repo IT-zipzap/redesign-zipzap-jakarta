@@ -149,7 +149,6 @@
                     ] as $cat)
                         <a href="{{ route('blog.index', ['category' => $cat['name'], 'search' => request('search')]) }}"
                             class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold {{ request('category') == $cat['name'] ? 'bg-brand-red text-white shadow-sm' : 'bg-white text-gray-700 border border-gray-200 hover:border-brand-red hover:text-brand-red' }} transition-all">
-                            <i class="fa-solid {{ $cat['icon'] }} {{ request('category') == $cat['name'] ? 'text-white' : 'text-brand-red' }}"></i>
                             <span>{{ $cat['name'] }}</span>
                         </a>
                     @endforeach

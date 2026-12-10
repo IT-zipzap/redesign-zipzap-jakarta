@@ -6,25 +6,25 @@
             [
                 'image' => asset('storage/galleries/akunls7kpz80O2YnGVGtF0ZDLsDAlg8GxX29FxJT.jpg'),
                 'title' => 'Hijrah Food Group',
-                'subtitle' => 'Employee Gathering — Talaga Cikeas, Bogor',
+                'subtitle' => 'Kaos Employee Gathering — Talaga Cikeas, Bogor',
                 'category' => 'Employee Gathering',
             ],
             [
                 'image' => asset('storage/galleries/eUQkngigrS9qtDg0ux4oxMEg3CajOmyhcMieaXlJ.jpg'),
                 'title' => 'Zeodda Indonesia',
-                'subtitle' => 'Corporate Gathering 2025 — Carita Anyer',
+                'subtitle' => 'Kaos Corporate Gathering 2025 — Carita Anyer',
                 'category' => 'Corporate Gathering',
             ],
             [
                 'image' => asset('storage/galleries/sjnIXqBwQEer2w91aC3fCIlENfkWEYknvkoqGjqB.jpg'),
                 'title' => 'Biro Perekonomian & SDA Setda DIY',
-                'subtitle' => '13th Anniversary — Kaos Kombinasi Custom',
+                'subtitle' => 'Kaos Kombinasi Custom — 13th Anniversary',
                 'category' => 'Anniversary Event',
             ],
             [
                 'image' => asset('storage/galleries/8o9sV4gCzTRxAN4wCK2mBgRCIVMQ9kO4B9tarbkJ.jpg'),
                 'title' => 'PT Wijaya Karya (Persero) Tbk',
-                'subtitle' => 'Dirgahayu ke-64 — Seragam Tim Operasional',
+                'subtitle' => 'Seragam Tim Operasional — Dirgahayu ke-64',
                 'category' => 'BUMN / Korporat',
             ],
             [

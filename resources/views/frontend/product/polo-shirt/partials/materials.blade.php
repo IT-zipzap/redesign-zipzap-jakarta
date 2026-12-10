@@ -15,15 +15,10 @@
                 
                 <!-- Kolom Kiri: Headline & Penjelasan Sesuai Gambar Referensi -->
                 <div class="lg:col-span-4 text-left">
-                    <span class="eyebrow-std eyebrow-std--light mb-4">
-                        <span class="dot"></span>
-                        Spesialisasi
-                    </span>
                     <h2 class="text-3xl sm:text-4xl font-extrabold text-white leading-[1.15] tracking-tight mb-4">
                         Pilihan Bahan Kaos Polo<br>
                         <span class="text-brand-red italic">Custom Berkualitas</span>
                     </h2>
-                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
                     <p class="text-sm sm:text-base text-gray-300 leading-relaxed font-normal max-w-sm text-justify hyphens-auto">
                         Pilih material terbaik untuk menghasilkan kaos polo custom yang nyaman digunakan, memiliki tampilan profesional, dan sesuai kebutuhan aktivitas Anda.
                     </p>

@@ -212,11 +212,10 @@
                         <p class="text-xs text-slate-500 mb-4">Klik tombol di bawah untuk mengisi item dan mengirim berkas.</p>
 
                         @php
-                            $waLink = 'https://wa.me/6289510530979?text=Halo%20Zipzap%2C%20saya%20tertarik%20melamar%20sebagai%20' . urlencode($career->title) . '.';
-                            $applyLink = $career->apply_link ?? $waLink;
+                            $applyLink = 'https://zipzap.co.id/careerr/';
                         @endphp
 
-                        <a href="{{ $applyLink }}" target="_blank"
+                        <a href="{{ $applyLink }}" target="_blank" rel="noopener noreferrer"
                             class="flex items-center justify-center gap-2 w-full py-3.5 bg-[#b91c1c] hover:bg-red-700 text-white text-sm font-black uppercase tracking-wider rounded-xl shadow-lg shadow-red-200 transition-all hover:-translate-y-0.5 active:scale-[0.98]">
                             <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.246 2.248 3.484 5.232 3.485 8.413-.003 6.557-5.338 11.892-11.893 11.892-1.997-.001-3.951-.5-5.688-1.448l-6.305 1.655zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.438 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-2.652-.001-5.146 1.031-7.023 2.908-1.877 1.877-2.908 4.37-2.909 7.022.001 2.107.541 3.738 1.531 5.405l-.98 3.58 3.712-.974-.342-.206z"/></svg>
                             Lamar Sekarang

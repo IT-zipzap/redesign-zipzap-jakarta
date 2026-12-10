@@ -105,7 +105,7 @@
 
                 <!-- Rak Gantungan Interaktif Desktop & Tablet (>= sm) -->
                 <div class="hidden sm:block">
-                    <div class="relative mx-auto sm:-mt-12 sm:-mb-10">
+                    <div class="relative mx-auto sm:mt-4 sm:-mb-10">
                         
                         <!-- Gambar Utuh Rak Gantungan Besi + 5 Kaos (Visual Asli Mulus Tanpa Teks Dobel) -->
                         <div class="relative w-full select-none">

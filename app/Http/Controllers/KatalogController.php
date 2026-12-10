@@ -77,6 +77,8 @@ class KatalogController extends Controller
                     'gambar' => $mainImage,
                     'galeri' => $gallery,
                     'deskripsi' => $product->short_description ?: Str::limit(strip_tags($product->description ?? ''), 140),
+                    'meta_title' => $product->meta_title,
+                    'meta_description' => $product->meta_description,
                     'bahan' => $specs[0] ?? 'Bahan premium sesuai kebutuhan produksi.',
                     'sablon' => $specs[1] ?? 'Sablon / bordir komputer presisi.',
                     'jahitan' => $specs[2] ?? 'Jahitan rapi standar konveksi profesional.',

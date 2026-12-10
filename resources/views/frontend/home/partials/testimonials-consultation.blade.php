@@ -56,13 +56,13 @@
             <span class="inline-flex items-center gap-1 text-[10px] font-bold text-gray-500"><i class="fa-brands fa-google text-[13px]"></i> Google Review</span>
           </div>
           <p class="text-sm text-gray-600 italic leading-relaxed text-justify hyphens-auto">
-            "Sudah 4 tahun berturut-turut percayakan pengadaan 1.200 pcs kaos polo seragam kantor ke PT Zipzap Garment. Bahan adem, bordir sangat rapat, dan tidak pernah telat deadline."
+            "Alhamdulillah pesan seragam untuk usaha pertama saya, pelayanannya ramah dan gercep banget. Setiap ada progress di-update selalu oleh CS Zip Zap, dan hasilnya oke banget."
           </p>
           <div class="mt-5 pt-4 border-t border-gray-100 flex items-center gap-3">
-            <div class="w-10 h-10 rounded-full bg-brand-red text-white font-bold flex items-center justify-center text-sm">AR</div>
+            <div class="w-10 h-10 rounded-full bg-brand-red text-white font-bold flex items-center justify-center text-sm">DP</div>
             <div>
-              <h4 class="text-sm font-extrabold text-brand-dark">Andi Rahmadhani</h4>
-              <p class="text-xs text-gray-500">Head of General Affairs — Perusahaan Logistik</p>
+              <h4 class="text-sm font-extrabold text-brand-dark">Dinov Production</h4>
+              <p class="text-xs text-gray-500">Pelanggan Terverifikasi — Google Maps</p>
             </div>
           </div>
         </div>
@@ -76,13 +76,13 @@
             <span class="inline-flex items-center gap-1 text-[10px] font-bold text-gray-500"><i class="fa-brands fa-google text-[13px]"></i> Google Review</span>
           </div>
           <p class="text-sm text-gray-600 italic leading-relaxed text-justify hyphens-auto">
-            "Untuk acara family gathering nasional kami pesan 850 kaos cotton combed. Tim Zipzap sangat responsif bantu revisi mockup dan packing-nya sudah dipisah per divisi."
+            "Gila gila asli keren parah nih nggak ada obat emang nih. Untung aku nemu Zipzap ini, penjualnya ramah-ramah. Pokoknya bakal jadi langganan abadi nih. Mantap boss, lanjutkan!"
           </p>
           <div class="mt-5 pt-4 border-t border-gray-100 flex items-center gap-3">
-            <div class="w-10 h-10 rounded-full bg-brand-dark text-white font-bold flex items-center justify-center text-sm">NS</div>
+            <div class="w-10 h-10 rounded-full bg-brand-dark text-white font-bold flex items-center justify-center text-sm">HA</div>
             <div>
-              <h4 class="text-sm font-extrabold text-brand-dark">Nadia Salsabila</h4>
-              <p class="text-xs text-gray-500">HR & Internal Event Committee</p>
+              <h4 class="text-sm font-extrabold text-brand-dark">Hamzah Ardika Putra</h4>
+              <p class="text-xs text-gray-500">Pelanggan Terverifikasi — Google Maps</p>
             </div>
           </div>
         </div>
@@ -96,13 +96,13 @@
             <span class="inline-flex items-center gap-1 text-[10px] font-bold text-gray-500"><i class="fa-brands fa-google text-[13px]"></i> Google Review</span>
           </div>
           <p class="text-sm text-gray-600 italic leading-relaxed text-justify hyphens-auto">
-            "Kualitas jahitan kemeja PDH dan jaket operasional tim lapangan sangat kokoh. Administrasi penawaran dan faktur pajak juga lengkap untuk kebutuhan korporasi."
+            "Alhamdulillah memuaskan, dan semua sesuai dengan kriteria yang diinginkan. Jangan pernah ragu buat order ke Zipzap karena in syaa Allah nggak mengecewakan. Sukses selalu buat Zipzap, semoga lain kesempatan bisa bekerjasama kembali."
           </p>
           <div class="mt-5 pt-4 border-t border-gray-100 flex items-center gap-3">
-            <div class="w-10 h-10 rounded-full bg-brand-red text-white font-bold flex items-center justify-center text-sm">BP</div>
+            <div class="w-10 h-10 rounded-full bg-brand-red text-white font-bold flex items-center justify-center text-sm">IM</div>
             <div>
-              <h4 class="text-sm font-extrabold text-brand-dark">Budi Prasetyo</h4>
-              <p class="text-xs text-gray-500">Procurement Manager — Sektor Energi & Konstruksi</p>
+              <h4 class="text-sm font-extrabold text-brand-dark">Ibtisam Magazine</h4>
+              <p class="text-xs text-gray-500">Pelanggan Terverifikasi — Google Maps</p>
             </div>
           </div>
         </div>

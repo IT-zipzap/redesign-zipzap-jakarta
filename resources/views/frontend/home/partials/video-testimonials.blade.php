@@ -40,13 +40,6 @@
             <!-- Dark Gradient Overlay -->
             <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/30 group-hover:from-black/75 group-hover:via-black/25 transition-all duration-300"></div>
 
-            <!-- Badge Kategori Merah di Pojok Kiri Atas -->
-            <div class="absolute top-3.5 left-3.5 z-10">
-              <span class="inline-flex items-center gap-1.5 bg-brand-red text-white text-[10px] sm:text-[11px] font-bold px-3 py-1 rounded-full shadow-md backdrop-blur-xs">
-                <i class="fa-solid fa-play text-[8px]"></i> Merchandise Custom
-              </span>
-            </div>
-
             <!-- Durasi / Watermark YouTube Kecil di Pojok Kanan Atas -->
             <div class="absolute top-3.5 right-3.5 z-10">
               <span class="inline-flex items-center gap-1 bg-black/60 text-white/90 text-[10px] font-bold px-2.5 py-0.5 rounded-md backdrop-blur-sm border border-white/10">
@@ -85,10 +78,7 @@
             <!-- Footer Meta Info Tipis (Tanpa Tombol CTA) -->
             <div class="pt-3.5 mt-5 border-t border-gray-100 flex items-center justify-between text-xs text-gray-500">
               <span class="inline-flex items-center gap-1.5 font-semibold text-gray-700">
-                <i class="fa-solid fa-circle-check text-brand-red text-xs"></i> Klien Terverifikasi
-              </span>
-              <span class="inline-flex items-center gap-1 text-[11px] font-medium text-gray-400">
-                <i class="fa-regular fa-clock text-[10px]"></i> Dokumentasi QC
+                <i class="fa-solid fa-circle-check text-brand-red text-xs"></i> PLN
               </span>
             </div>
           </div>
@@ -115,13 +105,6 @@
             >
             <!-- Dark Gradient Overlay -->
             <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/30 group-hover:from-black/75 group-hover:via-black/25 transition-all duration-300"></div>
-
-            <!-- Badge Kategori Merah di Pojok Kiri Atas -->
-            <div class="absolute top-3.5 left-3.5 z-10">
-              <span class="inline-flex items-center gap-1.5 bg-brand-red text-white text-[10px] sm:text-[11px] font-bold px-3 py-1 rounded-full shadow-md backdrop-blur-xs">
-                <i class="fa-solid fa-play text-[8px]"></i> Seragam Kerja &amp; Polo
-              </span>
-            </div>
 
             <!-- Durasi / Watermark YouTube Kecil di Pojok Kanan Atas -->
             <div class="absolute top-3.5 right-3.5 z-10">
@@ -161,10 +144,7 @@
             <!-- Footer Meta Info Tipis (Tanpa Tombol CTA) -->
             <div class="pt-3.5 mt-5 border-t border-gray-100 flex items-center justify-between text-xs text-gray-500">
               <span class="inline-flex items-center gap-1.5 font-semibold text-gray-700">
-                <i class="fa-solid fa-circle-check text-brand-red text-xs"></i> Klien Terverifikasi
-              </span>
-              <span class="inline-flex items-center gap-1 text-[11px] font-medium text-gray-400">
-                <i class="fa-regular fa-clock text-[10px]"></i> Seragam Korporat
+                <i class="fa-solid fa-circle-check text-brand-red text-xs"></i> WIKA
               </span>
             </div>
           </div>
@@ -191,13 +171,6 @@
             >
             <!-- Dark Gradient Overlay -->
             <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/30 group-hover:from-black/75 group-hover:via-black/25 transition-all duration-300"></div>
-
-            <!-- Badge Kategori Merah di Pojok Kiri Atas -->
-            <div class="absolute top-3.5 left-3.5 z-10">
-              <span class="inline-flex items-center gap-1.5 bg-brand-red text-white text-[10px] sm:text-[11px] font-bold px-3 py-1 rounded-full shadow-md backdrop-blur-xs">
-                <i class="fa-solid fa-play text-[8px]"></i> Kaos Gathering &amp; Event
-              </span>
-            </div>
 
             <!-- Durasi / Watermark YouTube Kecil di Pojok Kanan Atas -->
             <div class="absolute top-3.5 right-3.5 z-10">
@@ -237,10 +210,7 @@
             <!-- Footer Meta Info Tipis (Tanpa Tombol CTA) -->
             <div class="pt-3.5 mt-5 border-t border-gray-100 flex items-center justify-between text-xs text-gray-500">
               <span class="inline-flex items-center gap-1.5 font-semibold text-gray-700">
-                <i class="fa-solid fa-circle-check text-brand-red text-xs"></i> Klien Terverifikasi
-              </span>
-              <span class="inline-flex items-center gap-1 text-[11px] font-medium text-gray-400">
-                <i class="fa-regular fa-clock text-[10px]"></i> Event &amp; Gathering
+                <i class="fa-solid fa-circle-check text-brand-red text-xs"></i> Adaro
               </span>
             </div>
           </div>

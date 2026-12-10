@@ -11,15 +11,10 @@
 
           <!-- Kolom Kiri: Informasi & Keunggulan Konsultasi -->
           <div class="lg:col-span-5 text-center lg:text-left">
-            <span class="eyebrow-std eyebrow-std--light mb-3">
-              <span class="dot"></span>
-              Konsultasi &amp; Mockup Desain Gratis
-            </span>
             <h2 class="text-xl sm:text-2xl lg:text-[28px] font-extrabold leading-tight tracking-tight">
               {{ $settings['consultation_title'] ?? 'Wujudkan Kebutuhan Konveksi Perusahaan Anda Bersama ZIPZAP' }}
             </h2>
-            <div class="h2-underline h2-underline--light h2-underline-left"></div>
-            <p class="mt-2.5 text-xs sm:text-sm text-red-100/95 leading-relaxed text-justify hyphens-auto">
+            <p class="mt-3 text-xs sm:text-sm text-red-100/95 leading-relaxed text-justify hyphens-auto">
               {{ $settings['consultation_desc'] ?? 'Konsultasikan kebutuhan seragam dan apparel perusahaan Anda bersama tim ZIPZAP. Dapatkan rekomendasi bahan, estimasi biaya, dan solusi produksi yang sesuai dengan kebutuhan bisnis Anda.' }}
             </p>
 

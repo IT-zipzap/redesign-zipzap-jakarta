@@ -17,15 +17,10 @@
       
       <!-- Header Section Tema Merah Logo & Maroon -->
       <div class="max-w-2xl mb-6 sm:mb-8">
-        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/20 shadow-xs mb-3.5">
-          <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
-          <span class="text-xs font-extrabold tracking-widest text-white uppercase">Target Market</span>
-        </div>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight leading-tight">
           Siapa yang <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-red-100 to-rose-200">Kami Layani?</span>
         </h2>
-        <div class="w-24 h-1.5 bg-gradient-to-r from-white/80 via-white/40 to-transparent rounded-full mt-4"></div>
-        <p class="mt-2 text-xs sm:text-sm text-red-100/90 leading-relaxed max-w-xl">
+        <p class="mt-3 text-xs sm:text-sm text-red-100/90 leading-relaxed max-w-xl">
           ZIPZAP melayani berbagai kebutuhan produksi kaos custom dan garment untuk perusahaan, instansi, komunitas, hingga penyelenggara acara.
         </p>
       </div>

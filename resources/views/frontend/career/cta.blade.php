@@ -9,19 +9,27 @@
 
 <section class="bg-white pb-16 sm:pb-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#4A0000] to-[#2D0000] px-6 py-8 sm:px-10 sm:py-10">
-            <div class="pointer-events-none absolute -top-20 -right-10 h-56 w-56 rounded-full bg-red-500/20 blur-3xl"></div>
-            <div class="relative flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
-                <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
-                    Siap Memulai Perjalanan Karirmu Bersama ZIPZAP?
-                </h2>
-                <div class="flex flex-wrap gap-2.5">
+        <div style="background: linear-gradient(135deg, #610509 0%, #4A0000 55%, #240000 100%);" class="relative overflow-hidden rounded-3xl px-6 py-8 sm:px-10 sm:py-12 shadow-2xl border border-white/10">
+            <div class="pointer-events-none absolute -top-24 -right-12 h-64 w-64 rounded-full bg-brand-red/30 blur-3xl"></div>
+            <div class="pointer-events-none absolute -bottom-24 -left-12 h-64 w-64 rounded-full bg-red-500/15 blur-3xl"></div>
+            <div class="pointer-events-none absolute inset-0 opacity-15" style="background-image: radial-gradient(rgba(255,255,255,0.4) 1px, transparent 1px); background-size: 20px 20px;"></div>
+            <div class="relative z-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+                <div class="flex-1 min-w-0 max-w-2xl">
+                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight">
+                        Siap Memulai Perjalanan Karirmu Bersama ZIPZAP?
+                    </h2>
+                    <p class="mt-3 text-sm sm:text-base text-red-100/90 leading-relaxed">
+                        Bergabunglah bersama tim profesional kami di industri garmen &amp; konveksi modern dengan lingkungan kerja yang suportif dan berkembang.
+                    </p>
+                </div>
+                <div class="flex flex-col sm:flex-row lg:flex-col gap-3 shrink-0 w-full sm:w-auto lg:w-60">
                     <a href="{{ $recruitmentUrl }}" target="_blank" rel="noopener noreferrer"
-                        class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#b91c1c] px-6 py-3.5 text-xs font-extrabold uppercase tracking-wider text-white hover:bg-white hover:text-[#0a0a0a] transition-colors">
+                        class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-white px-6 py-3.5 text-xs font-extrabold uppercase tracking-wider text-brand-red shadow-lg hover:bg-red-50 transition-all">
+                        <i class="fa-solid fa-paper-plane text-xs"></i>
                         Lamar Sekarang
                     </a>
                     <a href="https://wa.me/{{ $waNumber }}?text={{ urlencode($waText) }}" target="_blank" rel="noopener noreferrer"
-                        class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/25 bg-white/5 px-6 py-3.5 text-xs font-extrabold uppercase tracking-wider text-white hover:bg-white/10 transition-colors">
+                        class="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-white/30 bg-white/10 backdrop-blur-xs px-6 py-3.5 text-xs font-extrabold uppercase tracking-wider text-white hover:bg-white/20 transition-all">
                         <i class="fa-brands fa-whatsapp text-base"></i>
                         Tanya via WhatsApp
                     </a>

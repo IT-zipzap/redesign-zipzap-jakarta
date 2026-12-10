@@ -1,7 +1,7 @@
 @extends('layout.frontend')
 
-@section('title', $product['nama'] . ' — Zip Zap Konveksi Jakarta')
-@section('meta_description', $product['deskripsi'])
+@section('title', !empty($product['meta_title']) ? $product['meta_title'] : $product['nama'] . ' — Zip Zap Konveksi Jakarta')
+@section('meta_description', !empty($product['meta_description']) ? $product['meta_description'] : $product['deskripsi'])
 @section('light_hero', '1')
 
 @section('content')
@@ -104,12 +104,12 @@
                     <div class="mt-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 rounded-xl border border-red-100 bg-red-50/60 p-4">
                         <div>
                             <p class="text-[10px] font-extrabold uppercase tracking-wider text-brand-red">Estimasi Pemesanan</p>
-                            <p class="text-sm font-bold text-brand-dark">Mulai dari 50 pcs • Harga menyesuaikan spesifikasi</p>
+                            <p class="text-sm font-bold text-brand-dark">Cocok untuk kebutuhan seragam tim atau perusahaan Anda?</p>
                         </div>
                         <a href="https://wa.me/{{ $waNumber }}?text={{ urlencode($waText) }}"
                             target="_blank" rel="noopener noreferrer"
                             class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-brand-red hover:bg-brand-darkRed text-white text-sm font-bold shadow-red-glow hover:shadow-lg transition-all">
-                            <i class="fa-brands fa-whatsapp text-base"></i> Konsultasi Produk Ini
+                            <i class="fa-brands fa-whatsapp text-base"></i> Pesan Sekarang
                         </a>
                     </div>
                 </div>
@@ -117,30 +117,38 @@
         </div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
-            <div class="border-t border-gray-200 pt-8">
+            <div class="border-t border-gray-200 pt-10">
                 <div class="flex items-center justify-between gap-4">
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0a0a0a] tracking-tight">Produk Lainnya</h2>
-                    <a href="{{ route('katalog.index') }}" class="inline-flex items-center gap-1.5 text-sm font-bold text-[#b91c1c] hover:text-[#0a0a0a] transition-colors">
-                        Lihat Semua <i class="fa-solid fa-arrow-right text-xs"></i>
+                    <div>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0a0a0a] tracking-tight">Produk Lainnya</h2>
+                        <div class="w-14 h-1 bg-[#b91c1c] rounded-full mt-2"></div>
+                    </div>
+                    <a href="{{ route('katalog.index') }}" class="inline-flex items-center gap-1.5 rounded-full border border-[#b91c1c] px-4 py-1.5 text-xs font-bold text-[#b91c1c] hover:bg-[#b91c1c] hover:text-white transition-colors shrink-0">
+                        Lihat Semua Produk <i class="fa-solid fa-arrow-right text-[11px]"></i>
                     </a>
                 </div>
 
-                <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                     @foreach ($relatedProducts as $related)
                         <a href="{{ route('produk.show', $related['slug']) }}"
-                            class="group flex flex-col rounded-xl border border-gray-200 bg-white p-3 hover:border-[#b91c1c]/40 hover:shadow-md transition-all">
-                            <div class="flex gap-3">
-                                <img src="{{ $related['gambar'] }}"
-                                    onerror="this.onerror=null;this.src='https://placehold.co/200x200/0a0a0a/ffffff?text=Zip+Zap';"
-                                    alt="{{ $related['nama'] }}"
-                                    class="h-20 w-20 shrink-0 rounded-lg object-cover object-top bg-gray-100" loading="lazy">
-                                <div class="min-w-0">
-                                    <h3 class="text-sm font-extrabold text-[#0a0a0a] leading-snug">{{ $related['nama'] }}</h3>
-                                    <p class="mt-1 text-xs text-gray-500 leading-relaxed line-clamp-3">{{ $related['deskripsi'] }}</p>
+                            class="group flex flex-col justify-between rounded-2xl border border-gray-200/90 bg-white p-4 shadow-sm hover:border-[#b91c1c]/40 hover:shadow-xl transition-all">
+                            <div>
+                                <div class="relative aspect-[4/3] w-full rounded-xl overflow-hidden bg-gray-100">
+                                    <img src="{{ $related['gambar'] }}"
+                                        onerror="this.onerror=null;this.src='https://placehold.co/400x300/0a0a0a/ffffff?text=Zip+Zap';"
+                                        alt="{{ $related['nama'] }}"
+                                        class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                                    @if(!empty($related['kategori']))
+                                        <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-[#b91c1c] text-white text-[11px] font-bold shadow-xs">
+                                            {{ $related['kategori'] }}
+                                        </span>
+                                    @endif
                                 </div>
+                                <h3 class="mt-4 text-lg font-extrabold text-[#0a0a0a] leading-snug group-hover:text-[#b91c1c] transition-colors">{{ $related['nama'] }}</h3>
+                                <p class="mt-1.5 text-xs sm:text-sm text-gray-500 leading-relaxed line-clamp-2">{{ $related['deskripsi'] }}</p>
                             </div>
-                            <span class="mt-3 inline-flex w-full items-center justify-center rounded-lg border border-gray-300 px-4 py-2 text-xs font-bold text-[#0a0a0a] group-hover:border-[#b91c1c] group-hover:text-[#b91c1c] transition-colors">
-                                Lihat Detail Produk
+                            <span class="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-xl border border-[#b91c1c] bg-white px-4 py-2.5 text-xs font-bold text-[#0a0a0a] group-hover:bg-red-50 group-hover:text-[#b91c1c] transition-colors">
+                                Lihat Detail Produk <i class="fa-solid fa-arrow-right text-[#b91c1c] transition-colors"></i>
                             </span>
                         </a>
                     @endforeach

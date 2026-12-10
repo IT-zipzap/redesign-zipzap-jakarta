@@ -17,15 +17,10 @@
       
       <!-- Header Section Tema Merah Logo & Maroon -->
       <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-10">
-        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/20 shadow-xs mb-3">
-          <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
-          <span class="text-xs font-extrabold tracking-widest text-white uppercase">LAYANAN UTAMA</span>
-        </div>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight leading-tight">
           Produk Unggulan <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-red-100 to-rose-200">Produsen Kaos Custom ZIPZAP</span>
         </h2>
-        <div class="w-24 h-1.5 bg-gradient-to-r from-transparent via-white/80 to-transparent rounded-full mx-auto mt-4"></div>
-        <p class="mt-2.5 text-xs sm:text-sm text-red-100/90 leading-relaxed max-w-xl mx-auto">
+        <p class="mt-3 text-xs sm:text-sm text-red-100/90 leading-relaxed max-w-xl mx-auto">
           Kami menghadirkan solusi produksi kaos dan polo custom dengan pilihan bahan, desain, serta spesifikasi yang dapat disesuaikan dengan kebutuhan bisnis Anda.
         </p>
       </div>
@@ -49,20 +44,6 @@
             />
             <!-- Gradient Overlay Halus Bawah -->
             <div class="absolute inset-0 bg-gradient-to-t from-black/65 via-black/10 to-transparent pointer-events-none"></div>
-
-            <!-- Badge Kaos Icon Pojok Kiri Atas -->
-            <div class="absolute top-3 left-3 z-20 px-2.5 py-1 rounded-lg bg-black/60 backdrop-blur-md border border-white/20 flex items-center gap-1.5 text-white text-[10px] font-bold tracking-wider uppercase">
-              <i class="fa-solid fa-shirt text-red-400"></i>
-              <span>Kaos Custom</span>
-            </div>
-
-            <!-- Keterangan Mutu di Bawah Foto -->
-            <div class="absolute bottom-3 left-3 right-3 z-20 flex items-center justify-between text-white text-[11px] font-semibold drop-shadow-sm">
-              <span class="inline-flex items-center gap-1">
-                <i class="fa-solid fa-award text-amber-400"></i> Standar Garmen
-              </span>
-              <span class="px-2 py-0.5 rounded-md bg-brand-red text-[10px] font-bold text-white shadow-xs">B2B</span>
-            </div>
           </div>
 
           <!-- Konten Teks Kartu Kiri -->
@@ -80,11 +61,11 @@
             <div class="mt-4 pt-3.5 border-t border-gray-100 flex flex-wrap items-center gap-2">
               <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-gray-50 border border-gray-200/80 text-gray-700 text-xs font-bold shadow-xs">
                 <i class="fa-solid fa-circle-check text-brand-red text-[11px]"></i>
-                <span>Combed 24s / 30s</span>
+                <span>Pilihan Bahan: Cotton Combed, Cotton Bamboo, PE Soft</span>
               </span>
               <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-gray-50 border border-gray-200/80 text-gray-700 text-xs font-bold shadow-xs">
                 <i class="fa-solid fa-circle-check text-brand-red text-[11px]"></i>
-                <span>Sablon Plastisol &amp; DTF</span>
+                <span>Pilihan Printing: Rubber, DTF, Bordir</span>
               </span>
             </div>
           </div>
@@ -106,20 +87,6 @@
             />
             <!-- Gradient Overlay Halus Bawah -->
             <div class="absolute inset-0 bg-gradient-to-t from-red-950/85 via-red-950/20 to-transparent pointer-events-none"></div>
-
-            <!-- Badge Polo Icon Pojok Kiri Atas -->
-            <div class="absolute top-3 left-3 z-20 px-2.5 py-1 rounded-lg bg-black/50 backdrop-blur-md border border-white/25 flex items-center gap-1.5 text-white text-[10px] font-bold tracking-wider uppercase">
-              <i class="fa-solid fa-ribbon text-amber-300"></i>
-              <span>Polo Shirt</span>
-            </div>
-
-            <!-- Keterangan Mutu di Bawah Foto -->
-            <div class="absolute bottom-3 left-3 right-3 z-20 flex items-center justify-between text-white text-[11px] font-semibold drop-shadow-sm">
-              <span class="inline-flex items-center gap-1">
-                <i class="fa-solid fa-crown text-amber-300"></i> Kerah Kokoh &amp; Rapi
-              </span>
-              <span class="px-2 py-0.5 rounded-md bg-white/25 backdrop-blur-xs text-[10px] font-bold text-white shadow-xs">Eksekutif</span>
-            </div>
           </div>
 
           <!-- Konten Teks Kartu Kanan -->
@@ -137,11 +104,11 @@
             <div class="mt-4 pt-3.5 border-t border-white/20 flex flex-wrap items-center gap-2">
               <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/20 backdrop-blur-xs border border-white/25 text-white text-xs font-bold shadow-xs">
                 <i class="fa-solid fa-circle-check text-white text-[11px]"></i>
-                <span>Lacoste CVC &amp; Pique</span>
+                <span>Pilihan Bahan: Lacoste Pique, Lacoste Diamond, Lacoste Soft</span>
               </span>
               <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/20 backdrop-blur-xs border border-white/25 text-white text-xs font-bold shadow-xs">
                 <i class="fa-solid fa-circle-check text-white text-[11px]"></i>
-                <span>Bordir Komputer Presisi</span>
+                <span>Pilihan Printing: Rubber, DTF, Bordir</span>
               </span>
             </div>
           </div>

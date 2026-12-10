@@ -82,13 +82,9 @@
 
         <!-- Kanan: Narasi & 2 Kartu Lokasi (Office Representative & Production Center) -->
         <div class="lg:col-span-7 pt-2 lg:pt-0">
-          <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white text-[#EB1B21] text-xs font-extrabold tracking-[0.16em] uppercase shadow-xs">
-            <span class="w-1.5 h-1.5 rounded-full bg-[#EB1B21]"></span> Tentang Kami &amp; Lokasi
-          </span>
-          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-white leading-tight tracking-tight">
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight tracking-tight">
             Partner Konveksi Kaos dan Polo untuk Kebutuhan Korporat
           </h2>
-          <div class="h-1.5 w-24 bg-gradient-to-r from-white/80 via-white/40 to-transparent rounded-full mt-3.5"></div>
           <p class="mt-3.5 text-white/90 text-sm sm:text-base leading-relaxed text-justify hyphens-auto">
             Dengan pengalaman lebih dari 18 tahun di industri garment, ZIPZAP menghadirkan solusi konveksi kaos dan polo yang mengutamakan standar kualitas, konsistensi produksi, dan kebutuhan perusahaan.
           </p>

@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{{ $settings['seo_about_title'] ?? 'Tentang Kami - Produsen Kaos & Polo Shirt Custom Profesional | ZIPZAP' }}</title>
-  <meta name="description" content="{{ $settings['seo_about_description'] ?? 'ZIPZAP Garment adalah produsen kaos custom dan polo shirt custom terpercaya sejak 2015 untuk kebutuhan perusahaan, instansi, dan komunitas dengan fasilitas produksi lengkap.' }}" />
+  <title>{{ $settings['seo_about_title'] ?? 'Tentang Kami | Produsen Kaos & Polo Shirt Custom Profesional - ZIPZAP Garment' }}</title>
+  <meta name="title" content="{{ $settings['seo_about_title'] ?? 'Tentang Kami | Produsen Kaos & Polo Shirt Custom Profesional - ZIPZAP Garment' }}" />
+  <meta name="description" content="{{ $settings['seo_about_description'] ?? 'Kenali PT ZIPZAP Garment, produsen kaos custom dan polo shirt korporat berpengalaman lebih dari 18 tahun dengan fasilitas produksi terintegrasi, QC ketat, dan pengiriman tepat waktu.' }}" />
   <link rel="icon" href="{{ asset('storage/logos/logo_ditabbrowser.webp') }}" type="image/png" />
 
   <!-- Tailwind CSS -->
