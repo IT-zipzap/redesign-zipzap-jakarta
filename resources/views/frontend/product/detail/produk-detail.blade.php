@@ -104,7 +104,7 @@
                     <div class="mt-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 rounded-xl border border-red-100 bg-red-50/60 p-4">
                         <div>
                             <p class="text-[10px] font-extrabold uppercase tracking-wider text-brand-red">Estimasi Pemesanan</p>
-                            <p class="text-sm font-bold text-brand-dark">Minimal {{ $product['min_order'] }} • Gratis konsultasi desain &amp; bahan</p>
+                            <p class="text-sm font-bold text-brand-dark">Mulai dari 50 pcs • Harga menyesuaikan spesifikasi</p>
                         </div>
                         <a href="https://wa.me/{{ $waNumber }}?text={{ urlencode($waText) }}"
                             target="_blank" rel="noopener noreferrer"
@@ -149,5 +149,5 @@
         </div>
     </div>
 
-    @include('frontend.about-us.partials.cta-banner')
+    @include('frontend.sections.ready-production')
 @endsection

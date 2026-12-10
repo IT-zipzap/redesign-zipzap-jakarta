@@ -10,13 +10,14 @@
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="text-center max-w-3xl mx-auto mb-8 lg:mb-10">
-                <span class="inline-block px-3.5 py-1 rounded-full bg-white/10 border border-white/20 text-brand-red text-xs font-extrabold tracking-wider uppercase mb-3">
+                <span class="eyebrow-std eyebrow-std--light mb-3">
+                    <span class="dot"></span>
                     PAKET ESTIMASI
                 </span>
                 <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">
                     Harga Produksi <span class="text-brand-red">Kaos Custom</span>
                 </h2>
-                <div class="mt-4 h-1 w-20 bg-brand-red mx-auto rounded-full"></div>
+                <div class="h2-underline"></div>
                 <p class="mt-4 text-sm sm:text-base text-gray-300 leading-relaxed max-w-2xl mx-auto">
                     Dapatkan solusi produksi kaos custom dengan pilihan paket yang dapat disesuaikan berdasarkan kebutuhan, spesifikasi bahan, desain, dan jumlah pesanan.
                 </p>

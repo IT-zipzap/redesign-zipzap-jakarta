@@ -111,15 +111,9 @@
                   <h3 class="tm-card-title text-base sm:text-lg font-extrabold leading-tight text-white">
                   Perusahaan &amp; Corporate
                 </h3>
-                <div class="tm-card-divider w-7 h-1 bg-white rounded-full my-3 transition-colors"></div>
                 <p class="tm-card-desc text-xs sm:text-[13px] leading-relaxed text-red-50 font-normal text-justify hyphens-auto">
                     Seragam kerja harian, polo kantor, hingga pakaian operasional staf dengan material nyaman dan standar garmen presisi.
                   </p>
-                </div>
-                <div class="flex justify-end">
-                  <div class="tm-card-arrow w-9 h-9 rounded-xl bg-white/15 backdrop-blur-xs border border-white/20 text-white flex items-center justify-center text-sm font-bold transition-all">
-                    <i class="fa-solid fa-arrow-up-right-from-square text-xs text-white"></i>
-                  </div>
                 </div>
               </div>
 
@@ -129,15 +123,9 @@
                   <h3 class="tm-card-title text-base sm:text-lg font-extrabold leading-tight text-gray-900 group-hover:text-brand-red transition-colors">
                   Instansi Pemerintah &amp; Swasta
                 </h3>
-                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
                 <p class="tm-card-desc text-xs sm:text-[13px] leading-relaxed text-gray-600 font-normal text-justify hyphens-auto">
                     Pengadaan pakaian dinas, kementerian, dinas daerah, BUMN, maupun institusi pendidikan berskala besar.
                   </p>
-                </div>
-                <div class="flex justify-end">
-                  <div class="tm-card-arrow w-9 h-9 rounded-xl bg-gray-100 border border-gray-200 text-gray-700 flex items-center justify-center text-sm font-bold group-hover:bg-brand-red group-hover:text-white group-hover:border-brand-red transition-all">
-                    <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-700 group-hover:text-white transition-colors"></i>
-                  </div>
                 </div>
               </div>
 
@@ -147,15 +135,9 @@
                   <h3 class="tm-card-title text-base sm:text-lg font-extrabold leading-tight text-gray-900 group-hover:text-brand-red transition-colors">
                   Event Organizer
                 </h3>
-                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
                 <p class="tm-card-desc text-xs sm:text-[13px] leading-relaxed text-gray-600 font-normal text-justify hyphens-auto">
                     Kaos panitia, crew lapangan, festival konser, gathering akbar, hingga official merchandise acara berkapasitas ribuan pcs.
                   </p>
-                </div>
-                <div class="flex justify-end">
-                  <div class="tm-card-arrow w-9 h-9 rounded-xl bg-gray-100 border border-gray-200 text-gray-700 flex items-center justify-center text-sm font-bold group-hover:bg-brand-red group-hover:text-white group-hover:border-brand-red transition-all">
-                    <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-700 group-hover:text-white transition-colors"></i>
-                  </div>
                 </div>
               </div>
 
@@ -165,15 +147,9 @@
                   <h3 class="tm-card-title text-base sm:text-lg font-extrabold leading-tight text-gray-900 group-hover:text-brand-red transition-colors">
                   Yayasan &amp; Komunitas
                 </h3>
-                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
                 <p class="tm-card-desc text-xs sm:text-[13px] leading-relaxed text-gray-600 font-normal text-justify hyphens-auto">
                     Dresscode family gathering, bakti sosial, paguyuban alumni, klub hobi, dan organisasi nirlaba nasional.
                   </p>
-                </div>
-                <div class="flex justify-end">
-                  <div class="tm-card-arrow w-9 h-9 rounded-xl bg-gray-100 border border-gray-200 text-gray-700 flex items-center justify-center text-sm font-bold group-hover:bg-brand-red group-hover:text-white group-hover:border-brand-red transition-all">
-                    <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-700 group-hover:text-white transition-colors"></i>
-                  </div>
                 </div>
               </div>
 
@@ -183,15 +159,9 @@
                   <h3 class="tm-card-title text-base sm:text-lg font-extrabold leading-tight text-gray-900 group-hover:text-brand-red transition-colors">
                   Agency &amp; Vendor
                 </h3>
-                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
                 <p class="tm-card-desc text-xs sm:text-[13px] leading-relaxed text-gray-600 font-normal text-justify hyphens-auto">
                     Mitra produksi white-label terpercaya dengan kapasitas masal, pengerjaan cepat, dan jaminan kerahasiaan klien agensi Anda.
                   </p>
-                </div>
-                <div class="flex justify-end">
-                  <div class="tm-card-arrow w-9 h-9 rounded-xl bg-gray-100 border border-gray-200 text-gray-700 flex items-center justify-center text-sm font-bold group-hover:bg-brand-red group-hover:text-white group-hover:border-brand-red transition-all">
-                    <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-700 group-hover:text-white transition-colors"></i>
-                  </div>
                 </div>
               </div>
 

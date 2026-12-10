@@ -6,7 +6,7 @@
               'tag' => 'Cara Pemesanan',
               'icon' => 'fa-comments',
               'question' => 'Berapa minimal pemesanan konveksi di ZIPZAP?',
-              'answer' => 'Minimal pemesanan menyesuaikan jenis produk dan spesifikasi produksi (umumnya mulai dari 24 pcs per desain). Hubungi tim kami untuk informasi lebih lanjut.',
+              'answer' => 'Minimal pemesanan menyesuaikan jenis produk dan spesifikasi produksi (umumnya mulai dari 100 pcs per desain). Hubungi tim kami untuk informasi lebih lanjut.',
           ],
           [
               'id' => 2,

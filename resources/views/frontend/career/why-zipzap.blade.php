@@ -15,7 +15,7 @@
                 </p>
 
                 <ul class="mt-7 space-y-3.5">
-                    @foreach (['Grow Yourself Everyday', 'Grow Career Forward', 'Grow Family Stronger', 'Grow Impact Meaningful'] as $reason)
+                    @foreach (['Grow Yourself Everyday', 'No Drama', 'Teamwork Makes Dreamwork', 'Continuous Improvement'] as $reason)
                         <li class="flex items-center gap-3">
                             <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#b91c1c] text-white">
                                 <i class="fa-solid fa-check text-[10px]"></i>

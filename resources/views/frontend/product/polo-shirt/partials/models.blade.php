@@ -63,8 +63,8 @@
             
             <!-- Header Section -->
             <div class="text-center max-w-3xl mx-auto mb-10 lg:mb-12">
-                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-lightRed text-brand-red text-xs font-extrabold tracking-wider uppercase mb-3.5 border border-red-200/80 shadow-xs">
-                    <span class="w-1.5 h-1.5 rounded-full bg-brand-red animate-pulse"></span>
+                <span class="eyebrow-std mb-3.5">
+                    <span class="dot"></span>
                     KATALOG MODEL
                 </span>
                 <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight leading-tight">

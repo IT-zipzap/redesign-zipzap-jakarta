@@ -11,7 +11,7 @@
           <span class="w-1.5 h-1.5 rounded-full bg-[#EB1B21]"></span> PROSES KERJA TRANSPARAN
         </span>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-white">
-          4 Langkah Mudah <span class="inline-block bg-[#5C0609]/80 border border-white/20 text-white px-3 py-0.5 rounded-xl shadow-sm">Memulai Produksi di Konveksi ZIPZAP</span>
+          4 Langkah Mudah Memulai Produksi di Konveksi ZIPZAP
         </h2>
         <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-white/80 to-transparent rounded-full mt-4"></div>
       </div>

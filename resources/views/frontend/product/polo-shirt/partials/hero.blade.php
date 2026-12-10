@@ -43,8 +43,8 @@
         <!-- Top Row: Copy + Main Image -->
         <div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-5">
             <div class="flex flex-col justify-center gap-5 lg:col-span-3 text-left items-start">
-                <span class="inline-flex items-center gap-2 rounded-full border border-red-200/80 bg-brand-lightRed px-4 py-1.5 text-xs font-extrabold uppercase tracking-[0.16em] text-brand-red shadow-xs">
-                    <span class="h-1.5 w-1.5 rounded-full bg-brand-red"></span>
+                <span class="eyebrow-std">
+                    <span class="dot"></span>
                     PRODUKSI KAOS POLO CUSTOM
                 </span>
 

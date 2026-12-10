@@ -138,7 +138,7 @@ Mohon info harga resmi dan ketersediaan slot produksinya. Terima kasih!`;
       });
     }
 
-    if (consultForm) {
+    if (consultForm && consultForm.dataset.bound !== '1') {
       consultForm.addEventListener('submit', async (e) => {
         e.preventDefault();
 

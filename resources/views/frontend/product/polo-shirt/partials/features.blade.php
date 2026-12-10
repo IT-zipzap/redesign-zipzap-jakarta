@@ -6,7 +6,8 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             
             <div class="text-center max-w-3xl mx-auto mb-8 lg:mb-10">
-                <span class="inline-block px-3.5 py-1 rounded-full bg-red-50 text-brand-red text-xs font-extrabold tracking-wider uppercase mb-3">
+                <span class="eyebrow-std mb-3">
+                    <span class="dot"></span>
                     Kelebihan Bordir &amp; Sablon
                 </span>
                 <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight">

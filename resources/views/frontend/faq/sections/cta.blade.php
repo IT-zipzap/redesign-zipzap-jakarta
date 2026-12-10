@@ -28,8 +28,8 @@
                     </div>
 
                     <div class="relative flex h-full items-end justify-end overflow-hidden pt-4 lg:pt-0">
-                        <img src="{{ asset('storage/panduanukuran/faqcta.png') }}"
-                            alt="Koleksi polo shirt custom ZIPZAP"
+                        <img src="{{ asset('storage/gambar_per_menu/panduan-ukuran/faqcta.png') }}"
+                            alt="Ikon konsultasi ZIPZAP"
                             class="relative z-10 h-56 w-auto object-contain object-bottom sm:h-64 lg:h-72"
                             loading="lazy" decoding="async">
                     </div>

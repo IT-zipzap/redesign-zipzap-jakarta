@@ -21,7 +21,7 @@
             'image' => asset('storage/logos/logo_dinavbar.webp'),
             'slogan' => 'Corporate Uniform Solution',
             'description' => 'Mitra Produksi Garment Terbaik untuk Seragam Kerja, Gathering & Merchandise Perusahaan dengan Standar Jahitan Presisi dan Ketepatan Waktu Terjamin.',
-            'foundingDate' => '2008',
+            'foundingDate' => '2015',
             'knowsAbout' => [
                 'Konveksi Kaos',
                 'Konveksi Polo Shirt',
@@ -202,6 +202,7 @@
     }
   </style>
   @include('partials.hero-standard-style')
+  @include('partials.global-standards-style')
   <style>
     @media (max-width: 1023px) {
       .overflow-x-auto { scrollbar-width: none; -ms-overflow-style: none; }

@@ -68,9 +68,6 @@
           <!-- Konten Teks Kartu Kiri -->
           <div class="flex flex-col justify-between flex-1 py-1 text-left">
             <div>
-              <span class="inline-block px-3 py-1 rounded-full bg-brand-lightRed border border-red-100 text-brand-red text-[10px] sm:text-[11px] font-extrabold uppercase tracking-widest mb-2">
-                CORE VOLUME PRODUCT
-              </span>
               <h3 class="text-xl sm:text-2xl font-extrabold text-gray-900 group-hover:text-brand-red transition-colors leading-tight">
                 Kaos Custom &amp; Event
               </h3>
@@ -128,9 +125,6 @@
           <!-- Konten Teks Kartu Kanan -->
           <div class="flex flex-col justify-between flex-1 py-1 text-left">
             <div>
-              <span class="inline-block px-3 py-1 rounded-full bg-white/20 backdrop-blur-xs text-white border border-white/25 text-[10px] sm:text-[11px] font-extrabold uppercase tracking-widest mb-2">
-                CORE BRANDING PRODUCT
-              </span>
               <h3 class="text-xl sm:text-2xl font-extrabold text-white leading-tight">
                 Polo Shirt Korporat
               </h3>

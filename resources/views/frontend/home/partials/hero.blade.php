@@ -48,8 +48,8 @@
 
         <!-- Tengah: Label, Judul Utama, Deskripsi, 2 Tombol CTA, & Deretan Logo Klien -->
         <div class="lg:col-span-6 text-center px-1 sm:px-4">
-          <span class="inline-flex items-center gap-2 rounded-full border border-red-200/80 bg-brand-lightRed px-4 py-1.5 text-xs font-extrabold uppercase tracking-[0.16em] text-brand-red shadow-xs mb-4">
-            <span class="h-1.5 w-1.5 rounded-full bg-brand-red"></span>
+          <span class="eyebrow-std mb-4">
+            <span class="dot"></span>
             JASA KONVEKSI &amp; GARMENT
           </span>
 
@@ -69,7 +69,6 @@
           <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0a0a0a] leading-[1.12] tracking-tight">
             Konveksi Seragam <span class="text-brand-red" style="color: #b91c1c;">Kaos dan Polo Shirt</span> untuk Perusahaan
           </h1>
-          <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
 
           <p class="mt-4 sm:mt-5 text-sm sm:text-base text-gray-600 leading-relaxed max-w-xl mx-auto">
             Solusi kaos dan polo shirt custom untuk perusahaan, instansi, dan event dengan kapasitas produksi hingga 1.000 pcs per hari, kualitas terjamin, dan pengiriman tepat waktu.

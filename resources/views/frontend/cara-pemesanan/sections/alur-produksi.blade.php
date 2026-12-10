@@ -68,6 +68,10 @@
                 <p class="mt-4 text-sm leading-relaxed text-gray-600 sm:text-base">
                     Setiap pesanan diproses melalui tahapan yang terencana untuk memastikan kualitas produk dan ketepatan waktu pengerjaan.
                 </p>
+                <div class="mx-auto mt-5 flex max-w-2xl flex-col items-center justify-center gap-2 rounded-2xl border border-red-100 bg-red-50/70 px-4 py-3 text-center sm:flex-row sm:text-left">
+                    <p class="text-xs leading-relaxed text-gray-600 sm:text-sm">Harga menyesuaikan spesifikasi bahan, teknik sablon/bordir, dan jumlah pesanan. Desain bisa kami buatkan gratis.</p>
+                    <a href="{{ route('katalog.index') }}" class="inline-flex shrink-0 items-center gap-1.5 text-xs font-extrabold text-brand-red hover:text-brand-darkRed">Lihat Katalog <i class="fa-solid fa-arrow-right text-[10px]"></i></a>
+                </div>
             </div>
 
             <div class="mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-4 -mx-4 px-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:gap-5 lg:overflow-visible lg:pb-0">

@@ -253,6 +253,9 @@
                             <li class="flex items-center gap-2 text-xs font-medium text-white/90">
                                 <span class="text-sm">🎯</span> Insentif &amp; bonus target
                             </li>
+                            <li class="flex items-center gap-2 text-xs font-medium text-white/90">
+                                <span class="text-sm">🚀</span> Pengembangan Karier
+                            </li>
                         </ul>
                     </div>
 

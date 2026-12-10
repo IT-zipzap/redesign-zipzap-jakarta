@@ -86,7 +86,7 @@
             <span class="w-1.5 h-1.5 rounded-full bg-[#EB1B21]"></span> Tentang Kami &amp; Lokasi
           </span>
           <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-white leading-tight tracking-tight">
-            Partner Konveksi Kaos dan Polo untuk <span class="inline-block bg-[#5C0609]/80 border border-white/20 text-white px-2.5 py-0.5 rounded-lg shadow-sm">Kebutuhan Korporat</span>
+            Partner Konveksi Kaos dan Polo untuk Kebutuhan Korporat
           </h2>
           <div class="h-1.5 w-24 bg-gradient-to-r from-white/80 via-white/40 to-transparent rounded-full mt-3.5"></div>
           <p class="mt-3.5 text-white/90 text-sm sm:text-base leading-relaxed text-justify hyphens-auto">

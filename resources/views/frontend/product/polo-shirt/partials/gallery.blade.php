@@ -42,8 +42,8 @@
     @endphp
     <section id="galeri-polo-klien" class="w-full overflow-hidden bg-gradient-to-b from-[#FFF5F5]/75 via-white to-[#FFF5F5]/75 py-14 lg:py-20 relative border-t border-gray-200/70">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8 lg:mb-10 text-center">
-            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-red-50 text-brand-red text-xs font-extrabold tracking-[0.18em] uppercase mb-3 border border-red-200/80 shadow-xs">
-                <span class="w-1.5 h-1.5 rounded-full bg-brand-red animate-pulse"></span>
+            <span class="eyebrow-std mb-3">
+                <span class="dot"></span>
                 GALERI POLO KLIEN
             </span>
             <h2 class="text-3xl sm:text-4xl font-extrabold text-neutral-900 tracking-tight">

@@ -96,6 +96,7 @@
         }
     </style>
     @include('partials.hero-standard-style')
+    @include('partials.global-standards-style')
 
     <!-- Preload Critical Brand Asset -->
     <link rel="preload" as="image" href="{{ asset('storage/logos/logo_dinavbar.webp') }}" fetchpriority="high">

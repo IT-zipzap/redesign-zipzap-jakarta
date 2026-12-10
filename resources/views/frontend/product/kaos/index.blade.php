@@ -82,6 +82,6 @@
     @include('frontend.product.kaos.partials.pricing')
     @include('frontend.product.kaos.partials.production-flow')
     @include('frontend.product.kaos.partials.faq')
-    @include('frontend.product.kaos.partials.cta-banner')
+    @include('frontend.sections.ready-production')
 
 @endsection

@@ -15,7 +15,8 @@
                 
                 <!-- Kolom Kiri: Headline & Penjelasan Sesuai Gambar Referensi -->
                 <div class="lg:col-span-4 text-left">
-                    <span class="inline-block px-4 py-1 rounded-full bg-red-500/15 border border-red-500/30 text-red-400 text-xs font-extrabold tracking-wider uppercase mb-4 shadow-sm">
+                    <span class="eyebrow-std eyebrow-std--light mb-4">
+                        <span class="dot"></span>
                         MATERIAL
                     </span>
                     <h2 class="text-3xl sm:text-4xl font-extrabold text-white leading-[1.15] tracking-tight mb-4">

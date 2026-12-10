@@ -195,6 +195,7 @@
 
   </style>
   @include('partials.hero-standard-style')
+  @include('partials.global-standards-style')
   <style>
     @media (max-width: 1023px) {
       .overflow-x-auto { scrollbar-width: none; -ms-overflow-style: none; }
@@ -228,7 +229,7 @@
   @include('frontend.about-us.partials.target-market')
   @include('frontend.about-us.partials.impact-values')
   @include('frontend.home.partials.about-location')
-  @include('frontend.about-us.partials.cta-banner')
+  @include('frontend.sections.ready-production')
 
   <!-- Corporate Footer (4 Columns) -->
   @include('frontend.sections.footer', ['settings' => $settings ?? []])

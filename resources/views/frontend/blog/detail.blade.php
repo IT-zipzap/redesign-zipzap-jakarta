@@ -510,7 +510,7 @@
         </div>
     </section>
 
-    @include('components.section.contact-cs3')
+    @include('frontend.sections.consultation-cta')
 @endsection
 
 @push('js')

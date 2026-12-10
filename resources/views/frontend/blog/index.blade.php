@@ -203,27 +203,7 @@
                 {{ $blogs->links() }}
             </div>
 
-            <!-- Bottom Red CTA Banner -->
-            <div class="mt-14 rounded-3xl p-6 sm:p-8 lg:px-10 lg:py-8 shadow-xl flex flex-col lg:flex-row items-center justify-between gap-6"
-                 style="background: linear-gradient(135deg, #c8102e 0%, #b91c1c 55%, #991b1b 100%);">
-                <div class="flex items-center gap-4 text-white">
-                    <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-white/15 border border-white/20 text-2xl">
-                        <i class="fa-solid fa-headset"></i>
-                    </div>
-                    <div>
-                        <h3 class="text-xl sm:text-2xl font-extrabold tracking-tight">Masih Punya Pertanyaan?</h3>
-                        <p class="mt-1 text-xs sm:text-sm text-red-100">
-                            Tim ZIPZAP siap membantu kebutuhan seragam, produksi, desain, hingga konsultasi bahan.
-                        </p>
-                    </div>
-                </div>
-                <a href="{{ $waUrl }}" target="_blank" rel="noopener noreferrer"
-                    class="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-6 py-3.5 text-xs sm:text-sm font-extrabold text-gray-900 hover:bg-red-50 transition-colors shadow-lg shrink-0">
-                    <i class="fa-brands fa-whatsapp text-green-600 text-base"></i>
-                    <span>Konsultasi Sekarang</span>
-                    <i class="fa-solid fa-arrow-right text-xs text-brand-red"></i>
-                </a>
-            </div>
+            @include('frontend.sections.consultation-cta')
         </div>
     </section>
 @endsection

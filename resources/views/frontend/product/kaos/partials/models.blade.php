@@ -54,14 +54,24 @@
                          desc: 'Kaos lengan panjang dengan kenyamanan tinggi untuk kebutuhan seragam kerja lapangan, event outdoor malam, kru broadcast, seragam berkendara, atau tim berhijab.',
                          specs: ['Pilihan Ujung Lengan: Rib karet elastis atau Polos lurus', 'Bahan: Cotton Combed 24s/30s serat alami adem', 'Area cetak sablon lebih luas (hingga kedua lengan)', 'Melindungi dari paparan terik matahari & debu'],
                          minOrder: 'Min. Order: 50 pcs'
+                     },
+                     'tunik': {
+                         key: 'tunik',
+                         title: 'Kaos Tunik (Modest Longline)',
+                         tag: 'KAOS TUNIK',
+                         img: '{{ asset('storage/site-assets/hanger-tunik.jpg') }}',
+                         desc: 'Model kaos tunik dengan potongan panjang menutup pinggul dan lengan panjang yang nyaman, dirancang khusus untuk seragam muslimah, komunitas pengajian, event syariah, hingga seragam kerja wanita berhijab.',
+                         specs: ['Bahan: Cotton Combed 24s/30s adem & tidak menerawang', 'Potongan panjang (longline) dengan belahan samping (side slit) rapi', 'Lengan panjang nyaman dengan pilihan rib atau polos', 'Kompatibel Sablon DTF, Plastisol, & Bordir Komputer'],
+                         minOrder: 'Min. Order: 50 pcs'
                      }
                  }@endif
              }">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             
             <!-- Header Section -->
-            <div class="text-center max-w-3xl mx-auto mb-6 sm:mb-8">
-                <span class="inline-block px-4 py-1 rounded-full bg-red-50 text-brand-red text-xs font-extrabold tracking-wider uppercase mb-3 border border-red-100">
+            <div class="text-center max-w-3xl mx-auto mb-4 sm:mb-2">
+                <span class="eyebrow-std mb-3">
+                    <span class="dot"></span>
                     PILIHAN MODEL
                 </span>
                 <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight leading-tight">
@@ -78,7 +88,6 @@
                         <button type="button"
                                 @click="activeModel = item.key"
                                 :class="{
-                                    'col-span-2 max-w-[230px] mx-auto w-full': idx === 4,
                                     'border-brand-red bg-red-50/40 ring-2 ring-brand-red/20': activeModel === item.key,
                                     'border-gray-200 bg-white': activeModel !== item.key
                                 }"
@@ -95,12 +104,12 @@
                 </div>
 
                 <!-- Rak Gantungan Interaktif Desktop & Tablet (>= sm) -->
-                <div class="hidden sm:block overflow-x-auto pb-2 scrollbar-thin scrollbar-thumb-gray-200">
-                    <div class="relative mx-auto pt-2 pb-2">
+                <div class="hidden sm:block">
+                    <div class="relative mx-auto sm:-mt-12 sm:-mb-10">
                         
                         <!-- Gambar Utuh Rak Gantungan Besi + 5 Kaos (Visual Asli Mulus Tanpa Teks Dobel) -->
                         <div class="relative w-full select-none">
-                            <img src="{{ asset('storage/site-assets/rack-kaos-models.webp') }}" 
+                            <img src="{{ asset('storage/site-assets/rack-kaos-models-6.jpg') }}" 
                                  alt="Rak Gantungan Model Kaos PT ZIPZAP GARMENT" 
                                  class="w-full h-auto object-contain mx-auto block pointer-events-none select-none"
                                  loading="lazy">
@@ -112,9 +121,9 @@
                                 <button type="button" 
                                         @click="activeModel = 'oblong'"
                                         title="Klik untuk lihat detail Kaos Oblong"
-                                        class="w-[20%] h-full relative focus:outline-none cursor-pointer group flex flex-col justify-end items-center pb-3 sm:pb-4">
+                                        class="flex-1 h-full relative focus:outline-none cursor-pointer group">
                                     <!-- Tooltip Melayang Elegan saat Hover (Tanpa Bingkai Kotak Merah) -->
-                                    <div class="relative z-10 transition-all duration-200 transform translate-y-1 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 pointer-events-none">
+                                    <div class="absolute left-1/2 -translate-x-1/2 z-10 transition-all duration-200 transform translate-y-1 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 pointer-events-none" style="top: 83%">
                                         <span class="bg-neutral-900/90 text-white text-[11px] font-bold px-3 py-1 rounded-full shadow-lg flex items-center gap-1.5 backdrop-blur-sm">
                                             <i class="fa-solid fa-magnifying-glass text-[9px] text-brand-red"></i> Detail Oblong
                                         </span>
@@ -125,9 +134,9 @@
                                 <button type="button" 
                                         @click="activeModel = 'oversize'"
                                         title="Klik untuk lihat detail Kaos Oversize"
-                                        class="w-[20%] h-full relative focus:outline-none cursor-pointer group flex flex-col justify-end items-center pb-3 sm:pb-4">
+                                        class="flex-1 h-full relative focus:outline-none cursor-pointer group">
                                     <!-- Tooltip Melayang Elegan saat Hover (Tanpa Bingkai Kotak Merah) -->
-                                    <div class="relative z-10 transition-all duration-200 transform translate-y-1 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 pointer-events-none">
+                                    <div class="absolute left-1/2 -translate-x-1/2 z-10 transition-all duration-200 transform translate-y-1 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 pointer-events-none" style="top: 83%">
                                         <span class="bg-neutral-900/90 text-white text-[11px] font-bold px-3 py-1 rounded-full shadow-lg flex items-center gap-1.5 backdrop-blur-sm">
                                             <i class="fa-solid fa-magnifying-glass text-[9px] text-brand-red"></i> Detail Oversize
                                         </span>
@@ -138,9 +147,9 @@
                                 <button type="button" 
                                         @click="activeModel = 'raglan'"
                                         title="Klik untuk lihat detail Kaos Raglan"
-                                        class="w-[20%] h-full relative focus:outline-none cursor-pointer group flex flex-col justify-end items-center pb-3 sm:pb-4">
+                                        class="flex-1 h-full relative focus:outline-none cursor-pointer group">
                                     <!-- Tooltip Melayang Elegan saat Hover (Tanpa Bingkai Kotak Merah) -->
-                                    <div class="relative z-10 transition-all duration-200 transform translate-y-1 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 pointer-events-none">
+                                    <div class="absolute left-1/2 -translate-x-1/2 z-10 transition-all duration-200 transform translate-y-1 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 pointer-events-none" style="top: 83%">
                                         <span class="bg-neutral-900/90 text-white text-[11px] font-bold px-3 py-1 rounded-full shadow-lg flex items-center gap-1.5 backdrop-blur-sm">
                                             <i class="fa-solid fa-magnifying-glass text-[9px] text-brand-red"></i> Detail Raglan
                                         </span>
@@ -151,9 +160,9 @@
                                 <button type="button" 
                                         @click="activeModel = 'polo'"
                                         title="Klik untuk lihat detail Kaos Polo"
-                                        class="w-[20%] h-full relative focus:outline-none cursor-pointer group flex flex-col justify-end items-center pb-3 sm:pb-4">
+                                        class="flex-1 h-full relative focus:outline-none cursor-pointer group">
                                     <!-- Tooltip Melayang Elegan saat Hover (Tanpa Bingkai Kotak Merah) -->
-                                    <div class="relative z-10 transition-all duration-200 transform translate-y-1 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 pointer-events-none">
+                                    <div class="absolute left-1/2 -translate-x-1/2 z-10 transition-all duration-200 transform translate-y-1 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 pointer-events-none" style="top: 83%">
                                         <span class="bg-neutral-900/90 text-white text-[11px] font-bold px-3 py-1 rounded-full shadow-lg flex items-center gap-1.5 backdrop-blur-sm">
                                             <i class="fa-solid fa-magnifying-glass text-[9px] text-brand-red"></i> Detail Polo
                                         </span>
@@ -164,11 +173,24 @@
                                 <button type="button" 
                                         @click="activeModel = 'panjang'"
                                         title="Klik untuk lihat detail Kaos Lengan Panjang"
-                                        class="w-[20%] h-full relative focus:outline-none cursor-pointer group flex flex-col justify-end items-center pb-3 sm:pb-4">
+                                        class="flex-1 h-full relative focus:outline-none cursor-pointer group">
                                     <!-- Tooltip Melayang Elegan saat Hover (Tanpa Bingkai Kotak Merah) -->
-                                    <div class="relative z-10 transition-all duration-200 transform translate-y-1 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 pointer-events-none">
+                                    <div class="absolute left-1/2 -translate-x-1/2 z-10 transition-all duration-200 transform translate-y-1 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 pointer-events-none" style="top: 93%">
                                         <span class="bg-neutral-900/90 text-white text-[11px] font-bold px-3 py-1 rounded-full shadow-lg flex items-center gap-1.5 backdrop-blur-sm">
                                             <i class="fa-solid fa-magnifying-glass text-[9px] text-brand-red"></i> Detail Lengan Panjang
+                                        </span>
+                                    </div>
+                                </button>
+
+                                <!-- Hotspot 6: Kaos Tunik -->
+                                <button type="button" 
+                                        @click="activeModel = 'tunik'"
+                                        title="Klik untuk lihat detail Kaos Tunik"
+                                        class="flex-1 h-full relative focus:outline-none cursor-pointer group">
+                                    <!-- Tooltip Melayang Elegan saat Hover (Tanpa Bingkai Kotak Merah) -->
+                                    <div class="absolute left-1/2 -translate-x-1/2 z-10 transition-all duration-200 transform translate-y-1 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 pointer-events-none" style="top: 93%">
+                                        <span class="bg-neutral-900/90 text-white text-[11px] font-bold px-3 py-1 rounded-full shadow-lg flex items-center gap-1.5 backdrop-blur-sm">
+                                            <i class="fa-solid fa-magnifying-glass text-[9px] text-brand-red"></i> Detail Tunik
                                         </span>
                                     </div>
                                 </button>
@@ -180,10 +202,9 @@
                 </div>
 
                 <!-- Teks Keterangan & Tombol Pill Merah Sesuai Referensi -->
-                <div class="text-center mt-4 sm:mt-6">
-                    <p class="text-xs sm:text-base text-gray-600 font-medium mb-4">
-                        <span class="sm:hidden">Tap salah satu model di atas untuk melihat spesifikasi lengkapnya.</span>
-                        <span class="hidden sm:inline">Lihat Detail Model</span>
+                <div class="text-center mt-2 sm:mt-0">
+                    <p class="text-xs text-gray-600 font-medium mb-4 sm:hidden">
+                        Tap salah satu model di atas untuk melihat spesifikasi lengkapnya.
                     </p>
 
                     <!-- Tombol Pill Merah Sesuai Gambar Asli -->

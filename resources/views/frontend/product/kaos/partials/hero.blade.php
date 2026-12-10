@@ -4,8 +4,8 @@
 
             <!-- Left Column: Copy, CTA, Stats -->
             <div class="lg:col-span-6 text-left">
-                <span class="inline-flex items-center gap-2 rounded-full border border-red-200/80 bg-brand-lightRed px-4 py-1.5 text-xs font-extrabold uppercase tracking-[0.16em] text-brand-red shadow-xs mb-4">
-                    <span class="h-1.5 w-1.5 rounded-full bg-brand-red"></span>
+                <span class="eyebrow-std mb-4">
+                    <span class="dot"></span>
                     PRODUKSI KAOS CUSTOM
                 </span>
 

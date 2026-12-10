@@ -1,1 +1,1 @@
-@include('frontend.about-us.partials.cta-banner')
+@include('frontend.sections.ready-production')

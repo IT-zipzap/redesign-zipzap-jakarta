@@ -152,7 +152,7 @@
     @include('frontend.product.polo-shirt.partials.gallery')
     @include('frontend.product.polo-shirt.partials.pricing')
     @include('frontend.product.polo-shirt.partials.faq')
-    @include('frontend.product.polo-shirt.partials.cta-banner')
+    @include('frontend.sections.ready-production')
 
 @endsection
 
