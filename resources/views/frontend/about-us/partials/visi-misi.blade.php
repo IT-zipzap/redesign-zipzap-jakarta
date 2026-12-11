@@ -40,8 +40,6 @@
               </div>
             </div>
 
-            <div class="w-14 h-1 bg-gradient-to-r from-white to-red-300/60 rounded-full mb-5"></div>
-
             <blockquote class="text-base sm:text-lg text-red-50 leading-relaxed font-medium text-justify hyphens-auto">
               &ldquo;Menjadi perusahaan penyedia seragam terbaik dan terbesar di Indonesia yang berorientasi kepada kepuasan pelanggan.&rdquo;
             </blockquote>

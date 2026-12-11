@@ -23,7 +23,7 @@
                     </p>
                 </div>
                 <div class="flex flex-col sm:flex-row lg:flex-col gap-3 shrink-0 w-full sm:w-auto lg:w-60">
-                    <a href="{{ $recruitmentUrl }}" target="_blank" rel="noopener noreferrer"
+                    <a href="https://zipzap.co.id/careerr/" target="_blank" rel="noopener noreferrer"
                         class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-white px-6 py-3.5 text-xs font-extrabold uppercase tracking-wider text-brand-red shadow-lg hover:bg-red-50 transition-all">
                         <i class="fa-solid fa-paper-plane text-xs"></i>
                         Lamar Sekarang

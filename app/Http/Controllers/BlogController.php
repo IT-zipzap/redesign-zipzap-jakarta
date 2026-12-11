@@ -36,7 +36,36 @@ class BlogController extends Controller
                 ->where('published_at', '<=', now())
                 ->first();
 
-            return view('frontend.blog.index', compact('blogs', 'featuredPost'));
+            $popularPosts = Blog::where('published_at', '<=', now())
+                ->latest('published_at')
+                ->take(3)
+                ->get();
+
+            $featuredId = $featuredPost?->id;
+            $sidePosts = Blog::where('published_at', '<=', now())
+                ->when($featuredId, fn($q) => $q->where('id', '!=', $featuredId))
+                ->latest('published_at')
+                ->take(3)
+                ->get();
+
+            $allCategories = Blog::where('published_at', '<=', now())
+                ->whereNotNull('category')
+                ->distinct()
+                ->pluck('category');
+
+            $topTags = Blog::where('published_at', '<=', now())
+                ->whereNotNull('tags')
+                ->latest('published_at')
+                ->take(30)
+                ->pluck('tags')
+                ->flatten()
+                ->filter(fn($t) => is_string($t) && !empty(trim($t)))
+                ->map(fn($t) => trim((string)$t))
+                ->unique()
+                ->values()
+                ->take(8);
+
+            return view('frontend.blog.index-1', compact('blogs', 'featuredPost', 'popularPosts', 'sidePosts', 'allCategories', 'topTags'));
         } catch (\Exception $e) {
             if (config('app.debug')) throw $e;
             return "Internal Error (Listing): " . $e->getMessage();

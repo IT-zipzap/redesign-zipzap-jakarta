@@ -28,6 +28,39 @@ Route::get('/katalog-2', function () {
 })->name('katalog.hero1');
 
 Route::get('/blog', [BlogController::class, 'index'])->name('blog.index');
+Route::get('/blog-1', function (\Illuminate\Http\Request $request) {
+    $response = app(BlogController::class)->index($request);
+    if ($response instanceof \Illuminate\View\View) {
+        $data = $response->getData();
+        $popularPosts = \App\Models\Blog::where('published_at', '<=', now())
+            ->latest('published_at')
+            ->take(3)
+            ->get();
+        $featuredId = ($data['featuredPost'] ?? null)?->id;
+        $sidePosts = \App\Models\Blog::where('published_at', '<=', now())
+            ->when($featuredId, fn($q) => $q->where('id', '!=', $featuredId))
+            ->latest('published_at')
+            ->take(3)
+            ->get();
+        $allCategories = \App\Models\Blog::where('published_at', '<=', now())
+            ->whereNotNull('category')
+            ->distinct()
+            ->pluck('category');
+        $topTags = \App\Models\Blog::where('published_at', '<=', now())
+            ->whereNotNull('tags')
+            ->latest('published_at')
+            ->take(30)
+            ->pluck('tags')
+            ->flatten()
+            ->filter(fn($t) => is_string($t) && !empty(trim($t)))
+            ->map(fn($t) => trim((string)$t))
+            ->unique()
+            ->values()
+            ->take(8);
+        return view('frontend.blog.index-1', array_merge($data, compact('popularPosts', 'sidePosts', 'allCategories', 'topTags')));
+    }
+    return $response;
+})->name('blog.alt');
 
 Route::get('/blog/{slug}', [BlogController::class, 'show'])->name('blog.detail');
 
