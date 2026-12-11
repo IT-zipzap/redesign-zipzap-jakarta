@@ -30,7 +30,7 @@ class MarketingLandingController extends Controller
             'name' => 'Kaos & Polo'
         ];
 
-        return view('frontend.landingpage.konveksi-jakarta', compact('category', 'products', 'contentData'));
+        return view('pages.landingpage.konveksi-jakarta', compact('category', 'products', 'contentData'));
     }
 
     /**
@@ -46,7 +46,7 @@ class MarketingLandingController extends Controller
         $products  = $this->getActiveProducts($category->id);
         $contentData = $this->getLandingContent('kaos');
 
-        return view('frontend.landingpage.kaos', compact('category', 'products', 'contentData'));
+        return view('pages.landingpage.kaos', compact('category', 'products', 'contentData'));
     }
 
     /**
@@ -58,7 +58,7 @@ class MarketingLandingController extends Controller
         $products  = $this->getActiveProducts($category->id);
         $contentData = $this->getLandingContent('kaos');
 
-        return view('frontend.landingpage.kaos-custom-jakarta', compact('category', 'products', 'contentData'));
+        return view('pages.landingpage.kaos-custom-jakarta', compact('category', 'products', 'contentData'));
     }
 
     /**
@@ -72,7 +72,7 @@ class MarketingLandingController extends Controller
         $products    = $category ? $this->getActiveProducts($category->id) : collect();
         $contentData = $this->getLandingContent('polo');
 
-        return view('frontend.product.polo-shirt.index', compact('category', 'products', 'contentData'));
+        return view('pages.produksi-kaos-polo.index', compact('category', 'products', 'contentData'));
     }
 
     /**
@@ -89,7 +89,7 @@ class MarketingLandingController extends Controller
         $products    = $category ? $this->getActiveProducts($category->id) : collect();
         $contentData = $this->getLandingContent('polo');
 
-        return view('frontend.product.polo-shirt.index', compact('category', 'products', 'contentData'));
+        return view('pages.produksi-kaos-polo.index', compact('category', 'products', 'contentData'));
     }
 
     /**

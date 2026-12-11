@@ -1,4 +1,4 @@
-@extends('layout.admin')
+@extends('components.layout.admin')
 
 @section('title', 'Dashboard')
 @section('header', 'Overview Dashboard')

@@ -79,7 +79,7 @@ class PageController extends Controller
             ],
         ];
 
-        return view('frontend.cara-pemesanan.index', compact('steps', 'preparations'));
+        return view('pages.cara-pemesanan.index', compact('steps', 'preparations'));
     }
 
     public function panduanUkuran(Request $request)
@@ -91,7 +91,7 @@ class PageController extends Controller
             $active = 'kaos';
         }
 
-        return view('frontend.panduan-ukuran.index', [
+        return view('pages.panduan-ukuran.index', [
             'charts' => $charts,
             'active' => $active,
             'tolerance' => config('size-charts.tolerance'),
@@ -101,7 +101,7 @@ class PageController extends Controller
 
     public function faq()
     {
-        return view('frontend.faq.index', [
+        return view('pages.faq.index', [
             'faqCategories' => config('faqs.categories'),
             'faqItems' => config('faqs.items'),
         ]);
@@ -109,6 +109,6 @@ class PageController extends Controller
 
     public function kontak()
     {
-        return view('frontend.kontak.index');
+        return view('pages.kontak.index');
     }
 }

@@ -1,4 +1,4 @@
-@extends('layout.admin')
+@extends('components.layout.admin')
 
 @section('title', 'Edit Artikel')
 @section('header', 'Edit Artikel')
@@ -212,7 +212,7 @@
 
                     <!-- Featured Toggle -->
                     <div class="space-y-2">
-                        <label class="text-xs font-black text-slate-400 uppercase tracking-widest px-1">Highlight
+                        <label class="text-xs font-black text-slate-400 uppercase tracking-widest px-1">Pilihan
                             Artikel</label>
                         <div class="flex items-center gap-4 p-4 bg-slate-50 border border-slate-200 rounded-2xl h-[58px]">
                             <label class="relative inline-flex items-center cursor-pointer">
@@ -222,7 +222,7 @@
                                 <div
                                     class="w-11 h-6 bg-slate-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-red-500/10 rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-zipzap-red">
                                 </div>
-                                <span class="ms-3 text-sm font-bold text-slate-700">Pilihan Editor / Featured</span>
+                                <span class="ms-3 text-sm font-bold text-slate-700">Tampilkan di Pilihan Artikel</span>
                             </label>
                         </div>
                     </div>

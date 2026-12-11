@@ -1,4 +1,4 @@
-@extends('layout.admin')
+@extends('components.layout.admin')
 
 @section('title', 'Edit Produk: ' . $product->title)
 @section('header', 'Edit Produk')

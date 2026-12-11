@@ -1,1 +1,1 @@
-@include('frontend.sections.footer')
+@include('components.shared.footer')

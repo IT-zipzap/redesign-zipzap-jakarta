@@ -1,2 +1,2 @@
 @props(['settings' => []])
-@include('frontend.sections.navbar', ['settings' => $settings ?? []])
+@include('components.shared.navbar', ['settings' => $settings ?? []])

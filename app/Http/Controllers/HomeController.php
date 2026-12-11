@@ -11,6 +11,6 @@ class HomeController extends Controller
         // All shared data (settings, clients, features, galleries, featuredProducts,
         // latestBlogs, faqs, testimonials) is already injected via AppServiceProvider
         // View Composer (cached for 10 minutes). No duplicate queries needed here.
-        return view('frontend.home.index');
+        return view('pages.beranda.index');
     }
 }

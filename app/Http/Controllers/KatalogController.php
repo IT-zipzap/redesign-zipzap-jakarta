@@ -9,7 +9,7 @@ class KatalogController extends Controller
 {
     public function index()
     {
-        return view('frontend.product.detail.katalog', [
+        return view('pages.katalog.index', [
             'products' => $this->products(),
             'categories' => $this->categories(),
         ]);
@@ -30,7 +30,7 @@ class KatalogController extends Controller
             ->values()
             ->all();
 
-        return view('frontend.product.detail.produk-detail', compact('product', 'relatedProducts'));
+        return view('pages.produk.produk-detail', compact('product', 'relatedProducts'));
     }
 
     private function categories(): array

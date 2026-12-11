@@ -1,2 +1,2 @@
 @props(['settings' => []])
-@include('frontend.sections.footer', ['settings' => $settings ?? []])
+@include('components.shared.footer', ['settings' => $settings ?? []])

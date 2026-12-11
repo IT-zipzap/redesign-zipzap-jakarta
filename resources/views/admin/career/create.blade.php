@@ -1,4 +1,4 @@
-@extends('layout.admin')
+@extends('components.layout.admin')
 
 @section('title', 'Buat Lowongan Baru')
 @section('header', 'Manajemen Karir')

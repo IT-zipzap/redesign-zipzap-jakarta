@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Models\Blog;
+use App\Models\BlogHeroSlide;
 use Illuminate\Http\Request;
 
 class BlogController extends Controller
@@ -48,6 +49,39 @@ class BlogController extends Controller
                 ->take(3)
                 ->get();
 
+            $heroSlides = BlogHeroSlide::where('is_active', true)
+                ->orderBy('sort_order')
+                ->orderBy('id')
+                ->get();
+
+            if ($heroSlides->isEmpty()) {
+                $heroSlides = Blog::where('published_at', '<=', now())
+                    ->whereNotNull('image')
+                    ->latest('published_at')
+                    ->take(3)
+                    ->get()
+                    ->map(fn($post) => (object) [
+                        'image' => $post->image,
+                        'alt' => $post->image_alt ?: $post->title,
+                    ]);
+            }
+
+            $featuredArticles = Blog::where('published_at', '<=', now())
+                ->where('is_featured', true)
+                ->latest('published_at')
+                ->take(4)
+                ->get();
+
+            if ($featuredArticles->count() < 4) {
+                $featuredArticles = $featuredArticles->concat(
+                    Blog::where('published_at', '<=', now())
+                        ->whereNotIn('id', $featuredArticles->pluck('id'))
+                        ->latest('published_at')
+                        ->take(4 - $featuredArticles->count())
+                        ->get()
+                );
+            }
+
             $allCategories = Blog::where('published_at', '<=', now())
                 ->whereNotNull('category')
                 ->distinct()
@@ -65,7 +99,7 @@ class BlogController extends Controller
                 ->values()
                 ->take(8);
 
-            return view('frontend.blog.index-1', compact('blogs', 'featuredPost', 'popularPosts', 'sidePosts', 'allCategories', 'topTags'));
+            return view('pages.blog.index', compact('blogs', 'featuredPost', 'heroSlides', 'featuredArticles'));
         } catch (\Exception $e) {
             if (config('app.debug')) throw $e;
             return "Internal Error (Listing): " . $e->getMessage();
@@ -124,7 +158,7 @@ class BlogController extends Controller
             ->pluck('category');
 
         try {
-            return view('frontend.blog.detail', compact('blog', 'relatedPosts', 'latestPosts', 'popularTags', 'activeCategories'));
+            return view('pages.blog.detail', compact('blog', 'relatedPosts', 'latestPosts', 'popularTags', 'activeCategories'));
         } catch (\Exception $e) {
             abort(500);
         }

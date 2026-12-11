@@ -1,4 +1,4 @@
-@extends('layout.admin')
+@extends('components.layout.admin')
 
 @section('title', 'Tambah Logo Client')
 @section('header', 'Tambah Logo Client')

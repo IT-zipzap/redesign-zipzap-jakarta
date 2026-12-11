@@ -3,6 +3,7 @@
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\Admin\UserController;
 use App\Http\Controllers\Admin\BlogController as AdminBlogController;
+use App\Http\Controllers\Admin\BlogHeroSlideController as AdminBlogHeroSlideController;
 use App\Http\Controllers\Admin\CareerController as AdminCareerController;
 use App\Http\Controllers\BlogController;
 use App\Http\Controllers\CareerController;
@@ -16,7 +17,7 @@ use Illuminate\Support\Facades\Route;
 Route::get('/', [HomeController::class, 'index']);
 
 Route::get('/tentang-kami', function () {
-    return view('frontend.about-us.about-us');
+    return view('pages.tentang-kami.index');
 });
 
 Route::get('/katalog', [KatalogController::class, 'index'])->name('katalog.index');
@@ -57,7 +58,7 @@ Route::get('/blog-1', function (\Illuminate\Http\Request $request) {
             ->unique()
             ->values()
             ->take(8);
-        return view('frontend.blog.index-1', array_merge($data, compact('popularPosts', 'sidePosts', 'allCategories', 'topTags')));
+        return view('pages.blog.index-1', array_merge($data, compact('popularPosts', 'sidePosts', 'allCategories', 'topTags')));
     }
     return $response;
 })->name('blog.alt');
@@ -65,6 +66,8 @@ Route::get('/blog-1', function (\Illuminate\Http\Request $request) {
 Route::get('/blog/{slug}', [BlogController::class, 'show'])->name('blog.detail');
 
 Route::get('/karir', [CareerController::class, 'index'])->name('career.index');
+Route::get('/karir/lamar', [CareerController::class, 'apply'])->name('career.apply');
+Route::post('/karir/lamar', [CareerController::class, 'submitApplication'])->name('career.apply.submit');
 Route::get('/karir/{slug}', [CareerController::class, 'show'])->name('career.show');
 
 Route::get('/cara-pemesanan', [PageController::class, 'caraPemesanan'])->name('pages.cara-pemesanan');
@@ -158,7 +161,7 @@ Route::middleware(['auth', 'verified'])->prefix('admin')->group(function () {
 
     Route::middleware('role:admin,editor')->group(function () {
         Route::post('/blog/upload', [AdminBlogController::class, 'upload'])->name('admin.blog.upload');
-        Route::resource('blog', AdminBlogController::class)->names([
+        Route::resource('blog', AdminBlogController::class)->except(['show'])->names([
             'index' => 'admin.blog.index',
             'create' => 'admin.blog.create',
             'store' => 'admin.blog.store',
@@ -166,6 +169,11 @@ Route::middleware(['auth', 'verified'])->prefix('admin')->group(function () {
             'update' => 'admin.blog.update',
             'destroy' => 'admin.blog.destroy',
         ]);
+
+        Route::get('blog-hero', [AdminBlogHeroSlideController::class, 'index'])->name('admin.blog-hero.index');
+        Route::post('blog-hero', [AdminBlogHeroSlideController::class, 'store'])->name('admin.blog-hero.store');
+        Route::put('blog-hero/{blogHeroSlide}', [AdminBlogHeroSlideController::class, 'update'])->name('admin.blog-hero.update');
+        Route::delete('blog-hero/{blogHeroSlide}', [AdminBlogHeroSlideController::class, 'destroy'])->name('admin.blog-hero.destroy');
     });
 
     Route::middleware('role:admin,hr')->group(function () {
@@ -178,6 +186,11 @@ Route::middleware(['auth', 'verified'])->prefix('admin')->group(function () {
             'update' => 'admin.career.update',
             'destroy' => 'admin.career.destroy',
         ]);
+
+        Route::get('/career-applications', [\App\Http\Controllers\Admin\CareerApplicationController::class, 'index'])->name('admin.career-applications.index');
+        Route::get('/career-applications/{careerApplication}', [\App\Http\Controllers\Admin\CareerApplicationController::class, 'show'])->name('admin.career-applications.show');
+        Route::patch('/career-applications/{careerApplication}/status', [\App\Http\Controllers\Admin\CareerApplicationController::class, 'updateStatus'])->name('admin.career-applications.status');
+        Route::delete('/career-applications/{careerApplication}', [\App\Http\Controllers\Admin\CareerApplicationController::class, 'destroy'])->name('admin.career-applications.destroy');
     });
 
     Route::middleware('role:admin')->group(function () {
@@ -254,11 +267,11 @@ Route::get('/sitemap.xml', [\App\Http\Controllers\SitemapController::class, 'ind
 
 // Legal Pages
 Route::get('/privacy-policy', function () {
-    return view('frontend.legal.privacy');
+    return view('pages.legal.privacy');
 })->name('legal.privacy');
 
 Route::get('/terms-of-service', function () {
-    return view('frontend.legal.terms');
+    return view('pages.legal.terms');
 })->name('legal.terms');
 
 // Dynamic Product Routes (Placed at the bottom to avoid route conflicts)

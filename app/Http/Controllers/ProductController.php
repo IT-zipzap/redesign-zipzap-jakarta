@@ -22,12 +22,12 @@ class ProductController extends Controller
 
         // Map category slugs to existing blade views for transition
         $viewMap = [
-            'kaos' => 'frontend.product.kaos.index',
-            'polo-shirt' => 'frontend.product.polo-shirt.index',
-            'kemeja' => 'frontend.product.kemeja'
+            'kaos' => 'pages.produksi-kaos-custom.index',
+            'polo-shirt' => 'pages.produksi-kaos-polo.index',
+            'kemeja' => 'pages.produk.kemeja'
         ];
 
-        $view = $viewMap[$category_slug] ?? 'frontend.product.kaos.index';
+        $view = $viewMap[$category_slug] ?? 'pages.produksi-kaos-custom.index';
 
         return view($view, compact('category', 'products'));
     }
@@ -44,7 +44,7 @@ class ProductController extends Controller
             ->limit(4)
             ->get();
 
-        return view('frontend.product.show', compact('product', 'category', 'relatedProducts'));
+        return view('pages.produksi-kaos-custom.show', compact('product', 'category', 'relatedProducts'));
     }
 
     private function resolveCategorySlug(string $slug): string
