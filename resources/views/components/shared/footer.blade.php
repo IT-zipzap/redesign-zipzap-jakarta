@@ -38,12 +38,21 @@
       <div class="md:col-span-3">
         <h4 class="text-sm font-bold text-white mb-4">Hubungi Kami</h4>
         <ul class="space-y-2.5 text-sm text-gray-400">
-          <li>
-            Email: <a href="mailto:business@zipzap.co.id" class="hover:text-white transition-colors">business@zipzap.co.id</a>
-          </li>
-          <li>
-            Phone: <a href="tel:+628562785299" class="hover:text-white transition-colors">+62 856-2785-299</a>
-          </li>
+          @if(request()->routeIs('career.*'))
+            <li>
+              Email: <a href="mailto:hrdzipzapcorporation@gmail.com" class="hover:text-white transition-colors">hrdzipzapcorporation@gmail.com</a>
+            </li>
+            <li>
+              WA: <a href="https://wa.me/6289510530979" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">+62 895-1053-0979</a>
+            </li>
+          @else
+            <li>
+              Email: <a href="mailto:business@zipzap.co.id" class="hover:text-white transition-colors">business@zipzap.co.id</a>
+            </li>
+            <li>
+              Phone: <a href="tel:+628562785299" class="hover:text-white transition-colors">+62 856-2785-299</a>
+            </li>
+          @endif
           <li>Jam Kerja: Sen-Jum, 08:30 - 16:30</li>
           <li>Jam Kerja: Sabtu, 08:30 - 14:00</li>
         </ul>
