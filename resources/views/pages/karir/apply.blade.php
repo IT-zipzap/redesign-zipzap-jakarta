@@ -16,7 +16,7 @@
                         RECRUITMENT PORTAL
                     </span>
                     <h1 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-gray-900 leading-tight">
-                        Selamat Datang di <span class="text-brand-red">Zipzap Corporation.</span>
+                        Selamat Datang di <span class="text-brand-red whitespace-nowrap">Zipzap Corporation.</span>
                     </h1>
                     <p class="mt-3 text-xs sm:text-sm leading-relaxed text-gray-600">
                         Zipzap Corporation adalah perusahaan manufaktur garment yang memproduksi kaos, poloshirt, seragam, jersey, dan custom apparel untuk kebutuhan perusahaan, komunitas, dan organisasi.
@@ -28,11 +28,22 @@
                 </div>
 
                 <div class="lg:col-span-5">
-                    <div class="overflow-hidden rounded-2xl border border-gray-100 bg-gray-100 aspect-[16/10]">
-                        <img src="{{ asset('storage/gambar_per_menu/tentang-kami/tentang-kami.webp') }}"
-                             alt="Zipzap Corporation Office"
-                             class="h-full w-full object-cover"
-                             onerror="this.style.display='none'">
+                    <div id="karir-hero-slider" class="relative overflow-hidden rounded-2xl border border-gray-100 bg-gray-100 aspect-[16/10]">
+                        <div id="karir-hero-track" class="flex h-full w-full transition-transform duration-700 ease-in-out">
+                            <img src="{{ asset('storage/gambar_per_menu/career/kantor-pabrik-kaos-yogyakarta.webp') }}"
+                                 alt="Kantor Pabrik Kaos Yogyakarta"
+                                 class="h-full w-full shrink-0 object-cover"
+                                 onerror="this.style.display='none'">
+                            <img src="{{ asset('storage/gambar_per_menu/career/pabrik-kaos-produksi-kaos-custom.webp') }}"
+                                 alt="Pabrik Kaos Produksi Kaos Custom"
+                                 class="h-full w-full shrink-0 object-cover"
+                                 onerror="this.style.display='none'">
+                            <img src="{{ asset('storage/gambar_per_menu/career/pabrik-kaos-produksi-kaos-polo.webp') }}"
+                                 alt="Pabrik Kaos Produksi Kaos Polo"
+                                 class="h-full w-full shrink-0 object-cover"
+                                 onerror="this.style.display='none'">
+                        </div>
+                        <div id="karir-hero-dots" class="absolute bottom-2.5 left-1/2 flex -translate-x-1/2 gap-1.5"></div>
                     </div>
                 </div>
             </div>
@@ -632,4 +643,46 @@
 
     </div>
 </div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const track = document.getElementById('karir-hero-track');
+        const dotsContainer = document.getElementById('karir-hero-dots');
+        if (!track) return;
+
+        const slides = Array.from(track.children);
+        const total = slides.length;
+        if (total <= 1) return;
+
+        let current = 0;
+
+        if (dotsContainer) {
+            slides.forEach((_, idx) => {
+                const dot = document.createElement('button');
+                dot.type = 'button';
+                dot.setAttribute('aria-label', 'Slide ' + (idx + 1));
+                dot.className = 'h-1.5 rounded-full transition-all duration-300 ' + (idx === 0 ? 'w-4 bg-white' : 'w-1.5 bg-white/50');
+                dot.addEventListener('click', () => {
+                    current = idx;
+                    updateSlider();
+                });
+                dotsContainer.appendChild(dot);
+            });
+        }
+
+        function updateSlider() {
+            track.style.transform = `translateX(-${current * 100}%)`;
+            if (dotsContainer) {
+                Array.from(dotsContainer.children).forEach((dot, idx) => {
+                    dot.className = 'h-1.5 rounded-full transition-all duration-300 ' + (idx === current ? 'w-4 bg-white' : 'w-1.5 bg-white/50');
+                });
+            }
+        }
+
+        setInterval(() => {
+            current = (current + 1) % total;
+            updateSlider();
+        }, 3000);
+    });
+</script>
 @endsection

@@ -54,7 +54,7 @@
                     <label class="relative flex items-center gap-3 p-4 bg-slate-50 border border-slate-200 rounded-2xl cursor-pointer hover:bg-white hover:border-zipzap-red transition-all group has-[:checked]:border-zipzap-red has-[:checked]:bg-white has-[:checked]:ring-4 has-[:checked]:ring-red-500/10">
                         <input type="radio" name="role" value="editor" class="w-5 h-5 text-zipzap-red border-slate-300 focus:ring-zipzap-red outline-none" {{ old('role', $user->role) == 'editor' ? 'checked' : '' }}>
                         <div class="flex flex-col">
-                            <span class="text-sm font-bold text-slate-700 group-hover:text-zipzap-red">Editor</span>
+                            <span class="text-sm font-bold text-slate-700 group-hover:text-zipzap-red">SEO Writer</span>
                             <span class="text-[10px] text-slate-400">Akses Halaman Blog.</span>
                         </div>
                     </label>

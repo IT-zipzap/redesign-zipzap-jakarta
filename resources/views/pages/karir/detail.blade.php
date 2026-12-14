@@ -75,7 +75,7 @@
         </nav>
 
         {{-- Title Row --}}
-        <div class="flex items-start justify-between gap-4 mb-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
             <div>
                 <h1 class="text-3xl sm:text-4xl lg:text-[2.6rem] font-black text-[#0a0a0a] leading-tight tracking-tight">
                     {{ Str::before($career->title, ' ') }}
@@ -84,32 +84,29 @@
                 {{-- Underline accent --}}
                 <div class="mt-2 h-1 w-24 rounded-full bg-[#b91c1c]"></div>
             </div>
-            {{-- Open Hiring Badge --}}
+
+            {{-- Open Hiring Pill Badge --}}
             <div class="shrink-0">
-                <div class="relative flex items-center justify-center w-20 h-20 sm:w-24 sm:h-24">
-                    <div class="absolute inset-0 rounded-full border-4 border-[#b91c1c]/20"></div>
-                    <div class="absolute inset-2 rounded-full border-2 border-[#b91c1c]/40"></div>
-                    <div class="relative text-center bg-white rounded-full w-16 h-16 sm:w-20 sm:h-20 flex flex-col items-center justify-center shadow ring-2 ring-[#b91c1c]">
-                        <div class="w-2.5 h-2.5 rounded-full bg-[#b91c1c] mb-0.5"></div>
-                        <span class="text-[8px] sm:text-[9px] font-black text-[#b91c1c] uppercase leading-tight tracking-wide">OPEN<br>HIRING</span>
-                    </div>
-                </div>
+                <span class="inline-flex items-center gap-2 rounded-full border border-red-200 bg-red-50 px-4 py-2 text-xs font-extrabold uppercase tracking-wider text-[#b91c1c] shadow-xs">
+                    <span class="h-2 w-2 rounded-full bg-[#b91c1c] animate-pulse"></span>
+                    Open Hiring
+                </span>
             </div>
         </div>
 
         {{-- Info Chips (Lokasi, Tipe, Gaji) --}}
-        <div class="flex flex-wrap gap-3">
-            <div class="flex items-center gap-2 bg-white border border-slate-200 rounded-xl px-4 py-2.5 shadow-sm text-sm font-semibold text-slate-700">
-                <span class="text-[#b91c1c] text-base">📍</span>
+        <div class="flex flex-wrap gap-2.5">
+            <div class="inline-flex items-center gap-2 bg-white border border-slate-200 rounded-xl px-3.5 py-2 shadow-xs text-xs sm:text-sm font-semibold text-slate-700">
+                <i class="fa-solid fa-location-dot text-[#b91c1c]"></i>
                 {{ $career->location }}
             </div>
-            <div class="flex items-center gap-2 bg-white border border-slate-200 rounded-xl px-4 py-2.5 shadow-sm text-sm font-semibold text-slate-700">
-                <span class="text-orange-500 text-base">🕐</span>
-                {{ $career->employment_type ?? 'Penuh Waktu (Full-Time)' }}
+            <div class="inline-flex items-center gap-2 bg-white border border-slate-200 rounded-xl px-3.5 py-2 shadow-xs text-xs sm:text-sm font-semibold text-slate-700">
+                <i class="fa-regular fa-clock text-amber-500"></i>
+                {{ $career->employment_type ?? 'Penuh Waktu' }}
             </div>
             @if($career->salary)
-            <div class="flex items-center gap-2 bg-white border border-slate-200 rounded-xl px-4 py-2.5 shadow-sm text-sm font-semibold text-slate-700">
-                <span class="text-green-500 text-base">💵</span>
+            <div class="inline-flex items-center gap-2 bg-white border border-slate-200 rounded-xl px-3.5 py-2 shadow-xs text-xs sm:text-sm font-semibold text-slate-700">
+                <i class="fa-solid fa-wallet text-emerald-600"></i>
                 {{ $career->salary }}
             </div>
             @endif
@@ -117,150 +114,141 @@
     </div>
 
     {{-- ===== MAIN CONTENT ===== --}}
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        <div class="grid lg:grid-cols-3 gap-8 items-start">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
 
-            {{-- ===== LEFT CONTENT ===== --}}
-            <div class="lg:col-span-2 space-y-6">
-
-                {{-- Tilted Photo --}}
-                @php
-                    $heroFallbacks = [
-                        asset('storage/site-assets/hero-karir2.webp'),
-                        asset('storage/site-assets/career_culture.webp'),
-                        asset('storage/site-assets/growth-career.webp'),
-                        asset('storage/site-assets/growth-self.webp'),
-                        asset('storage/site-assets/growth-impact.webp'),
-                    ];
-                    $heroImg = $career->image
-                        ? asset('storage/' . $career->image)
-                        : $heroFallbacks[$career->id % count($heroFallbacks)];
-                @endphp
-                <div class="photo-tilted-wrap mb-2">
-                    <div class="photo-back bg-slate-200">
-                        <img src="{{ $heroImg }}" alt="{{ $career->title }}" class="w-full h-full object-cover">
-                    </div>
-                    <div class="photo-front">
-                        <img src="{{ $heroImg }}" alt="{{ $career->title }}" class="w-full h-full object-cover">
-                    </div>
-                </div>
-
-                {{-- Overview Jabatan Card --}}
-                <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-5">
-                    <h3 class="text-sm font-black text-slate-800 mb-4">Overview Jabatan</h3>
-                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-                        <div class="flex flex-col items-center text-center p-3 bg-slate-50 rounded-xl">
-                            <div class="text-[#b91c1c] mb-1">
-                                <svg class="w-5 h-5 mx-auto" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414A1 1 0 0119 7.414V19a2 2 0 01-2 2z"/></svg>
-                            </div>
-                            <p class="text-[10px] text-slate-400 font-bold uppercase tracking-wide">Pengalaman</p>
-                            <p class="text-xs font-black text-slate-800 mt-0.5">{{ $career->experience ?? '1 Tahun' }}</p>
-                        </div>
-                        <div class="flex flex-col items-center text-center p-3 bg-slate-50 rounded-xl">
-                            <div class="text-[#b91c1c] mb-1">
-                                <svg class="w-5 h-5 mx-auto" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
-                            </div>
-                            <p class="text-[10px] text-slate-400 font-bold uppercase tracking-wide">Pendidikan</p>
-                            <p class="text-xs font-black text-slate-800 mt-0.5">{{ $career->education ?? 'Min. SMA/SMK' }}</p>
-                        </div>
-                        <div class="flex flex-col items-center text-center p-3 bg-slate-50 rounded-xl">
-                            <div class="text-[#b91c1c] mb-1">
-                                <svg class="w-5 h-5 mx-auto" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/></svg>
-                            </div>
-                            <p class="text-[10px] text-slate-400 font-bold uppercase tracking-wide">Lokasi</p>
-                            <p class="text-xs font-black text-slate-800 mt-0.5">{{ Str::limit($career->location, 18) }}</p>
-                        </div>
-                        <div class="flex flex-col items-center text-center p-3 bg-slate-50 rounded-xl">
-                            <div class="text-[#b91c1c] mb-1">
-                                <svg class="w-5 h-5 mx-auto" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
-                            </div>
-                            <p class="text-[10px] text-slate-400 font-bold uppercase tracking-wide">Aktif s/d</p>
-                            <p class="text-xs font-black text-slate-800 mt-0.5">{{ $career->created_at->addMonths(3)->format('M Y') }}</p>
-                        </div>
-                    </div>
-                </div>
-
-                {{-- Description --}}
-                <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-6">
-                    <div class="prose max-w-none">
-                        {!! $career->description !!}
-                    </div>
-
-                    {{-- Skills Tags --}}
-                    @if($career->skills)
-                    <div class="pt-5 mt-5 border-t border-slate-100">
-                        <h4 class="text-xs font-black text-slate-800 uppercase tracking-wider mb-3">Keahlian Utama</h4>
-                        <div class="flex flex-wrap gap-2">
-                            @foreach($career->skills as $skill)
-                            <span class="px-4 py-1.5 bg-slate-50 text-slate-600 rounded-full text-xs font-bold border border-slate-200 hover:bg-slate-100 transition-colors">
-                                #{{ $skill }}
-                            </span>
-                            @endforeach
-                        </div>
-                    </div>
-                    @endif
+        {{-- Row 1: Photo (Left) + Benefits & Perks (Right) --}}
+        @php
+            $heroFallbacks = [
+                asset('storage/site-assets/hero-karir2.webp'),
+                asset('storage/site-assets/career_culture.webp'),
+                asset('storage/site-assets/growth-career.webp'),
+                asset('storage/site-assets/growth-self.webp'),
+                asset('storage/site-assets/career_hero.webp'),
+            ];
+            $heroImg = $career->image
+                ? asset('storage/' . $career->image)
+                : $heroFallbacks[$career->id % count($heroFallbacks)];
+        @endphp
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+            <div class="lg:col-span-7">
+                <div class="h-64 sm:h-72 overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm">
+                    <img src="{{ $heroImg }}" alt="{{ $career->title }}" class="w-full h-full object-cover">
                 </div>
             </div>
 
-            {{-- ===== RIGHT STICKY SIDEBAR ===== --}}
-            <div class="lg:col-span-1">
-                <div class="sticky top-28 space-y-4">
+            <div class="lg:col-span-5">
+                <div class="h-full bg-[#b91c1c] rounded-2xl p-6 text-white flex flex-col justify-center shadow-sm">
+                    <h4 class="text-base font-black mb-4">
+                        Benefits &amp; Perks Section
+                    </h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-2.5 text-sm font-medium text-white/95">
+                            <span class="h-1.5 w-1.5 rounded-full bg-white shrink-0"></span>
+                            Lingkungan kerja kreatif &amp; inovatif
+                        </li>
+                        <li class="flex items-center gap-2.5 text-sm font-medium text-white/95">
+                            <span class="h-1.5 w-1.5 rounded-full bg-white shrink-0"></span>
+                            Pelatihan &amp; pengembangan skill
+                        </li>
+                        <li class="flex items-center gap-2.5 text-sm font-medium text-white/95">
+                            <span class="h-1.5 w-1.5 rounded-full bg-white shrink-0"></span>
+                            Insentif &amp; bonus target
+                        </li>
+                        <li class="flex items-center gap-2.5 text-sm font-medium text-white/95">
+                            <span class="h-1.5 w-1.5 rounded-full bg-white shrink-0"></span>
+                            Pengembangan Karier
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
 
-                    {{-- Apply Card --}}
-                    <div class="bg-white rounded-2xl border border-slate-100 shadow-md p-5">
-                        <h3 class="text-base font-black text-slate-900 mb-1">Tertarik dengan posisi ini?</h3>
-                        <p class="text-xs text-slate-500 mb-4">Klik tombol di bawah untuk mengisi item dan mengirim berkas.</p>
-
-                        @php
-                            $applyLink = route('career.apply', ['posisi' => $career->title]);
-                        @endphp
-
-                        <a href="{{ $applyLink }}" target="_blank" rel="noopener noreferrer"
-                            class="flex items-center justify-center gap-2 w-full py-3.5 bg-[#b91c1c] hover:bg-red-700 text-white text-sm font-black uppercase tracking-wider rounded-xl shadow-lg shadow-red-200 transition-all hover:-translate-y-0.5 active:scale-[0.98]">
-                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.246 2.248 3.484 5.232 3.485 8.413-.003 6.557-5.338 11.892-11.893 11.892-1.997-.001-3.951-.5-5.688-1.448l-6.305 1.655zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.438 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-2.652-.001-5.146 1.031-7.023 2.908-1.877 1.877-2.908 4.37-2.909 7.022.001 2.107.541 3.738 1.531 5.405l-.98 3.58 3.712-.974-.342-.206z"/></svg>
-                            Lamar Sekarang
-                        </a>
-
-                        {{-- Process Info --}}
-                        <div class="mt-4 pt-4 border-t border-slate-100 grid grid-cols-2 gap-3">
-                            <div class="text-center p-3 bg-slate-50 rounded-xl">
-                                <svg class="w-5 h-5 mx-auto text-slate-400 mb-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                                <p class="text-[10px] text-slate-400 font-bold">Proses</p>
-                                <p class="text-xs font-black text-slate-800">7-14 Hari</p>
-                            </div>
-                            <div class="text-center p-3 bg-slate-50 rounded-xl">
-                                <svg class="w-5 h-5 mx-auto text-slate-400 mb-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-                                <p class="text-[10px] text-slate-400 font-bold">Interview</p>
-                                <p class="text-xs font-black text-slate-800">Online/Offline</p>
-                            </div>
-                        </div>
+        {{-- Row 2: Overview Jabatan Card --}}
+        <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-5">
+            <h3 class="text-sm font-black text-slate-800 mb-4">Overview Jabatan</h3>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                <div class="flex flex-col items-center text-center p-3 bg-slate-50 rounded-xl">
+                    <div class="text-[#b91c1c] mb-1">
+                        <svg class="w-5 h-5 mx-auto" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414A1 1 0 0119 7.414V19a2 2 0 01-2 2z"/></svg>
                     </div>
-
-                    {{-- Benefits & Perks Card --}}
-                    <div class="bg-[#b91c1c] rounded-2xl p-5 text-white">
-                        <h4 class="text-sm font-black mb-3 flex items-center gap-2">
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4"/></svg>
-                            Benefits &amp; Perks Section
-                        </h4>
-                        <ul class="space-y-2.5">
-                            <li class="flex items-center gap-2 text-xs font-medium text-white/90">
-                                <span class="text-sm">🏢</span> Lingkungan kerja kreatif &amp; inovatif
-                            </li>
-                            <li class="flex items-center gap-2 text-xs font-medium text-white/90">
-                                <span class="text-sm">📚</span> Pelatihan &amp; pengembangan skill
-                            </li>
-                            <li class="flex items-center gap-2 text-xs font-medium text-white/90">
-                                <span class="text-sm">🎯</span> Insentif &amp; bonus target
-                            </li>
-                            <li class="flex items-center gap-2 text-xs font-medium text-white/90">
-                                <span class="text-sm">🚀</span> Pengembangan Karier
-                            </li>
-                        </ul>
+                    <p class="text-[10px] text-slate-400 font-bold uppercase tracking-wide">Pengalaman</p>
+                    <p class="text-xs font-black text-slate-800 mt-0.5">{{ $career->experience ?? '1 Tahun' }}</p>
+                </div>
+                <div class="flex flex-col items-center text-center p-3 bg-slate-50 rounded-xl">
+                    <div class="text-[#b91c1c] mb-1">
+                        <svg class="w-5 h-5 mx-auto" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
                     </div>
+                    <p class="text-[10px] text-slate-400 font-bold uppercase tracking-wide">Pendidikan</p>
+                    <p class="text-xs font-black text-slate-800 mt-0.5">{{ $career->education ?? 'Min. SMA/SMK' }}</p>
+                </div>
+                <div class="flex flex-col items-center text-center p-3 bg-slate-50 rounded-xl">
+                    <div class="text-[#b91c1c] mb-1">
+                        <svg class="w-5 h-5 mx-auto" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/></svg>
+                    </div>
+                    <p class="text-[10px] text-slate-400 font-bold uppercase tracking-wide">Lokasi</p>
+                    <p class="text-xs font-black text-slate-800 mt-0.5">{{ Str::limit($career->location, 18) }}</p>
+                </div>
+                <div class="flex flex-col items-center text-center p-3 bg-slate-50 rounded-xl">
+                    <div class="text-[#b91c1c] mb-1">
+                        <svg class="w-5 h-5 mx-auto" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                    </div>
+                    <p class="text-[10px] text-slate-400 font-bold uppercase tracking-wide">Aktif s/d</p>
+                    <p class="text-xs font-black text-slate-800 mt-0.5">{{ $career->created_at->addMonths(3)->format('M Y') }}</p>
+                </div>
+            </div>
+        </div>
 
+        {{-- Row 3: Description --}}
+        @if($career->description)
+        <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-6">
+            <div class="prose max-w-none">
+                {!! $career->description !!}
+            </div>
+        </div>
+        @endif
+
+        {{-- Row 4: Keahlian Utama --}}
+        @if($career->skills)
+        <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-5">
+            <h4 class="text-xs font-black text-slate-800 uppercase tracking-wider mb-3">Keahlian Utama</h4>
+            <div class="flex flex-wrap gap-2">
+                @foreach($career->skills as $skill)
+                <span class="px-4 py-1.5 bg-slate-50 text-slate-600 rounded-full text-xs font-bold border border-slate-200 hover:bg-slate-100 transition-colors">
+                    #{{ $skill }}
+                </span>
+                @endforeach
+            </div>
+        </div>
+        @endif
+
+        {{-- Row 5: Bottom CTA Bar --}}
+        @php
+            $applyLink = route('career.apply', ['posisi' => $career->title]);
+        @endphp
+        <div class="bg-white rounded-2xl border border-slate-100 shadow-md p-5 sm:p-6 flex flex-col md:flex-row md:items-center justify-between gap-5">
+            <div class="flex-1 min-w-0">
+                <h3 class="text-base sm:text-lg font-black text-slate-900 mb-1">Tertarik dengan posisi ini?</h3>
+                <p class="text-xs text-slate-500">Klik tombol di samping untuk mengisi item dan mengirim berkas.</p>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 shrink-0">
+                <div class="text-center px-4 py-2.5 bg-slate-50 rounded-xl">
+                    <svg class="w-4 h-4 mx-auto text-slate-400 mb-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    <p class="text-[10px] text-slate-400 font-bold">Proses</p>
+                    <p class="text-xs font-black text-slate-800 whitespace-nowrap">7-14 Hari</p>
+                </div>
+                <div class="text-center px-4 py-2.5 bg-slate-50 rounded-xl">
+                    <svg class="w-4 h-4 mx-auto text-slate-400 mb-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    <p class="text-[10px] text-slate-400 font-bold">Interview</p>
+                    <p class="text-xs font-black text-slate-800 whitespace-nowrap">Online/Offline</p>
                 </div>
             </div>
 
+            <a href="{{ $applyLink }}" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-[#b91c1c] hover:bg-red-700 text-white text-sm font-black uppercase tracking-wider rounded-xl shadow-lg shadow-red-200 transition-all hover:-translate-y-0.5 active:scale-[0.98] shrink-0 whitespace-nowrap">
+                <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.246 2.248 3.484 5.232 3.485 8.413-.003 6.557-5.338 11.892-11.893 11.892-1.997-.001-3.951-.5-5.688-1.448l-6.305 1.655zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.438 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-2.652-.001-5.146 1.031-7.023 2.908-1.877 1.877-2.908 4.37-2.909 7.022.001 2.107.541 3.738 1.531 5.405l-.98 3.58 3.712-.974-.342-.206z"/></svg>
+                Lamar Sekarang
+            </a>
         </div>
 
         {{-- ===== OTHER OPENINGS ===== --}}

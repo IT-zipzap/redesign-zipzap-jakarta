@@ -1,12 +1,41 @@
 @php
-    $heroSlides = collect($heroSlides ?? []);
-    if ($heroSlides->isEmpty()) {
-        $heroSlides = collect([(object) [
-            'image' => 'gambar_per_menu/blog/blog-hero.webp',
-            'alt' => 'Blog & Edukasi ZIPZAP',
-        ]]);
+    $featuredArticles = collect($featuredArticles ?? []);
+    if ($featuredArticles->isNotEmpty()) {
+        $slides = $featuredArticles->map(function ($post) {
+            return (object) [
+                'image' => $post->image ? asset('storage/' . $post->image) : asset('storage/site-assets/kaos1.webp'),
+                'alt' => $post->image_alt ?: $post->title,
+                'category' => $post->category ?: 'Blog & Edukasi Zipzap',
+                'title' => $post->title,
+                'excerpt' => \Illuminate\Support\Str::limit(
+                    strip_tags($post->excerpt ?? $post->content ?? 'Temukan berbagai artikel, tips, inspirasi desain, panduan bahan, serta informasi seputar produksi seragam di ZIPZAP.'),
+                    140
+                ),
+                'url' => route('blog.detail', $post->slug),
+                'cta' => 'Baca Artikel',
+            ];
+        })->values();
+    } else {
+        $rawSlides = collect($heroSlides ?? []);
+        if ($rawSlides->isEmpty()) {
+            $rawSlides = collect([(object) [
+                'image' => 'gambar_per_menu/blog/blog-hero.webp',
+                'alt' => 'Blog & Edukasi ZIPZAP',
+            ]]);
+        }
+        $slides = $rawSlides->map(function ($slide) {
+            return (object) [
+                'image' => asset('storage/' . $slide->image),
+                'alt' => $slide->alt ?: 'Blog & Edukasi ZIPZAP',
+                'category' => 'Blog & Edukasi Zipzap',
+                'title' => 'Blog & Edukasi Seputar Konveksi & Seragam',
+                'excerpt' => 'Temukan berbagai artikel, tips, inspirasi desain, panduan bahan, serta informasi seputar produksi seragam di ZIPZAP.',
+                'url' => '#daftar-bacaan',
+                'cta' => 'Jelajahi Artikel',
+            ];
+        })->values();
     }
-    $slideCount = $heroSlides->count();
+    $slideCount = $slides->count();
 @endphp
 
 @push('css')
@@ -17,99 +46,99 @@
 <!-- ==================== 1. BLOG HERO SECTION ==================== -->
 <section class="bg-white pt-24 pb-10 sm:pt-28">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div class="relative overflow-hidden rounded-3xl bg-[#FDF1F1] ring-1 ring-black/5 lg:h-[480px]">
-            <div class="grid h-full md:grid-cols-[55%_45%]">
-                {{-- KONTEN STATIS --}}
-                <div class="relative flex flex-col justify-center px-6 py-9 sm:px-10 md:py-6 lg:px-12">
-                    <div class="pointer-events-none absolute -left-20 bottom-0 h-56 w-56 rotate-12 rounded-[2.5rem] bg-rose-100/80"></div>
-                    <div class="pointer-events-none absolute -left-8 -top-12 h-40 w-24 -rotate-12 rounded-[2rem] bg-rose-100/60"></div>
+        <div class="relative min-h-[380px] overflow-hidden rounded-3xl bg-[#FDF1F1] ring-1 ring-black/5 sm:min-h-[420px] lg:h-[480px]"
+            x-data="{
+                active: 0,
+                count: {{ $slideCount }},
+                timer: null,
+                paused: false,
+                start() {
+                    if (this.count < 2) return;
+                    this.stop();
+                    this.timer = setInterval(() => { this.active = (this.active + 1) % this.count; }, 5000);
+                },
+                stop() {
+                    if (this.timer) { clearInterval(this.timer); this.timer = null; }
+                },
+                go(i) {
+                    this.active = i;
+                    this.stop();
+                    if (!this.paused) this.start();
+                },
+                prev() { this.go((this.active - 1 + this.count) % this.count); },
+                next() { this.go((this.active + 1) % this.count); },
+                pause() { this.paused = true; this.stop(); },
+                resume() { this.paused = false; this.start(); }
+            }"
+            x-init="start()"
+            @mouseenter="pause()" @mouseleave="resume()"
+            @focusin="pause()" @focusout="resume()">
 
-                    <div class="relative z-10">
+            {{-- BACKGROUND GAMBAR SLIDE (55% JELAS DI KANAN, 45% SAMAR DI KIRI) --}}
+            <div class="absolute inset-0">
+                @foreach($slides as $i => $slide)
+                    <img src="{{ $slide->image }}"
+                        alt="{{ $slide->alt }}"
+                        class="absolute inset-0 h-full w-full object-cover object-center transition-opacity duration-[600ms] ease-in-out"
+                        style="opacity: {{ $i === 0 ? 1 : 0 }}"
+                        :style="'opacity:' + (active === {{ $i }} ? 1 : 0)"
+                        loading="{{ $i === 0 ? 'eager' : 'lazy' }}"
+                        @if($i === 0) fetchpriority="high" @endif
+                        decoding="async">
+                @endforeach
+                <div class="pointer-events-none absolute inset-0"
+                    style="background: linear-gradient(90deg, rgba(253, 241, 241, 0.84) 0%, rgba(253, 241, 241, 0.78) 36%, rgba(253, 241, 241, 0.55) 45%, transparent 52%);"></div>
+            </div>
+
+            {{-- KONTEN DINAMIS SESUAI SLIDE --}}
+            <div class="relative z-10 flex h-full min-h-[380px] w-full flex-col justify-center px-6 pt-10 pb-16 sm:min-h-[420px] sm:px-10 lg:min-h-0 lg:px-12" style="max-width: 540px;">
+                @foreach($slides as $i => $slide)
+                    <div x-show="active === {{ $i }}"
+                        x-transition:enter="transition ease-out duration-300"
+                        x-transition:enter-start="opacity-0 translate-y-1"
+                        x-transition:enter-end="opacity-100 translate-y-0"
+                        @if($i !== 0) style="display: none;" @endif>
                         <span class="inline-flex items-center gap-3 text-[11px] font-extrabold uppercase tracking-[0.22em] text-brand-red">
                             <span class="h-[2px] w-8 rounded-full bg-brand-red"></span>
-                            Blog &amp; Edukasi Zipzap
+                            {{ $slide->category }}
                         </span>
-                        <h1 class="mt-4 text-3xl font-extrabold leading-[1.08] tracking-tight text-gray-900 sm:text-4xl md:mt-3 md:text-[32px] lg:text-5xl">
-                            Blog &amp; Edukasi
-                            <span class="block text-brand-red">Seputar Konveksi &amp; Seragam</span>
+                        <h1 class="mt-3 text-xl font-extrabold leading-snug tracking-tight text-gray-900 sm:text-2xl line-clamp-3">
+                            {{ $slide->title }}
                         </h1>
-                        <p class="mt-4 max-w-md text-sm leading-relaxed text-gray-600 sm:text-base md:mt-3 md:text-sm lg:text-base">
-                            Temukan berbagai artikel, tips, inspirasi desain, panduan bahan, serta informasi seputar produksi seragam di ZIPZAP.
+                        <p class="mt-3 text-xs leading-relaxed text-gray-700 sm:text-sm line-clamp-2">
+                            {{ $slide->excerpt }}
                         </p>
-                        <a href="#daftar-bacaan"
-                            class="mt-6 inline-flex items-center gap-2.5 rounded-full bg-brand-red px-6 py-3 text-xs font-extrabold text-white shadow-lg shadow-red-500/20 transition hover:bg-brand-darkRed md:mt-5">
-                            Jelajahi Artikel
+                        <a href="{{ $slide->url }}"
+                            class="mt-5 inline-flex items-center gap-2.5 rounded-full bg-brand-red px-6 py-3 text-xs font-extrabold text-white shadow-lg shadow-red-500/20 transition hover:bg-brand-darkRed">
+                            {{ $slide->cta }}
                             <i class="fa-solid fa-arrow-right text-[11px]"></i>
                         </a>
                     </div>
-                </div>
-
-                {{-- CAROUSEL GAMBAR --}}
-                <div class="relative">
-                    <div class="blog-hero-media relative h-[280px] overflow-hidden sm:h-[360px] md:h-[400px] lg:h-full"
-                        x-data="{
-                            active: 0,
-                            count: {{ $slideCount }},
-                            timer: null,
-                            paused: false,
-                            start() {
-                                if (this.count < 2) return;
-                                this.stop();
-                                this.timer = setInterval(() => { this.active = (this.active + 1) % this.count; }, 5000);
-                            },
-                            stop() {
-                                if (this.timer) { clearInterval(this.timer); this.timer = null; }
-                            },
-                            go(i) {
-                                this.active = i;
-                                this.stop();
-                                if (!this.paused) this.start();
-                            },
-                            prev() { this.go((this.active - 1 + this.count) % this.count); },
-                            next() { this.go((this.active + 1) % this.count); },
-                            pause() { this.paused = true; this.stop(); },
-                            resume() { this.paused = false; this.start(); }
-                        }"
-                        x-init="start()"
-                        @mouseenter="pause()" @mouseleave="resume()"
-                        @focusin="pause()" @focusout="resume()">
-
-                        @foreach($heroSlides as $i => $slide)
-                            <img src="{{ asset('storage/' . $slide->image) }}"
-                                alt="{{ $slide->alt ?: 'Blog & Edukasi ZIPZAP' }}"
-                                class="absolute inset-0 h-full w-full object-cover object-center transition-opacity duration-[600ms] ease-in-out"
-                                style="opacity: {{ $i === 0 ? 1 : 0 }}"
-                                :style="'opacity:' + (active === {{ $i }} ? 1 : 0)"
-                                loading="{{ $i === 0 ? 'eager' : 'lazy' }}"
-                                @if($i === 0) fetchpriority="high" @endif
-                                decoding="async">
-                        @endforeach
-
-                        @if($slideCount > 1)
-                            <div class="absolute bottom-4 left-4 flex items-center gap-1.5 rounded-full bg-black/20 px-3 py-2 backdrop-blur-sm">
-                                @foreach($heroSlides as $i => $slide)
-                                    <button type="button" @click="go({{ $i }})"
-                                        :aria-current="active === {{ $i }} ? 'true' : 'false'"
-                                        aria-label="Tampilkan gambar {{ $i + 1 }}"
-                                        class="h-2 rounded-full transition-all"
-                                        :class="active === {{ $i }} ? 'w-5 bg-white' : 'w-2 bg-white/60 hover:bg-white'"></button>
-                                @endforeach
-                            </div>
-                            <div class="absolute bottom-4 right-4 flex items-center gap-2">
-                                <button type="button" @click="prev()" aria-label="Gambar sebelumnya"
-                                    class="flex h-9 w-9 items-center justify-center rounded-full bg-white/95 text-gray-900 shadow transition hover:bg-white">
-                                    <i class="fa-solid fa-chevron-left text-xs"></i>
-                                </button>
-                                <button type="button" @click="next()" aria-label="Gambar berikutnya"
-                                    class="flex h-9 w-9 items-center justify-center rounded-full bg-white/95 text-gray-900 shadow transition hover:bg-white">
-                                    <i class="fa-solid fa-chevron-right text-xs"></i>
-                                </button>
-                            </div>
-                            <p class="sr-only" aria-live="polite" x-text="'Gambar ' + (active + 1) + ' dari {{ $slideCount }}'"></p>
-                        @endif
-                    </div>
-                </div>
+                @endforeach
             </div>
+
+            @if($slideCount > 1)
+                <div class="absolute bottom-4 left-6 z-20 flex items-center gap-1.5 rounded-full bg-black/20 px-3 py-2 backdrop-blur-sm sm:left-10 lg:left-12">
+                    @foreach($slides as $i => $slide)
+                        <button type="button" @click="go({{ $i }})"
+                            :aria-current="active === {{ $i }} ? 'true' : 'false'"
+                            aria-label="Tampilkan slide {{ $i + 1 }}"
+                            class="h-2 rounded-full transition-all"
+                            :class="active === {{ $i }} ? 'w-5 bg-white' : 'w-2 bg-white/60 hover:bg-white'"></button>
+                    @endforeach
+                </div>
+                <div class="absolute bottom-4 right-4 z-20 flex items-center gap-2 sm:right-6">
+                    <button type="button" @click="prev()" aria-label="Slide sebelumnya"
+                        class="flex h-9 w-9 items-center justify-center rounded-full bg-white/95 text-gray-900 shadow transition hover:bg-white">
+                        <i class="fa-solid fa-chevron-left text-xs"></i>
+                    </button>
+                    <button type="button" @click="next()" aria-label="Slide berikutnya"
+                        class="flex h-9 w-9 items-center justify-center rounded-full bg-white/95 text-gray-900 shadow transition hover:bg-white">
+                        <i class="fa-solid fa-chevron-right text-xs"></i>
+                    </button>
+                </div>
+                <p class="sr-only" aria-live="polite" x-text="'Slide ' + (active + 1) + ' dari {{ $slideCount }}'"></p>
+            @endif
         </div>
 
         {{-- PILIHAN ARTIKEL --}}
