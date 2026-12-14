@@ -69,7 +69,7 @@
                 @if(Auth::user()->role === 'admin')
                 <a href="{{ route('admin.product.index') }}" class="flex items-center p-3 text-sm font-bold rounded-xl transition-all {{ Request::is('admin/product*') || Request::is('admin/products*') ? 'bg-red-50 text-zipzap-red shadow-sm' : 'text-slate-500 hover:bg-slate-50 hover:text-zipzap-red' }}">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
-                    <span class="ml-3" x-show="sidebarOpen">Produk</span>
+                    <span class="ml-3" x-show="sidebarOpen">Katalog</span>
                 </a>
                 @endif
 
@@ -99,7 +99,7 @@
                         </a>
                         <a href="{{ route('admin.career-applications.index') }}" class="flex items-center gap-2 rounded-lg px-3 py-2 text-xs font-bold transition {{ Request::routeIs('admin.career-applications.*') ? 'text-zipzap-red bg-red-50/60' : 'text-slate-500 hover:text-zipzap-red hover:bg-slate-50' }}">
                             <span class="h-1.5 w-1.5 rounded-full {{ Request::routeIs('admin.career-applications.*') ? 'bg-zipzap-red' : 'bg-slate-300' }}"></span>
-                            Pelamar
+                            Data Pelamar
                         </a>
                     </div>
                 </div>
@@ -118,11 +118,11 @@
                 </a>
                 @endif
 
-                <!-- Manajemen User -->
+                <!-- Data Pengguna -->
                 @if(Auth::user()->role === 'admin')
                 <a href="/admin/users" class="flex items-center p-3 text-sm font-bold rounded-xl transition-all {{ Request::is('admin/users*') ? 'bg-red-50 text-zipzap-red shadow-sm' : 'text-slate-500 hover:bg-slate-50 hover:text-zipzap-red' }}">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h-1c-2.21 0-4-1.79-4-4v-2c0-1.1.9-2 2-2h2c1.1 0 2 .9 2 2v2c0 2.21-1.79 4-4 4zm-5-9c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zM7 13c-2.21 0-4 1.79-4 4v3h8v-3c0-2.21-1.79-4-4-4z"/></svg>
-                    <span class="ml-3" x-show="sidebarOpen">Manajemen User</span>
+                    <span class="ml-3" x-show="sidebarOpen">Data Pengguna</span>
                 </a>
                 @endif
             </nav>

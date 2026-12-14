@@ -25,13 +25,13 @@ class ProductController extends Controller
         $products = $query->paginate(10);
         $categories = Category::all();
         
-        return view('admin.product.index', compact('products', 'categories'));
+        return view('admin.katalog.index', compact('products', 'categories'));
     }
 
     public function create()
     {
         $categories = Category::all();
-        return view('admin.product.create', compact('categories'));
+        return view('admin.katalog.create', compact('categories'));
     }
 
     public function store(Request $request)
@@ -64,13 +64,13 @@ class ProductController extends Controller
 
         Product::create($data);
 
-        return redirect()->route('admin.product.index')->with('success', 'Produk berhasil ditambahkan.');
+        return redirect()->route('admin.katalog.index')->with('success', 'Produk berhasil ditambahkan.');
     }
 
     public function edit(Product $product)
     {
         $categories = Category::all();
-        return view('admin.product.edit', compact('product', 'categories'));
+        return view('admin.katalog.edit', compact('product', 'categories'));
     }
 
     public function update(Request $request, Product $product)
@@ -103,7 +103,7 @@ class ProductController extends Controller
 
         $product->update($data);
 
-        return redirect()->route('admin.product.index')->with('success', 'Produk berhasil diperbarui.');
+        return redirect()->route('admin.katalog.index')->with('success', 'Produk berhasil diperbarui.');
     }
 
     public function destroy(Product $product)
@@ -116,7 +116,7 @@ class ProductController extends Controller
         }
         $product->delete();
 
-        return redirect()->route('admin.product.index')->with('success', 'Produk berhasil dihapus.');
+        return redirect()->route('admin.katalog.index')->with('success', 'Produk berhasil dihapus.');
     }
 
     public function upload(Request $request)

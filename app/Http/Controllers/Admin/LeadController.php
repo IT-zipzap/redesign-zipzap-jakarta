@@ -43,7 +43,7 @@ class LeadController extends Controller
         }
 
         $leads = $query->paginate(20)->withQueryString();
-        return view('admin.leads.index', compact('leads'));
+        return view('admin.data-leads.index', compact('leads'));
     }
 
     /**

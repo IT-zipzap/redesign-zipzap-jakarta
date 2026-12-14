@@ -1,4 +1,4 @@
-@extends('components.layout.frontend')
+@extends('components.layouts.frontend')
 
 @section('title', 'Referensi Seragam Kerja, Kantor & Perusahaan | ZIPZAP')
 @section('meta_description', 'Temukan referensi seragam kerja, kantor, kaos, dan polo shirt untuk perusahaan. Lihat berbagai model dan hasil produksi ZIPZAP sebagai inspirasi seragam Anda.')

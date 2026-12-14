@@ -161,13 +161,13 @@
             <i class="fa-solid fa-chevron-down text-[10px] transition-transform duration-200 group-hover:rotate-180 opacity-70"></i>
           </button>
           <!-- Dropdown Menu Bersih & Simpel -->
-          <div class="absolute top-full left-0 w-44 pt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 transform translate-y-1 group-hover:translate-y-0 z-50 pointer-events-none group-hover:pointer-events-auto">
+          <div class="absolute top-full left-0 w-56 pt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 transform translate-y-1 group-hover:translate-y-0 z-50 pointer-events-none group-hover:pointer-events-auto">
             <div class="bg-white rounded-xl shadow-lg border border-gray-100 py-1.5 overflow-hidden">
               <a href="/produksi-kaos-custom" class="block px-4 py-2 text-sm font-medium {{ (request()->is('produksi-kaos-custom*') && !$isProductDetail) ? 'text-brand-red bg-red-50/70 font-semibold' : 'text-gray-700 hover:text-brand-red hover:bg-red-50/70' }} transition-colors">
-                Produk Kaos
+                Produksi Kaos Custom
               </a>
               <a href="/produksi-kaos-polo" class="block px-4 py-2 text-sm font-medium {{ (request()->is('produksi-kaos-polo*') && !$isProductDetail) ? 'text-brand-red bg-red-50/70 font-semibold' : 'text-gray-700 hover:text-brand-red hover:bg-red-50/70' }} transition-colors">
-                Produk Polo
+                Produksi Poloshirt Custom
               </a>
             </div>
           </div>
@@ -232,11 +232,11 @@
       <div id="mobile-layanan-menu" class="{{ $isLayanan ? '' : 'hidden' }} pl-4 pr-1 space-y-1">
         <a href="/produksi-kaos-custom" class="mobile-nav-link min-h-[44px] flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-sm font-medium {{ (request()->is('produksi-kaos-custom*') && !$isProductDetail) ? 'text-brand-red bg-red-50/80 font-semibold' : 'text-gray-600 hover:text-brand-red hover:bg-red-50' }} transition-colors">
           <i class="fa-solid fa-shirt text-xs text-brand-red"></i>
-          <span>Produk Kaos</span>
+          <span>Produksi Kaos Custom</span>
         </a>
         <a href="/produksi-kaos-polo" class="mobile-nav-link min-h-[44px] flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-sm font-medium {{ (request()->is('produksi-kaos-polo*') && !$isProductDetail) ? 'text-brand-red bg-red-50/80 font-semibold' : 'text-gray-600 hover:text-brand-red hover:bg-red-50' }} transition-colors">
           <i class="fa-solid fa-vest text-xs text-brand-red"></i>
-          <span>Produk Polo</span>
+          <span>Produksi Poloshirt Custom</span>
         </a>
       </div>
     </div>

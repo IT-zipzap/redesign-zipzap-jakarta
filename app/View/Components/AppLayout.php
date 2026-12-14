@@ -12,6 +12,6 @@ class AppLayout extends Component
      */
     public function render(): View
     {
-        return view('components.layouts-auth.app');
+        return view('components.layouts.app');
     }
 }

@@ -1,4 +1,4 @@
-@extends('components.layout.marketing')
+@extends('components.layouts.marketing')
 @section('title', 'Privacy Policy - Zipzap Corporation')
 @section('meta_description', 'Kebijakan Privasi Zipzap Corporation dalam mengelola data pelanggan.')
 @section('content')

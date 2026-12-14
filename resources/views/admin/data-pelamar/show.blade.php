@@ -1,4 +1,4 @@
-@extends('components.layout.admin')
+@extends('components.layouts.admin')
 
 @section('title', 'Detail Lamaran - ' . $careerApplication->nama_lengkap)
 @section('page-title', 'Detail Lamaran Karir')

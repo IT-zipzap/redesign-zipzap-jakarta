@@ -12,6 +12,6 @@ class GuestLayout extends Component
      */
     public function render(): View
     {
-        return view('components.layouts-auth.guest');
+        return view('components.layouts.guest');
     }
 }

@@ -13,12 +13,12 @@ class CareerApplicationController extends Controller
     {
         $applications = CareerApplication::latest()->paginate(15);
 
-        return view('admin.career-applications.index', compact('applications'));
+        return view('admin.data-pelamar.index', compact('applications'));
     }
 
     public function show(CareerApplication $careerApplication)
     {
-        return view('admin.career-applications.show', compact('careerApplication'));
+        return view('admin.data-pelamar.show', compact('careerApplication'));
     }
 
     public function updateStatus(Request $request, CareerApplication $careerApplication)
@@ -43,7 +43,7 @@ class CareerApplicationController extends Controller
         $careerApplication->delete();
 
         return redirect()
-            ->route('admin.career-applications.index')
+            ->route('admin.data-pelamar.index')
             ->with('success', 'Data lamaran berhasil dihapus.');
     }
 }

@@ -1,4 +1,4 @@
-@extends('components.layout.frontend')
+@extends('components.layouts.frontend')
 
 @section('light_hero', '1')
 @section('title', $settings['seo_career_title'] ?? 'Lowongan Pekerjaan di ZIPZAP untuk Berkembang dan Berinovasi | ZIPZAP')

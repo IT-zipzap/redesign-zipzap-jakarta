@@ -30,7 +30,7 @@ class KatalogController extends Controller
             ->values()
             ->all();
 
-        return view('pages.produk.produk-detail', compact('product', 'relatedProducts'));
+        return view('pages.katalog.detail', compact('product', 'relatedProducts'));
     }
 
     private function categories(): array

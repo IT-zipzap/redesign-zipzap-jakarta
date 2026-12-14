@@ -1,4 +1,4 @@
-@extends('components.layout.marketing')
+@extends('components.layouts.marketing')
 @section('title', 'Terms of Service - Zipzap Corporation')
 @section('meta_description', 'Syarat dan Ketentuan layanan konveksi Zipzap Corporation.')
 @section('content')

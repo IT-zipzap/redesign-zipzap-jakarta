@@ -1,7 +1,7 @@
-@extends('components.layout.admin')
+@extends('components.layouts.admin')
 
-@section('title', 'Tambah Produk Baru')
-@section('header', 'Tambah Produk Baru')
+@section('title', 'Edit Produk: ' . $product->title)
+@section('header', 'Edit Produk')
 
 @section('content')
 <div class="max-w-4xl mx-auto pb-20">
@@ -11,12 +11,12 @@
             <svg class="w-4 h-4 group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
             <span class="text-xs font-black uppercase tracking-widest">Kembali ke Katalog</span>
         </a>
-        <h1 class="text-3xl font-black text-slate-900 tracking-tight">Buat Produk Premium</h1>
-        <p class="text-sm text-slate-500 font-medium font-serif italic">Isi data produk dengan lengkap untuk tampilan terbaik di landing page.</p>
+        <h1 class="text-3xl font-black text-slate-900 tracking-tight">Edit Produk</h1>
+        <p class="text-sm text-slate-500 font-medium font-serif italic">Perbarui informasi produk untuk menjaga landing page tetap akurat.</p>
     </div>
 
-    <form action="{{ route('admin.product.store') }}" method="POST" enctype="multipart/form-data" class="space-y-8" x-data="{ 
-        specs: {{ json_encode(old('specs', [''])) }},
+    <form action="{{ route('admin.product.update', $product) }}" method="POST" enctype="multipart/form-data" class="space-y-8" x-data="{ 
+        specs: {{ json_encode(old('specs', $product->specs ?? [''])) }},
         galleryPreviews: [],
         addSpec() { this.specs.push('') },
         removeSpec(index) { this.specs.splice(index, 1) },
@@ -33,6 +33,7 @@
         }
     }">
         @csrf
+        @method('PUT')
 
         <!-- Main Info Card -->
         <div class="bg-white rounded-[2.5rem] border border-slate-200 shadow-sm p-8 space-y-8">
@@ -41,9 +42,8 @@
                 <div class="space-y-3">
                     <label class="block text-[10px] font-black text-slate-400 uppercase tracking-widest">Kategori Produk</label>
                     <select name="category_id" required class="w-full bg-slate-50 border-2 border-slate-50 @error('category_id') border-red-500 @enderror rounded-2xl p-4 text-sm font-bold focus:border-zipzap-red focus:bg-white transition-all outline-none appearance-none">
-                        <option value="">Pilih Kategori...</option>
                         @foreach($categories as $category)
-                            <option value="{{ $category->id }}" {{ old('category_id') == $category->id ? 'selected' : '' }}>{{ $category->name }}</option>
+                            <option value="{{ $category->id }}" {{ old('category_id', $product->category_id) == $category->id ? 'selected' : '' }}>{{ $category->name }}</option>
                         @endforeach
                     </select>
                     @error('category_id') <p class="text-[10px] text-red-500 font-bold uppercase tracking-tight">{{ $message }}</p> @enderror
@@ -52,7 +52,7 @@
                 <!-- Judul -->
                 <div class="space-y-3">
                     <label class="block text-[10px] font-black text-slate-400 uppercase tracking-widest">Nama Produk (Title)</label>
-                    <input type="text" name="title" value="{{ old('title') }}" required placeholder="Contoh: Kaos Cotton Combed 30s" class="w-full bg-slate-50 border-2 border-slate-50 @error('title') border-red-500 @enderror rounded-2xl p-4 text-sm font-bold focus:border-zipzap-red focus:bg-white transition-all outline-none">
+                    <input type="text" name="title" value="{{ old('title', $product->title) }}" required class="w-full bg-slate-50 border-2 border-slate-50 @error('title') border-red-500 @enderror rounded-2xl p-4 text-sm font-bold focus:border-zipzap-red focus:bg-white transition-all outline-none">
                     @error('title') <p class="text-[10px] text-red-500 font-bold uppercase tracking-tight">{{ $message }}</p> @enderror
                 </div>
             </div>
@@ -60,7 +60,7 @@
             <div class="space-y-3">
                 <!-- Subtitle -->
                 <label class="block text-[10px] font-black text-slate-400 uppercase tracking-widest">Ringkasan Singkat (Subtitle)</label>
-                <input type="text" name="short_description" value="{{ old('short_description') }}" placeholder="Contoh: Ideal untuk event dan komunitas." class="w-full bg-slate-50 border-2 border-slate-50 @error('short_description') border-red-500 @enderror rounded-2xl p-4 text-sm font-bold focus:border-zipzap-red focus:bg-white transition-all outline-none">
+                <input type="text" name="short_description" value="{{ old('short_description', $product->short_description) }}" class="w-full bg-slate-50 border-2 border-slate-50 @error('short_description') border-red-500 @enderror rounded-2xl p-4 text-sm font-bold focus:border-zipzap-red focus:bg-white transition-all outline-none">
                 @error('short_description') <p class="text-[10px] text-red-500 font-bold uppercase tracking-tight">{{ $message }}</p> @enderror
             </div>
 
@@ -68,7 +68,7 @@
             <div class="space-y-3">
                 <label class="block text-[10px] font-black text-slate-400 uppercase tracking-widest">Deskripsi Lengkap</label>
                 <div class="prose-editor @error('description') border-2 border-red-500 rounded-[2.2rem] @enderror">
-                    <textarea name="description" id="description_editor">{{ old('description') }}</textarea>
+                    <textarea name="description" id="description_editor">{!! old('description', $product->description) !!}</textarea>
                 </div>
                 @error('description') <p class="text-[10px] text-red-500 font-bold uppercase tracking-tight">{{ $message }}</p> @enderror
             </div>
@@ -77,7 +77,7 @@
             <div class="space-y-3">
                 <label class="block text-[10px] font-black text-slate-400 uppercase tracking-widest">Info Penting / Catatan</label>
                 <div class="prose-editor @error('important_info') border-2 border-red-500 rounded-[2.2rem] @enderror">
-                    <textarea name="important_info" id="info_editor">{{ old('important_info') }}</textarea>
+                    <textarea name="important_info" id="info_editor">{!! old('important_info', $product->important_info) !!}</textarea>
                 </div>
                 @error('important_info') <p class="text-[10px] text-red-500 font-bold uppercase tracking-tight">{{ $message }}</p> @enderror
             </div>
@@ -97,7 +97,7 @@
                 <template x-for="(spec, index) in specs" :key="index">
                     <div class="flex items-center gap-3 group">
                         <div class="w-2 h-2 rounded-full bg-zipzap-red/20 group-focus-within:bg-zipzap-red transition-colors shrink-0"></div>
-                        <input type="text" name="specs[]" x-model="specs[index]" placeholder="Contoh: Bahan Cotton Combed 30s" class="flex-1 bg-slate-50 border-2 border-slate-50 rounded-xl p-3 text-xs font-bold focus:border-zipzap-red focus:bg-white transition-all outline-none">
+                        <input type="text" name="specs[]" x-model="specs[index]" class="flex-1 bg-slate-50 border-2 border-slate-50 rounded-xl p-3 text-xs font-bold focus:border-zipzap-red focus:bg-white transition-all outline-none">
                         <button type="button" @click="removeSpec(index)" class="p-2 text-slate-300 hover:text-red-500 transition-colors">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-4v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v2m3 4h.01"/></svg>
                         </button>
@@ -117,12 +117,13 @@
                     </div>
                     <div class="relative group aspect-square rounded-[2rem] overflow-hidden bg-slate-50 border-2 border-dashed @error('image') border-red-500 @else border-slate-200 @enderror flex flex-col items-center justify-center p-4">
                         <input type="file" name="image" class="absolute inset-0 opacity-0 cursor-pointer z-10" 
-                                onchange="const reader = new FileReader(); reader.onload = (e) => { document.getElementById('preview_thumb').src = e.target.result; document.getElementById('placeholder_thumb').style.display = 'none'; document.getElementById('preview_thumb').style.display = 'block'; }; reader.readAsDataURL(this.files[0]);">
-                        <img id="preview_thumb" class="hidden w-full h-full object-cover">
+                                onchange="const reader = new FileReader(); reader.onload = (e) => { document.getElementById('preview_thumb').src = e.target.result; document.getElementById('preview_thumb').style.display = 'block'; if(document.getElementById('placeholder_thumb')) document.getElementById('placeholder_thumb').style.display = 'none'; }; reader.readAsDataURL(this.files[0]);">
+                        <img id="preview_thumb" src="{{ $product->image ? asset('storage/' . $product->image) : '#' }}" class="{{ $product->image ? '' : 'hidden' }} w-full h-full object-cover">
+                        @if(!$product->image)
                         <div id="placeholder_thumb" class="text-center">
                             <svg class="w-10 h-10 text-slate-300 mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
-                            <span class="text-[10px] font-black text-slate-400 uppercase tracking-widest">Klik untuk Upload</span>
                         </div>
+                        @endif
                     </div>
                     @error('image') <p class="text-[10px] text-red-500 font-bold uppercase tracking-tight">{{ $message }}</p> @enderror
                 </div>
@@ -138,18 +139,36 @@
                             <input type="file" name="gallery[]" multiple class="absolute inset-0 opacity-0 cursor-pointer z-10" @change="previewGallery($event)">
                             <div class="text-center">
                                 <svg class="w-10 h-10 text-slate-300 mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
-                                <span class="text-[10px] font-black text-slate-400 uppercase tracking-widest">Tambah Beberapa Foto</span>
+                                <span class="text-[10px] font-black text-slate-400 uppercase tracking-widest">Ganti Semua Gallery</span>
+                                <p class="text-[9px] text-amber-500 font-bold uppercase tracking-wider mt-1">⚠ Upload foto baru akan mengganti SEMUA foto lama</p>
+                            </div>
+                        </div>
+                        
+                        <!-- New Gallery Preview Strip -->
+                        <div x-show="galleryPreviews.length > 0" class="space-y-2" x-transition>
+                            <p class="text-[10px] font-black text-slate-400 uppercase tracking-widest px-2">Preview Foto Baru:</p>
+                            <div class="grid grid-cols-4 gap-2">
+                                <template x-for="(preview, index) in galleryPreviews" :key="index">
+                                    <div class="aspect-square rounded-xl overflow-hidden border border-slate-100 bg-white p-1">
+                                        <img :src="preview" class="w-full h-full object-cover rounded-lg">
+                                    </div>
+                                </template>
                             </div>
                         </div>
 
-                        <!-- Gallery Preview Strip -->
-                        <div x-show="galleryPreviews.length > 0" class="grid grid-cols-4 gap-2" x-transition>
-                            <template x-for="(preview, index) in galleryPreviews" :key="index">
-                                <div class="aspect-square rounded-xl overflow-hidden border border-slate-100 bg-white p-1">
-                                    <img :src="preview" class="w-full h-full object-cover rounded-lg">
+                        @if($product->gallery)
+                        <div class="space-y-2">
+                            <p class="text-[10px] font-black text-slate-400 uppercase tracking-widest px-2">Foto Saat Ini:</p>
+                            <div class="grid grid-cols-4 gap-2 opacity-50" :class="galleryPreviews.length > 0 ? 'opacity-20 translate-y-1' : ''">
+                                @foreach($product->gallery as $img)
+                                <div class="aspect-square rounded-lg overflow-hidden border border-slate-100">
+                                    <img src="{{ asset('storage/' . $img) }}" class="w-full h-full object-cover">
                                 </div>
-                            </template>
+                                @endforeach
+                            </div>
+                            <p x-show="galleryPreviews.length > 0" class="text-[9px] text-emerald-600 font-black uppercase tracking-widest animate-pulse">Foto baru akan ditambahkan ke galeri jika disimpan.</p>
                         </div>
+                        @endif
                     </div>
                     @error('gallery.*') <p class="text-[10px] text-red-500 font-bold uppercase tracking-tight">Beberapa file tidak valid atau terlalu besar.</p> @enderror
                     @error('gallery') <p class="text-[10px] text-red-500 font-bold uppercase tracking-tight">{{ $message }}</p> @enderror
@@ -160,8 +179,8 @@
         <!-- Submit -->
         <div class="flex items-center justify-end gap-4">
             <label class="flex items-center gap-3 cursor-pointer group px-4 py-2 hover:bg-slate-50 rounded-xl transition-all">
-                <input type="checkbox" name="is_active" value="1" checked class="w-5 h-5 rounded-lg border-2 border-slate-200 text-zipzap-red focus:ring-zipzap-red transition-all">
-                <span class="text-xs font-black text-slate-400 uppercase tracking-widest group-hover:text-slate-900 transition-colors">Publish Langsung</span>
+                <input type="checkbox" name="is_active" value="1" {{ $product->is_active ? 'checked' : '' }} class="w-5 h-5 rounded-lg border-2 border-slate-200 text-zipzap-red focus:ring-zipzap-red transition-all">
+                <span class="text-xs font-black text-slate-400 uppercase tracking-widest group-hover:text-slate-900 transition-colors">Produk Aktif</span>
             </label>
             <button type="submit" class="bg-slate-900 text-white px-12 py-5 rounded-3xl font-black text-xs uppercase tracking-[0.15em] shadow-2xl shadow-slate-200 hover:bg-zipzap-red hover:shadow-red-500/20 transition-all transform hover:-translate-y-1">
                 Simpan Produk

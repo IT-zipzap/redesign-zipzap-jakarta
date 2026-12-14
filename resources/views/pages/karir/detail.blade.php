@@ -1,4 +1,4 @@
-@extends('components.layout.frontend')
+@extends('components.layouts.frontend')
 
 @section('light_hero', '1')
 @section('title', $career->title . ' - Karir di Zipzap')

@@ -1,4 +1,4 @@
-@extends('components.layout.frontend')
+@extends('components.layouts.frontend')
 
 @section('light_hero', '1')
 @section('title', 'FAQ Konveksi Zipzap - Pertanyaan yang Sering Diajukan')

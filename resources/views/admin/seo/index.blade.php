@@ -1,4 +1,4 @@
-@extends('components.layout.admin')
+@extends('components.layouts.admin')
 
 @section('title', 'SEO & Tracking')
 @section('header', 'SEO & Tracking Manager')

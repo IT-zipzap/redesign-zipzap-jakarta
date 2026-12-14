@@ -17,7 +17,7 @@ class CareerController extends Controller
     public function index()
     {
         $careers = Career::latest()->get();
-        return view('admin.career.index', compact('careers'));
+        return view('admin.karir.index', compact('careers'));
     }
 
     /**
@@ -25,7 +25,7 @@ class CareerController extends Controller
      */
     public function create()
     {
-        return view('admin.career.create');
+        return view('admin.karir.create');
     }
 
     /**
@@ -79,7 +79,7 @@ class CareerController extends Controller
             'apply_link' => $request->apply_link,
         ]);
 
-        return redirect()->route('admin.career.index')
+        return redirect()->route('admin.karir.index')
             ->with('success', 'Lowongan kerja berhasil ditambahkan!');
     }
 
@@ -88,7 +88,7 @@ class CareerController extends Controller
      */
     public function edit(Career $career)
     {
-        return view('admin.career.edit', compact('career'));
+        return view('admin.karir.edit', compact('career'));
     }
 
     /**
@@ -146,7 +146,7 @@ class CareerController extends Controller
             'apply_link' => $request->apply_link,
         ]);
 
-        return redirect()->route('admin.career.index')
+        return redirect()->route('admin.karir.index')
             ->with('success', 'Lowongan kerja berhasil diperbarui!');
     }
 
@@ -160,7 +160,7 @@ class CareerController extends Controller
         }
         $career->delete();
 
-        return redirect()->route('admin.career.index')
+        return redirect()->route('admin.karir.index')
             ->with('success', 'Lowongan kerja berhasil dihapus!');
     }
 

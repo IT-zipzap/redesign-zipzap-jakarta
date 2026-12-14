@@ -1,6 +1,6 @@
-@extends('components.layout.admin')
+@extends('components.layouts.admin')
 
-@section('title', 'Buat Lowongan Baru')
+@section('title', 'Edit Lowongan')
 @section('header', 'Manajemen Karir')
 
 @push('css')
@@ -41,37 +41,28 @@
 @endpush
 
 @section('content')
-<div class="max-w-4xl mx-auto">
+<div class="max-w-4xl mx-auto text-left">
     <!-- Breadcrumb & Title -->
     <div class="mb-8">
         <a href="{{ route('admin.career.index') }}" class="inline-flex items-center gap-2 text-xs font-bold text-slate-400 hover:text-zipzap-red uppercase tracking-widest transition-colors mb-2">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7 7-7"/></svg>
             Kembali ke Daftar
         </a>
-        <h1 class="text-3xl font-black text-slate-900 tracking-tight">Buat Lowongan Baru</h1>
-        <p class="text-sm text-slate-500 font-medium leading-relaxed mt-1">Tambahkan peluang karir baru untuk menarik talenta terbaik ke Zipzap.</p>
+        <h1 class="text-3xl font-black text-slate-900 tracking-tight">Edit Lowongan</h1>
+        <p class="text-sm text-slate-500 font-medium leading-relaxed mt-1">Perbarui rincian lowongan kerja untuk menarik kandidat yang tepat.</p>
     </div>
 
     <!-- Form Container -->
-    <form action="{{ route('admin.career.store') }}" method="POST" enctype="multipart/form-data" class="space-y-8 pb-20">
+    <form action="{{ route('admin.career.update', $career) }}" method="POST" enctype="multipart/form-data" class="space-y-8 pb-20">
         @csrf
-
-        @if ($errors->any())
-            <div class="p-4 rounded-2xl bg-red-50 border border-red-200 text-red-700 text-sm font-semibold">
-                <ul class="list-disc list-inside space-y-1">
-                    @foreach ($errors->all() as $error)
-                        <li>{{ $error }}</li>
-                    @endforeach
-                </ul>
-            </div>
-        @endif
+        @method('PUT')
 
         <!-- Main Content Card -->
         <div class="bg-white rounded-[2.5rem] border border-slate-200 shadow-sm p-8 space-y-8">
             <!-- Title -->
             <div class="space-y-2">
                 <label for="title" class="text-xs font-black text-slate-400 uppercase tracking-widest px-1">Nama Posisi / Jabatan</label>
-                <input type="text" name="title" id="title" value="{{ old('title') }}" placeholder="Contoh: Admin Bordir Komputer"
+                <input type="text" name="title" id="title" value="{{ old('title', $career->title) }}" placeholder="Contoh: Admin Bordir Komputer"
                     class="block w-full px-6 py-4 bg-slate-50 border border-slate-200 rounded-2xl text-slate-900 font-bold placeholder-slate-300 focus:outline-none focus:ring-4 focus:ring-red-500/10 focus:border-zipzap-red transition-all">
                 @error('title') <p class="text-xs text-red-500 font-bold px-1">{{ $message }}</p> @enderror
             </div>
@@ -81,7 +72,7 @@
                 <!-- Location -->
                 <div class="space-y-2">
                     <label for="location" class="text-xs font-black text-slate-400 uppercase tracking-widest px-1">Lokasi Kerja</label>
-                    <input type="text" name="location" id="location" value="{{ old('location', 'Yogyakarta - Sleman') }}" placeholder="Contoh: Yogyakarta - Sleman"
+                    <input type="text" name="location" id="location" value="{{ old('location', $career->location) }}" placeholder="Contoh: Yogyakarta - Sleman"
                         class="block w-full px-6 py-4 bg-slate-50 border border-slate-200 rounded-2xl text-slate-900 font-bold placeholder-slate-300 focus:outline-none focus:ring-4 focus:ring-red-500/10 focus:border-zipzap-red transition-all">
                     @error('location') <p class="text-xs text-red-500 font-bold px-1">{{ $message }}</p> @enderror
                 </div>
@@ -89,11 +80,16 @@
                 <!-- Status -->
                 <div class="space-y-2">
                     <label for="status" class="text-xs font-black text-slate-400 uppercase tracking-widest px-1">Status Rekrutmen</label>
-                    <select name="status" id="status" 
-                        class="block w-full px-6 py-4 bg-slate-50 border border-slate-200 rounded-2xl text-slate-900 font-bold focus:outline-none focus:ring-4 focus:ring-red-500/10 focus:border-zipzap-red transition-all appearance-none">
-                        <option value="open" {{ old('status') == 'open' ? 'selected' : '' }}>Open (Menerima Lamaran)</option>
-                        <option value="closed" {{ old('status') == 'closed' ? 'selected' : '' }}>Closed (Ditutup)</option>
-                    </select>
+                    <div class="relative">
+                        <select name="status" id="status" 
+                            class="block w-full px-6 py-4 bg-slate-50 border border-slate-200 rounded-2xl text-slate-900 font-bold focus:outline-none focus:ring-4 focus:ring-red-500/10 focus:border-zipzap-red transition-all appearance-none">
+                            <option value="open" {{ old('status', $career->status) == 'open' ? 'selected' : '' }}>Open (Menerima Lamaran)</option>
+                            <option value="closed" {{ old('status', $career->status) == 'closed' ? 'selected' : '' }}>Closed (Ditutup)</option>
+                        </select>
+                        <div class="absolute right-6 top-1/2 -translate-y-1/2 pointer-events-none text-slate-400">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                        </div>
+                    </div>
                     @error('status') <p class="text-xs text-red-500 font-bold px-1">{{ $message }}</p> @enderror
                 </div>
             </div>
@@ -103,7 +99,7 @@
                 <!-- Salary -->
                 <div class="space-y-2">
                     <label for="salary" class="text-xs font-black text-slate-400 uppercase tracking-widest px-1">Gaji (Opsional)</label>
-                    <input type="text" name="salary" id="salary" value="{{ old('salary') }}" placeholder="Contoh: Rp 2 jt-3 jt"
+                    <input type="text" name="salary" id="salary" value="{{ old('salary', $career->salary) }}" placeholder="Contoh: Rp 2 jt-3 jt"
                         class="block w-full px-6 py-4 bg-slate-50 border border-slate-200 rounded-2xl text-slate-900 font-bold placeholder-slate-300 focus:outline-none focus:ring-4 focus:ring-red-500/10 focus:border-zipzap-red transition-all">
                     @error('salary') <p class="text-xs text-red-500 font-bold px-1">{{ $message }}</p> @enderror
                 </div>
@@ -111,7 +107,7 @@
                 <!-- Employment Type -->
                 <div class="space-y-2">
                     <label for="employment_type" class="text-xs font-black text-slate-400 uppercase tracking-widest px-1">Tipe Pekerjaan</label>
-                    <input type="text" name="employment_type" id="employment_type" value="{{ old('employment_type', 'Penuh Waktu') }}" placeholder="Contoh: Penuh Waktu"
+                    <input type="text" name="employment_type" id="employment_type" value="{{ old('employment_type', $career->employment_type ?? 'Penuh Waktu') }}" placeholder="Contoh: Penuh Waktu"
                         class="block w-full px-6 py-4 bg-slate-50 border border-slate-200 rounded-2xl text-slate-900 font-bold placeholder-slate-300 focus:outline-none focus:ring-4 focus:ring-red-500/10 focus:border-zipzap-red transition-all">
                     @error('employment_type') <p class="text-xs text-red-500 font-bold px-1">{{ $message }}</p> @enderror
                 </div>
@@ -119,7 +115,7 @@
                 <!-- Experience -->
                 <div class="space-y-2">
                     <label for="experience" class="text-xs font-black text-slate-400 uppercase tracking-widest px-1">Pengalaman</label>
-                    <input type="text" name="experience" id="experience" value="{{ old('experience') }}" placeholder="Contoh: 1-3 tahun"
+                    <input type="text" name="experience" id="experience" value="{{ old('experience', $career->experience) }}" placeholder="Contoh: 1-3 tahun"
                         class="block w-full px-6 py-4 bg-slate-50 border border-slate-200 rounded-2xl text-slate-900 font-bold placeholder-slate-300 focus:outline-none focus:ring-4 focus:ring-red-500/10 focus:border-zipzap-red transition-all">
                     @error('experience') <p class="text-xs text-red-500 font-bold px-1">{{ $message }}</p> @enderror
                 </div>
@@ -127,7 +123,7 @@
                 <!-- Education -->
                 <div class="space-y-2">
                     <label for="education" class="text-xs font-black text-slate-400 uppercase tracking-widest px-1">Pendidikan Minimal</label>
-                    <input type="text" name="education" id="education" value="{{ old('education') }}" placeholder="Contoh: Minimal Diploma (D3)"
+                    <input type="text" name="education" id="education" value="{{ old('education', $career->education) }}" placeholder="Contoh: Minimal Diploma (D3)"
                         class="block w-full px-6 py-4 bg-slate-50 border border-slate-200 rounded-2xl text-slate-900 font-bold placeholder-slate-300 focus:outline-none focus:ring-4 focus:ring-red-500/10 focus:border-zipzap-red transition-all">
                     @error('education') <p class="text-xs text-red-500 font-bold px-1">{{ $message }}</p> @enderror
                 </div>
@@ -136,7 +132,7 @@
             <!-- Skills / Tags -->
             <div class="space-y-2">
                 <label for="skills" class="text-xs font-black text-slate-400 uppercase tracking-widest px-1">Skill Tags (Pisahkan dengan koma)</label>
-                <input type="text" name="skills" id="skills" value="{{ old('skills') }}" placeholder="Contoh: Adobe XD, Photoshop, Teamwork"
+                <input type="text" name="skills" id="skills" value="{{ old('skills', is_array($career->skills) ? implode(', ', $career->skills) : $career->skills) }}" placeholder="Contoh: Adobe XD, Photoshop, Teamwork"
                     class="block w-full px-6 py-4 bg-slate-50 border border-slate-200 rounded-2xl text-slate-900 font-bold placeholder-slate-300 focus:outline-none focus:ring-4 focus:ring-red-500/10 focus:border-zipzap-red transition-all">
                 <p class="text-[10px] text-slate-400 font-bold italic px-1 uppercase tracking-wider">Note: Gunakan koma untuk memisahkan setiap skill.</p>
                 @error('skills') <p class="text-xs text-red-500 font-bold px-1">{{ $message }}</p> @enderror
@@ -145,36 +141,40 @@
             <!-- Apply Link -->
             <div class="space-y-2">
                 <label for="apply_link" class="text-xs font-black text-slate-400 uppercase tracking-widest px-1">Link Pendaftaran / WhatsApp (Opsional)</label>
-                <input type="url" name="apply_link" id="apply_link" value="{{ old('apply_link') }}" placeholder="Contoh: https://wa.me/62... atau https://forms.gle/..."
+                <input type="url" name="apply_link" id="apply_link" value="{{ old('apply_link', $career->apply_link) }}" placeholder="Contoh: https://wa.me/62... atau https://forms.gle/..."
                     class="block w-full px-6 py-4 bg-slate-50 border border-slate-200 rounded-2xl text-slate-900 font-bold placeholder-slate-300 focus:outline-none focus:ring-4 focus:ring-red-500/10 focus:border-zipzap-red transition-all">
                 <p class="text-[10px] text-slate-400 font-bold italic px-1 uppercase tracking-wider">Note: Kosongkan jika ingin menggunakan link WhatsApp default.</p>
                 @error('apply_link') <p class="text-xs text-red-500 font-bold px-1">{{ $message }}</p> @enderror
             </div>
 
             <!-- Image Upload -->
-            <div class="space-y-2 text-center">
+            <div class="space-y-2">
                 <label class="text-xs font-black text-slate-400 uppercase tracking-widest px-1">Gambar Ilustrasi / Banner Posisi</label>
                 <div class="relative group">
                     <input type="file" name="image" id="image" class="hidden" accept="image/*" onchange="previewImage(event)">
-                    <label for="image" class="flex flex-col items-center justify-center w-full h-64 bg-slate-50 border-2 border-dashed border-slate-200 rounded-[2.5rem] cursor-pointer hover:bg-white hover:border-zipzap-red transition-all overflow-hidden">
-                        <div id="preview-placeholder" class="flex flex-col items-center justify-center">
+                    <label for="image" class="flex flex-col items-center justify-center w-full h-80 bg-slate-50 border-2 border-dashed border-slate-200 rounded-[2.5rem] cursor-pointer hover:bg-white hover:border-zipzap-red transition-all overflow-hidden relative">
+                        <div id="preview-placeholder" class="flex flex-col items-center justify-center {{ $career->image ? 'hidden' : '' }}">
                             <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center text-slate-300 mb-4 group-hover:text-zipzap-red transition-colors shadow-sm">
                                 <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
                             </div>
-                            <p class="text-sm font-bold text-slate-400 group-hover:text-zipzap-red transition-colors">Klik untuk pilih gambar</p>
-                            <p class="text-[10px] text-slate-300 uppercase tracking-widest font-black mt-2">JPG, PNG, WEBP (Max 2MB)</p>
+                            <p class="text-sm font-bold text-slate-400 group-hover:text-zipzap-red transition-colors">Klik untuk ganti gambar</p>
                         </div>
-                        <img id="image-preview" class="hidden w-full h-full object-cover">
+                        <img id="image-preview" src="{{ $career->image ? asset('storage/' . $career->image) : '#' }}" 
+                            class="{{ $career->image ? '' : 'hidden' }} w-full h-full object-cover">
+                        
+                        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <span class="px-6 py-2 bg-white text-zipzap-red rounded-full text-xs font-black uppercase tracking-widest shadow-xl">Ganti Gambar</span>
+                        </div>
                     </label>
                 </div>
-                @error('image') <p class="text-xs text-red-500 font-bold px-1 text-center">{{ $message }}</p> @enderror
+                @error('image') <p class="text-xs text-red-500 font-bold px-1">{{ $message }}</p> @enderror
             </div>
 
             <!-- Description Area (CKEditor) -->
             <div class="space-y-2">
                 <label for="description" class="text-xs font-black text-slate-400 uppercase tracking-widest px-1">Deskripsi & Persyaratan</label>
-                <textarea name="description" id="editor" rows="12" placeholder="Tulis rincian pekerjaan, kualifikasi, dan cara melamar di sini..."
-                    class="block w-full px-6 py-4 bg-slate-50 border border-slate-200 rounded-[2rem] text-slate-900 font-medium focus:outline-none focus:ring-4 focus:ring-red-500/10 focus:border-zipzap-red transition-all">{{ old('description') }}</textarea>
+                <textarea name="description" id="editor" rows="15" placeholder="Tulis rincian pekerjaan, kualifikasi, dan cara melamar di sini..."
+                    class="block w-full px-6 py-4 bg-slate-50 border border-slate-200 rounded-[2rem] text-slate-900 font-medium focus:outline-none focus:ring-4 focus:ring-red-500/10 focus:border-zipzap-red transition-all">{{ old('description', $career->description) }}</textarea>
                 @error('description') <p class="text-xs text-red-500 font-bold px-1">{{ $message }}</p> @enderror
             </div>
 
@@ -187,7 +187,7 @@
                     </div>
                     <label class="relative inline-flex items-center cursor-pointer">
                         <input type="hidden" name="is_active" value="0">
-                        <input type="checkbox" name="is_active" value="1" {{ old('is_active', true) ? 'checked' : '' }} class="sr-only peer">
+                        <input type="checkbox" name="is_active" value="1" {{ old('is_active', $career->is_active) ? 'checked' : '' }} class="sr-only peer">
                         <div class="w-11 h-6 bg-slate-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-red-500/10 rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-zipzap-red"></div>
                     </label>
                 </div>
@@ -197,7 +197,7 @@
         <!-- Submit Button -->
         <div class="flex items-center gap-4">
             <button type="submit" class="flex-1 px-8 py-5 bg-zipzap-red hover:bg-red-700 text-white font-black uppercase tracking-widest rounded-2xl shadow-xl shadow-red-500/20 active:scale-[0.98] transition-all">
-                Simpan Lowongan Kerja
+                Perbarui Lowongan Kerja
             </button>
             <a href="{{ route('admin.career.index') }}" class="px-8 py-5 bg-white border border-slate-200 text-slate-400 font-black uppercase tracking-widest rounded-2xl hover:bg-slate-50 hover:text-slate-600 transition-all">
                 Batal

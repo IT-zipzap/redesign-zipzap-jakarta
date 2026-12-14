@@ -1,4 +1,4 @@
-@extends('components.layout.admin')
+@extends('components.layouts.admin')
 
 @section('title', 'Hero Slider Blog')
 @section('header', 'Hero Slider Blog')

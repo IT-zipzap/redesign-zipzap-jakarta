@@ -1,4 +1,4 @@
-@extends('components.layout.frontend')
+@extends('components.layouts.frontend')
 
 @section('light_hero', '1')
 @section('title', $settings['seo_product_polo_title'] ?? 'Kaos Polo Custom Berkualitas untuk Perusahaan | ZIPZAP')
@@ -144,14 +144,14 @@
     ];
 @endphp
 
-    @include('pages.produksi-kaos-polo.sections.hero')
-    @include('pages.produksi-kaos-polo.sections.models')
-    @include('pages.produksi-kaos-polo.sections.materials')
-    @include('pages.produksi-kaos-polo.sections.features')
-    @include('pages.produksi-kaos-polo.sections.production-flow')
-    @include('pages.produksi-kaos-polo.sections.gallery')
-    @include('pages.produksi-kaos-polo.sections.pricing')
-    @include('pages.produksi-kaos-polo.sections.faq')
+    @include('pages.produksi-poloshirt-custom.sections.hero')
+    @include('pages.produksi-poloshirt-custom.sections.models')
+    @include('pages.produksi-poloshirt-custom.sections.materials')
+    @include('pages.produksi-poloshirt-custom.sections.features')
+    @include('pages.produksi-poloshirt-custom.sections.production-flow')
+    @include('pages.produksi-poloshirt-custom.sections.gallery')
+    @include('pages.produksi-poloshirt-custom.sections.pricing')
+    @include('pages.produksi-poloshirt-custom.sections.faq')
     @include('components.shared.ready-production')
 
 @endsection

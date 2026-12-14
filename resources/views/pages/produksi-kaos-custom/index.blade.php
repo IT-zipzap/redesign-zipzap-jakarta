@@ -1,4 +1,4 @@
-@extends('components.layout.frontend')
+@extends('components.layouts.frontend')
 
 @section('light_hero', '1')
 @section('title', $settings['seo_product_kaos_title'] ?? 'Kaos Custom Berkualitas untuk Bisnis & Komunitas | ZIPZAP')
