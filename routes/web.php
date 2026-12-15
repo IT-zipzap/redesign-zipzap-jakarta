@@ -29,39 +29,6 @@ Route::get('/katalog-2', function () {
 })->name('katalog.hero1');
 
 Route::get('/blog', [BlogController::class, 'index'])->name('blog.index');
-Route::get('/blog-1', function (\Illuminate\Http\Request $request) {
-    $response = app(BlogController::class)->index($request);
-    if ($response instanceof \Illuminate\View\View) {
-        $data = $response->getData();
-        $popularPosts = \App\Models\Blog::where('published_at', '<=', now())
-            ->latest('published_at')
-            ->take(3)
-            ->get();
-        $featuredId = ($data['featuredPost'] ?? null)?->id;
-        $sidePosts = \App\Models\Blog::where('published_at', '<=', now())
-            ->when($featuredId, fn($q) => $q->where('id', '!=', $featuredId))
-            ->latest('published_at')
-            ->take(3)
-            ->get();
-        $allCategories = \App\Models\Blog::where('published_at', '<=', now())
-            ->whereNotNull('category')
-            ->distinct()
-            ->pluck('category');
-        $topTags = \App\Models\Blog::where('published_at', '<=', now())
-            ->whereNotNull('tags')
-            ->latest('published_at')
-            ->take(30)
-            ->pluck('tags')
-            ->flatten()
-            ->filter(fn($t) => is_string($t) && !empty(trim($t)))
-            ->map(fn($t) => trim((string)$t))
-            ->unique()
-            ->values()
-            ->take(8);
-        return view('pages.blog.index-1', array_merge($data, compact('popularPosts', 'sidePosts', 'allCategories', 'topTags')));
-    }
-    return $response;
-})->name('blog.alt');
 
 Route::get('/blog/{slug}', [BlogController::class, 'show'])->name('blog.detail');
 
@@ -204,33 +171,16 @@ Route::middleware(['auth', 'verified'])->prefix('admin')->group(function () {
             'destroy' => 'admin.users.destroy',
         ]);
 
-        Route::resource('clients', \App\Http\Controllers\Admin\ClientController::class)->names('admin.clients');
-        Route::resource('features', \App\Http\Controllers\Admin\FeatureController::class)->names('admin.features');
-        Route::resource('home-galleries', \App\Http\Controllers\Admin\HomeGalleryController::class)->names('admin.home-galleries');
-        Route::resource('faqs', \App\Http\Controllers\Admin\FaqController::class)->names('admin.faqs');
-        Route::resource('testimonials', \App\Http\Controllers\Admin\TestimonialController::class)->names('admin.testimonials');
     });
     Route::middleware('role:admin,admin_sales')->group(function () {
         Route::get('leads', [\App\Http\Controllers\Admin\LeadController::class, 'index'])->name('admin.leads.index');
     });
-    Route::middleware('role:admin')->group(function () {
-        Route::delete('featured-products/{featuredProduct}/image/{index}', [\App\Http\Controllers\Admin\FeaturedProductController::class, 'deleteImage'])->name('admin.featured-products.deleteImage');
-        Route::resource('featured-products', \App\Http\Controllers\Admin\FeaturedProductController::class)->names('admin.featured-products');
-
-        // SEO & Tracking Management
-    });
-    
     Route::middleware('role:admin')->group(function () {
         Route::get('seo', [\App\Http\Controllers\Admin\SeoController::class, 'index'])->name('admin.seo.index');
         Route::post('seo', [\App\Http\Controllers\Admin\SeoController::class, 'update'])->name('admin.seo.update');
     });
 
     Route::middleware('role:admin')->group(function () {
-
-        // Landing Page Content Management
-        Route::get('landing-page/{type}', [\App\Http\Controllers\Admin\LandingPageContentController::class, 'edit'])->name('admin.landing-page.edit');
-        Route::post('landing-page/{type}', [\App\Http\Controllers\Admin\LandingPageContentController::class, 'update'])->name('admin.landing-page.update');
-
         // Server Utility Routes (Admin Only)
         Route::get('/clear-config', function() {
             \Illuminate\Support\Facades\Artisan::call('config:clear');
@@ -247,12 +197,9 @@ require __DIR__ . '/auth.php';
 // Marketing Landing Pages (SEO Optimized)
 use App\Http\Controllers\MarketingLandingController;
 Route::name('landing.')->group(function () {
-    Route::get('/konveksi-jakarta', [MarketingLandingController::class, 'konveksiJakarta'])->name('konveksi-jakarta');
-    Route::get('/konveksi-kaos-jakarta', [MarketingLandingController::class, 'kaos'])->name('kaos');
     Route::get('/konveksi-polo-jakarta', [MarketingLandingController::class, 'polo'])->name('polo');
-    Route::get('/kaos-custom-jakarta', [MarketingLandingController::class, 'kaosCustomJakarta'])->name('kaos-custom-jakarta');
-    Route::get('/poloshirt-custom-jakarta', [MarketingLandingController::class, 'poloshirtCustomJakarta'])->name('poloshirt-custom-jakarta');
-    Route::get('/polos-hirt-custom-jakarta', [MarketingLandingController::class, 'poloshirtCustomJakarta']);
+    Route::get('/poloshirt-custom-jakarta', [MarketingLandingController::class, 'polo'])->name('poloshirt-custom-jakarta');
+    Route::get('/polos-hirt-custom-jakarta', [MarketingLandingController::class, 'polo']);
 });
 
 // Layanan Pages

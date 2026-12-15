@@ -37,12 +37,6 @@ class ProductController extends Controller
         $category_slug = $this->resolveCategorySlug($category_slug);
         $category = Category::where('slug', $category_slug)->firstOrFail();
         $product = Product::with('category')->where('slug', $slug)->where('category_id', $category->id)->firstOrFail();
-        
-        $relatedProducts = Product::where('category_id', $category->id)
-            ->where('id', '!=', $product->id)
-            ->where('is_active', true)
-            ->limit(4)
-            ->get();
 
         return redirect()->route('produk.show', $product->slug, 301);
     }

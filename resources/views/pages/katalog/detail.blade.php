@@ -4,6 +4,40 @@
 @section('meta_description', !empty($product['meta_description']) ? $product['meta_description'] : $product['deskripsi'])
 @section('light_hero', '1')
 
+@push('meta')
+@php
+    $schemaProduct = [
+        '@context' => 'https://schema.org',
+        '@graph' => [
+            [
+                '@type' => 'Product',
+                '@id' => url()->current() . '#product',
+                'name' => $product['nama'] ?? 'Produk Konveksi ZIPZAP',
+                'description' => strip_tags($product['deskripsi'] ?? ''),
+                'image' => !empty($product['gambar']) ? [$product['gambar']] : [],
+                'category' => $product['kategori_label'] ?? 'Konveksi',
+                'brand' => [
+                    '@type' => 'Brand',
+                    'name' => 'PT ZIPZAP GARMENT',
+                ],
+                'url' => url()->current(),
+            ],
+            [
+                '@type' => 'BreadcrumbList',
+                'itemListElement' => [
+                    ['@type' => 'ListItem', 'position' => 1, 'name' => 'Beranda', 'item' => url('/')],
+                    ['@type' => 'ListItem', 'position' => 2, 'name' => 'Katalog Produk', 'item' => route('katalog')],
+                    ['@type' => 'ListItem', 'position' => 3, 'name' => $product['nama'] ?? 'Detail Produk', 'item' => url()->current()],
+                ],
+            ],
+        ],
+    ];
+@endphp
+<script type="application/ld+json">
+{!! json_encode($schemaProduct, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) !!}
+</script>
+@endpush
+
 @section('content')
     @php
         $waNumber = preg_replace('/[^0-9]/', '', $settings['whatsapp'] ?? '6281911377827');

@@ -4,6 +4,27 @@
 @section('title', 'Formulir Lamaran Pekerjaan | Recruitment Portal Zipzap Corporation')
 @section('meta_description', 'Lengkapi data diri Anda untuk memulai proses rekrutmen di Zipzap Corporation.')
 
+@push('meta')
+@php
+    $schemas = [
+        [
+            '@type' => 'WebPage',
+            '@id' => url()->current() . '#webpage',
+            'name' => 'Formulir Lamaran Pekerjaan | Recruitment Portal Zipzap Corporation',
+            'description' => 'Lengkapi data diri Anda untuk memulai proses rekrutmen di Zipzap Corporation.',
+            'url' => url()->current(),
+            'isPartOf' => ['@id' => 'https://konveksijakarta.co.id/#website'],
+        ],
+    ];
+    $breadcrumbs = [
+        ['name' => 'Beranda', 'url' => url('/')],
+        ['name' => 'Karir', 'url' => route('career.index')],
+        ['name' => 'Formulir Lamaran', 'url' => url()->current()],
+    ];
+@endphp
+@include('schemas.page', ['schemas' => $schemas, 'breadcrumbs' => $breadcrumbs])
+@endpush
+
 @section('content')
 <div class="bg-gray-50 pt-24 pb-16 sm:pt-28 sm:pb-20">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 space-y-6">

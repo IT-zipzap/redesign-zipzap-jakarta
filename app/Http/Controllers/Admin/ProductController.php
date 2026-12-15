@@ -8,7 +8,7 @@ use Illuminate\Http\Request;
 use App\Models\Product;
 use App\Models\Category;
 use Illuminate\Support\Str;
-use Illuminate\Support\Facades\Storage;
+use Illuminate\Support\Facades\File;
 
 class ProductController extends Controller
 {
@@ -94,7 +94,7 @@ class ProductController extends Controller
         $data['is_active'] = $request->boolean('is_active', true);
 
         if ($request->hasFile('image')) {
-            if ($product->image) Storage::disk('public')->delete($product->image);
+            if ($product->image) File::delete(public_path('assets/images/'.$product->image));
             $file = $request->file('image');
             $filename = $file->hashName();
             $file->move(public_path('assets/images/products'), $filename);
@@ -118,10 +118,10 @@ class ProductController extends Controller
 
     public function destroy(Product $product)
     {
-        if ($product->image) Storage::disk('public')->delete($product->image);
+        if ($product->image) File::delete(public_path('assets/images/'.$product->image));
         if ($product->gallery) {
             foreach ($product->gallery as $img) {
-                Storage::disk('public')->delete($img);
+                File::delete(public_path('assets/images/'.$img));
             }
         }
         $product->delete();

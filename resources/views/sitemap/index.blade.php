@@ -8,13 +8,13 @@
         <lastmod>{{ date('Y-m-d') }}</lastmod>
     </url>
     <url>
-        <loc>{{ route('landing.kaos') }}</loc>
+        <loc>{{ url('/produksi-kaos-custom') }}</loc>
         <priority>1.0</priority>
         <changefreq>weekly</changefreq>
         <lastmod>{{ date('Y-m-d') }}</lastmod>
     </url>
     <url>
-        <loc>{{ route('landing.polo') }}</loc>
+        <loc>{{ url('/produksi-kaos-polo') }}</loc>
         <priority>1.0</priority>
         <changefreq>weekly</changefreq>
         <lastmod>{{ date('Y-m-d') }}</lastmod>
@@ -91,6 +91,16 @@
         <priority>0.8</priority>
         <changefreq>weekly</changefreq>
         <lastmod>{{ $blog->updated_at->format('Y-m-d\TH:i:sP') }}</lastmod>
+    </url>
+    @endforeach
+
+    <!-- Dynamic Product Pages -->
+    @foreach($products as $product)
+    <url>
+        <loc>{{ url('/produk/' . $product->slug) }}</loc>
+        <priority>0.8</priority>
+        <changefreq>weekly</changefreq>
+        <lastmod>{{ $product->updated_at->format('Y-m-d\TH:i:sP') }}</lastmod>
     </url>
     @endforeach
 

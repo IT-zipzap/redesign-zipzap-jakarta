@@ -9,11 +9,11 @@
     # Dotfiles (.env, .git, .htaccess, ...) except ACME challenge
     RewriteRule ^\.(?!well-known) - [F]
     # Application/source directories (never served directly)
-    RewriteRule ^(app|bootstrap|config|database|routes|tests|resources|vendor)/ - [F,NC]
+    RewriteRule ^(app|bootstrap|config|database|routes|tests|resources|vendor|public|components)/ - [F,NC]
     # Private storage areas (logs, sessions, cache, private files)
     RewriteRule ^storage/(app|logs|framework|career-applications)(/|$) - [F,NC]
     # Sensitive root files
-    RewriteRule ^(composer\.(json|lock)|package(-lock)?\.json|phpunit\.xml|artisan|error_log|DO_NOT_UPLOAD_HERE|skills-lock\.json)$ - [F,NC]
+    RewriteRule ^(composer\.(json|lock)|package(-lock)?\.json|phpunit\.xml|artisan|error_log|DO_NOT_UPLOAD_HERE|skills-lock\.json|postcss\.config\.js|tailwind\.config\.js|vite\.config\.js)$ - [F,NC]
     # Secrets and docs that must never be downloaded
     RewriteRule \.(md|py|sql|log|key|pem|env)$ - [F,NC]
 

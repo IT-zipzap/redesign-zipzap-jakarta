@@ -37,31 +37,15 @@ class BlogController extends Controller
                 ->where('published_at', '<=', now())
                 ->first();
 
-            $popularPosts = Blog::where('published_at', '<=', now())
+            $heroSlides = Blog::where('published_at', '<=', now())
+                ->whereNotNull('image')
                 ->latest('published_at')
                 ->take(3)
-                ->get();
-
-            $featuredId = $featuredPost?->id;
-            $sidePosts = Blog::where('published_at', '<=', now())
-                ->when($featuredId, fn($q) => $q->where('id', '!=', $featuredId))
-                ->latest('published_at')
-                ->take(3)
-                ->get();
-
-            $heroSlides = collect();
-
-            if ($heroSlides->isEmpty()) {
-                $heroSlides = Blog::where('published_at', '<=', now())
-                    ->whereNotNull('image')
-                    ->latest('published_at')
-                    ->take(3)
-                    ->get()
-                    ->map(fn($post) => (object) [
-                        'image' => $post->image,
-                        'alt' => $post->image_alt ?: $post->title,
-                    ]);
-            }
+                ->get()
+                ->map(fn($post) => (object) [
+                    'image' => $post->image,
+                    'alt' => $post->image_alt ?: $post->title,
+                ]);
 
             $featuredArticles = Blog::where('published_at', '<=', now())
                 ->where('is_featured', true)
@@ -78,23 +62,6 @@ class BlogController extends Controller
                         ->get()
                 );
             }
-
-            $allCategories = Blog::where('published_at', '<=', now())
-                ->whereNotNull('category')
-                ->distinct()
-                ->pluck('category');
-
-            $topTags = Blog::where('published_at', '<=', now())
-                ->whereNotNull('tags')
-                ->latest('published_at')
-                ->take(30)
-                ->pluck('tags')
-                ->flatten()
-                ->filter(fn($t) => is_string($t) && !empty(trim($t)))
-                ->map(fn($t) => trim((string)$t))
-                ->unique()
-                ->values()
-                ->take(8);
 
             return view('pages.blog.index', compact('blogs', 'featuredPost', 'heroSlides', 'featuredArticles'));
         } catch (\Exception $e) {

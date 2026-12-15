@@ -52,7 +52,7 @@ class CareerApplicationController extends Controller
         $careerApplication->delete();
 
         return redirect()
-            ->route('admin.data-pelamar.index')
+            ->route('admin.career-applications.index')
             ->with('success', 'Data lamaran berhasil dihapus.');
     }
 }

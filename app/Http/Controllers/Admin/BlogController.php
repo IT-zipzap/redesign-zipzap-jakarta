@@ -8,6 +8,7 @@ use Illuminate\Http\Request;
 
 use Illuminate\Support\Str;
 use Illuminate\Support\Facades\Storage;
+use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Auth;
 
 class BlogController extends Controller
@@ -150,7 +151,7 @@ class BlogController extends Controller
 
         if ($request->hasFile('image')) {
             if ($blog->image) {
-                Storage::disk('public')->delete($blog->image);
+                File::delete(public_path('assets/images/'.$blog->image));
             }
             $file = $request->file('image');
             $filename = $file->hashName();
@@ -196,7 +197,7 @@ class BlogController extends Controller
     {
         // Delete main thumbnail image
         if ($blog->image) {
-            Storage::disk('public')->delete($blog->image);
+            File::delete(public_path('assets/images/'.$blog->image));
         }
 
         // BUG-01 FIX: Delete all inline attachment images from rich text editor content

@@ -61,8 +61,21 @@ class LeadController extends Controller
             "Expires"             => "0"
         ];
         $columns = ['TANGGAL', 'NAMA', 'INSTANSI', 'WILAYAH', 'WHATSAPP', 'EMAIL', 'SUMBER', 'JUMLAH PCS', 'JENIS ORDER', 'KEBUTUHAN PRODUKSI'];
-        
-        $callback = function() use($leads, $columns) {
+
+        // Prefix formula characters so Excel/Sheets never executes cell content from a public form.
+        $guard = function ($value) {
+            if (! is_string($value) || $value === '') {
+                return $value;
+            }
+            $first = $value[0];
+            if (in_array($first, ['=', '+', '@', "\t"], true) || ($first === '-' && strlen($value) > 1)) {
+                return "'".$value;
+            }
+
+            return $value;
+        };
+
+        $callback = function() use($leads, $columns, $guard) {
             $file = fopen('php://output', 'w');
             fputcsv($file, $columns, ';');
             foreach ($leads as $lead) {
@@ -88,7 +101,7 @@ class LeadController extends Controller
                     $meta['jenis_order'] ?? $meta['jenis_produk'] ?? '-', 
                     $meta['kebutuhan_produksi'] ?? $meta['catatan'] ?? '-',
                 ];
-                fputcsv($file, $row, ';');
+                fputcsv($file, array_map($guard, $row), ';');
             }
             fclose($file);
         };

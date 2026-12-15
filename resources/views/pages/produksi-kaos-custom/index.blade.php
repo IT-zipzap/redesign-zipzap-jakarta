@@ -14,6 +14,44 @@
     $waUrl = 'https://wa.me/' . $waNumber . '?text=' . $waDefaultMessage;
 @endphp
 
+@push('meta')
+@php
+    $schemaKaos = [
+        '@context' => 'https://schema.org',
+        '@graph' => [
+            [
+                '@type' => 'Service',
+                '@id' => url()->current() . '#service',
+                'name' => 'Jasa Produksi Kaos Custom',
+                'serviceType' => 'Konveksi Kaos Custom & Sablon',
+                'provider' => [
+                    '@type' => 'Organization',
+                    '@id' => 'https://konveksijakarta.co.id/#organization',
+                    'name' => 'PT ZIPZAP GARMENT',
+                    'url' => 'https://konveksijakarta.co.id',
+                ],
+                'areaServed' => [
+                    '@type' => 'Country',
+                    'name' => 'Indonesia',
+                ],
+                'description' => 'Pesan kaos custom berkualitas di ZIPZAP. Tersedia pilihan bahan Cotton Combed, model, dan teknik sablon untuk kebutuhan perusahaan, komunitas, dan event.',
+                'url' => url()->current(),
+            ],
+            [
+                '@type' => 'BreadcrumbList',
+                'itemListElement' => [
+                    ['@type' => 'ListItem', 'position' => 1, 'name' => 'Beranda', 'item' => url('/')],
+                    ['@type' => 'ListItem', 'position' => 2, 'name' => 'Produksi Kaos Custom', 'item' => url()->current()],
+                ],
+            ],
+        ],
+    ];
+@endphp
+<script type="application/ld+json">
+{!! json_encode($schemaKaos, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) !!}
+</script>
+@endpush
+
 @push('css')
 <style>
     .bg-dot-pattern {

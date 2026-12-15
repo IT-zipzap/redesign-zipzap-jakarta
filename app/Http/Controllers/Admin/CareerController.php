@@ -7,7 +7,7 @@ use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;
 
 use Illuminate\Support\Str;
-use Illuminate\Support\Facades\Storage;
+use Illuminate\Support\Facades\File;
 
 class CareerController extends Controller
 {
@@ -126,7 +126,7 @@ class CareerController extends Controller
 
         if ($request->hasFile('image')) {
             if ($career->image) {
-                Storage::disk('public')->delete($career->image);
+                File::delete(public_path('assets/images/'.$career->image));
             }
             $file = $request->file('image');
             $filename = $file->hashName();
@@ -162,7 +162,7 @@ class CareerController extends Controller
     public function destroy(Career $career)
     {
         if ($career->image) {
-            Storage::disk('public')->delete($career->image);
+            File::delete(public_path('assets/images/'.$career->image));
         }
         $career->delete();
 
