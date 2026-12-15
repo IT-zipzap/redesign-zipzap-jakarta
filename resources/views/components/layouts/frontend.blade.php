@@ -84,11 +84,13 @@
 
     <!-- Speed Optimizations -->
     <link rel="preconnect" href="{{ url('/') }}">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
     
     <!-- Critical Inline CSS -->
     <style>
         :root { --font-sans: '"Plus Jakarta Sans"', ui-sans-serif, system-ui, sans-serif; }
-        body { background-color: #ffffff; color: #0f172a; font-family: var(--font-sans); margin: 0; padding: 0; }
+        html, body { background-color: #ffffff; color: #0f172a; font-family: var(--font-sans); margin: 0; padding: 0; overflow-x: hidden; }
         .min-h-screen { min-height: 100vh; }
         [x-cloak] { display: none !important; }
         @media (max-width: 1023px) {

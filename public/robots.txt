@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Allow: /assets/
+Allow: /build/
+
+Disallow: /admin/
+Disallow: /login
+Disallow: /register
+Disallow: /password/
+Disallow: /profile
+Disallow: /api/
+Disallow: /karir/lamar
+
+Sitemap: https://zipzap.co.id/sitemap.xml

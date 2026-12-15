@@ -212,6 +212,12 @@ Route::name('layanan.')->prefix('layanan')->group(function () {
 
 // SEO & Sitemap
 Route::get('/sitemap.xml', [\App\Http\Controllers\SitemapController::class, 'index'])->name('sitemap');
+Route::get('/sitemap-pages.xml', [\App\Http\Controllers\SitemapController::class, 'pages'])->name('sitemap.pages');
+Route::get('/sitemap-products.xml', [\App\Http\Controllers\SitemapController::class, 'products'])->name('sitemap.products');
+Route::get('/sitemap-blog.xml', [\App\Http\Controllers\SitemapController::class, 'blog'])->name('sitemap.blog');
+Route::get('/sitemap-careers.xml', [\App\Http\Controllers\SitemapController::class, 'careers'])->name('sitemap.careers');
+Route::get('/llms.txt', [\App\Http\Controllers\LlmsController::class, 'index'])->name('llms');
+Route::get('/llms-full.txt', [\App\Http\Controllers\LlmsController::class, 'full'])->name('llms.full');
 
 // Legal Pages
 Route::get('/privacy-policy', function () {
