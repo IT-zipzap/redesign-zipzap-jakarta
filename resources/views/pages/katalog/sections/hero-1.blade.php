@@ -9,27 +9,27 @@
 
     $katalogSlides = [
         [
-            'img' => asset('storage/site-assets/' . rawurlencode('poloshirt seragam perusahaan lintec.webp')),
+            'img' => asset('assets/images/site-assets/' . rawurlencode('poloshirt seragam perusahaan lintec.webp')),
             'alt' => 'Polo Shirt Lacoste Pique',
-            'avatar' => asset('storage/site-assets/about-hero-team.webp'),
+            'avatar' => asset('assets/images/site-assets/about-hero-team.webp'),
             'comment' => 'Bahan Lacoste-nya adem dan bordir logo perusahaan kami sangat rapi. Pengiriman tepat waktu!',
         ],
         [
-            'img' => asset('storage/site-assets/kaos-hero-circle.webp'),
+            'img' => asset('assets/images/site-assets/kaos-hero-circle.webp'),
             'alt' => 'Kaos Cotton Combed 24s & 30s',
-            'avatar' => asset('storage/site-assets/about-hero-workshop.webp'),
+            'avatar' => asset('assets/images/site-assets/about-hero-workshop.webp'),
             'comment' => 'Sudah 3 kali repeat order kaos event kantor di Zipzap, kualitas jahitan dan sablon selalu konsisten.',
         ],
         [
-            'img' => asset('storage/site-assets/folded-polo-stack.webp'),
+            'img' => asset('assets/images/site-assets/folded-polo-stack.webp'),
             'alt' => 'Seragam Kerja & Gathering',
-            'avatar' => asset('storage/site-assets/about-hero-team.webp'),
+            'avatar' => asset('assets/images/site-assets/about-hero-team.webp'),
             'comment' => 'Pelayanan CS sangat responsif dari konsultasi bahan sampai barang diterima oleh tim kami.',
         ],
         [
-            'img' => asset('storage/site-assets/produk-polo2.webp'),
+            'img' => asset('assets/images/site-assets/produk-polo2.webp'),
             'alt' => 'Polo Custom Two-Tone',
-            'avatar' => asset('storage/site-assets/about-hero-workshop.webp'),
+            'avatar' => asset('assets/images/site-assets/about-hero-workshop.webp'),
             'comment' => 'Kombinasi warna seragam sesuai brand guideline perusahaan kami. Sangat direkomendasikan!',
         ],
     ];

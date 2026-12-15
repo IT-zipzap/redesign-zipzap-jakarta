@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>404 - Halaman Tidak Ditemukan | Zipzap</title>
-    <link rel="icon" type="image/png" href="{{ asset('storage/logos/logo_ditabbrowser.png') }}">
+    <link rel="icon" type="image/png" href="{{ asset('assets/images/logos/logo_ditabbrowser.png') }}">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -61,14 +61,14 @@
 
         <!-- Logo -->
         <div class="mb-6 sm:mb-8">
-            <img src="{{ asset('storage/logos/logo_dinavbar.webp') }}" alt="Zipzap Logo"
+            <img src="{{ asset('assets/images/logos/logo_dinavbar.webp') }}" alt="Zipzap Logo"
                 class="h-8 sm:h-10 w-auto opacity-90 mx-auto">
         </div>
 
         <!-- 3D Illustration Container -->
         <div class="relative w-40 sm:w-56 md:w-72 mx-auto mb-6 sm:mb-8 flex-shrink-0">
             <div class="absolute inset-0 bg-zipzap-red/20 blur-[50px] rounded-full scale-90 animate-pulse-slow"></div>
-            <img src="{{ asset('storage/site-assets/404-illustration.png') }}" alt="404 Error"
+            <img src="{{ asset('assets/images/site-assets/404-illustration.png') }}" alt="404 Error"
                 class="relative z-10 w-full h-auto animate-float drop-shadow-[0_15px_40px_rgba(224,31,38,0.3)]">
         </div>
 

@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Models\Concerns\ClearsFrontendCache;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use App\Models\User;
@@ -21,6 +22,7 @@ use App\Models\User;
 class Blog extends Model
 {
     use HasFactory;
+    use ClearsFrontendCache;
 
     protected $fillable = [
         'title',

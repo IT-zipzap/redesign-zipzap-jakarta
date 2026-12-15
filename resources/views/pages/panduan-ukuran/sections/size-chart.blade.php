@@ -74,7 +74,7 @@
                         <div class="px-5 pt-4 pb-2 sm:px-6">
                             <div class="overflow-hidden rounded-2xl border border-gray-100 bg-gray-50">
                                 @foreach($charts as $key => $chart)
-                                    <img src="{{ asset('storage/gambar_per_menu/panduan-ukuran/size-chart-' . $key . '.webp') }}"
+                                    <img src="{{ asset('assets/images/panduan-ukuran/size-chart-' . $key . '.webp') }}"
                                         alt="Panduan ukuran dan cara mengukur {{ $chart['label'] }} ZIPZAP"
                                         data-size-image="{{ $key }}"
                                         class="h-auto w-full object-contain {{ $active === $key ? '' : 'hidden' }}"

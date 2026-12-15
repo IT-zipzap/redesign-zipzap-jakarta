@@ -16,9 +16,9 @@
             'url' => url('/'),
             'logo' => [
                 '@type' => 'ImageObject',
-                'url' => asset('storage/logos/logo_dinavbar.webp'),
+                'url' => asset('assets/images/logos/logo_dinavbar.webp'),
             ],
-            'image' => asset('storage/logos/logo_dinavbar.webp'),
+            'image' => asset('assets/images/logos/logo_dinavbar.webp'),
             'slogan' => 'Corporate Uniform Solution',
             'description' => 'Mitra Produksi Garment Terbaik untuk Seragam Kerja, Gathering & Merchandise Perusahaan dengan Standar Jahitan Presisi dan Ketepatan Waktu Terjamin.',
             'foundingDate' => '2015',
@@ -45,7 +45,7 @@
             '@type' => 'LocalBusiness',
             '@id' => 'https://konveksijakarta.co.id/#localbusiness',
             'name' => 'PT ZIPZAP GARMENT - Konveksi Kaos & Polo Jakarta',
-            'image' => asset('storage/logos/logo_dinavbar.webp'),
+            'image' => asset('assets/images/logos/logo_dinavbar.webp'),
             'url' => url('/'),
             'telephone' => '+' . $waNumber,
             'priceRange' => '$$',
@@ -84,7 +84,7 @@
   <meta name="description" content="ZIPZAP menyediakan layanan konveksi profesional untuk kaos, polo shirt, seragam perusahaan, dan apparel custom dengan standar kualitas korporat." />
   <meta name="keywords" content="konveksi kaos jakarta, konveksi polo shirt, vendor seragam kerja, kaos gathering combed, polo pique, pt zipzap garment" />
   <link rel="canonical" href="{{ url()->current() }}" />
-  <link rel="icon" href="{{ asset('storage/logos/logo_ditabbrowser.webp') }}" type="image/png" />
+  <link rel="icon" href="{{ asset('assets/images/logos/logo_ditabbrowser.webp') }}" type="image/png" />
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>

@@ -159,7 +159,7 @@
                             </div>
                             <p class="text-sm font-bold text-slate-400 group-hover:text-zipzap-red transition-colors">Klik untuk ganti gambar</p>
                         </div>
-                        <img id="image-preview" src="{{ $career->image ? asset('storage/' . $career->image) : '#' }}" 
+                        <img id="image-preview" src="{{ $career->image ? asset('assets/images/' . $career->image) : '#' }}" 
                             class="{{ $career->image ? '' : 'hidden' }} w-full h-full object-cover">
                         
                         <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">

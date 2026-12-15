@@ -31,7 +31,7 @@
 
             <div class="relative mx-auto w-full max-w-xl lg:max-w-none">
                 <img
-                    src="{{ asset('storage/cara_pemesanan/faq-hero.webp') }}?v={{ @filemtime(storage_path('cara_pemesanan/faq-hero.webp')) ?: 1 }}"
+                    src="{{ asset('assets/images/cara-pemesanan/faq-hero.webp') }}?v={{ @filemtime(storage_path('cara_pemesanan/faq-hero.webp')) ?: 1 }}"
                     alt="Tim Customer Service ZIPZAP: Konsultasi Produk, Bantuan Desain, dan Info Produksi & Pengiriman"
                     class="h-auto w-full object-contain"
                     loading="eager"

@@ -65,7 +65,7 @@ class CareerController extends Controller
 
         foreach (['test_strength', 'test_iq', 'test_disc', 'test_personality', 'test_colorblind', 'surat_pengalaman'] as $fileField) {
             if ($request->hasFile($fileField)) {
-                $validated[$fileField] = $request->file($fileField)->store('career-applications', 'public');
+                $validated[$fileField] = $request->file($fileField)->store('career-applications', 'local');
             }
         }
 

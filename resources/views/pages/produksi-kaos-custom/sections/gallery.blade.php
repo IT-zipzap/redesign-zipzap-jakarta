@@ -4,37 +4,37 @@
     @php
         $clientGalleries = [
             [
-                'image' => asset('storage/galleries/akunls7kpz80O2YnGVGtF0ZDLsDAlg8GxX29FxJT.jpg'),
+                'image' => asset('assets/images/galleries/akunls7kpz80O2YnGVGtF0ZDLsDAlg8GxX29FxJT.jpg'),
                 'title' => 'Hijrah Food Group',
                 'subtitle' => 'Employee Gathering — Talaga Cikeas, Bogor',
                 'category' => 'Employee Gathering',
             ],
             [
-                'image' => asset('storage/galleries/eUQkngigrS9qtDg0ux4oxMEg3CajOmyhcMieaXlJ.jpg'),
+                'image' => asset('assets/images/galleries/eUQkngigrS9qtDg0ux4oxMEg3CajOmyhcMieaXlJ.jpg'),
                 'title' => 'Zeodda Indonesia',
                 'subtitle' => 'Corporate Gathering 2025 — Carita Anyer',
                 'category' => 'Corporate Gathering',
             ],
             [
-                'image' => asset('storage/galleries/sjnIXqBwQEer2w91aC3fCIlENfkWEYknvkoqGjqB.jpg'),
+                'image' => asset('assets/images/galleries/sjnIXqBwQEer2w91aC3fCIlENfkWEYknvkoqGjqB.jpg'),
                 'title' => 'Biro Perekonomian & SDA Setda DIY',
                 'subtitle' => '13th Anniversary — Kaos Kombinasi Custom',
                 'category' => 'Anniversary Event',
             ],
             [
-                'image' => asset('storage/galleries/8o9sV4gCzTRxAN4wCK2mBgRCIVMQ9kO4B9tarbkJ.jpg'),
+                'image' => asset('assets/images/galleries/8o9sV4gCzTRxAN4wCK2mBgRCIVMQ9kO4B9tarbkJ.jpg'),
                 'title' => 'PT Wijaya Karya (Persero) Tbk',
                 'subtitle' => 'Dirgahayu ke-64 — Seragam Tim Operasional',
                 'category' => 'BUMN / Korporat',
             ],
             [
-                'image' => asset('storage/galleries/5fRriBxusM6uZ770d8EHBTSkE8BWyGYNvYaHHZnh.jpg'),
+                'image' => asset('assets/images/galleries/5fRriBxusM6uZ770d8EHBTSkE8BWyGYNvYaHHZnh.jpg'),
                 'title' => 'PT IAPMO Group Indonesia',
                 'subtitle' => 'Seragam Kerja Tim Testing & Inspection',
                 'category' => 'Corporate Team',
             ],
             [
-                'image' => asset('storage/galleries/L2DpYOdUaowmHbBJ7eXeUAnEbV0h1BalzVXvz0l2.jpg'),
+                'image' => asset('assets/images/galleries/L2DpYOdUaowmHbBJ7eXeUAnEbV0h1BalzVXvz0l2.jpg'),
                 'title' => 'Corporate Outing & Community',
                 'subtitle' => 'Kaos Event Outdoor — Cotton Combed Premium',
                 'category' => 'Outdoor Outing',

@@ -118,7 +118,7 @@
                     <div class="relative group aspect-square rounded-[2rem] overflow-hidden bg-slate-50 border-2 border-dashed @error('image') border-red-500 @else border-slate-200 @enderror flex flex-col items-center justify-center p-4">
                         <input type="file" name="image" class="absolute inset-0 opacity-0 cursor-pointer z-10" 
                                 onchange="const reader = new FileReader(); reader.onload = (e) => { document.getElementById('preview_thumb').src = e.target.result; document.getElementById('preview_thumb').style.display = 'block'; if(document.getElementById('placeholder_thumb')) document.getElementById('placeholder_thumb').style.display = 'none'; }; reader.readAsDataURL(this.files[0]);">
-                        <img id="preview_thumb" src="{{ $product->image ? asset('storage/' . $product->image) : '#' }}" class="{{ $product->image ? '' : 'hidden' }} w-full h-full object-cover">
+                        <img id="preview_thumb" src="{{ $product->image ? asset('assets/images/' . $product->image) : '#' }}" class="{{ $product->image ? '' : 'hidden' }} w-full h-full object-cover">
                         @if(!$product->image)
                         <div id="placeholder_thumb" class="text-center">
                             <svg class="w-10 h-10 text-slate-300 mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
@@ -162,7 +162,7 @@
                             <div class="grid grid-cols-4 gap-2 opacity-50" :class="galleryPreviews.length > 0 ? 'opacity-20 translate-y-1' : ''">
                                 @foreach($product->gallery as $img)
                                 <div class="aspect-square rounded-lg overflow-hidden border border-slate-100">
-                                    <img src="{{ asset('storage/' . $img) }}" class="w-full h-full object-cover">
+                                    <img src="{{ asset('assets/images/' . $img) }}" class="w-full h-full object-cover">
                                 </div>
                                 @endforeach
                             </div>

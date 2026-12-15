@@ -61,7 +61,10 @@ class BlogController extends Controller
 
         $imagePath = null;
         if ($request->hasFile('image')) {
-            $imagePath = $request->file('image')->store('blogs', 'public');
+            $file = $request->file('image');
+            $filename = $file->hashName();
+            $file->move(public_path('assets/images/blogs'), $filename);
+            $imagePath = 'blogs/' . $filename;
         }
 
         // Process tags from Tagify (JSON string)
@@ -149,7 +152,10 @@ class BlogController extends Controller
             if ($blog->image) {
                 Storage::disk('public')->delete($blog->image);
             }
-            $blog->image = $request->file('image')->store('blogs', 'public');
+            $file = $request->file('image');
+            $filename = $file->hashName();
+            $file->move(public_path('assets/images/blogs'), $filename);
+            $blog->image = 'blogs/' . $filename;
         }
 
         // Process tags from Tagify (JSON string)
@@ -219,7 +225,7 @@ class BlogController extends Controller
 
         if ($request->hasFile($inputName)) {
             $file = $request->file($inputName);
-            $filename = time() . '_' . $file->getClientOriginalName();
+            $filename = $file->hashName();
             $path = $file->storeAs('blog/attachments', $filename, 'public');
             $url = asset('storage/' . $path);
 

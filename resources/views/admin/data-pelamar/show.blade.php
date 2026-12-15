@@ -66,7 +66,7 @@
                     <div class="flex items-center justify-between rounded-xl border border-gray-100 bg-gray-50 px-3 py-2">
                         <span class="font-semibold text-gray-700">{{ $label }}</span>
                         @if($careerApplication->$field)
-                            <a href="{{ asset('storage/' . $careerApplication->$field) }}" target="_blank"
+                            <a href="{{ route('admin.career-applications.file', [$careerApplication, $field]) }}" target="_blank"
                                class="font-bold text-brand-red hover:underline">
                                 Lihat / Unduh <i class="fa-solid fa-arrow-up-right-from-square text-[10px] ml-1"></i>
                             </a>

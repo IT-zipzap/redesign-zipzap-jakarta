@@ -54,7 +54,7 @@
                 <div class="absolute left-0 top-4 w-[62%] h-[90%] z-10"
                      style="transform: rotate(-2deg); transform-origin: bottom left;">
                     <div class="w-full h-full rounded-2xl overflow-hidden shadow-xl ring-4 ring-white group">
-                        <img src="{{ asset('storage/site-assets/hero-karir2.webp') }}"
+                        <img src="{{ asset('assets/images/site-assets/hero-karir2.webp') }}"
                              alt="Tim Zipzap Utama"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     </div>
@@ -66,21 +66,21 @@
 
                     {{-- Small 1 --}}
                     <div class="flex-1 rounded-xl overflow-hidden shadow-lg ring-2 ring-white group">
-                        <img src="{{ asset('storage/site-assets/career_culture.webp') }}"
+                        <img src="{{ asset('assets/images/site-assets/career_culture.webp') }}"
                              alt="Budaya Zipzap"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     </div>
 
                     {{-- Small 2 --}}
                     <div class="flex-1 rounded-xl overflow-hidden shadow-lg ring-2 ring-white group">
-                        <img src="{{ asset('storage/site-assets/growth-career.webp') }}"
+                        <img src="{{ asset('assets/images/site-assets/growth-career.webp') }}"
                              alt="Karir Zipzap"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     </div>
 
                     {{-- Small 3 --}}
                     <div class="flex-1 rounded-xl overflow-hidden shadow-lg ring-2 ring-white group">
-                        <img src="{{ asset('storage/site-assets/growth-self.webp') }}"
+                        <img src="{{ asset('assets/images/site-assets/growth-self.webp') }}"
                              alt="Tim Zipzap"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     </div>

@@ -5,7 +5,7 @@
     }
     $waMessage = urlencode('Halo Zip Zap Konveksi, saya ingin konsultasi kebutuhan produk konveksi custom.');
 
-    $img = fn (string $file) => asset('storage/site-assets/' . rawurlencode($file));
+    $img = fn (string $file) => asset('assets/images/site-assets/' . rawurlencode($file));
 
     $marqueeTop = [
         $img('poloshirt seragam perusahaan lintec.webp'),

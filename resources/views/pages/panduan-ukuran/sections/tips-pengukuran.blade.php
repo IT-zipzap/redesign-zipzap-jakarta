@@ -18,7 +18,7 @@
                 @foreach($guides as $guide)
                     <article class="group overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-red-200 hover:shadow-xl">
                         <div class="relative h-40 overflow-hidden bg-gray-100">
-                            <img src="{{ asset('storage/gambar_per_menu/panduan-ukuran/' . $guide['image']) }}"
+                            <img src="{{ asset('assets/images/panduan-ukuran/' . $guide['image']) }}"
                                 alt="{{ $guide['title'] }} - panduan ukuran ZIPZAP"
                                 class="h-full w-full object-cover {{ $guide['position'] }} transition-transform duration-700 group-hover:scale-105"
                                 loading="lazy" decoding="async">

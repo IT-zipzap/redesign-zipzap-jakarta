@@ -2,7 +2,7 @@
     <!-- Logo & Header -->
     <div class="text-center mb-8">
         <a href="/">
-            <img src="{{ asset('storage/logos/logo_ditabbrowser.png') }}" class="w-16 h-16 object-contain mx-auto mb-4" alt="Zipzap Logo">
+            <img src="{{ asset('assets/images/logos/logo_ditabbrowser.png') }}" class="w-16 h-16 object-contain mx-auto mb-4" alt="Zipzap Logo">
         </a>
         <h2 class="text-2xl font-black text-slate-900">Selamat Datang</h2>
         <p class="text-sm text-slate-500 font-medium">Silakan masuk ke akun Admin Anda</p>

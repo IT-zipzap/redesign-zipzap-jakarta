@@ -62,10 +62,10 @@ class KatalogController extends Controller
                 };
                 $specs = is_array($product->specs) ? $product->specs : [];
                 $mainImage = $product->image
-                    ? asset('storage/' . $product->image)
-                    : asset('storage/site-assets/' . rawurlencode('poloshirt seragam perusahaan lintec.webp'));
+                    ? asset('assets/images/' . $product->image)
+                    : asset('assets/images/site-assets/' . rawurlencode('poloshirt seragam perusahaan lintec.webp'));
                 $gallery = is_array($product->gallery) && count($product->gallery) > 0
-                    ? array_map(fn ($img) => asset('storage/' . $img), $product->gallery)
+                    ? array_map(fn ($img) => asset('assets/images/' . $img), $product->gallery)
                     : [$mainImage];
 
                 return [
@@ -89,7 +89,7 @@ class KatalogController extends Controller
             })->all();
         }
 
-        $img = fn (string $file) => asset('storage/site-assets/' . rawurlencode($file));
+        $img = fn (string $file) => asset('assets/images/site-assets/' . rawurlencode($file));
 
         return [
             [

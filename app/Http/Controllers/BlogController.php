@@ -49,10 +49,7 @@ class BlogController extends Controller
                 ->take(3)
                 ->get();
 
-            $heroSlides = BlogHeroSlide::where('is_active', true)
-                ->orderBy('sort_order')
-                ->orderBy('id')
-                ->get();
+            $heroSlides = collect();
 
             if ($heroSlides->isEmpty()) {
                 $heroSlides = Blog::where('published_at', '<=', now())
@@ -102,7 +99,8 @@ class BlogController extends Controller
             return view('pages.blog.index', compact('blogs', 'featuredPost', 'heroSlides', 'featuredArticles'));
         } catch (\Exception $e) {
             if (config('app.debug')) throw $e;
-            return "Internal Error (Listing): " . $e->getMessage();
+            report($e);
+            abort(500);
         }
     }
 

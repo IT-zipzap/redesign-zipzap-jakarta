@@ -51,20 +51,25 @@ class ProductController extends Controller
         $data['is_active'] = $request->boolean('is_active', true);
 
         if ($request->hasFile('image')) {
-            $data['image'] = $request->file('image')->store('products', 'public');
+            $file = $request->file('image');
+            $filename = $file->hashName();
+            $file->move(public_path('assets/images/products'), $filename);
+            $data['image'] = 'products/' . $filename;
         }
 
         if ($request->hasFile('gallery')) {
             $gallery = [];
             foreach ($request->file('gallery') as $file) {
-                $gallery[] = $file->store('products/gallery', 'public');
+                $filename = $file->hashName();
+                $file->move(public_path('assets/images/products/gallery'), $filename);
+                $gallery[] = 'products/gallery/' . $filename;
             }
             $data['gallery'] = $gallery;
         }
 
         Product::create($data);
 
-        return redirect()->route('admin.katalog.index')->with('success', 'Produk berhasil ditambahkan.');
+        return redirect()->route('admin.product.index')->with('success', 'Produk berhasil ditambahkan.');
     }
 
     public function edit(Product $product)
@@ -90,20 +95,25 @@ class ProductController extends Controller
 
         if ($request->hasFile('image')) {
             if ($product->image) Storage::disk('public')->delete($product->image);
-            $data['image'] = $request->file('image')->store('products', 'public');
+            $file = $request->file('image');
+            $filename = $file->hashName();
+            $file->move(public_path('assets/images/products'), $filename);
+            $data['image'] = 'products/' . $filename;
         }
 
         if ($request->hasFile('gallery')) {
             $gallery = is_array($product->gallery) ? $product->gallery : [];
             foreach ($request->file('gallery') as $file) {
-                $gallery[] = $file->store('products/gallery', 'public');
+                $filename = $file->hashName();
+                $file->move(public_path('assets/images/products/gallery'), $filename);
+                $gallery[] = 'products/gallery/' . $filename;
             }
             $data['gallery'] = $gallery;
         }
 
         $product->update($data);
 
-        return redirect()->route('admin.katalog.index')->with('success', 'Produk berhasil diperbarui.');
+        return redirect()->route('admin.product.index')->with('success', 'Produk berhasil diperbarui.');
     }
 
     public function destroy(Product $product)
@@ -116,7 +126,7 @@ class ProductController extends Controller
         }
         $product->delete();
 
-        return redirect()->route('admin.katalog.index')->with('success', 'Produk berhasil dihapus.');
+        return redirect()->route('admin.product.index')->with('success', 'Produk berhasil dihapus.');
     }
 
     public function upload(Request $request)
@@ -129,7 +139,7 @@ class ProductController extends Controller
 
         if ($request->hasFile($inputName)) {
             $file = $request->file($inputName);
-            $filename = time() . '_' . $file->getClientOriginalName();
+            $filename = $file->hashName();
             $path = $file->storeAs('products/content', $filename, 'public');
             $url = asset('storage/' . $path);
 

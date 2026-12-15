@@ -6,7 +6,7 @@
             'title' => 'Konsultasi',
             'desc' => 'Diskusikan kebutuhan produk, bahan, jumlah pesanan, desain, serta estimasi waktu dan harga bersama tim ZIPZAP.',
             'highlight' => false,
-            'image' => 'storage/gambar_per_menu/cara-pemesanan/konsultasi.webp',
+            'image' => 'assets/images/cara-pemesanan/konsultasi.webp',
         ],
         [
             'num' => '02',
@@ -14,7 +14,7 @@
             'title' => 'Pembayaran',
             'desc' => 'Lakukan pembayaran uang muka (DP) sesuai kesepakatan untuk memulai proses persiapan dan jadwal produksi.',
             'highlight' => false,
-            'image' => 'storage/gambar_per_menu/cara-pemesanan/pembayaran.webp',
+            'image' => 'assets/images/cara-pemesanan/pembayaran.webp',
         ],
         [
             'num' => '03',
@@ -22,7 +22,7 @@
             'title' => 'Pembuatan Approval',
             'desc' => 'Tim kami menyiapkan mockup atau sampel approval untuk memastikan desain, warna, dan detail sesuai sebelum produksi massal.',
             'highlight' => false,
-            'image' => 'storage/gambar_per_menu/cara-pemesanan/pembuatan approval.webp',
+            'image' => 'assets/images/cara-pemesanan/pembuatan approval.webp',
         ],
         [
             'num' => '04',
@@ -30,7 +30,7 @@
             'title' => 'Produksi dan QC',
             'desc' => 'Pesanan diproses di workshop dengan standar jahitan presisi dan pemeriksaan Quality Control berlapis.',
             'highlight' => false,
-            'image' => 'storage/gambar_per_menu/cara-pemesanan/produksi&qc.webp',
+            'image' => 'assets/images/cara-pemesanan/produksi&qc.webp',
         ],
         [
             'num' => '05',
@@ -38,7 +38,7 @@
             'title' => 'Pelunasan',
             'desc' => 'Setelah produksi selesai dan lolos QC, dilakukan konfirmasi hasil serta pelunasan pembayaran.',
             'highlight' => false,
-            'image' => 'storage/gambar_per_menu/cara-pemesanan/pelunasan.webp',
+            'image' => 'assets/images/cara-pemesanan/pelunasan.webp',
         ],
         [
             'num' => '06',
@@ -46,7 +46,7 @@
             'title' => 'Pengiriman',
             'desc' => 'Pesanan dikemas rapi dan dikirim ke alamat tujuan dengan aman serta tepat waktu ke seluruh Indonesia.',
             'highlight' => true,
-            'image' => 'storage/gambar_per_menu/cara-pemesanan/pengiriman.webp',
+            'image' => 'assets/images/cara-pemesanan/pengiriman.webp',
         ],
     ];
 @endphp

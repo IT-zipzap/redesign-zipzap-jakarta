@@ -86,7 +86,7 @@
             <div class="relative z-10 grid grid-cols-2 rounded-[22px] border-2 border-[#111827] bg-white overflow-hidden shadow-xl h-[270px] sm:h-[330px] lg:h-[350px]">
               <div class="relative h-full overflow-hidden border-r border-white/20">
                 <img
-                  src="{{ asset('storage/site-assets/about-hero-workshop.webp') }}"
+                  src="{{ asset('assets/images/site-assets/about-hero-workshop.webp') }}"
                   alt="Workshop Jahit & Produksi PT ZIPZAP GARMENT"
                   class="w-full h-full object-cover object-center"
                   fetchpriority="high"
@@ -95,7 +95,7 @@
               </div>
               <div class="relative h-full overflow-hidden">
                 <img
-                  src="{{ asset('storage/site-assets/about-hero-team.webp') }}"
+                  src="{{ asset('assets/images/site-assets/about-hero-team.webp') }}"
                   alt="Tim Profesional PT ZIPZAP GARMENT"
                   class="w-full h-full object-cover object-center"
                   fetchpriority="high"
@@ -156,7 +156,7 @@
                 @php
                   $logoUrl = Str::startsWith($client->logo, ['http://', 'https://'])
                       ? $client->logo
-                      : asset('storage/' . $client->logo);
+                      : asset('assets/images/' . $client->logo);
                 @endphp
                 <img
                   src="{{ $logoUrl }}"
@@ -171,7 +171,7 @@
                 @php
                   $logoUrl = Str::startsWith($client->logo, ['http://', 'https://'])
                       ? $client->logo
-                      : asset('storage/' . $client->logo);
+                      : asset('assets/images/' . $client->logo);
                 @endphp
                 <img
                   src="{{ $logoUrl }}"

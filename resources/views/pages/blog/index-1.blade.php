@@ -64,7 +64,7 @@
             {{-- FEATURED CARD --}}
             <a href="{{ route('blog.detail', $heroPost->slug) }}" class="group relative flex min-h-[340px] flex-col justify-between overflow-hidden rounded-3xl bg-slate-900 p-6 sm:p-8 lg:col-span-7 lg:min-h-[380px]">
                 @if($heroPost->image)
-                    <img src="{{ asset('storage/' . $heroPost->image) }}" alt="{{ $heroPost->title }}" class="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105">
+                    <img src="{{ asset('assets/images/' . $heroPost->image) }}" alt="{{ $heroPost->title }}" class="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105">
                 @endif
                 <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-900/55 to-slate-900/20"></div>
 
@@ -96,7 +96,7 @@
                 <a href="{{ route('blog.detail', $side->slug) }}" class="group flex items-center gap-4 rounded-2xl border border-slate-100 bg-white p-3 shadow-sm transition hover:border-red-200 hover:shadow-md">
                     <div class="h-24 w-28 shrink-0 overflow-hidden rounded-xl bg-slate-100 sm:w-32">
                         @if($side->image)
-                            <img src="{{ asset('storage/' . $side->image) }}" alt="{{ $side->title }}" class="h-full w-full object-cover transition duration-300 group-hover:scale-105">
+                            <img src="{{ asset('assets/images/' . $side->image) }}" alt="{{ $side->title }}" class="h-full w-full object-cover transition duration-300 group-hover:scale-105">
                         @else
                             <div class="flex h-full w-full items-center justify-center text-slate-300">
                                 <i class="fa-regular fa-image text-xl"></i>
@@ -165,7 +165,7 @@
                     <a href="{{ route('blog.detail', $post->slug) }}" class="group flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm transition hover:-translate-y-1 hover:border-red-200 hover:shadow-md">
                         <div class="relative aspect-[16/10] w-full overflow-hidden bg-slate-100">
                             @if($post->image)
-                                <img src="{{ asset('storage/' . $post->image) }}" alt="{{ $post->title }}" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" loading="lazy">
+                                <img src="{{ asset('assets/images/' . $post->image) }}" alt="{{ $post->title }}" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" loading="lazy">
                             @endif
                             @if($post->category)
                                 <span class="absolute left-3 top-3 rounded-full bg-white/95 px-2.5 py-1 text-[10px] font-bold text-slate-800 shadow-sm">

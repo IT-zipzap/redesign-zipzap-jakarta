@@ -32,11 +32,20 @@ class CareerApplicationController extends Controller
         return back()->with('success', 'Status lamaran berhasil diperbarui.');
     }
 
+    public function download(CareerApplication $careerApplication, string $field)
+    {
+        $allowed = ['test_strength', 'test_iq', 'test_disc', 'test_personality', 'test_colorblind', 'surat_pengalaman'];
+
+        abort_unless(in_array($field, $allowed, true) && $careerApplication->$field, 404);
+
+        return Storage::disk('local')->download($careerApplication->$field);
+    }
+
     public function destroy(CareerApplication $careerApplication)
     {
         foreach (['test_strength', 'test_iq', 'test_disc', 'test_personality', 'test_colorblind', 'surat_pengalaman'] as $field) {
             if ($careerApplication->$field) {
-                Storage::disk('public')->delete($careerApplication->$field);
+                Storage::disk('local')->delete($careerApplication->$field);
             }
         }
 

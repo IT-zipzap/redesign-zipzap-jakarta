@@ -85,17 +85,17 @@
     <meta property="og:url" content="{{ url()->current() }}">
     <meta property="og:title" content="@yield('title', 'Zipzap - Vendor Konveksi & Sablon Kaos Polo Custom Terbaik')">
     <meta property="og:description" content="@yield('meta_description', 'Zipzap Corporation adalah vendor konveksi premium untuk kaos, polo, kemeja, dan seragam kantor.')">
-    <meta property="og:image" content="@yield('og_image', asset('storage/site-assets/sectioncore.png'))">
+    <meta property="og:image" content="@yield('og_image', asset('assets/images/site-assets/sectioncore.png'))">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="{{ url()->current() }}">
     <meta property="twitter:title" content="@yield('title', 'Zipzap - Vendor Konveksi & Sablon Kaos Polo Custom Terbaik')">
     <meta property="twitter:description" content="@yield('meta_description', 'Zipzap Corporation adalah vendor konveksi premium untuk kaos, polo, kemeja, dan seragam kantor.')">
-    <meta property="twitter:image" content="@yield('og_image', asset('storage/site-assets/sectioncore.png'))">
+    <meta property="twitter:image" content="@yield('og_image', asset('assets/images/site-assets/sectioncore.png'))">
 
     <!-- Favicon -->
-    <link rel="icon" href="{{ asset('storage/logos/logo_ditabbrowser.webp') }}" type="image/webp">
+    <link rel="icon" href="{{ asset('assets/images/logos/logo_ditabbrowser.webp') }}" type="image/webp">
 
     <!-- Speed Optimizations -->
     <link rel="preconnect" href="{{ url('/') }}">

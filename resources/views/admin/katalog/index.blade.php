@@ -57,7 +57,7 @@
                             <div class="flex items-center gap-4">
                                 <div class="w-14 h-14 rounded-xl bg-slate-100 overflow-hidden shrink-0 border border-slate-200">
                                     @if($product->image)
-                                    <img src="{{ asset('storage/' . $product->image) }}" class="w-full h-full object-cover">
+                                    <img src="{{ asset('assets/images/' . $product->image) }}" class="w-full h-full object-cover">
                                     @else
                                     <div class="w-full h-full flex items-center justify-center text-slate-300">
                                         <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 13H5v-2h14v2z"/></svg>

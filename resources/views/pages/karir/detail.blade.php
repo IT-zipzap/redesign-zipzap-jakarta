@@ -119,14 +119,14 @@
         {{-- Row 1: Photo (Left) + Benefits & Perks (Right) --}}
         @php
             $heroFallbacks = [
-                asset('storage/site-assets/hero-karir2.webp'),
-                asset('storage/site-assets/career_culture.webp'),
-                asset('storage/site-assets/growth-career.webp'),
-                asset('storage/site-assets/growth-self.webp'),
-                asset('storage/site-assets/career_hero.webp'),
+                asset('assets/images/site-assets/hero-karir2.webp'),
+                asset('assets/images/site-assets/career_culture.webp'),
+                asset('assets/images/site-assets/growth-career.webp'),
+                asset('assets/images/site-assets/growth-self.webp'),
+                asset('assets/images/site-assets/career_hero.webp'),
             ];
             $heroImg = $career->image
-                ? asset('storage/' . $career->image)
+                ? asset('assets/images/' . $career->image)
                 : $heroFallbacks[$career->id % count($heroFallbacks)];
         @endphp
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
@@ -255,11 +255,11 @@
         @if($otherCareers->count() > 0)
         @php
             $careerFallbacks = [
-                'storage/site-assets/hero-karir2.webp',
-                'storage/site-assets/career_culture.webp',
-                'storage/site-assets/growth-career.webp',
-                'storage/site-assets/growth-self.webp',
-                'storage/site-assets/career_hero.webp',
+                'assets/images/site-assets/hero-karir2.webp',
+                'assets/images/site-assets/career_culture.webp',
+                'assets/images/site-assets/growth-career.webp',
+                'assets/images/site-assets/growth-self.webp',
+                'assets/images/site-assets/career_hero.webp',
             ];
         @endphp
         <div class="mt-16">
@@ -278,7 +278,7 @@
                 @foreach($otherCareers->take(3) as $oCareer)
                 @php
                     $cardImg = $oCareer->image
-                        ? asset('storage/' . $oCareer->image)
+                        ? asset('assets/images/' . $oCareer->image)
                         : asset($careerFallbacks[$loop->index % count($careerFallbacks)]);
                 @endphp
                 <div class="bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-lg transition-all duration-300 group flex flex-col">

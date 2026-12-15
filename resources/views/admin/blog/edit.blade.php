@@ -251,7 +251,7 @@
                                         class="text-sm font-bold text-slate-400 group-hover:text-zipzap-red transition-colors">
                                         Klik untuk ubah gambar</p>
                                 </div>
-                                <img id="image-preview" src="{{ $blog->image ? asset('storage/' . $blog->image) : '#' }}"
+                                <img id="image-preview" src="{{ $blog->image ? asset('assets/images/' . $blog->image) : '#' }}"
                                     class="{{ $blog->image ? '' : 'hidden' }} w-full h-full object-cover">
 
                                 <!-- Hover Overlay -->

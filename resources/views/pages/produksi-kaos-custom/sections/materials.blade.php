@@ -29,21 +29,21 @@
                     $kaosMaterials = [
                         [
                             'title' => 'PE SOFT',
-                            'image' => 'storage/site-assets/kain-pe-soft.webp',
+                            'image' => 'assets/images/site-assets/kain-pe-soft.webp',
                             'alt' => 'Tekstur Bahan PE Soft',
                             'features' => ['Cepat kering', 'Tidak mudah kusut', 'Warna lebih awet'],
                             'badge' => 'Cepat Kering',
                         ],
                         [
                             'title' => 'COTTON COMBED',
-                            'image' => 'storage/site-assets/kain-cotton-combed.webp',
+                            'image' => 'assets/images/site-assets/kain-cotton-combed.webp',
                             'alt' => 'Tekstur Bahan Cotton Combed',
                             'features' => ['Bahan 100% katun', 'Bahan nyaman dipakai', 'Menyerap keringat'],
                             'badge' => '100% Katun',
                         ],
                         [
                             'title' => 'COTTON BAMBOO',
-                            'image' => 'storage/site-assets/kain-cotton-bamboo.webp',
+                            'image' => 'assets/images/site-assets/kain-cotton-bamboo.webp',
                             'alt' => 'Tekstur Bahan Cotton Bamboo',
                             'features' => ['Super lembut', 'Antibakteri alami', 'Bahan adem'],
                             'badge' => 'Super Lembut',

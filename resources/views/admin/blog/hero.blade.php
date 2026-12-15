@@ -56,7 +56,7 @@
         @forelse($slides as $slide)
         <div class="bg-white rounded-[2rem] border border-slate-200 shadow-sm overflow-hidden">
             <div class="aspect-[4/3] bg-slate-100">
-                <img src="{{ asset('storage/' . $slide->image) }}" alt="{{ $slide->alt }}"
+                <img src="{{ asset('assets/images/' . $slide->image) }}" alt="{{ $slide->alt }}"
                     class="w-full h-full object-cover">
             </div>
             <div class="p-5 space-y-4">

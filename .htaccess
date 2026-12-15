@@ -5,6 +5,18 @@
 
     RewriteEngine On
 
+    # --- Security: block direct web access to secrets, VCS, logs, and source ---
+    # Dotfiles (.env, .git, .htaccess, ...) except ACME challenge
+    RewriteRule ^\.(?!well-known) - [F]
+    # Application/source directories (never served directly)
+    RewriteRule ^(app|bootstrap|config|database|routes|tests|resources|vendor)/ - [F,NC]
+    # Private storage areas (logs, sessions, cache, private files)
+    RewriteRule ^storage/(app|logs|framework|career-applications)(/|$) - [F,NC]
+    # Sensitive root files
+    RewriteRule ^(composer\.(json|lock)|package(-lock)?\.json|phpunit\.xml|artisan|error_log|DO_NOT_UPLOAD_HERE|skills-lock\.json)$ - [F,NC]
+    # Secrets and docs that must never be downloaded
+    RewriteRule \.(md|py|sql|log|key|pem|env)$ - [F,NC]
+
     # Handle Authorization Header
     RewriteCond %{HTTP:Authorization} .
     RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]

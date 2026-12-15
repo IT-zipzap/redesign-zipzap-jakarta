@@ -70,7 +70,7 @@
                                         'surat_pengalaman' => 'Surat Kerja',
                                     ] as $field => $label)
                                         @if($app->$field)
-                                            <a href="{{ asset('storage/' . $app->$field) }}" target="_blank"
+                                            <a href="{{ route('admin.career-applications.file', [$app, $field]) }}" target="_blank"
                                                class="inline-flex items-center gap-1 rounded-md border border-red-200 bg-red-50 px-2 py-0.5 text-[10px] font-bold text-brand-red hover:bg-red-100">
                                                 {{ $label }} <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
                                             </a>

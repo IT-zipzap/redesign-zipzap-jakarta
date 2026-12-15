@@ -29,7 +29,7 @@
                     $poloMaterials = [
                         [
                             'title' => 'Lacoste CVC',
-                            'image' => 'storage/site-assets/kain-pe-soft.webp',
+                            'image' => 'assets/images/site-assets/kain-pe-soft.webp',
                             'alt' => 'Lacoste CVC',
                             'img_class' => 'filter contrast-105',
                             'desc' => 'Tekstur heksagonal lembut &amp; sejuk.',
@@ -37,7 +37,7 @@
                         ],
                         [
                             'title' => 'Lacoste Cotton',
-                            'image' => 'storage/site-assets/kain-cotton-combed.webp',
+                            'image' => 'assets/images/site-assets/kain-cotton-combed.webp',
                             'alt' => 'Lacoste Cotton',
                             'img_class' => 'filter contrast-115',
                             'desc' => '100% serat katun serap keringat.',
@@ -45,7 +45,7 @@
                         ],
                         [
                             'title' => 'Lacoste Pique',
-                            'image' => 'storage/site-assets/bahan lacoste pique.webp',
+                            'image' => 'assets/images/site-assets/bahan lacoste pique.webp',
                             'alt' => 'Lacoste Pique',
                             'img_class' => '',
                             'desc' => 'Pori kokoh khas polo korporat.',
@@ -53,7 +53,7 @@
                         ],
                         [
                             'title' => 'Polyester',
-                            'image' => 'storage/site-assets/kain-cotton-bamboo.webp',
+                            'image' => 'assets/images/site-assets/kain-cotton-bamboo.webp',
                             'alt' => 'Polyester Dryfit',
                             'img_class' => 'filter brightness-105',
                             'desc' => 'Cepat kering &amp; tahan cuci awet.',

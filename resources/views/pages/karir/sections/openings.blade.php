@@ -28,8 +28,8 @@
                 @forelse ($careers as $career)
                     @php
                         $image = $career->image
-                            ? asset('storage/' . $career->image)
-                            : asset('storage/site-assets/' . $fallbackImages[$loop->index % count($fallbackImages)]);
+                            ? asset('assets/images/' . $career->image)
+                            : asset('assets/images/site-assets/' . $fallbackImages[$loop->index % count($fallbackImages)]);
                         $location = explode(',', $career->location ?? '')[0];
                     @endphp
                     <a href="{{ route('career.show', $career->slug) }}"

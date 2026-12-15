@@ -57,7 +57,10 @@ class CareerController extends Controller
 
         $imagePath = null;
         if ($request->hasFile('image')) {
-            $imagePath = $request->file('image')->store('careers', 'public');
+            $file = $request->file('image');
+            $filename = $file->hashName();
+            $file->move(public_path('assets/images/careers'), $filename);
+            $imagePath = 'careers/' . $filename;
         }
 
         $skills = $request->skills ? array_map('trim', explode(',', $request->skills)) : [];
@@ -79,7 +82,7 @@ class CareerController extends Controller
             'apply_link' => $request->apply_link,
         ]);
 
-        return redirect()->route('admin.karir.index')
+        return redirect()->route('admin.career.index')
             ->with('success', 'Lowongan kerja berhasil ditambahkan!');
     }
 
@@ -125,7 +128,10 @@ class CareerController extends Controller
             if ($career->image) {
                 Storage::disk('public')->delete($career->image);
             }
-            $career->image = $request->file('image')->store('careers', 'public');
+            $file = $request->file('image');
+            $filename = $file->hashName();
+            $file->move(public_path('assets/images/careers'), $filename);
+            $career->image = 'careers/' . $filename;
         }
 
         $skills = $request->skills ? array_map('trim', explode(',', $request->skills)) : [];
@@ -146,7 +152,7 @@ class CareerController extends Controller
             'apply_link' => $request->apply_link,
         ]);
 
-        return redirect()->route('admin.karir.index')
+        return redirect()->route('admin.career.index')
             ->with('success', 'Lowongan kerja berhasil diperbarui!');
     }
 
@@ -160,7 +166,7 @@ class CareerController extends Controller
         }
         $career->delete();
 
-        return redirect()->route('admin.karir.index')
+        return redirect()->route('admin.career.index')
             ->with('success', 'Lowongan kerja berhasil dihapus!');
     }
 
@@ -174,7 +180,7 @@ class CareerController extends Controller
 
         if ($request->hasFile($inputName)) {
             $file = $request->file($inputName);
-            $filename = time() . '_' . $file->getClientOriginalName();
+            $filename = $file->hashName();
             $path = $file->storeAs('careers/attachments', $filename, 'public');
             $url = asset('storage/' . $path);
 

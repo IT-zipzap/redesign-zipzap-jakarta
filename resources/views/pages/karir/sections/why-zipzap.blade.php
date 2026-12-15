@@ -27,15 +27,15 @@
             </div>
 
             <div class="grid h-[320px] sm:h-[440px] grid-cols-3 grid-rows-3 gap-2 sm:gap-3">
-                <img src="{{ asset('storage/site-assets/career_culture.webp') }}" alt="Budaya Zipzap"
+                <img src="{{ asset('assets/images/site-assets/career_culture.webp') }}" alt="Budaya Zipzap"
                     class="col-span-2 row-span-1 h-full w-full rounded-2xl object-cover shadow-md">
-                <img src="{{ asset('storage/site-assets/growth-impact.webp') }}" alt="Budaya Zipzap"
+                <img src="{{ asset('assets/images/site-assets/growth-impact.webp') }}" alt="Budaya Zipzap"
                     class="col-span-1 row-span-2 h-full w-full rounded-2xl object-cover shadow-md">
-                <img src="{{ asset('storage/site-assets/growth-career.webp') }}" alt="Budaya Zipzap"
+                <img src="{{ asset('assets/images/site-assets/growth-career.webp') }}" alt="Budaya Zipzap"
                     class="col-span-1 row-span-2 h-full w-full rounded-2xl object-cover shadow-md">
-                <img src="{{ asset('storage/site-assets/about-hero-team.webp') }}" alt="Tim Zipzap"
+                <img src="{{ asset('assets/images/site-assets/about-hero-team.webp') }}" alt="Tim Zipzap"
                     class="col-span-1 row-span-1 h-full w-full rounded-2xl object-cover shadow-md">
-                <img src="{{ asset('storage/site-assets/growth-family.webp') }}" alt="Budaya Zipzap"
+                <img src="{{ asset('assets/images/site-assets/growth-family.webp') }}" alt="Budaya Zipzap"
                     class="col-span-2 row-span-1 h-full w-full rounded-2xl object-cover shadow-md">
             </div>
         </div>

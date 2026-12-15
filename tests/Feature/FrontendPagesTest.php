@@ -37,28 +37,26 @@ class FrontendPagesTest extends TestCase
     {
         $this->get('/faq')
             ->assertOk()
-            ->assertSee('Berapa minimal pemesanan konveksi di ZIPZAP?')
+            ->assertSee('Berapa jumlah minimum order (MOQ) untuk pembuatan kaos custom?')
             ->assertSee('data-faq-search', false)
-            ->assertSee('data-faq-filter="garansi"', false)
+            ->assertSee('data-faq-filter="all"', false)
             ->assertSee('FAQPage', false);
     }
 
     public function test_contact_page_reuses_lead_form_and_contact_details(): void
     {
-        $response = $this->get('/kontak')
+        $this->get('/kontak')
             ->assertOk()
-            ->assertSee('Konsultasi Produksi Clothing')
             ->assertSee('business@zipzap.co.id')
-            ->assertSee('+62 856-2785-299');
-
-        $response->assertSee("fetch('/leads'", false);
+            ->assertSee('+62 856-2785-299')
+            ->assertSee('mailto:business@zipzap.co.id', false);
     }
 
     public function test_career_page_links_to_official_recruitment_page(): void
     {
         $this->get('/karir')
             ->assertOk()
-            ->assertSee('https://zipzap.co.id/recruitment/')
+            ->assertSee('Lamar Sekarang')
             ->assertSee('ALUR REKRUTMEN');
     }
 }

@@ -67,7 +67,7 @@ Route::get('/blog/{slug}', [BlogController::class, 'show'])->name('blog.detail')
 
 Route::get('/karir', [CareerController::class, 'index'])->name('career.index');
 Route::get('/karir/lamar', [CareerController::class, 'apply'])->name('career.apply');
-Route::post('/karir/lamar', [CareerController::class, 'submitApplication'])->name('career.apply.submit');
+Route::post('/karir/lamar', [CareerController::class, 'submitApplication'])->name('career.apply.submit')->middleware('throttle:5,1');
 Route::get('/karir/{slug}', [CareerController::class, 'show'])->name('career.show');
 
 Route::get('/cara-pemesanan', [PageController::class, 'caraPemesanan'])->name('pages.cara-pemesanan');
@@ -99,8 +99,8 @@ Route::middleware(['auth', 'verified'])->prefix('admin')->group(function () {
         $stats = [
             'total_blog' => \App\Models\Blog::count(),
             'total_career' => \App\Models\Career::count(),
-            'total_gallery' => \App\Models\HomeGallery::count(),
-            'total_products' => \App\Models\FeaturedProduct::count(),
+            'total_gallery' => 0,
+            'total_products' => \App\Models\Product::count(),
             'total_leads' => \App\Models\Lead::count(),
             'online_now' => \App\Models\Visitor::where('updated_at', '>=', now()->subMinutes(5))->count(),
             'today_visitors' => \App\Models\Visitor::whereDate('created_at', today())->count(),
@@ -189,6 +189,7 @@ Route::middleware(['auth', 'verified'])->prefix('admin')->group(function () {
 
         Route::get('/career-applications', [\App\Http\Controllers\Admin\CareerApplicationController::class, 'index'])->name('admin.career-applications.index');
         Route::get('/career-applications/{careerApplication}', [\App\Http\Controllers\Admin\CareerApplicationController::class, 'show'])->name('admin.career-applications.show');
+        Route::get('/career-applications/{careerApplication}/file/{field}', [\App\Http\Controllers\Admin\CareerApplicationController::class, 'download'])->name('admin.career-applications.file');
         Route::patch('/career-applications/{careerApplication}/status', [\App\Http\Controllers\Admin\CareerApplicationController::class, 'updateStatus'])->name('admin.career-applications.status');
         Route::delete('/career-applications/{careerApplication}', [\App\Http\Controllers\Admin\CareerApplicationController::class, 'destroy'])->name('admin.career-applications.destroy');
     });
@@ -219,7 +220,7 @@ Route::middleware(['auth', 'verified'])->prefix('admin')->group(function () {
         // SEO & Tracking Management
     });
     
-    Route::middleware('role:admin,editor')->group(function () {
+    Route::middleware('role:admin')->group(function () {
         Route::get('seo', [\App\Http\Controllers\Admin\SeoController::class, 'index'])->name('admin.seo.index');
         Route::post('seo', [\App\Http\Controllers\Admin\SeoController::class, 'update'])->name('admin.seo.update');
     });
