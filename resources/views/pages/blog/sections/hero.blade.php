@@ -3,7 +3,7 @@
     if ($featuredArticles->isNotEmpty()) {
         $slides = $featuredArticles->map(function ($post) {
             return (object) [
-                'image' => $post->image ? asset('assets/images/' . $post->image) : asset('assets/images/site-assets/kaos1.webp'),
+                'image' => $post->image ? asset('assets/images/' . $post->image) : asset('assets/images/blogs/konveksi-kaos-custom-zipzap-garment.webp'),
                 'alt' => $post->image_alt ?: $post->title,
                 'category' => $post->category ?: 'Blog & Edukasi Zipzap',
                 'title' => $post->title,
@@ -161,7 +161,7 @@
                         <a href="{{ route('blog.detail', $post->slug) }}"
                             class="group flex min-w-[85%] snap-start gap-3 rounded-2xl border border-gray-200 bg-white p-2.5 transition hover:border-brand-red hover:shadow-md sm:min-w-0 sm:p-3">
                             <div class="h-20 w-20 shrink-0 overflow-hidden rounded-xl bg-slate-100 xl:h-24 xl:w-24">
-                                <img src="{{ $post->image ? asset('assets/images/' . $post->image) : asset('assets/images/site-assets/kaos1.webp') }}"
+                                <img src="{{ $post->image ? asset('assets/images/' . $post->image) : asset('assets/images/blogs/konveksi-kaos-custom-zipzap-garment.webp') }}"
                                     alt="{{ $post->image_alt ?: $post->title }}"
                                     class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                                     loading="lazy">

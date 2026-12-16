@@ -6,7 +6,7 @@
             'title' => 'Konsultasi',
             'desc' => 'Diskusikan kebutuhan produk, bahan, jumlah pesanan, desain, serta estimasi waktu dan harga bersama tim ZIPZAP.',
             'highlight' => false,
-            'image' => 'assets/images/cara-pemesanan/konsultasi.webp',
+            'image' => 'assets/images/cara-pemesanan/konsultasi-pemesanan-konveksi-zipzap.webp',
         ],
         [
             'num' => '02',
@@ -14,7 +14,7 @@
             'title' => 'Pembayaran',
             'desc' => 'Lakukan pembayaran uang muka (DP) sesuai kesepakatan untuk memulai proses persiapan dan jadwal produksi.',
             'highlight' => false,
-            'image' => 'assets/images/cara-pemesanan/pembayaran.webp',
+            'image' => 'assets/images/cara-pemesanan/pembayaran-dp-konveksi-zipzap.webp',
         ],
         [
             'num' => '03',
@@ -22,7 +22,7 @@
             'title' => 'Pembuatan Approval',
             'desc' => 'Tim kami menyiapkan mockup atau sampel approval untuk memastikan desain, warna, dan detail sesuai sebelum produksi massal.',
             'highlight' => false,
-            'image' => 'assets/images/cara-pemesanan/pembuatan approval.webp',
+            'image' => 'assets/images/cara-pemesanan/pembuatan-approval-desain-zipzap.webp',
         ],
         [
             'num' => '04',
@@ -30,7 +30,7 @@
             'title' => 'Produksi dan QC',
             'desc' => 'Pesanan diproses di workshop dengan standar jahitan presisi dan pemeriksaan Quality Control berlapis.',
             'highlight' => false,
-            'image' => 'assets/images/cara-pemesanan/produksi&qc.webp',
+            'image' => 'assets/images/cara-pemesanan/proses-produksi-dan-qc-zipzap.webp',
         ],
         [
             'num' => '05',
@@ -38,7 +38,7 @@
             'title' => 'Pelunasan',
             'desc' => 'Setelah produksi selesai dan lolos QC, dilakukan konfirmasi hasil serta pelunasan pembayaran.',
             'highlight' => false,
-            'image' => 'assets/images/cara-pemesanan/pelunasan.webp',
+            'image' => 'assets/images/cara-pemesanan/pelunasan-pesanan-konveksi-zipzap.webp',
         ],
         [
             'num' => '06',
@@ -46,7 +46,7 @@
             'title' => 'Pengiriman',
             'desc' => 'Pesanan dikemas rapi dan dikirim ke alamat tujuan dengan aman serta tepat waktu ke seluruh Indonesia.',
             'highlight' => true,
-            'image' => 'assets/images/cara-pemesanan/pengiriman.webp',
+            'image' => 'assets/images/cara-pemesanan/pengiriman-seragam-konveksi-zipzap.webp',
         ],
     ];
 @endphp

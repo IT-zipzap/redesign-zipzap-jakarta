@@ -119,11 +119,11 @@
         {{-- Row 1: Photo (Left) + Benefits & Perks (Right) --}}
         @php
             $heroFallbacks = [
-                asset('assets/images/site-assets/hero-karir2.webp'),
-                asset('assets/images/site-assets/career_culture.webp'),
-                asset('assets/images/site-assets/growth-career.webp'),
-                asset('assets/images/site-assets/growth-self.webp'),
-                asset('assets/images/site-assets/career_hero.webp'),
+                asset('assets/images/karir/hero-karir2.webp'),
+                asset('assets/images/karir/career-culture.webp'),
+                asset('assets/images/karir/growth-career.webp'),
+                asset('assets/images/karir/growth-self.webp'),
+                asset('assets/images/karir/career-hero.webp'),
             ];
             $heroImg = $career->image
                 ? asset('assets/images/' . $career->image)
@@ -255,11 +255,11 @@
         @if($otherCareers->count() > 0)
         @php
             $careerFallbacks = [
-                'assets/images/site-assets/hero-karir2.webp',
-                'assets/images/site-assets/career_culture.webp',
-                'assets/images/site-assets/growth-career.webp',
-                'assets/images/site-assets/growth-self.webp',
-                'assets/images/site-assets/career_hero.webp',
+                'assets/images/karir/hero-karir2.webp',
+                'assets/images/karir/career-culture.webp',
+                'assets/images/karir/growth-career.webp',
+                'assets/images/karir/growth-self.webp',
+                'assets/images/karir/career-hero.webp',
             ];
         @endphp
         <div class="mt-16">

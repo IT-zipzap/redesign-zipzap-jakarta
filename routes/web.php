@@ -216,6 +216,7 @@ Route::get('/sitemap-pages.xml', [\App\Http\Controllers\SitemapController::class
 Route::get('/sitemap-products.xml', [\App\Http\Controllers\SitemapController::class, 'products'])->name('sitemap.products');
 Route::get('/sitemap-blog.xml', [\App\Http\Controllers\SitemapController::class, 'blog'])->name('sitemap.blog');
 Route::get('/sitemap-careers.xml', [\App\Http\Controllers\SitemapController::class, 'careers'])->name('sitemap.careers');
+Route::get('/sitemap-images.xml', [\App\Http\Controllers\SitemapController::class, 'images'])->name('sitemap.images');
 Route::get('/llms.txt', [\App\Http\Controllers\LlmsController::class, 'index'])->name('llms');
 Route::get('/llms-full.txt', [\App\Http\Controllers\LlmsController::class, 'full'])->name('llms.full');
 

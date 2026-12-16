@@ -28,7 +28,7 @@
     <!-- ========================================================
          SECTION: PERTANYAAN YANG SERING DIAJUKAN (FAQ ACCORDION)
          ======================================================== -->
-    <section id="{{ $faqId }}" class="py-10 lg:py-20 bg-gradient-to-b from-[#FFF5F5]/65 via-white to-white relative overflow-hidden border-t border-gray-100"
+    <section id="{{ $faqId }}" class="py-10 lg:py-20 bg-gradient-to-b from-[#FFF5F5]/65 via-white to-white relative overflow-x-clip border-t border-gray-100"
              data-faq-accordion>
         <!-- Dekorasi Background Halus -->
         <div class="pointer-events-none absolute -top-24 right-0 w-[420px] h-[240px] bg-red-500/5 blur-3xl rounded-full"></div>
@@ -88,7 +88,7 @@
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-8 items-start">
                 
                 <!-- Kolom Kiri: Kartu Dukungan Konsultasi (Latar Merah Logo & Maroon Blend) -->
-                <div class="order-2 lg:order-1 lg:col-span-4 bg-gradient-to-br from-[#9E0D13] via-[#610509] to-[#2E0204] text-white rounded-3xl p-5 sm:p-7 shadow-2xl border border-white/15 relative overflow-hidden">
+                <div class="order-2 lg:order-1 lg:col-span-4 lg:sticky lg:top-24 bg-gradient-to-br from-[#9E0D13] via-[#610509] to-[#2E0204] text-white rounded-3xl p-5 sm:p-7 shadow-2xl border border-white/15 relative overflow-hidden">
                     <div class="pointer-events-none absolute inset-0 opacity-15" style="background-image: radial-gradient(rgba(255,255,255,0.4) 1px, transparent 1px); background-size: 18px 18px;"></div>
                     <div class="pointer-events-none absolute -bottom-16 -right-16 w-48 h-48 rounded-full bg-[#5C0609]/60 blur-2xl"></div>
                     <div class="pointer-events-none absolute -top-16 -left-16 w-48 h-48 rounded-full bg-brand-red/35 blur-2xl"></div>

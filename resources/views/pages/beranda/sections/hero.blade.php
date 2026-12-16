@@ -36,7 +36,7 @@
             <!-- Foto Cutout Model Kiri (Terpotong Rapi di Bawah Lingkaran) -->
             <div class="relative z-10 flex h-[395px] w-full items-end justify-center overflow-hidden rounded-b-full">
               <img
-                src="{{ asset('assets/images/site-assets/hero-model-left.webp') }}"
+                src="{{ asset('assets/images/beranda/hero-model-left.webp') }}"
                 alt="Model Kaos Merah PT ZIPZAP GARMENT"
                 class="h-[385px] w-auto object-contain object-bottom drop-shadow-[0_14px_24px_rgba(0,0,0,0.18)]"
                 fetchpriority="high"
@@ -135,7 +135,7 @@
             <div class="relative h-44 sm:h-52 rounded-2xl bg-gradient-to-br from-red-50 to-white border border-gray-200/80 overflow-hidden flex items-end justify-center pt-3 shadow-sm">
               <div class="absolute bottom-2 h-24 w-24 sm:h-28 sm:w-28 rounded-full bg-gradient-to-br from-[#f87171] via-[#ef4444]/85 to-[#b91c1c]"></div>
               <img
-                src="{{ asset('assets/images/site-assets/hero-model-left.webp') }}"
+                src="{{ asset('assets/images/beranda/hero-model-left.webp') }}"
                 alt="Model Kaos Merah PT ZIPZAP GARMENT"
                 class="relative z-10 h-40 sm:h-48 w-auto object-contain object-bottom"
                 loading="lazy"
@@ -147,7 +147,7 @@
 
             <div class="relative h-44 sm:h-52 rounded-2xl bg-gradient-to-br from-neutral-900 via-[#1c0709] to-[#b91c1c] overflow-hidden flex items-end justify-center pt-3 shadow-sm">
               <img
-                src="{{ asset('assets/images/site-assets/hero-model-right.webp') }}"
+                src="{{ asset('assets/images/beranda/hero-model-right.webp') }}"
                 alt="Konsultan Polo Shirt Hitam PT ZIPZAP GARMENT"
                 class="relative z-10 h-40 sm:h-48 w-auto object-contain object-bottom"
                 loading="lazy"
@@ -228,7 +228,7 @@
 
             <!-- Foto Cutout Model Kanan -->
             <img
-              src="{{ asset('assets/images/site-assets/hero-model-right.webp') }}"
+              src="{{ asset('assets/images/beranda/hero-model-right.webp') }}"
               alt="Konsultan Polo Shirt Hitam PT ZIPZAP GARMENT"
               class="relative z-10 h-[395px] w-auto object-contain object-bottom drop-shadow-[0_16px_26px_rgba(0,0,0,0.22)]"
               fetchpriority="high"

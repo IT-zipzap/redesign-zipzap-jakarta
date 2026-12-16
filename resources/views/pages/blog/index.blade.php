@@ -109,7 +109,7 @@
                 @forelse($blogs as $post)
                     <article class="group bg-white rounded-2xl border border-gray-200 hover:border-red-200 hover:shadow-lg transition-all duration-300 overflow-hidden flex flex-col">
                         <a href="{{ route('blog.detail', $post->slug) }}" class="aspect-[16/10] bg-slate-100 relative overflow-hidden block">
-                            <img src="{{ $post->image ? asset('assets/images/' . $post->image) : asset('assets/images/site-assets/kaos1.webp') }}"
+                            <img src="{{ $post->image ? asset('assets/images/' . $post->image) : asset('assets/images/blogs/konveksi-kaos-custom-zipzap-garment.webp') }}"
                                 alt="{{ $post->image_alt ?? $post->title }}"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                 loading="lazy">

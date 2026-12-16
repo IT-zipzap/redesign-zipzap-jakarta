@@ -35,7 +35,7 @@
           <!-- 0. Perusahaan & Corporate -->
           <img 
             id="tm-img-0"
-            src="/assets/images/site-assets/target-market-team.webp" 
+            src="/assets/images/tentang-kami/target-market-team.webp" 
             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=800&q=80';"
             alt="Perusahaan & Corporate ZIPZAP GARMENT" 
             class="tm-dynamic-img absolute inset-0 w-full h-full object-cover object-center transition-all duration-700 ease-in-out opacity-100 scale-100"
@@ -43,7 +43,7 @@
           <!-- 1. Instansi Pemerintah & Swasta -->
           <img 
             id="tm-img-1"
-            src="/assets/images/site-assets/poloshirt seragam kantor ormat.webp" 
+            src="/assets/images/tentang-kami/poloshirt-seragam-kantor-ormat.webp" 
             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=800&q=80';"
             alt="Instansi Pemerintah & Swasta ZIPZAP GARMENT" 
             class="tm-dynamic-img absolute inset-0 w-full h-full object-cover object-center transition-all duration-700 ease-in-out opacity-0 scale-105 pointer-events-none"
@@ -51,7 +51,7 @@
           <!-- 2. Event Organizer -->
           <img 
             id="tm-img-2"
-            src="/assets/images/site-assets/kaos event jict.webp" 
+            src="/assets/images/tentang-kami/kaos-event-jict.webp" 
             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80';"
             alt="Event Organizer ZIPZAP GARMENT" 
             class="tm-dynamic-img absolute inset-0 w-full h-full object-cover object-center transition-all duration-700 ease-in-out opacity-0 scale-105 pointer-events-none"
@@ -59,7 +59,7 @@
           <!-- 3. Yayasan & Komunitas -->
           <img 
             id="tm-img-3"
-            src="/assets/images/site-assets/kaos gathering labiru tour.webp" 
+            src="/assets/images/tentang-kami/kaos-gathering-labiru-tour.webp" 
             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=800&q=80';"
             alt="Yayasan & Komunitas ZIPZAP GARMENT" 
             class="tm-dynamic-img absolute inset-0 w-full h-full object-cover object-center transition-all duration-700 ease-in-out opacity-0 scale-105 pointer-events-none"
@@ -67,7 +67,7 @@
           <!-- 4. Agency & Vendor Pihak Ketiga -->
           <img 
             id="tm-img-4"
-            src="/assets/images/site-assets/zipzap produksi kaos custom.webp" 
+            src="/assets/images/tentang-kami/zipzap-produksi-kaos-custom.webp" 
             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=800&q=80';"
             alt="Agency & Vendor ZIPZAP GARMENT" 
             class="tm-dynamic-img absolute inset-0 w-full h-full object-cover object-center transition-all duration-700 ease-in-out opacity-0 scale-105 pointer-events-none"

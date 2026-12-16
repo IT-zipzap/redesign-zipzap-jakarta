@@ -10,7 +10,7 @@
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
             Kembali
         </a>
-        <img src="{{ asset('assets/images/logos/logo_ditabbrowser.webp') }}" alt="Zipzap" class="h-8">
+        <img src="{{ asset('assets/images/logos/logo-tab-browser.webp') }}" alt="Zipzap" class="h-8">
     </div>
 </div>
 

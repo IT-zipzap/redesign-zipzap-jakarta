@@ -92,7 +92,7 @@
                                 <div class="hero-marquee-strip" @if ($pass === 1) aria-hidden="true" @endif>
                                     @foreach ($row['images'] as $src)
                                         <div class="relative h-44 w-44 sm:h-48 sm:w-48 shrink-0 overflow-hidden rounded-2xl border border-gray-200/80 bg-gray-100 shadow-sm">
-                                            <img src="{{ $src }}" alt="{{ $pass === 0 ? $imageAlt : '' }}" loading="lazy" draggable="false" class="h-full w-full object-cover">
+                                            <img src="{{ $src }}" alt="{{ $pass === 0 ? $imageAlt : '' }}" loading="eager" fetchpriority="high" draggable="false" class="h-full w-full object-cover object-top">
                                         </div>
                                     @endforeach
                                 </div>

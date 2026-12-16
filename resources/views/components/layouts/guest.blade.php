@@ -8,7 +8,7 @@
         <title>Masuk - Zipzap Konveksi</title>
 
         <!-- Favicon -->
-        <link rel="icon" type="image/webp" href="{{ asset('assets/images/logos/logo_ditabbrowser.webp') }}">
+        <link rel="icon" type="image/webp" href="{{ asset('assets/images/logos/logo-tab-browser.webp') }}">
 
         <!-- Fonts: Plus Jakarta Sans -->
         <link rel="preconnect" href="https://fonts.googleapis.com">

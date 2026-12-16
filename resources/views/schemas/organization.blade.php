@@ -7,7 +7,7 @@
         'url' => 'https://konveksijakarta.co.id',
         'logo' => [
             '@type' => 'ImageObject',
-            'url' => asset('assets/images/logos/logo_dinavbar.webp'),
+            'url' => asset('assets/images/logos/logo-navbar.webp'),
         ],
         'email' => 'business@zipzap.co.id',
         'telephone' => '+628562785299',

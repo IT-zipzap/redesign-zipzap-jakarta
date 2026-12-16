@@ -22,7 +22,7 @@
                 <!-- Detail 1: Bordir Komputer Padat -->
                 <div class="bg-neutral-900 rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 group">
                     <div class="aspect-[4/3] bg-red-800 relative overflow-hidden flex items-center justify-center p-3">
-                        <img src="{{ asset('assets/images/site-assets/sablon-bordir.webp') }}" 
+                        <img src="{{ asset('assets/images/produksi-poloshirt-custom/sablon-bordir.webp') }}" 
                              alt="Bordir Komputer Padat" 
                              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
@@ -36,7 +36,7 @@
                 <!-- Detail 2: Sablon Premium -->
                 <div class="bg-neutral-900 rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 group">
                     <div class="aspect-[4/3] bg-neutral-900 relative overflow-hidden flex items-center justify-center p-3">
-                        <img src="{{ asset('assets/images/site-assets/sablon-dtf.webp') }}" 
+                        <img src="{{ asset('assets/images/produksi-poloshirt-custom/sablon-dtf.webp') }}" 
                              alt="Sablon Premium" 
                              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
@@ -50,7 +50,7 @@
                 <!-- Detail 3: Detail Kancing Custom -->
                 <div class="bg-neutral-900 rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 group">
                     <div class="aspect-[4/3] bg-red-900 relative overflow-hidden flex items-center justify-center p-3">
-                        <img src="{{ asset('assets/images/site-assets/model-polo-klasik.webp') }}" 
+                        <img src="{{ asset('assets/images/produksi-poloshirt-custom/model-polo-klasik.webp') }}" 
                              alt="Detail Kancing Custom" 
                              class="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
@@ -64,7 +64,7 @@
                 <!-- Detail 4: Jahitan Double Stitch -->
                 <div class="bg-neutral-900 rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 group">
                     <div class="aspect-[4/3] bg-neutral-800 relative overflow-hidden flex items-center justify-center p-3">
-                        <img src="{{ asset('assets/images/site-assets/sablon-plastisol.webp') }}" 
+                        <img src="{{ asset('assets/images/produksi-poloshirt-custom/sablon-plastisol.webp') }}" 
                              alt="Jahitan Double Stitch" 
                              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
@@ -78,7 +78,7 @@
                 <!-- Detail 5: Kerah Anti-Melipat -->
                 <div class="bg-neutral-900 rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 group">
                     <div class="aspect-[4/3] bg-red-800 relative overflow-hidden flex items-center justify-center p-3">
-                        <img src="{{ asset('assets/images/site-assets/model-polo-panjang.webp') }}" 
+                        <img src="{{ asset('assets/images/produksi-poloshirt-custom/model-polo-panjang.webp') }}" 
                              alt="Kerah Anti-Melipat" 
                              class="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>

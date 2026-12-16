@@ -9,7 +9,7 @@
                 {{-- Badge --}}
                 <span class="inline-flex items-center gap-2 self-start rounded-full bg-brand-lightRed border border-red-200/80 px-4 py-1.5 text-xs font-extrabold uppercase tracking-[0.16em] text-brand-red shadow-xs">
                     <span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span>
-                    PELUANG KARIR ZIPZAP
+                    KARIR DI ZIPZAP GARMENT
                 </span>
 
                 {{-- Headline --}}
@@ -19,22 +19,22 @@
 
                 {{-- Sub --}}
                 <p class="mt-5 max-w-md text-sm sm:text-base leading-relaxed text-gray-500">
-                    Temukan peluang karir dan lowongan pekerjaan di ZIPZAP. Bergabunglah dengan tim yang kolaboratif, kembangkan potensimu, dan tumbuh bersama lingkungan kerja yang mendukung.
+                    Bergabunglah bersama tim ZIPZAP dan kembangkan potensi terbaikmu di industri garmen yang dinamis, kreatif, dan penuh peluang.
                 </p>
 
                 {{-- CTAs --}}
                 <div class="mt-7 flex flex-wrap items-center gap-4">
                     <a href="#openings"
-                        class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#b91c1c] px-6 py-3.5 text-xs font-extrabold uppercase tracking-wider text-white shadow-md hover:bg-[#0a0a0a] transition-colors">
-                        Lihat Lowongan
-                        
+                        class="inline-flex items-center justify-center gap-2 rounded-full bg-[#b91c1c] px-6 py-3.5 text-xs font-extrabold uppercase tracking-wider text-white shadow-md hover:bg-[#0a0a0a] transition-colors">
+                        <span>Lihat Lowongan</span>
+                        <i class="fa-solid fa-chevron-right text-[10px]"></i>
                     </a>
                     <a href="https://www.youtube.com/watch?v=WuunJGiQucE&t=20s" target="_blank" rel="noopener noreferrer"
                         class="group inline-flex items-center gap-3 text-sm font-bold text-[#0a0a0a] hover:text-[#b91c1c] transition-colors">
                         <span class="flex h-11 w-11 items-center justify-center rounded-full border border-gray-300 bg-white text-[#b91c1c] shadow-sm group-hover:border-[#b91c1c] transition-colors">
                             <i class="fa-solid fa-play pl-0.5 text-xs"></i>
                         </span>
-                        Tonton Video Tim
+                        Lihat Culture Kami
                     </a>
                 </div>
             </div>
@@ -54,7 +54,7 @@
                 <div class="absolute left-0 top-4 w-[62%] h-[90%] z-10"
                      style="transform: rotate(-2deg); transform-origin: bottom left;">
                     <div class="w-full h-full rounded-2xl overflow-hidden shadow-xl ring-4 ring-white group">
-                        <img src="{{ asset('assets/images/site-assets/hero-karir2.webp') }}"
+                        <img src="{{ asset('assets/images/karir/hero-karir2.webp') }}"
                              alt="Tim Zipzap Utama"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     </div>
@@ -66,21 +66,21 @@
 
                     {{-- Small 1 --}}
                     <div class="flex-1 rounded-xl overflow-hidden shadow-lg ring-2 ring-white group">
-                        <img src="{{ asset('assets/images/site-assets/career_culture.webp') }}"
+                        <img src="{{ asset('assets/images/karir/career-culture.webp') }}"
                              alt="Budaya Zipzap"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     </div>
 
                     {{-- Small 2 --}}
                     <div class="flex-1 rounded-xl overflow-hidden shadow-lg ring-2 ring-white group">
-                        <img src="{{ asset('assets/images/site-assets/growth-career.webp') }}"
+                        <img src="{{ asset('assets/images/karir/growth-career.webp') }}"
                              alt="Karir Zipzap"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     </div>
 
                     {{-- Small 3 --}}
                     <div class="flex-1 rounded-xl overflow-hidden shadow-lg ring-2 ring-white group">
-                        <img src="{{ asset('assets/images/site-assets/growth-self.webp') }}"
+                        <img src="{{ asset('assets/images/karir/growth-self.webp') }}"
                              alt="Tim Zipzap"
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     </div>

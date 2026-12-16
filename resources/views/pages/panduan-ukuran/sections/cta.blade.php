@@ -1,7 +1,7 @@
     <section class="bg-white pb-16 lg:pb-24">
         <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div class="relative overflow-hidden rounded-[2rem] bg-gradient-to-r from-brand-red via-brand-red to-brand-darkRed px-6 py-7 shadow-red-glow sm:px-10 sm:py-8">
-                <img src="{{ asset('assets/images/site-assets/meteran-panduan-ukuran.png') }}"
+                <img src="{{ asset('assets/images/panduan-ukuran/meteran-panduan-ukuran.png') }}"
                     alt=""
                     aria-hidden="true"
                     class="pointer-events-none absolute bottom-0 left-0 z-10 hidden h-24 w-auto select-none object-contain object-left-bottom sm:block lg:h-28"

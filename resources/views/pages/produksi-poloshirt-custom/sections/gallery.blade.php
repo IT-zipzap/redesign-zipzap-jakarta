@@ -4,37 +4,37 @@
     @php
         $galeriPolo = $galeriPolo ?? [
             [
-                'src' => asset('assets/images/site-assets/' . rawurlencode('poloshirt seragam perusahaan lintec.webp')),
+                'src' => asset('assets/images/site-assets/' . rawurlencode('poloshirt-seragam-perusahaan-lintec.webp')),
                 'alt' => 'Polo Shirt Seragam Perusahaan PT Lintec Indonesia',
                 'caption' => 'PT Lintec Indonesia — Polo Lacoste Hitam List Oranye',
             ],
             [
-                'src' => asset('assets/images/site-assets/' . rawurlencode('poloshirt seragam kantor ormat.webp')),
+                'src' => asset('assets/images/site-assets/' . rawurlencode('poloshirt-seragam-kantor-ormat.webp')),
                 'alt' => 'Polo Shirt Seragam Kantor PT Ormat',
                 'caption' => 'PT Ormat — Polo Navy Bordir Komputer',
             ],
             [
-                'src' => asset('assets/images/site-assets/' . rawurlencode('poloshirt seragam kantor sicer.webp')),
+                'src' => asset('assets/images/site-assets/' . rawurlencode('poloshirt-seragam-kantor-sicer.webp')),
                 'alt' => 'Polo Shirt Seragam Kantor Sicer Indonesia',
                 'caption' => 'Sicer Indonesia — Polo Putih List Kerah Merah',
             ],
             [
-                'src' => asset('assets/images/site-assets/' . rawurlencode('poloshirt seragam bank bca.webp')),
+                'src' => asset('assets/images/site-assets/' . rawurlencode('poloshirt-seragam-bank-bca.webp')),
                 'alt' => 'Polo Shirt Seragam Bakti BCA',
                 'caption' => 'Bakti BCA — Polo Lengan Panjang Kombinasi Batik',
             ],
             [
-                'src' => asset('assets/images/site-assets/produk-polo1.webp'),
+                'src' => asset('assets/images/produksi-poloshirt-custom/produk-polo1.webp'),
                 'alt' => 'Polo Shirt Seragam Medical Clinic PT GPM',
                 'caption' => 'Medical Clinic PT GPM — Polo Maroon Kerah Kontras',
             ],
             [
-                'src' => asset('assets/images/site-assets/produk-polo2.webp'),
+                'src' => asset('assets/images/produksi-poloshirt-custom/produk-polo2.webp'),
                 'alt' => 'Polo Shirt Custom Two-Tone PT Goodhope',
                 'caption' => 'PT Goodhope — Polo Custom Two-Tone Diagonal',
             ],
             [
-                'src' => asset('assets/images/site-assets/produk-polo3.webp'),
+                'src' => asset('assets/images/produksi-poloshirt-custom/produk-polo3.webp'),
                 'alt' => 'Polo Shirt Kombinasi 3 Warna JIC',
                 'caption' => 'Seragam Korporat — Polo Lengan Panjang 3 Warna',
             ],

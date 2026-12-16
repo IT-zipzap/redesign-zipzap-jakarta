@@ -5,7 +5,7 @@
                     <div class="relative order-2 lg:order-1">
                         <div class="absolute -left-4 top-8 h-40 w-40 rounded-full bg-brand-red/10 blur-2xl"></div>
                         <div class="relative overflow-hidden rounded-[1.75rem] border border-white bg-white shadow-xl">
-                            <img src="{{ asset('assets/images/site-assets/kaos-hero-studio.webp') }}"
+                            <img src="{{ asset('assets/images/cara-pemesanan/persiapan-pemesanan-seragam-zipzap.webp') }}"
                                 alt="Tim ZIPZAP menyiapkan data ukuran dan kebutuhan seragam"
                                 class="h-[300px] w-full object-cover object-[65%_center] sm:h-[420px] lg:h-[520px]"
                                 loading="lazy" decoding="async">

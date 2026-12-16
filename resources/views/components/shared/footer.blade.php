@@ -6,7 +6,7 @@
       <!-- Kolom 1: Brand Info -->
       <div class="md:col-span-4">
         <a href="/" class="inline-flex items-center group">
-          <img src="{{ asset('assets/images/logos/logo_dinavbar.webp') }}"
+          <img src="{{ asset('assets/images/logos/logo-navbar.webp') }}"
                alt="ZIPZAP Clothing Manufacture"
                class="h-10 sm:h-11 w-auto object-contain brightness-0 invert group-hover:opacity-90 transition-opacity"
                loading="lazy">

@@ -1,7 +1,7 @@
 @php
     $fallbackImages = [
-        'career_hero.webp',
-        'career_culture.webp',
+        'career-hero.webp',
+        'career-culture.webp',
         'about-hero-team.webp',
         'target-market-team.webp',
         'growth-self.webp',

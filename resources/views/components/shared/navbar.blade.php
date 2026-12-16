@@ -131,7 +131,7 @@
       <!-- Logo PT ZIPZAP GARMENT -->
       <a href="/" class="flex items-center group focus:outline-none shrink-0 min-h-[44px]">
         <img id="nav-logo-img"
-             src="{{ asset('assets/images/logos/logo_dinavbar.webp') }}"
+             src="{{ asset('assets/images/logos/logo-navbar.webp') }}"
              alt="PT ZIPZAP GARMENT"
              class="h-8 sm:h-10 w-auto object-contain transition-all duration-300 group-hover:scale-105"
              decoding="async"

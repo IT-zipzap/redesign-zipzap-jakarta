@@ -33,7 +33,7 @@
                 <div class="relative mx-auto max-w-lg grid grid-cols-2 gap-4 items-center">
                     <!-- Left Tall Image -->
                     <div class="relative h-80 sm:h-96 rounded-3xl overflow-hidden shadow-xl border-4 border-white">
-                        <img src="{{ asset('assets/images/site-assets/about-hero-workshop.webp') }}"
+                        <img src="{{ asset('assets/images/katalog/about-hero-workshop.webp') }}"
                              alt="Workshop Jahit Zipzap Garment"
                              class="w-full h-full object-cover">
                     </div>
@@ -41,12 +41,12 @@
                     <!-- Right Stacked 2 Images -->
                     <div class="flex flex-col gap-4">
                         <div class="h-36 sm:h-44 rounded-2xl overflow-hidden shadow-lg border-4 border-white">
-                            <img src="{{ asset('assets/images/site-assets/folded-polo-stack.webp') }}"
+                            <img src="{{ asset('assets/images/katalog/folded-polo-stack.webp') }}"
                                  alt="Produk Polo & Seragam Zipzap"
                                  class="w-full h-full object-cover">
                         </div>
                         <div class="h-44 sm:h-52 rounded-3xl overflow-hidden shadow-lg border-4 border-white">
-                            <img src="{{ asset('assets/images/site-assets/about-hero-team.webp') }}"
+                            <img src="{{ asset('assets/images/katalog/about-hero-team.webp') }}"
                                  alt="Tim Produksi Zipzap"
                                  class="w-full h-full object-cover">
                         </div>

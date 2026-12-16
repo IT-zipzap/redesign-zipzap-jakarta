@@ -1,27 +1,27 @@
 @php
     $poloSlides = [
         [
-            'img' => asset('assets/images/site-assets/' . rawurlencode('poloshirt seragam perusahaan lintec.webp')),
+            'img' => asset('assets/images/site-assets/' . rawurlencode('poloshirt-seragam-perusahaan-lintec.webp')),
             'alt' => 'Polo Shirt Lacoste Pique',
-            'avatar' => asset('assets/images/site-assets/about-hero-team.webp'),
+            'avatar' => asset('assets/images/produksi-poloshirt-custom/about-hero-team.webp'),
             'comment' => 'Bahan Lacoste-nya adem dan bordir logo perusahaan kami sangat rapi. Pengiriman tepat waktu!',
         ],
         [
             'img' => asset('assets/images/site-assets/' . rawurlencode('produk-polo1.webp')),
             'alt' => 'Polo Shirt Custom Perusahaan',
-            'avatar' => asset('assets/images/site-assets/about-hero-workshop.webp'),
+            'avatar' => asset('assets/images/produksi-poloshirt-custom/about-hero-workshop.webp'),
             'comment' => 'Sudah 3 kali repeat order seragam polo kantor di Zipzap, kualitas jahitan dan bordir selalu konsisten.',
         ],
         [
-            'img' => asset('assets/images/site-assets/' . rawurlencode('produk-polo2.webp')),
+            'img' => asset('assets/images/site-assets/' . rawurlencode('hasil-produksi-polo-shirt-zipzap.webp')),
             'alt' => 'Polo Custom Two-Tone',
-            'avatar' => asset('assets/images/site-assets/about-hero-team.webp'),
+            'avatar' => asset('assets/images/produksi-poloshirt-custom/about-hero-team.webp'),
             'comment' => 'Kombinasi warna seragam sesuai brand guideline perusahaan kami. Sangat direkomendasikan!',
         ],
         [
-            'img' => asset('assets/images/site-assets/' . rawurlencode('poloshirt seragam bank bca.webp')),
+            'img' => asset('assets/images/site-assets/' . rawurlencode('poloshirt-seragam-bank-bca.webp')),
             'alt' => 'Polo Seragam Instansi',
-            'avatar' => asset('assets/images/site-assets/about-hero-workshop.webp'),
+            'avatar' => asset('assets/images/produksi-poloshirt-custom/about-hero-workshop.webp'),
             'comment' => 'Pelayanan CS sangat responsif dari konsultasi bahan sampai barang diterima oleh tim kami.',
         ],
     ];
@@ -115,7 +115,7 @@
                         </div>
                         <img src="{{ $slide['img'] }}"
                              alt="{{ $slide['alt'] }}"
-                             loading="lazy"
+                             loading="eager" fetchpriority="high"
                              decoding="async"
                              class="relative z-10 h-20 w-20 rounded-xl object-cover shadow-sm">
                     </button>

@@ -69,18 +69,18 @@
     <meta property="og:url" content="{{ url()->current() }}">
     <meta property="og:title" content="@yield('title', 'Zipzap - Vendor Konveksi & Sablon Kaos Polo Custom Terbaik')">
     <meta property="og:description" content="@yield('meta_description', 'Zipzap Corporation adalah vendor konveksi premium untuk kaos, polo, kemeja, dan seragam kantor.')">
-    <meta property="og:image" content="@yield('og_image', asset('assets/images/site-assets/sectioncore.png'))">
+    <meta property="og:image" content="@yield('og_image', asset('assets/images/logos/sectioncore.png'))">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="{{ url()->current() }}">
     <meta property="twitter:title" content="@yield('title', 'Zipzap - Vendor Konveksi & Sablon Kaos Polo Custom Terbaik')">
     <meta property="twitter:description" content="@yield('meta_description', 'Zipzap Corporation adalah vendor konveksi premium untuk kaos, polo, kemeja, dan seragam kantor.')">
-    <meta property="twitter:image" content="@yield('og_image', asset('assets/images/site-assets/sectioncore.png'))">
+    <meta property="twitter:image" content="@yield('og_image', asset('assets/images/logos/sectioncore.png'))">
 
     <!-- Favicon -->
-    <link rel="icon" href="{{ asset('assets/images/logos/logo_ditabbrowser.png') }}?v=2" type="image/png">
-    <link rel="shortcut icon" href="{{ asset('assets/images/logos/logo_ditabbrowser.png') }}?v=2" type="image/png">
+    <link rel="icon" href="{{ asset('assets/images/logos/logo-tab-browser.png') }}?v=2" type="image/png">
+    <link rel="shortcut icon" href="{{ asset('assets/images/logos/logo-tab-browser.png') }}?v=2" type="image/png">
 
     <!-- Speed Optimizations -->
     <link rel="preconnect" href="{{ url('/') }}">
@@ -102,7 +102,7 @@
     @include('components.shared.global-standards-style')
 
     <!-- Preload Critical Brand Asset -->
-    <link rel="preload" as="image" href="{{ asset('assets/images/logos/logo_dinavbar.webp') }}" fetchpriority="high">
+    <link rel="preload" as="image" href="{{ asset('assets/images/logos/logo-navbar.webp') }}" fetchpriority="high">
 
     <!-- Font Awesome Icons 6.5.1 (Non-blocking) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'" />

@@ -24,7 +24,7 @@
         ] as $fac)
           <div class="group rounded-2xl border border-gray-200 bg-white overflow-hidden shadow-sm hover:border-red-200 hover:shadow-lg transition-all flex flex-col">
             <div class="relative aspect-[16/10] w-full overflow-hidden bg-gray-100">
-              <img src="{{ asset('assets/images/about-us/' . $fac['img']) }}"
+              <img src="{{ asset('assets/images/tentang-kami/' . $fac['img']) }}"
                    alt="{{ $fac['title'] }} - Standar Produksi ZIPZAP"
                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                    loading="lazy">

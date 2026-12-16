@@ -63,7 +63,7 @@ class KatalogController extends Controller
                 $specs = is_array($product->specs) ? $product->specs : [];
                 $mainImage = $product->image
                     ? asset('assets/images/' . $product->image)
-                    : asset('assets/images/site-assets/' . rawurlencode('poloshirt seragam perusahaan lintec.webp'));
+                    : asset('assets/images/site-assets/' . rawurlencode('poloshirt-seragam-perusahaan-lintec.webp'));
                 $gallery = is_array($product->gallery) && count($product->gallery) > 0
                     ? array_map(fn ($img) => asset('assets/images/' . $img), $product->gallery)
                     : [$mainImage];
@@ -98,9 +98,9 @@ class KatalogController extends Controller
                 'kategori' => 'polo',
                 'kategori_label' => 'Polo Shirt',
                 'badge' => 'Best Seller',
-                'gambar' => $img('poloshirt seragam perusahaan lintec.webp'),
+                'gambar' => $img('poloshirt-seragam-perusahaan-lintec.webp'),
                 'galeri' => [
-                    $img('poloshirt seragam perusahaan lintec.webp'),
+                    $img('poloshirt-seragam-perusahaan-lintec.webp'),
                     $img('folded-polo-stack.jpg'),
                     $img('produk-polo2.jpeg'),
                     $img('polo-hero-studio.jpg'),
@@ -136,7 +136,7 @@ class KatalogController extends Controller
                 'kategori' => 'kaos',
                 'kategori_label' => 'Kaos',
                 'badge' => 'Favorit Gathering',
-                'gambar' => $img('kaos gathering labiru tour.webp'),
+                'gambar' => $img('kaos-gathering-labiru-tour.webp'),
                 'deskripsi' => 'Kaos event dan gathering berbahan cotton combed super adem dengan sablon tajam yang tahan cuci.',
                 'bahan' => 'Cotton Combed 24s / 30s, soft dan breathable untuk pemakaian seharian.',
                 'sablon' => 'Sablon plastisol, rubber, atau DTF full color presisi tinggi.',
@@ -152,7 +152,7 @@ class KatalogController extends Controller
                 'kategori' => 'kaos',
                 'kategori_label' => 'Kaos',
                 'badge' => 'Sablon Presisi',
-                'gambar' => $img('kaos merchandise rapid tyres.webp'),
+                'gambar' => $img('kaos-merchandise-rapid-tyres.webp'),
                 'deskripsi' => 'Kaos merchandise promosi dengan opsi kemasan polybag individual dan hangtag custom brand Anda.',
                 'bahan' => 'Cotton Combed 30s atau CVC, ringan dan nyaman untuk souvenir.',
                 'sablon' => 'Sablon discharge, plastisol, atau DTF full color sesuai desain.',
@@ -200,7 +200,7 @@ class KatalogController extends Controller
                 'kategori' => 'seragam',
                 'kategori_label' => 'Seragam',
                 'badge' => 'Korporat',
-                'gambar' => $img('poloshirt seragam bank bca.webp'),
+                'gambar' => $img('poloshirt-seragam-bank-bca.webp'),
                 'deskripsi' => 'Seragam polo instansi dengan standar warna korporat, bordir logo, dan kualitas jahitan rapi.',
                 'bahan' => 'Lacoste CVC pilihan, warna solid dan tahan pudar.',
                 'sablon' => 'Bordir logo instansi; sablon nama & jabatan.',
@@ -216,7 +216,7 @@ class KatalogController extends Controller
                 'kategori' => 'seragam',
                 'kategori_label' => 'Seragam',
                 'badge' => 'Custom Desain',
-                'gambar' => $img('poloshirt seragam kantor ormat.webp'),
+                'gambar' => $img('poloshirt-seragam-kantor-ormat.webp'),
                 'deskripsi' => 'Seragam kantor custom sesuai identitas brand, dari pemilihan bahan hingga bordir logo.',
                 'bahan' => 'Lacoste Soft / PE Soft, ringan dan nyaman untuk aktivitas kantor.',
                 'sablon' => 'Bordir logo; sablon DTF untuk detail desain modern.',

@@ -31,7 +31,7 @@
 
                 <div class="relative mx-auto w-full max-w-lg lg:max-w-none">
                     <div class="relative">
-                        <img src="{{ asset('assets/images/panduan-ukuran/panduan-ukuran-hero.png') }}"
+                        <img src="{{ asset('assets/images/panduan-ukuran/hero-panduan-ukuran-kaos-polo-kemeja-zipzap.webp') }}"
                             alt="Koleksi polo shirt custom ZIPZAP, size chart, dan meteran"
                             class="h-auto w-full object-contain mix-blend-multiply"
                             loading="eager" fetchpriority="high">

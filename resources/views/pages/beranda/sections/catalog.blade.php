@@ -37,7 +37,7 @@
           <div class="h-1 w-full bg-gradient-to-r from-brand-red via-red-500 to-brand-darkRed"></div>
           <div class="relative h-80 bg-gradient-to-b from-slate-100 to-slate-200/70 overflow-hidden">
             <img 
-              src="{{ asset('assets/images/site-assets/' . rawurlencode('poloshirt seragam perusahaan lintec.webp')) }}" 
+              src="{{ asset('assets/images/site-assets/' . rawurlencode('poloshirt-seragam-perusahaan-lintec.webp')) }}" 
               onerror="this.onerror=null;this.src='https://placehold.co/500x400/111827/FFFFFF?text=Polo+Shirt+Korporat';"
               alt="Seragam Polo Shirt Lacoste CVC/Pique" 
               class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
@@ -70,7 +70,7 @@
           <div class="h-1 w-full bg-gradient-to-r from-brand-red via-red-500 to-brand-darkRed"></div>
           <div class="relative h-80 bg-gradient-to-b from-slate-100 to-slate-200/70 overflow-hidden">
             <img 
-              src="{{ asset('assets/images/site-assets/produk-polo2.webp') }}" 
+              src="{{ asset('assets/images/beranda/produk-polo2.webp') }}" 
               onerror="this.onerror=null;this.src='https://placehold.co/9B0A21/FFFFFF?text=Polo+Custom+Two-Tone';"
               alt="Seragam Polo Kombinasi Warna Perusahaan" 
               class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
@@ -103,7 +103,7 @@
           <div class="h-1 w-full bg-gradient-to-r from-brand-red via-red-500 to-brand-darkRed"></div>
           <div class="relative h-80 bg-gradient-to-b from-slate-100 to-slate-200/70 overflow-hidden">
             <img 
-              src="{{ asset('assets/images/site-assets/' . rawurlencode('kaos gathering labiru tour.webp')) }}" 
+              src="{{ asset('assets/images/site-assets/' . rawurlencode('kaos-gathering-labiru-tour.webp')) }}" 
               onerror="this.onerror=null;this.src='https://placehold.co/C8102E/FFFFFF?text=Kaos+Gathering+Combed';"
               alt="Kaos Event dan Gathering Cotton Combed 24s/30s" 
               class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
@@ -136,7 +136,7 @@
           <div class="h-1 w-full bg-gradient-to-r from-brand-red via-red-500 to-brand-darkRed"></div>
           <div class="relative h-80 bg-gradient-to-b from-slate-100 to-slate-200/70 overflow-hidden">
             <img 
-              src="{{ asset('assets/images/site-assets/' . rawurlencode('kaos merchandise rapid tyres.webp')) }}" 
+              src="{{ asset('assets/images/site-assets/' . rawurlencode('kaos-merchandise-rapid-tyres.webp')) }}" 
               onerror="this.onerror=null;this.src='https://placehold.co/1F2937/FFFFFF?text=Merchandise+dan+Sablon';"
               alt="Kaos Merchandise Promosi dan Sablon Custom" 
               class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"

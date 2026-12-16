@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>@yield('title') | Zipzap Admin</title>
-    <link rel="icon" type="image/png" href="{{ asset('assets/images/logos/logo_ditabbrowser.png') }}?v=2">
-    <link rel="shortcut icon" type="image/png" href="{{ asset('assets/images/logos/logo_ditabbrowser.png') }}?v=2">
+    <link rel="icon" type="image/png" href="{{ asset('assets/images/logos/logo-tab-browser.png') }}?v=2">
+    <link rel="shortcut icon" type="image/png" href="{{ asset('assets/images/logos/logo-tab-browser.png') }}?v=2">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -26,11 +26,11 @@
             <!-- Logo Section -->
             <div class="flex items-center gap-3 mb-10 px-2">
                 <div class="max-w-[140px]" x-show="sidebarOpen">
-                    <img src="{{ asset('assets/images/logos/logo_dinavbar.webp') }}" alt="Zipzap Logo" class="w-full h-auto">
+                    <img src="{{ asset('assets/images/logos/logo-navbar.webp') }}" alt="Zipzap Logo" class="w-full h-auto">
                 </div>
                 <!-- Mini Logo for collapsed sidebar -->
                 <div class="flex items-center justify-center shrink-0 w-10 h-10 ml-1" x-show="!sidebarOpen">
-                    <img src="{{ asset('assets/images/logos/logo_ditabbrowser.webp') }}" alt="Zipzap Icon" class="w-full h-full object-contain">
+                    <img src="{{ asset('assets/images/logos/logo-tab-browser.webp') }}" alt="Zipzap Icon" class="w-full h-full object-contain">
                 </div>
             </div>
 

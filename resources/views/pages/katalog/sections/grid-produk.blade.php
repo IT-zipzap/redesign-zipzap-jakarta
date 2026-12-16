@@ -22,7 +22,7 @@
         </div>
 
         <div class="mt-8 lg:mt-10 grid grid-cols-1 lg:grid-cols-[240px_1fr] gap-8 lg:gap-10 items-start">
-            <aside class="space-y-6">
+            <aside class="space-y-6 lg:sticky lg:top-24">
                 <div>
                     <p class="mb-2 text-[10px] font-extrabold uppercase tracking-[0.2em] text-gray-400">Kategori Produk</p>
                     <div class="rounded-xl border border-gray-200 overflow-hidden divide-y divide-gray-100">

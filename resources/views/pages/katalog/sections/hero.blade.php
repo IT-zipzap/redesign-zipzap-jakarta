@@ -5,24 +5,24 @@
     }
     $waMessage = urlencode('Halo Zip Zap Konveksi, saya ingin konsultasi kebutuhan produk konveksi custom.');
 
-    $img = fn (string $file) => asset('assets/images/site-assets/' . rawurlencode($file));
+    $img = fn (string $file) => asset('assets/images/katalog/' . rawurlencode($file));
 
     $marqueeTop = [
-        $img('poloshirt seragam perusahaan lintec.webp'),
-        $img('produk-polo2.webp'),
-        $img('kaos gathering labiru tour.webp'),
-        $img('kaos merchandise rapid tyres.webp'),
-        $img('model-polo-klasik.webp'),
-        $img('kaos event jict.webp'),
+        $img('konveksi-jaket-custom-perusahaan-zipzap.webp'),
+        $img('poloshirt-seragam-bank-bca.webp'),
+        $img('konveksi-jersey-custom-zipzap.webp'),
+        $img('poloshirt-seragam-kantor-ormat.webp'),
+        $img('produksi-kaos-custom-perusahaan-zipzap.webp'),
+        $img('poloshirt-seragam-kantor-sicer.webp'),
     ];
 
     $marqueeBottom = [
-        $img('produk-kemeja1.webp'),
-        $img('produk-kemeja2.webp'),
-        $img('poloshirt seragam bank bca.webp'),
-        $img('poloshirt seragam kantor ormat.webp'),
-        $img('model-polo-raglan.webp'),
-        $img('kaos acara matari.webp'),
+        $img('poloshirt-seragam-perusahaan-lintec.webp'),
+        $img('konveksi-kemeja-seragam-kantor-zipzap.webp'),
+        $img('poloshirt-seragam-bank-bca.webp'),
+        $img('polo-shirt-custom-seragam-zipzap.webp'),
+        $img('poloshirt-seragam-kantor-ormat.webp'),
+        $img('konveksi-rompi-seragam-kerja-zipzap.webp'),
     ];
 @endphp
 
