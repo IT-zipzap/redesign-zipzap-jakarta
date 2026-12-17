@@ -55,7 +55,7 @@
 
             @if($faqFilterable || $faqSearchable)
                 <div class="mb-7 lg:mb-9 rounded-2xl border border-gray-200 bg-white/90 backdrop-blur-sm p-4 sm:p-5 shadow-xs">
-                    <div class="flex flex-col lg:flex-row lg:items-center gap-3 lg:gap-5">
+                    <div class="flex flex-col gap-3.5">
                         @if($faqSearchable)
                             <div class="relative flex-1">
                                 <label for="{{ $faqId }}-search" class="sr-only">Cari pertanyaan</label>

@@ -33,28 +33,28 @@
 
         $guides = [
             [
-                'image' => 'tinggiban.webp',
+                'image' => 'cara-ukur-tinggi-badan-kaos-zipzap.webp',
                 'position' => 'object-center',
                 'icon' => 'fa-arrows-up-down',
                 'title' => 'Tinggi Badan',
                 'desc' => 'Ukur dari ujung bahu atas hingga ujung bawah pakaian.',
             ],
             [
-                'image' => 'lebar.webp',
+                'image' => 'cara-ukur-lebar-dada-kaos-zipzap.webp',
                 'position' => 'object-center',
                 'icon' => 'fa-arrows-left-right',
                 'title' => 'Lebar Badan',
                 'desc' => 'Ukur melintang dari ketiak ke ketiak pada bagian dada.',
             ],
             [
-                'image' => 'lenganpendek.webp',
+                'image' => 'cara-ukur-lengan-pendek-kaos-zipzap.webp',
                 'position' => 'object-center',
                 'icon' => 'fa-hand-point-right',
                 'title' => 'Lengan Pendek',
                 'desc' => 'Ukur dari ujung bahu hingga ujung lengan pendek.',
             ],
             [
-                'image' => 'panjanglengan.webp',
+                'image' => 'cara-ukur-panjang-lengan-kaos-zipzap.webp',
                 'position' => 'object-center',
                 'icon' => 'fa-ruler-combined',
                 'title' => 'Lengan Panjang',

@@ -24,7 +24,6 @@
                         <h2 class="text-3xl sm:text-4xl font-extrabold mt-3.5 leading-tight tracking-tight text-gray-900">
                             Siapkan Data Ini Sebelum <span class="text-brand-red">Menghubungi Kami</span>
                         </h2>
-                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
                         <p class="mt-4 text-sm leading-relaxed text-gray-600">
                             Informasi yang lengkap membantu tim menyusun rekomendasi bahan, estimasi biaya, dan jadwal produksi yang lebih cepat.
                         </p>

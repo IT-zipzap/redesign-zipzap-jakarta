@@ -1,4 +1,5 @@
-<section class="hero-standard relative w-full overflow-hidden bg-white pt-24 pb-10 sm:pt-28 sm:pb-14 lg:min-h-[88vh] lg:flex lg:items-center">
+<section class="hero-standard relative w-full overflow-hidden pt-20 pb-6 sm:pt-24 lg:pt-24 lg:pb-8"
+         style="background: linear-gradient(135deg, #ffffff 0%, #f8fafc 65%, #fef2f2 100%);">
 
     <div class="relative w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
@@ -13,12 +14,15 @@
                 </span>
 
                 {{-- Headline --}}
-                <h1 class="mt-5 text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.12] tracking-tight text-[#0a0a0a]">
-                    Lowongan Pekerjaan di ZIPZAP untuk <span class="text-[#b91c1c]">Berkembang dan Berinovasi</span>
+                <h1 class="mt-5 font-extrabold tracking-tight text-[#0a0a0a]"
+                    style="font-size: clamp(2.15rem, 4.2vw, 4.1rem); line-height: 1.12;">
+                    Bangun Karir.<br>
+                    <span class="text-[#b91c1c]">Tumbuh Bersama ZIPZAP.</span>
                 </h1>
 
                 {{-- Sub --}}
-                <p class="mt-5 max-w-md text-sm sm:text-base leading-relaxed text-gray-500">
+                <p class="mt-5 text-gray-600"
+                   style="font-size: clamp(0.95rem, 1.1vw, 1.125rem); line-height: 1.6; max-width: 620px;">
                     Bergabunglah bersama tim ZIPZAP dan kembangkan potensi terbaikmu di industri garmen yang dinamis, kreatif, dan penuh peluang.
                 </p>
 
@@ -34,7 +38,7 @@
                         <span class="flex h-11 w-11 items-center justify-center rounded-full border border-gray-300 bg-white text-[#b91c1c] shadow-sm group-hover:border-[#b91c1c] transition-colors">
                             <i class="fa-solid fa-play pl-0.5 text-xs"></i>
                         </span>
-                        Lihat Culture Kami
+                        Kenali Kami
                     </a>
                 </div>
             </div>
@@ -42,59 +46,33 @@
             {{-- ===== RIGHT: Photo Collage (tilted card effect) ===== --}}
             <div class="relative h-[320px] sm:h-[400px] lg:h-[460px]">
 
-                {{-- Label ZIPZAP FIGHTER TEAM --}}
-                <div class="absolute top-3 right-2 z-30">
-                    <span class="inline-flex items-center gap-1.5 rounded-full bg-white/90 backdrop-blur-sm px-3 py-1.5 text-[10px] sm:text-[11px] font-extrabold uppercase tracking-widest text-[#b91c1c] shadow-md ring-1 ring-red-100">
-                        <i class="fa-solid fa-star text-[8px]"></i>
-                        Zipzap Fighter Team
-                    </span>
-                </div>
+            <div class="relative flex items-end justify-center pt-6 lg:pt-0">
+                {{-- Geometric red & soft-pink SVG shapes + dot grid behind models --}}
+                <svg viewBox="0 0 600 460" fill="none" xmlns="http://www.w3.org/2000/svg"
+                     aria-hidden="true"
+                     class="pointer-events-none absolute bottom-0 right-0 w-full h-auto z-0">
+                    <rect x="75" y="55" width="440" height="330" rx="36" transform="rotate(-5 295 220)" fill="#FEE2E2"/>
+                    <path d="M55 155 C45 125 65 105 95 95 L455 15 C485 8 505 28 500 58 L460 365 C455 395 430 410 400 410 L125 410 C95 410 80 390 72 360 Z" fill="#C81E1E"/>
+                    <path d="M475 180 L555 160 C578 154 592 172 582 195 L505 385 C495 405 475 410 455 410 L445 410 Z" fill="#B91C1C"/>
+                    {{-- 4x3 dot grid top right --}}
+                    @for ($row = 0; $row < 3; $row++)
+                        @for ($col = 0; $col < 4; $col++)
+                            <circle cx="{{ 515 + $col * 18 }}" cy="{{ 42 + $row * 18 }}" r="3" fill="#DC2626"/>
+                        @endfor
+                    @endfor
+                </svg>
 
-                {{-- Main large photo (kiri, sedikit miring negatif) --}}
-                <div class="absolute left-0 top-4 w-[62%] h-[90%] z-10"
-                     style="transform: rotate(-2deg); transform-origin: bottom left;">
-                    <div class="w-full h-full rounded-2xl overflow-hidden shadow-xl ring-4 ring-white group">
-                        <img src="{{ asset('assets/images/karir/hero-karir2.webp') }}"
-                             alt="Tim Zipzap Utama"
-                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
-                    </div>
-                </div>
-
-                {{-- 3 Small photos kanan (miring positif) --}}
-                <div class="absolute right-0 top-0 w-[35%] h-full z-20 flex flex-col gap-2.5"
-                     style="transform: rotate(2deg); transform-origin: top right;">
-
-                    {{-- Small 1 --}}
-                    <div class="flex-1 rounded-xl overflow-hidden shadow-lg ring-2 ring-white group">
-                        <img src="{{ asset('assets/images/karir/career-culture.webp') }}"
-                             alt="Budaya Zipzap"
-                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
-                    </div>
-
-                    {{-- Small 2 --}}
-                    <div class="flex-1 rounded-xl overflow-hidden shadow-lg ring-2 ring-white group">
-                        <img src="{{ asset('assets/images/karir/growth-career.webp') }}"
-                             alt="Karir Zipzap"
-                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
-                    </div>
-
-                    {{-- Small 3 --}}
-                    <div class="flex-1 rounded-xl overflow-hidden shadow-lg ring-2 ring-white group">
-                        <img src="{{ asset('assets/images/karir/growth-self.webp') }}"
-                             alt="Tim Zipzap"
-                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
-                    </div>
-                </div>
-
-                {{-- Red decorative accent background --}}
-                <div class="absolute -bottom-2 -right-4 w-32 h-32 rounded-full bg-red-100/60 blur-2xl pointer-events-none z-0"></div>
-                <div class="absolute top-0 right-0 w-24 h-24 rounded-full bg-red-50/80 blur-2xl pointer-events-none z-0"></div>
+                {{-- Team photo anchored to bottom edge --}}
+                <img src="{{ asset('assets/images/karir/hero-karir-tim-zipzap.webp') }}"
+                     alt="Tim ZIPZAP Garment"
+                     class="relative z-10 w-full max-w-lg lg:max-w-[94%] h-auto object-contain object-bottom"
+                     loading="eager" fetchpriority="high">
             </div>
         </div>
 
         {{-- Scroll down --}}
-        <div class="mt-10 flex flex-col items-center gap-1 text-[11px] font-semibold uppercase tracking-wider text-gray-400">
-            Scroll ke bawah
+        <div class="mt-6 flex flex-col items-center justify-center gap-1 text-center text-[11px] font-semibold uppercase tracking-wider text-gray-400">
+            <span>Scroll ke bawah</span>
             <i class="fa-solid fa-chevron-down animate-bounce text-xs text-[#b91c1c]"></i>
         </div>
     </div>

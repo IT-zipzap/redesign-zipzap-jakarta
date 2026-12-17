@@ -5,16 +5,16 @@
     @php
         $dynamicKaosModels = null;
     @endphp
-    <section id="model-kaos" class="py-12 lg:py-16 bg-white relative overflow-hidden" 
+    <section id="model-kaos" class="pt-4 pb-10 lg:pt-6 lg:pb-12 bg-white relative overflow-hidden"
              x-data="{ 
-                 selectedModel: 'polo',
+                 selectedModel: 'oblong',
                  activeModel: null,
                  models: @if($dynamicKaosModels) {{ \Illuminate\Support\Js::from($dynamicKaosModels) }}, @else {
                      'oblong': {
                          key: 'oblong',
                          title: 'Kaos Oblong (Crewneck Classic)',
                          tag: 'KAOS OBLONG',
-                         img: '{{ asset('assets/images/produksi-kaos-custom/hanger-oblong.webp') }}',
+                         img: '{{ asset('assets/images/produksi-kaos-custom/kaos-combed-navy-hanger.webp') }}',
                          desc: 'Model kaos oblong standar leher O-neck paling fleksibel dan populer. Sangat ideal untuk seragam event, kaos merchandise, gathering perusahaan, hingga seragam komunitas harian.',
                          specs: ['Bahan: Cotton Combed 24s / 30s Soft', 'Jahitan: Rantai standar distro 3 jarum', 'Rib leher spandek elastis & anti-melar', 'Kompatibel Sablon DTF, Plastisol, & Rubber'],
                          minOrder: 'Min. Order: 50 pcs'
@@ -23,7 +23,7 @@
                          key: 'oversize',
                          title: 'Kaos Oversize (Drop Shoulder Streetwear)',
                          tag: 'KAOS OVERSIZE',
-                         img: '{{ asset('assets/images/produksi-kaos-custom/hanger-oversize.webp') }}',
+                         img: '{{ asset('assets/images/produksi-kaos-custom/kaos-oversize-sage-hanger.webp') }}',
                          desc: 'Siluet modern boxy fit dengan potongan bahu turun (drop shoulder). Sangat diminati generasi muda, brand clothing lokal, creative agency, startup, dan event kekinian.',
                          specs: ['Bahan: Cotton Combed 20s / 24s Heavyweight', 'Fitting: Boxy Cut dengan jahitan bahu turun', 'Rib leher tebal 2.5 - 3 cm kokoh', 'Tekstur jatuh sempurna & tidak menerawang'],
                          minOrder: 'Min. Order: 50 pcs'
@@ -32,25 +32,16 @@
                          key: 'raglan',
                          title: 'Kaos Raglan (Sporty Two-Tone)',
                          tag: 'KAOS RAGLAN',
-                         img: '{{ asset('assets/images/produksi-kaos-custom/hanger-raglan.webp') }}',
+                         img: '{{ asset('assets/images/produksi-kaos-custom/kaos-raglan-maroon-abu-hanger.webp') }}',
                          desc: 'Karakteristik sambungan pola lengan diagonal dari leher hingga ketiak dengan perpaduan dua warna kontras yang dinamis. Memberikan kesan kasual, aktif, dan sporty.',
                          specs: ['Pilihan Lengan: 3/4 atau Lengan Panjang', 'Kombinasi warna badan & lengan bebas kustom', 'Bahan: Cotton Combed 24s/30s adem', 'Sangat cocok untuk seragam outbound & gathering'],
                          minOrder: 'Min. Order: 50 pcs'
-                     },
-                     'polo': {
-                         key: 'polo',
-                         title: 'Kaos Polo (Collared Shirt Semi-Formal)',
-                         tag: 'KAOS POLO',
-                         img: '{{ asset('assets/images/produksi-kaos-custom/hanger-polo.webp') }}',
-                         desc: 'Kaos berkerah rapi dengan placket 2-3 kancing yang memadukan kenyamanan kaos harian dan wibawa profesional kemeja untuk seragam kantor, BUMN, dan pameran bisnis.',
-                         specs: ['Bahan: Lacoste Pique CVC / Cotton Pique Premium', 'Kerah rajut tenun kencang anti-keriting', 'Aplikasi Bordir Komputer presisi tinggi', 'Belahan samping (side vent) rapi'],
-                         minOrder: 'Min. Order: 36 pcs'
                      },
                      'panjang': {
                          key: 'panjang',
                          title: 'Kaos Lengan Panjang (Long Sleeve Protection)',
                          tag: 'LENGAN PANJANG',
-                         img: '{{ asset('assets/images/produksi-kaos-custom/hanger-panjang.webp') }}',
+                         img: '{{ asset('assets/images/produksi-kaos-custom/kaos-lengan-panjang-mustard-hanger.webp') }}',
                          desc: 'Kaos lengan panjang dengan kenyamanan tinggi untuk kebutuhan seragam kerja lapangan, event outdoor malam, kru broadcast, seragam berkendara, atau tim berhijab.',
                          specs: ['Pilihan Ujung Lengan: Rib karet elastis atau Polos lurus', 'Bahan: Cotton Combed 24s/30s serat alami adem', 'Area cetak sablon lebih luas (hingga kedua lengan)', 'Melindungi dari paparan terik matahari & debu'],
                          minOrder: 'Min. Order: 50 pcs'
@@ -59,14 +50,14 @@
                          key: 'tunik',
                          title: 'Kaos Tunik (Modest Longline)',
                          tag: 'KAOS TUNIK',
-                         img: '{{ asset('assets/images/produksi-kaos-custom/hanger-tunik.jpg') }}',
+                         img: '{{ asset('assets/images/produksi-kaos-custom/kaos-tunik-dusty-pink-hanger.webp') }}',
                          desc: 'Model kaos tunik dengan potongan panjang menutup pinggul dan lengan panjang yang nyaman, dirancang khusus untuk seragam muslimah, komunitas pengajian, event syariah, hingga seragam kerja wanita berhijab.',
                          specs: ['Bahan: Cotton Combed 24s/30s adem & tidak menerawang', 'Potongan panjang (longline) dengan belahan samping (side slit) rapi', 'Lengan panjang nyaman dengan pilihan rib atau polos', 'Kompatibel Sablon DTF, Plastisol, & Bordir Komputer'],
                          minOrder: 'Min. Order: 50 pcs'
                      }
                  }@endif
              }">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             
             <!-- Header Section -->
             <div class="text-center max-w-3xl mx-auto mb-4 sm:mb-2">
@@ -81,37 +72,51 @@
             </div>
 
             <!-- Rak Gantungan Baju Interaktif (Desktop/Tablet) + Kartu Pilihan Grid (Mobile) -->
-            <div class="max-w-5xl mx-auto">
-                <!-- Tampilan Grid Kartu Khusus Mobile (< sm) agar Mudah Di-tap Tanpa Geser Samping -->
-                <div class="grid grid-cols-2 gap-3 sm:hidden mb-6">
-                    <template x-for="(item, idx) in Object.values(models)" :key="item.key">
-                        <button type="button"
-                                @click="activeModel = item.key"
-                                :class="{
-                                    'border-brand-red bg-red-50/40 ring-2 ring-brand-red/20': activeModel === item.key,
-                                    'border-gray-200 bg-white': activeModel !== item.key
-                                }"
-                                class="rounded-2xl border p-3 text-left shadow-xs hover:border-brand-red transition-all flex flex-col justify-between min-h-[168px] cursor-pointer">
-                            <div class="h-24 w-full flex items-center justify-center overflow-hidden rounded-xl bg-gray-50 p-1.5">
-                                <img :src="item.img" :alt="item.title" class="h-full w-auto object-contain" loading="lazy">
-                            </div>
-                            <div class="mt-2.5">
-                                <span class="inline-block text-[9px] font-extrabold uppercase tracking-wider text-brand-red" x-text="item.tag"></span>
-                                <p class="text-xs font-extrabold text-gray-900 leading-snug line-clamp-2 mt-0.5" x-text="item.title.split(' (')[0]"></p>
-                            </div>
-                        </button>
-                    </template>
+            <div class="max-w-4xl mx-auto">
+                <!-- Tampilan Carousel Rak Gantungan Khusus Mobile (< sm / <= 767px) -->
+                <div class="sm:hidden mb-6" x-data="{ mobileSlide: 0 }">
+                    <div class="relative">
+                        <!-- Railing Besi Gantungan (Tetap Diam) -->
+                        <img src="{{ asset('assets/images/produksi-kaos-custom/railing-besi-gantungan.webp') }}"
+                             alt=""
+                             aria-hidden="true"
+                             class="pointer-events-none select-none w-full h-auto object-contain relative z-10">
+
+                        <!-- Scroll-snap Carousel: 2 Produk per Viewport -->
+                        <div class="relative z-20 flex overflow-x-auto snap-x snap-mandatory scroll-smooth no-scrollbar"
+                             style="-webkit-overflow-scrolling: touch; scrollbar-width: none; margin-top: -2.1rem;"
+                             @scroll.passive="mobileSlide = Math.round($el.scrollLeft / ($el.clientWidth / 2))">
+                            <template x-for="(item, idx) in Object.values(models)" :key="item.key">
+                                <button type="button"
+                                        @click="activeModel = item.key"
+                                        class="w-1/2 shrink-0 snap-start px-1 pt-0 pb-2 focus:outline-none cursor-pointer flex flex-col items-center">
+                                    <img :src="item.img"
+                                         :alt="item.title"
+                                         class="w-full h-56 object-contain object-top pointer-events-none select-none mix-blend-multiply"
+                                         loading="lazy">
+                                </button>
+                            </template>
+                        </div>
+                    </div>
+
+                    <!-- Indikator Swipe Minimalis -->
+                    <div class="mt-2 flex items-center justify-center gap-1.5" aria-hidden="true">
+                        <template x-for="(item, idx) in Object.values(models).slice(0, 4)" :key="'dot-' + item.key">
+                            <span class="h-1.5 rounded-full transition-all duration-300"
+                                  :class="mobileSlide === idx ? 'w-5 bg-brand-red' : 'w-1.5 bg-gray-300'"></span>
+                        </template>
+                    </div>
                 </div>
 
                 <!-- Rak Gantungan Interaktif Desktop & Tablet (>= sm) -->
-                <div class="hidden sm:block">
-                    <div class="relative mx-auto sm:mt-4 sm:-mb-10">
+                <div class="hidden sm:block" style="width: 94vw; max-width: 1920px; position: relative; left: 50%; transform: translateX(-50%);">
+                    <div class="relative mx-auto" style="margin-top: -2rem; margin-bottom: 1.5rem;">
                         
                         <!-- Gambar Utuh Rak Gantungan Besi + 5 Kaos (Visual Asli Mulus Tanpa Teks Dobel) -->
                         <div class="relative w-full select-none">
-                            <img src="{{ asset('assets/images/produksi-kaos-custom/rack-kaos-models-6.jpg') }}" 
+                            <img src="{{ asset('assets/images/produksi-kaos-custom/hanger.webp') }}" 
                                  alt="Rak Gantungan Model Kaos PT ZIPZAP GARMENT" 
-                                 class="w-full h-auto object-contain mx-auto block pointer-events-none select-none"
+                                 class="w-full h-auto object-contain mx-auto block pointer-events-none select-none mix-blend-multiply"
                                  loading="lazy">
 
                             <!-- Hotspots Interaktif Bersih Tanpa Kotak Merah -->
@@ -152,19 +157,6 @@
                                     <div class="absolute left-1/2 -translate-x-1/2 z-10 transition-all duration-200 transform translate-y-1 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 pointer-events-none" style="top: 83%">
                                         <span class="bg-neutral-900/90 text-white text-[11px] font-bold px-3 py-1 rounded-full shadow-lg flex items-center gap-1.5 backdrop-blur-sm">
                                             <i class="fa-solid fa-magnifying-glass text-[9px] text-brand-red"></i> Detail Raglan
-                                        </span>
-                                    </div>
-                                </button>
-
-                                <!-- Hotspot 4: Kaos Polo -->
-                                <button type="button" 
-                                        @click="activeModel = 'polo'"
-                                        title="Klik untuk lihat detail Kaos Polo"
-                                        class="flex-1 h-full relative focus:outline-none cursor-pointer group">
-                                    <!-- Tooltip Melayang Elegan saat Hover (Tanpa Bingkai Kotak Merah) -->
-                                    <div class="absolute left-1/2 -translate-x-1/2 z-10 transition-all duration-200 transform translate-y-1 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 pointer-events-none" style="top: 83%">
-                                        <span class="bg-neutral-900/90 text-white text-[11px] font-bold px-3 py-1 rounded-full shadow-lg flex items-center gap-1.5 backdrop-blur-sm">
-                                            <i class="fa-solid fa-magnifying-glass text-[9px] text-brand-red"></i> Detail Polo
                                         </span>
                                     </div>
                                 </button>
@@ -210,7 +202,7 @@
                     <!-- Tombol Pill Merah Sesuai Gambar Asli -->
                     <div class="flex justify-center">
                         <button type="button" 
-                                @click="activeModel = 'polo'"
+                                @click="activeModel = 'oblong'"
                                 class="inline-flex items-center justify-center px-8 py-3.5 rounded-full bg-brand-red hover:bg-red-700 text-white font-bold text-sm sm:text-base shadow-md hover:shadow-xl transition-all transform hover:-translate-y-0.5 cursor-pointer">
                             <span>Lihat Detail Model</span>
                         </button>
@@ -270,19 +262,6 @@
 
                             <p class="text-xs sm:text-sm text-gray-600 leading-relaxed mb-4 text-justify hyphens-auto"
                                x-text="models[activeModel].desc"></p>
-
-                            <!-- Fitur & Spesifikasi -->
-                            <div class="bg-gray-50 rounded-xl p-3.5 border border-gray-100 mb-5">
-                                <p class="text-xs font-bold text-gray-800 uppercase tracking-wider mb-2">Keunggulan &amp; Spesifikasi:</p>
-                                <ul class="space-y-1.5 text-xs text-gray-600">
-                                    <template x-for="(spec, idx) in models[activeModel].specs" :key="idx">
-                                        <li class="flex items-center gap-2">
-                                            <i class="fa-solid fa-check text-brand-red text-[11px]"></i>
-                                            <span x-text="spec"></span>
-                                        </li>
-                                    </template>
-                                </ul>
-                            </div>
 
                             <!-- Tombol Pesan Langsung via WhatsApp -->
                             <div class="flex flex-wrap items-center gap-3">

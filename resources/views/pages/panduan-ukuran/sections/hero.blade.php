@@ -16,22 +16,11 @@
                     <p class="mt-5 max-w-xl text-sm leading-relaxed text-gray-600 sm:text-base">
                         Gunakan size chart resmi ZIPZAP berikut untuk menentukan ukuran yang tepat. Semua ukuran menggunakan satuan sentimeter (cm) dan berlaku untuk model unisex.
                     </p>
-
-                    <div class="mt-7 flex flex-wrap gap-2" data-size-tabs role="tablist" aria-label="Pilih kategori ukuran">
-                        @foreach($charts as $key => $chart)
-                            <button type="button" role="tab" id="size-tab-{{ $key }}" data-size-tab="{{ $key }}"
-                                aria-controls="size-panel-{{ $key }}" aria-selected="{{ $active === $key ? 'true' : 'false' }}"
-                                class="inline-flex items-center gap-2 rounded-xl border px-4 py-3 text-sm font-bold transition-all {{ $active === $key ? 'border-brand-red bg-brand-red text-white shadow-red-soft' : 'border-gray-200 bg-white text-gray-600 hover:border-red-200 hover:text-brand-red' }}">
-                                <i class="fa-solid fa-shirt text-xs"></i>
-                                {{ $chart['label'] }}
-                            </button>
-                        @endforeach
-                    </div>
                 </div>
 
                 <div class="relative mx-auto w-full max-w-lg lg:max-w-none">
                     <div class="relative">
-                        <img src="{{ asset('assets/images/panduan-ukuran/hero-panduan-ukuran-kaos-polo-kemeja-zipzap.webp') }}"
+                        <img src="{{ asset('assets/images/panduan-ukuran/hero-panduan-ukuran-kaos-polo-kemeja-zipzap.png') }}"
                             alt="Koleksi polo shirt custom ZIPZAP, size chart, dan meteran"
                             class="h-auto w-full object-contain mix-blend-multiply"
                             loading="eager" fetchpriority="high">

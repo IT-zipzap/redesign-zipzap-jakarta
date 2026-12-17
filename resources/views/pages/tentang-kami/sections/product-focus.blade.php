@@ -37,7 +37,7 @@
           <div class="relative w-full sm:w-52 lg:w-56 h-64 sm:h-auto min-h-[250px] sm:min-h-[280px] rounded-2xl overflow-hidden shrink-0 shadow-md group-hover:shadow-xl transition-all border border-gray-100 bg-gray-100">
             <!-- Foto Model Full Cover (Tampilan Penuh Tajam & Presisi) -->
             <img 
-              src="/assets/images/tentang-kami/pabrik-konveksi-kaos-custom-zipzap.webp" 
+              src="/assets/images/produksi-kaos-custom/3.webp" 
               onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=600&q=80';"
               alt="Kaos Custom ZIPZAP GARMENT" 
               class="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
@@ -80,7 +80,7 @@
           <div class="relative w-full sm:w-52 lg:w-56 h-64 sm:h-auto min-h-[250px] sm:min-h-[280px] rounded-2xl overflow-hidden shrink-0 shadow-lg group-hover:shadow-2xl transition-all border border-white/25 bg-red-900/40">
             <!-- Foto Model Full Cover (Tampilan Penuh Tajam & Presisi) -->
             <img 
-              src="/assets/images/tentang-kami/produsen-polo-shirt-custom-zipzap.webp" 
+              src="/assets/images/katalog/poloshirt-seragam-bank-bca.webp" 
               onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=600&q=80';"
               alt="Polo Shirt Korporat ZIPZAP GARMENT" 
               class="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"

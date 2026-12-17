@@ -9,7 +9,7 @@
                 'tag' => 'Best Seller',
                 'tag_dark' => false,
                 'spec' => 'Placket 2–3 Kancing',
-                'image' => asset('assets/images/produksi-poloshirt-custom/model-polo-klasik.webp'),
+                'image' => asset('assets/images/produksi-poloshirt-custom/polo-shirt-standard-navy.webp'),
                 'desc' => 'Untuk acara semi-formal & promosi, placket standar 2–3 kancing, rib kerah warna senada.',
                 'wa_text' => 'Halo PT ZIPZAP GARMENT, saya tertarik memesan Polo Klasik.',
             ],
@@ -19,7 +19,7 @@
                 'tag' => 'Two-Tone Cut',
                 'tag_dark' => true,
                 'spec' => 'Potongan Serong',
-                'image' => asset('assets/images/produksi-poloshirt-custom/model-polo-raglan.webp'),
+                'image' => asset('assets/images/produksi-poloshirt-custom/polo-shirt-raglan-maroon.webp'),
                 'desc' => 'Potongan serong dari kerah ke ketiak, variasi dua warna aktif berkesan dinamis & modern.',
                 'wa_text' => 'Halo PT ZIPZAP GARMENT, saya tertarik memesan Polo Raglan.',
             ],
@@ -29,7 +29,7 @@
                 'tag' => 'Custom Warna',
                 'tag_dark' => false,
                 'spec' => '2–3 Warna Identitas',
-                'image' => asset('assets/images/produksi-poloshirt-custom/model-polo-kombinasi.webp'),
+                'image' => asset('assets/images/produksi-poloshirt-custom/polo-shirt-kerah-kontras-abu.webp'),
                 'desc' => 'Perpaduan 2–3 warna custom, list kancing senada, aksen modern untuk identitas perusahaan.',
                 'wa_text' => 'Halo PT ZIPZAP GARMENT, saya tertarik memesan Polo Kombinasi.',
             ],
@@ -39,7 +39,7 @@
                 'tag' => 'Active Wear',
                 'tag_dark' => true,
                 'spec' => 'Panel Samping Atletis',
-                'image' => asset('assets/images/produksi-poloshirt-custom/model-polo-sport.webp'),
+                'image' => asset('assets/images/produksi-poloshirt-custom/polo-shirt-kantor-putih.webp'),
                 'desc' => 'Desain sporty dengan aksen panel samping, bahan dryfit/lacoste sport adem & elastis.',
                 'wa_text' => 'Halo PT ZIPZAP GARMENT, saya tertarik memesan Polo Sport.',
             ],
@@ -49,7 +49,7 @@
                 'tag' => 'Full Sleeve',
                 'tag_dark' => false,
                 'spec' => 'Manset Rib Rapi',
-                'image' => asset('assets/images/produksi-poloshirt-custom/model-polo-panjang.webp'),
+                'image' => asset('assets/images/produksi-poloshirt-custom/polo-shirt-lengan-panjang-teal.webp'),
                 'desc' => 'Polo shirt lengan panjang premium, proteksi cuaca, cocok untuk lapangan & seragam hijabi.',
                 'wa_text' => 'Halo PT ZIPZAP GARMENT, saya tertarik memesan Polo Lengan Panjang.',
             ],
@@ -99,23 +99,9 @@
                                      decoding="async">
 
                                 <div class="pointer-events-none absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-black/10 to-transparent"></div>
-
-                                <!-- Tag Fitur di Kiri Atas -->
-                                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[10px] font-extrabold uppercase tracking-wider shadow-sm {{ $model['tag_dark'] ? 'bg-neutral-900 text-white' : 'bg-brand-red text-white' }}">
-                                    {{ $model['tag'] }}
-                                </span>
-
-                                <!-- Nomor Model di Kanan Atas -->
-                                <span class="absolute top-3 right-3 w-7 h-7 rounded-full bg-white/90 backdrop-blur-xs border border-gray-200/80 text-[10px] font-extrabold text-gray-700 flex items-center justify-center shadow-xs">
-                                    {{ $model['num'] }}
-                                </span>
                             </div>
 
                             <div class="p-4 sm:p-5 pb-3">
-                                <span class="inline-flex items-center gap-1.5 text-[10px] font-bold text-brand-red uppercase tracking-wider">
-                                    <span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span>
-                                    {{ $model['spec'] }}
-                                </span>
                                 <h3 class="mt-1 text-base sm:text-lg font-extrabold text-gray-900 group-hover:text-brand-red transition-colors">
                                     {{ $model['title'] }}
                                 </h3>

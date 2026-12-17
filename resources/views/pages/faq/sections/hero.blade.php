@@ -26,9 +26,9 @@
                 </div>
 
                 <div class="relative mx-auto w-full max-w-xl lg:max-w-none">
-                    <img src="{{ asset('assets/images/faq/section-hero-faq.webp') }}"
+                    <img src="{{ asset('assets/images/faq/hero-section-faq.webp') }}"
                         alt="Panduan FAQ ZIPZAP: Pemesanan, Produksi, Produk & Bahan, dan Pengiriman"
-                        class="h-auto w-full object-contain mix-blend-multiply"
+                        class="h-auto w-full object-contain"
                         loading="eager" fetchpriority="high">
                 </div>
             </div>

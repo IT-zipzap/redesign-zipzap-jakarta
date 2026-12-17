@@ -1,26 +1,26 @@
 @php
     $poloSlides = [
         [
-            'img' => asset('assets/images/site-assets/' . rawurlencode('poloshirt-seragam-perusahaan-lintec.webp')),
-            'alt' => 'Polo Shirt Lacoste Pique',
+            'img' => asset('assets/images/katalog/konveksi-kemeja-seragam-kantor-zipzap.webp'),
+            'alt' => 'Konveksi Kemeja Seragam Kantor ZIPZAP',
             'avatar' => asset('assets/images/produksi-poloshirt-custom/about-hero-team.webp'),
             'comment' => 'Bahan Lacoste-nya adem dan bordir logo perusahaan kami sangat rapi. Pengiriman tepat waktu!',
         ],
         [
-            'img' => asset('assets/images/site-assets/' . rawurlencode('produk-polo1.webp')),
-            'alt' => 'Polo Shirt Custom Perusahaan',
+            'img' => asset('assets/images/katalog/poloshirt-seragam-bank-bca.webp'),
+            'alt' => 'Polo Shirt Seragam Bank BCA ZIPZAP',
             'avatar' => asset('assets/images/produksi-poloshirt-custom/about-hero-workshop.webp'),
             'comment' => 'Sudah 3 kali repeat order seragam polo kantor di Zipzap, kualitas jahitan dan bordir selalu konsisten.',
         ],
         [
-            'img' => asset('assets/images/site-assets/' . rawurlencode('hasil-produksi-polo-shirt-zipzap.webp')),
-            'alt' => 'Polo Custom Two-Tone',
+            'img' => asset('assets/images/katalog/konveksi-jersey-custom-zipzap.webp'),
+            'alt' => 'Konveksi Jersey Custom ZIPZAP',
             'avatar' => asset('assets/images/produksi-poloshirt-custom/about-hero-team.webp'),
             'comment' => 'Kombinasi warna seragam sesuai brand guideline perusahaan kami. Sangat direkomendasikan!',
         ],
         [
-            'img' => asset('assets/images/site-assets/' . rawurlencode('poloshirt-seragam-bank-bca.webp')),
-            'alt' => 'Polo Seragam Instansi',
+            'img' => asset('assets/images/katalog/poloshirt-seragam-kantor-ormat.webp'),
+            'alt' => 'Polo Shirt Seragam Kantor Ormat ZIPZAP',
             'avatar' => asset('assets/images/produksi-poloshirt-custom/about-hero-workshop.webp'),
             'comment' => 'Pelayanan CS sangat responsif dari konsultasi bahan sampai barang diterima oleh tim kami.',
         ],

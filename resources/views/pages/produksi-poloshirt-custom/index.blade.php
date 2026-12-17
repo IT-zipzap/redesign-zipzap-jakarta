@@ -63,7 +63,6 @@
     /* Swiper Coverflow Galeri Polo Klien */
     .polo-coverflow-swiper {
         width: 100%;
-        max-width: 1120px;
         height: 410px;
         padding-top: 12px !important;
         padding-bottom: 52px !important;
@@ -170,7 +169,7 @@
             slidesPerView: 'auto',
             loop: true,
             autoplay: {
-                delay: 2500,
+                delay: 2000,
                 disableOnInteraction: false,
                 pauseOnMouseEnter: true,
             },

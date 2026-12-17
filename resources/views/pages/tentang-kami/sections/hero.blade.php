@@ -82,26 +82,15 @@
             <!-- Layer Aksen Merah Miring di Belakang Frame -->
             <div class="pointer-events-none absolute -inset-2 sm:-inset-2.5 -rotate-2 rounded-[26px] bg-brand-red shadow-red-soft"></div>
 
-            <!-- Frame Foto Utama Split 2 Kolom -->
-            <div class="relative z-10 grid grid-cols-2 rounded-[22px] border-2 border-[#111827] bg-white overflow-hidden shadow-xl h-[270px] sm:h-[330px] lg:h-[350px]">
-              <div class="relative h-full overflow-hidden border-r border-white/20">
-                <img
-                  src="{{ asset('assets/images/tentang-kami/about-hero-workshop.webp') }}"
-                  alt="Workshop Jahit & Produksi PT ZIPZAP GARMENT"
-                  class="w-full h-full object-cover object-center"
-                  fetchpriority="high"
-                  decoding="async"
-                />
-              </div>
-              <div class="relative h-full overflow-hidden">
-                <img
-                  src="{{ asset('assets/images/tentang-kami/about-hero-team.webp') }}"
-                  alt="Tim Profesional PT ZIPZAP GARMENT"
-                  class="w-full h-full object-cover object-center"
-                  fetchpriority="high"
-                  decoding="async"
-                />
-              </div>
+            <!-- Frame Foto Utama Tunggal -->
+            <div class="relative z-10 rounded-[22px] border-2 border-[#111827] bg-white overflow-hidden shadow-xl h-[270px] sm:h-[330px] lg:h-[350px]">
+              <img
+                src="{{ asset('assets/images/karir/kantor-pabrik-kaos-yogyakarta.webp') }}"
+                alt="Kantor &amp; Pabrik Kaos PT ZIPZAP GARMENT Yogyakarta"
+                class="w-full h-full object-cover object-center"
+                fetchpriority="high"
+                decoding="async"
+              />
             </div>
 
             <!-- Floating Card Kiri Bawah: Ikon Swatch Bahan -->

@@ -2,6 +2,17 @@
         <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div class="grid gap-6 lg:grid-cols-[1.45fr_1fr] lg:items-start">
                 <div class="min-w-0">
+                    <div class="mb-5 flex flex-wrap gap-2" data-size-tabs role="tablist" aria-label="Pilih kategori ukuran">
+                        @foreach($charts as $key => $chart)
+                            <button type="button" role="tab" id="size-tab-{{ $key }}" data-size-tab="{{ $key }}"
+                                aria-controls="size-panel-{{ $key }}" aria-selected="{{ $active === $key ? 'true' : 'false' }}"
+                                class="inline-flex items-center gap-2 rounded-xl border px-4 py-3 text-sm font-bold transition-all {{ $active === $key ? 'border-brand-red bg-brand-red text-white shadow-red-soft' : 'border-gray-200 bg-white text-gray-600 hover:border-red-200 hover:text-brand-red' }}">
+                                <i class="fa-solid fa-shirt text-xs"></i>
+                                {{ $chart['label'] }}
+                            </button>
+                        @endforeach
+                    </div>
+
                     @foreach($charts as $key => $chart)
                         <div data-size-panel="{{ $key }}" id="size-panel-{{ $key }}" role="tabpanel"
                             aria-labelledby="size-tab-{{ $key }}" class="{{ $active === $key ? '' : 'hidden' }}">
@@ -66,9 +77,8 @@
 
                 <aside class="lg:sticky lg:top-24">
                     <div class="overflow-hidden rounded-[2rem] border border-gray-200 bg-white shadow-card">
-                        <div class="inline-block rounded-br-2xl bg-brand-red px-6 py-3 text-white shadow-sm">
-                            <h2 class="text-3xl sm:text-4xl font-extrabold text-lg tracking-tight">Cara Mengukur Ukuran</h2>
-                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
+                        <div class="w-full bg-brand-red px-6 py-4 text-white shadow-sm">
+                            <h2 class="text-xl sm:text-2xl font-extrabold tracking-tight">Cara Mengukur Ukuran</h2>
                         </div>
 
                         <div class="px-5 pt-4 pb-2 sm:px-6">

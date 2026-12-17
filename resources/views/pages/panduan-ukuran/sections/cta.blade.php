@@ -1,10 +1,10 @@
     <section class="bg-white pb-16 lg:pb-24">
         <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div class="relative overflow-hidden rounded-[2rem] bg-gradient-to-r from-brand-red via-brand-red to-brand-darkRed px-6 py-7 shadow-red-glow sm:px-10 sm:py-8">
-                <img src="{{ asset('assets/images/panduan-ukuran/meteran-panduan-ukuran.png') }}"
-                    alt=""
-                    aria-hidden="true"
-                    class="pointer-events-none absolute bottom-0 left-0 z-10 hidden h-24 w-auto select-none object-contain object-left-bottom sm:block lg:h-28"
+            <div class="relative rounded-[2rem] bg-gradient-to-r from-brand-red via-brand-red to-brand-darkRed px-6 py-7 shadow-red-glow sm:px-10 sm:py-8">
+                <img src="{{ asset('assets/images/panduan-ukuran/cta-konsultasi-ukuran-zipzap.webp') }}"
+                    alt="Tim konsultan ukuran ZIPZAP"
+                    class="pointer-events-none absolute bottom-0 z-10 hidden w-auto select-none object-contain object-bottom sm:block"
+                    style="height: 260px; left: -4.5rem;"
                     loading="lazy" decoding="async">
                 <div class="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-white/10"></div>
 

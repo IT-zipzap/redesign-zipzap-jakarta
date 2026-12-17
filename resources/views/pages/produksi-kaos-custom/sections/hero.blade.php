@@ -1,4 +1,4 @@
-<section id="kaos-hero" class="hero-standard relative w-full overflow-hidden bg-white pt-24 pb-10 sm:pt-28 sm:pb-14 lg:min-h-[88vh] lg:flex lg:items-center">
+<section id="kaos-hero" class="hero-standard relative w-full overflow-hidden bg-white pt-24 pb-8 sm:pt-28 sm:pb-10 lg:pt-28 lg:pb-12">
     <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-8">
 

@@ -3,15 +3,11 @@
             <div class="rounded-[2rem] border border-gray-200 bg-gradient-to-br from-[#FFF9F9] via-white to-white p-6 shadow-card sm:p-8">
                 <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
                     <div class="flex items-center gap-3">
-                        <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-lightRed text-brand-red">
-                            <i class="fa-solid fa-bolt"></i>
-                        </span>
                         <div>
                             <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-gray-900">
                                 Pertanyaan <span class="text-brand-red">Populer</span>
                             </h2>
-                <div class="h-1.5 w-24 mx-auto bg-gradient-to-r from-transparent via-brand-red to-transparent rounded-full mt-4"></div>
-                            <p class="text-xs text-gray-500 sm:text-sm">Beberapa pertanyaan yang paling sering diajukan oleh pelanggan ZIPZAP.</p>
+                            <p class="mt-1 text-xs text-gray-500 sm:text-sm">Beberapa pertanyaan yang paling sering diajukan oleh pelanggan ZIPZAP.</p>
                         </div>
                     </div>
                     <a href="#faq-page"
