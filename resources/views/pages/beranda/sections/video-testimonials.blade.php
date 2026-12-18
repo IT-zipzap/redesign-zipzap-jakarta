@@ -70,7 +70,7 @@
               <h3 class="mt-2 text-lg font-extrabold text-brand-dark leading-snug group-hover:text-brand-red transition-colors">
                 Pengembangan Desain &amp; Jahitan Custom untuk Klien Korporat
               </h3>
-              <p class="mt-2.5 text-sm text-gray-600 leading-relaxed text-justify hyphens-auto">
+              <p class="mt-2.5 text-sm text-gray-600 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
                 Mulai dari pemilihan bahan grade-A, presisi bordir komputer, hingga pengemasan rapi siap distribusi untuk kebutuhan branding instansi.
               </p>
             </div>
@@ -136,7 +136,7 @@
               <h3 class="mt-2 text-lg font-extrabold text-brand-dark leading-snug group-hover:text-brand-red transition-colors">
                 1.900+ Pcs Polo &amp; Seragam Kerja Presisi untuk Mitra Perusahaan
               </h3>
-              <p class="mt-2.5 text-sm text-gray-600 leading-relaxed text-justify hyphens-auto">
+              <p class="mt-2.5 text-sm text-gray-600 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
                 Dipercaya menghadirkan seragam kerja berbahan Lacoste CVC &amp; Cotton Pique yang sejuk, jahitan rapi, dan tahan lama untuk aktivitas harian.
               </p>
             </div>
@@ -202,7 +202,7 @@
               <h3 class="mt-2 text-lg font-extrabold text-brand-dark leading-snug group-hover:text-brand-red transition-colors">
                 Produksi Kaos Event &amp; Family Gathering Tepat Waktu
               </h3>
-              <p class="mt-2.5 text-sm text-gray-600 leading-relaxed text-justify hyphens-auto">
+              <p class="mt-2.5 text-sm text-gray-600 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
                 Kapasitas produksi skala besar dengan standar QC berlapis memastikan hasil sablon dan jahitan seragam komunitas selesai tepat sebelum acara.
               </p>
             </div>

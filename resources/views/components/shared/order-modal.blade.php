@@ -25,7 +25,7 @@
         <span class="text-xs font-extrabold uppercase tracking-wider text-brand-red">PT ZIPZAP GARMENT</span>
       </div>
       <h3 class="text-2xl font-extrabold text-brand-dark">{{ $modalTitle }}</h3>
-      <p class="text-xs sm:text-sm text-gray-600 mt-1 text-justify hyphens-auto">{{ $modalSubtitle }}</p>
+      <p class="text-xs sm:text-sm text-gray-600 mt-1 text-left sm:text-justify sm:hyphens-auto">{{ $modalSubtitle }}</p>
 
       <form id="order-form" class="mt-5 space-y-4">
         @if ($withCsrf)

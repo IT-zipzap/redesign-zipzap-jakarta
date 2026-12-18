@@ -101,22 +101,22 @@
     @php
         $galeriPolo = $galeriPolo ?? [
             [
-                'src' => asset('assets/images/produksi-kaos-custom/2.webp'),
+                'src' => asset('assets/images/produksi-kaos-custom/kaos-custom-perusahaan-cotton-combed-zipzap.webp'),
                 'alt' => 'Hasil Produksi Kaos Custom ZIPZAP',
                 'caption' => 'Kaos Custom Perusahaan — Cotton Combed Premium',
             ],
             [
-                'src' => asset('assets/images/produksi-kaos-custom/3.webp'),
+                'src' => asset('assets/images/produksi-kaos-custom/kaos-custom-event-gathering-sablon-zipzap.webp'),
                 'alt' => 'Hasil Produksi Kaos Event & Komunitas ZIPZAP',
                 'caption' => 'Kaos Custom Event & Gathering — Sablon Presisi',
             ],
             [
-                'src' => asset('assets/images/produksi-kaos-custom/4.webp'),
+                'src' => asset('assets/images/produksi-kaos-custom/kaos-seragam-tim-jahitan-rantai-zipzap.webp'),
                 'alt' => 'Hasil Produksi Kaos Seragam Kantor ZIPZAP',
                 'caption' => 'Kaos Seragam Tim — Jahitan Rantai Standar Distro',
             ],
             [
-                'src' => asset('assets/images/produksi-kaos-custom/5.webp'),
+                'src' => asset('assets/images/produksi-kaos-custom/kaos-merchandise-brand-cotton-combed-zipzap.webp'),
                 'alt' => 'Hasil Produksi Kaos Merchandise ZIPZAP',
                 'caption' => 'Kaos Merchandise Brand — Bahan Adem & Nyaman',
             ],
@@ -126,12 +126,12 @@
                 'caption' => 'Seragam Kerja Lapangan & Komunitas ZIPZAP',
             ],
             [
-                'src' => asset('assets/images/produksi-kaos-custom/2.webp'),
+                'src' => asset('assets/images/produksi-kaos-custom/kaos-custom-perusahaan-cotton-combed-zipzap.webp'),
                 'alt' => 'Kaos Custom Perusahaan ZIPZAP',
                 'caption' => 'Kaos Custom Perusahaan — Cotton Combed 30s',
             ],
             [
-                'src' => asset('assets/images/produksi-kaos-custom/3.webp'),
+                'src' => asset('assets/images/produksi-kaos-custom/kaos-custom-event-gathering-sablon-zipzap.webp'),
                 'alt' => 'Kaos Custom Event ZIPZAP',
                 'caption' => 'Kaos Custom Event — Sablon DTF & Plastisol',
             ],

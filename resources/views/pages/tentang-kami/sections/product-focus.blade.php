@@ -37,7 +37,7 @@
           <div class="relative w-full sm:w-52 lg:w-56 h-64 sm:h-auto min-h-[250px] sm:min-h-[280px] rounded-2xl overflow-hidden shrink-0 shadow-md group-hover:shadow-xl transition-all border border-gray-100 bg-gray-100">
             <!-- Foto Model Full Cover (Tampilan Penuh Tajam & Presisi) -->
             <img loading="lazy" 
-              src="/assets/images/produksi-kaos-custom/3.webp" 
+              src="/assets/images/produksi-kaos-custom/kaos-custom-event-gathering-sablon-zipzap.webp" 
               onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=600&q=80';"
               alt="Kaos Custom ZIPZAP GARMENT" 
               class="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
@@ -52,7 +52,7 @@
               <h3 class="text-xl sm:text-2xl font-extrabold text-gray-900 group-hover:text-brand-red transition-colors leading-tight">
                 Kaos Custom &amp; Event
               </h3>
-              <p class="mt-2 text-xs sm:text-[13px] text-gray-600 leading-relaxed font-normal text-justify hyphens-auto">
+              <p class="mt-2 text-xs sm:text-[13px] text-gray-600 leading-relaxed font-normal text-left sm:text-justify sm:hyphens-auto">
                 Produksi kaos custom untuk kebutuhan perusahaan, komunitas, merchandise, dan berbagai kegiatan event.
               </p>
             </div>
@@ -95,7 +95,7 @@
               <h3 class="text-xl sm:text-2xl font-extrabold text-white leading-tight">
                 Polo Shirt Korporat
               </h3>
-              <p class="mt-2 text-xs sm:text-[13px] text-red-100 leading-relaxed font-normal text-justify hyphens-auto">
+              <p class="mt-2 text-xs sm:text-[13px] text-red-100 leading-relaxed font-normal text-left sm:text-justify sm:hyphens-auto">
                 Produksi polo shirt profesional untuk kebutuhan seragam perusahaan dengan pilihan bahan dan desain sesuai identitas brand.
               </p>
             </div>

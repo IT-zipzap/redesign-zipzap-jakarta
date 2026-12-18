@@ -18,8 +18,8 @@
                 ],
                 [
                     '@type' => 'Organization',
-                    '@id' => 'https://konveksijakarta.co.id/#organization',
-                    'name' => 'PT ZIPZAP GARMENT',
+                    '@id' => 'https://zipzap.co.id/#organization',
+                    'name' => 'CV Zipzap Corporation',
                     'email' => 'business@zipzap.co.id',
                     'telephone' => '+62-856-2785-299',
                     'location' => [
@@ -73,7 +73,7 @@
         if (str_starts_with($waNumber, '0')) {
             $waNumber = '62' . substr($waNumber, 1);
         }
-        $waUrl = 'https://wa.me/' . $waNumber . '?text=' . urlencode('Halo PT ZIPZAP GARMENT, saya ingin konsultasi kebutuhan konveksi.');
+        $waUrl = 'https://wa.me/' . $waNumber . '?text=' . urlencode('Halo CV Zipzap Corporation, saya ingin konsultasi kebutuhan konveksi.');
     @endphp
 
     @include('pages.kontak.sections.hero')

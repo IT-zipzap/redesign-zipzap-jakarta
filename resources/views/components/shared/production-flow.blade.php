@@ -73,7 +73,7 @@
                                     <h4 class="text-base sm:text-lg font-extrabold mb-2 leading-snug transition-colors {{ $step['highlight'] ? 'text-white' : 'text-gray-900 group-hover:text-brand-red' }}">
                                         {{ $step['title'] }}
                                     </h4>
-                                    <p class="text-xs leading-relaxed text-justify hyphens-auto {{ $step['highlight'] ? 'text-red-100' : 'text-gray-600' }}">
+                                    <p class="text-xs leading-relaxed text-left sm:text-justify sm:hyphens-auto {{ $step['highlight'] ? 'text-red-100' : 'text-gray-600' }}">
                                         {{ $step['desc'] }}
                                     </p>
                                 </div>

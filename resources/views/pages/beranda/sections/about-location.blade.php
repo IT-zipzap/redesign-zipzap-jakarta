@@ -46,7 +46,7 @@
                   TAHUN DEDIKASI<br>INDUSTRI GARMEN
                 </span>
               </div>
-              <p class="mt-1.5 sm:mt-2.5 text-[10px] sm:text-xs text-white/90 leading-relaxed font-normal text-justify hyphens-auto">
+              <p class="mt-1.5 sm:mt-2.5 text-[10px] sm:text-xs text-white/90 leading-relaxed font-normal text-left sm:text-justify sm:hyphens-auto">
                 Melayani skala korporasi BUMN, swasta nasional, instansi, hingga event berskala besar.
               </p>
             </div>
@@ -78,7 +78,7 @@
           <h2 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight tracking-tight">
             Partner Konveksi Kaos dan Polo untuk Kebutuhan Korporat
           </h2>
-          <p class="mt-3.5 text-white/90 text-sm sm:text-base leading-relaxed text-justify hyphens-auto">
+          <p class="mt-3.5 text-white/90 text-sm sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto">
             Dengan pengalaman lebih dari 18 tahun di industri garment, ZIPZAP menghadirkan solusi konveksi kaos dan polo yang mengutamakan standar kualitas, konsistensi produksi, dan kebutuhan perusahaan.
           </p>
 
@@ -94,7 +94,7 @@
                   </div>
                   <div>
                     <h3 class="text-sm font-bold text-gray-900 leading-snug">Office Representative</h3>
-                    <p id="office-address-text" class="text-xs text-gray-500 mt-0.5 font-normal leading-relaxed text-justify hyphens-auto">
+                    <p id="office-address-text" class="text-xs text-gray-500 mt-0.5 font-normal leading-relaxed text-left sm:text-justify sm:hyphens-auto">
                       Jl. Bintaro Tengah, Jakarta Selatan
                     </p>
                   </div>
@@ -149,7 +149,7 @@
                     </div>
                   </div>
                 </div>
-                <p class="text-xs text-gray-500 mt-3 font-normal leading-relaxed text-justify hyphens-auto">
+                <p class="text-xs text-gray-500 mt-3 font-normal leading-relaxed text-left sm:text-justify sm:hyphens-auto">
                   Bantul, Daerah Istimewa Yogyakarta
                 </p>
               </div>

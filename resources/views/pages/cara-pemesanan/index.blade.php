@@ -29,7 +29,7 @@
         if (str_starts_with($waNumber, '0')) {
             $waNumber = '62' . substr($waNumber, 1);
         }
-        $waUrl = 'https://wa.me/' . $waNumber . '?text=' . urlencode('Halo PT ZIPZAP GARMENT, saya ingin konsultasi cara pemesanan konveksi.');
+        $waUrl = 'https://wa.me/' . $waNumber . '?text=' . urlencode('Halo CV Zipzap Corporation, saya ingin konsultasi cara pemesanan konveksi.');
         $terms = [
             ['icon' => 'fa-cart-shopping', 'text' => 'Pemesanan dan produksi mengikuti ketentuan minimum order (MOQ) sesuai jenis produk.'],
             ['icon' => 'fa-gear', 'text' => 'Perubahan spesifikasi setelah produksi berjalan dapat memengaruhi waktu dan biaya.'],

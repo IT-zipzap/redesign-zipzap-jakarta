@@ -28,7 +28,7 @@
                 'url' => $currentUrl,
                 'name' => 'Katalog Produksi ' . ($category->name ?? 'Polo Shirt') . ' - Konveksi Jakarta',
                 'keywords' => 'produksi polo shirt custom, konveksi polo shirt, bordir polo shirt, vendor polo shirt',
-                'isPartOf' => [ '@id' => 'https://konveksijakarta.co.id/#website' ],
+                'isPartOf' => [ '@id' => 'https://zipzap.co.id/#website' ],
                 'mainEntity' => [ '@id' => $currentUrl . '#itemlist' ]
             ],
             [
@@ -128,7 +128,7 @@
     if (str_starts_with($waNumber, '0')) {
         $waNumber = '62' . substr($waNumber, 1);
     }
-    $waDefaultMessage = urlencode('Halo PT ZIPZAP GARMENT, saya ingin konsultasi pemesanan polo shirt korporat skala besar.');
+    $waDefaultMessage = urlencode('Halo CV Zipzap Corporation, saya ingin konsultasi pemesanan polo shirt korporat skala besar.');
     $waUrl = 'https://wa.me/' . $waNumber . '?text=' . $waDefaultMessage;
 
     // Client logos for Hero Trust Bar

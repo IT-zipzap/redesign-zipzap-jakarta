@@ -14,7 +14,7 @@
     <div class="flex items-start justify-between gap-3 mb-3.5">
       <div>
         <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark">Form Konsultasi &amp; Mockup Gratis</h3>
-        <p class="text-xs text-gray-500 mt-0.5 text-justify hyphens-auto">Isi data kebutuhan Anda untuk mendapatkan mockup dan estimasi terbaik.</p>
+        <p class="text-xs text-gray-500 mt-0.5 text-left sm:text-justify sm:hyphens-auto">Isi data kebutuhan Anda untuk mendapatkan mockup dan estimasi terbaik.</p>
       </div>
       <span class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-brand-lightRed text-brand-red text-[10px] font-extrabold uppercase tracking-wider shrink-0">
         <i class="fa-solid fa-bolt text-[9px]"></i> Fast Respon

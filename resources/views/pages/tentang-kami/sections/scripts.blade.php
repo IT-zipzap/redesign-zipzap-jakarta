@@ -309,7 +309,7 @@ Mohon info penawaran harga resmi dan konsultasi sampel bahan. Terima kasih!`;
           card.className = 'tm-card active cursor-pointer w-[255px] sm:w-[275px] h-[305px] lg:h-[325px] rounded-2xl p-5 sm:p-5.5 bg-brand-red text-white shadow-2xl shadow-black/40 border-2 border-white/40 ring-2 ring-brand-red/50 flex flex-col justify-between shrink-0 transition-all duration-300 hover:-translate-y-1';
           if (title) title.className = 'tm-card-title text-xl sm:text-2xl font-extrabold leading-tight text-white';
           if (divider) divider.className = 'tm-card-divider w-8 h-1 bg-white rounded-full my-4 transition-colors';
-          if (desc) desc.className = 'tm-card-desc text-xs sm:text-sm leading-relaxed text-red-50 font-normal text-justify hyphens-auto';
+          if (desc) desc.className = 'tm-card-desc text-xs sm:text-sm leading-relaxed text-red-50 font-normal text-left sm:text-justify sm:hyphens-auto';
           if (arrow) arrow.className = 'tm-card-arrow w-9 h-9 rounded-xl bg-white/15 backdrop-blur-xs border border-white/20 text-white flex items-center justify-center text-sm font-bold transition-all';
           if (arrowIcon) arrowIcon.className = 'fa-solid fa-arrow-up-right-from-square text-xs text-white';
         } else {
@@ -317,7 +317,7 @@ Mohon info penawaran harga resmi dan konsultasi sampel bahan. Terima kasih!`;
           card.className = 'tm-card cursor-pointer w-[255px] sm:w-[275px] h-[305px] lg:h-[325px] rounded-2xl p-5 sm:p-5.5 bg-white text-gray-900 border border-white/10 shadow-2xl shadow-black/40 hover:shadow-red-900/20 flex flex-col justify-between shrink-0 transition-all duration-300 hover:-translate-y-1 group';
           if (title) title.className = 'tm-card-title text-xl sm:text-2xl font-extrabold leading-tight text-gray-900 group-hover:text-brand-red transition-colors';
           if (divider) divider.className = 'tm-card-divider w-8 h-1 bg-brand-red rounded-full my-4 transition-colors';
-          if (desc) desc.className = 'tm-card-desc text-xs sm:text-sm leading-relaxed text-gray-600 font-normal text-justify hyphens-auto';
+          if (desc) desc.className = 'tm-card-desc text-xs sm:text-sm leading-relaxed text-gray-600 font-normal text-left sm:text-justify sm:hyphens-auto';
           if (arrow) arrow.className = 'tm-card-arrow w-9 h-9 rounded-xl bg-gray-100 border border-gray-200 text-gray-700 flex items-center justify-center text-sm font-bold group-hover:bg-brand-red group-hover:text-white group-hover:border-brand-red transition-all';
           if (arrowIcon) arrowIcon.className = 'fa-solid fa-arrow-up-right-from-square text-xs text-gray-700 group-hover:text-white transition-colors';
         }

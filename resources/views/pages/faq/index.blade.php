@@ -29,7 +29,7 @@
         if (str_starts_with($waNumber, '0')) {
             $waNumber = '62' . substr($waNumber, 1);
         }
-        $waUrl = 'https://wa.me/' . $waNumber . '?text=' . urlencode('Halo PT ZIPZAP GARMENT, saya ingin bertanya seputar layanan konveksi.');
+        $waUrl = 'https://wa.me/' . $waNumber . '?text=' . urlencode('Halo CV Zipzap Corporation, saya ingin bertanya seputar layanan konveksi.');
     @endphp
 
     @include('pages.faq.sections.hero')
@@ -45,7 +45,7 @@
             'Bisa kirim sampel fisik kain',
             'Dukungan administrasi & faktur B2B',
         ],
-        'waText' => 'Halo PT ZIPZAP GARMENT, saya ingin bertanya seputar layanan konveksi.',
+        'waText' => 'Halo CV Zipzap Corporation, saya ingin bertanya seputar layanan konveksi.',
         'faqCategories' => $faqCategories,
         'faqItems' => $faqItems,
         'faqFilterable' => true,

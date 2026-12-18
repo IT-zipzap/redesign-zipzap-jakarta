@@ -7,21 +7,24 @@
         $waNumber = '6281911377827';
     }
 
+    $orgConfig = config('schema.organization');
     $schemaGraph = [
         [
             '@type' => 'Organization',
-            '@id' => 'https://konveksijakarta.co.id/#organization',
-            'name' => 'PT ZIPZAP GARMENT',
-            'alternateName' => 'Zipzap Corporation',
-            'url' => url('/'),
+            '@id' => config('schema.ids.organization'),
+            'name' => $orgConfig['name'],
+            'alternateName' => $orgConfig['alternateName'],
+            'url' => $orgConfig['url'],
+            'email' => $orgConfig['email'],
+            'telephone' => $orgConfig['telephone'],
             'logo' => [
                 '@type' => 'ImageObject',
                 'url' => asset('assets/images/logos/logo-navbar.webp'),
             ],
             'image' => asset('assets/images/logos/logo-navbar.webp'),
-            'slogan' => 'Corporate Uniform Solution',
+            'slogan' => $orgConfig['slogan'],
             'description' => 'Mitra Produksi Garment Terbaik untuk Seragam Kerja, Gathering & Merchandise Perusahaan dengan Standar Jahitan Presisi dan Ketepatan Waktu Terjamin.',
-            'foundingDate' => '2015',
+            'foundingDate' => $orgConfig['foundingDate'],
             'knowsAbout' => [
                 'Konveksi Kaos',
                 'Konveksi Polo Shirt',
@@ -29,22 +32,26 @@
                 'Produksi Polo Shirt Custom',
                 'Seragam Kantor Korporat',
             ],
-            'sameAs' => [
-                'https://www.instagram.com/zipzap.cloth/',
-                'https://www.tiktok.com/@zipzapcloth',
-                'https://www.youtube.com/@zipzapcloth',
-            ],
+            'sameAs' => $orgConfig['sameAs'],
         ],
+        array_merge(config('schema.locations.jakarta'), [
+            'areaServed' => config('schema.areaServed'),
+            'openingHoursSpecification' => config('schema.openingHoursSpecification'),
+        ]),
+        array_merge(config('schema.locations.yogyakarta'), [
+            'areaServed' => config('schema.areaServed'),
+            'openingHoursSpecification' => config('schema.openingHoursSpecification'),
+        ]),
         [
             '@type' => 'WebSite',
-            '@id' => 'https://konveksijakarta.co.id/#website',
+            '@id' => 'https://zipzap.co.id/#website',
             'url' => url('/'),
-            'name' => 'PT ZIPZAP GARMENT',
+            'name' => 'CV Zipzap Corporation',
         ],
         [
             '@type' => 'LocalBusiness',
-            '@id' => 'https://konveksijakarta.co.id/#localbusiness',
-            'name' => 'PT ZIPZAP GARMENT - Konveksi Kaos & Polo Jakarta',
+            '@id' => 'https://zipzap.co.id/#localbusiness',
+            'name' => 'CV Zipzap Corporation - Konveksi Kaos & Polo Jakarta',
             'image' => asset('assets/images/logos/logo-navbar.webp'),
             'url' => url('/'),
             'telephone' => '+' . $waNumber,
@@ -62,7 +69,7 @@
             '@type' => 'WebPage',
             '@id' => url()->current() . '#webpage',
             'url' => url()->current(),
-            'name' => 'PT ZIPZAP GARMENT — Konveksi Kaos & Polo Terpercaya',
+            'name' => 'CV Zipzap Corporation — Konveksi Kaos & Polo Terpercaya',
             'keywords' => 'konveksi kaos jakarta, konveksi polo shirt, vendor seragam kantor, kaos gathering, merchandise perusahaan',
         ],
     ];
@@ -87,7 +94,7 @@
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="PT Zipzap Garment Indonesia" />
+  <meta property="og:site_name" content="CV Zipzap Corporation Indonesia" />
   <meta property="og:locale" content="id_ID" />
   <meta property="og:url" content="{{ url()->current() }}" />
   <meta property="og:title" content="Konveksi Profesional untuk Seragam &amp; Apparel | ZIPZAP" />
@@ -95,7 +102,7 @@
   <meta property="og:image" content="{{ asset('assets/images/og/og-zipzap-konveksi-seragam-perusahaan.webp') }}" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="PT Zipzap Garment Indonesia - Konveksi Kaos &amp; Polo Custom" />
+  <meta property="og:image:alt" content="CV Zipzap Corporation Indonesia - Konveksi Kaos &amp; Polo Custom" />
   <meta property="og:image:type" content="image/webp" />
 
   <!-- Twitter -->

@@ -59,7 +59,7 @@
                 <i class="fa-solid fa-location-dot text-brand-red mt-1 shrink-0"></i>
                 <div>
                   <p id="office-branch-title" class="text-xs font-extrabold text-brand-dark">Cabang Jakarta Selatan</p>
-                  <p id="office-branch-address" class="text-xs text-gray-600 mt-0.5 leading-relaxed text-justify hyphens-auto">
+                  <p id="office-branch-address" class="text-xs text-gray-600 mt-0.5 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
                     Jl. Bintaro Tengah, Pesanggrahan, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta
                   </p>
                 </div>
@@ -115,7 +115,7 @@
                 <i class="fa-solid fa-location-dot text-brand-red mt-1 shrink-0"></i>
                 <div>
                   <p class="text-xs font-extrabold text-brand-dark">Yogyakarta — Main Garment Facility</p>
-                  <p class="text-xs text-gray-600 mt-0.5 leading-relaxed text-justify hyphens-auto">
+                  <p class="text-xs text-gray-600 mt-0.5 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
                     Jl. Menayu Lor No. 112, Tirtonirmolo, Kec. Kasihan, Kabupaten Bantul, Daerah Istimewa Yogyakarta 55181
                   </p>
                 </div>

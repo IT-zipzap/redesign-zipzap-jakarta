@@ -19,7 +19,7 @@
                         Pilihan Bahan Kaos Polo<br>
                         <span class="text-brand-red italic">Custom Berkualitas</span>
                     </h2>
-                    <p class="text-sm sm:text-base text-gray-300 leading-relaxed font-normal max-w-sm text-justify hyphens-auto">
+                    <p class="text-sm sm:text-base text-gray-300 leading-relaxed font-normal max-w-sm text-left sm:text-justify sm:hyphens-auto">
                         Pilih material terbaik untuk menghasilkan kaos polo custom yang nyaman digunakan, memiliki tampilan profesional, dan sesuai kebutuhan aktivitas Anda.
                     </p>
                 </div>
@@ -77,7 +77,7 @@
                                 <h4 class="text-sm font-extrabold text-gray-900 group-hover:text-brand-red transition-colors mb-1">
                                     {{ $material['title'] }}
                                 </h4>
-                                <p class="text-[11px] text-gray-600 leading-snug mb-3 text-justify hyphens-auto">
+                                <p class="text-[11px] text-gray-600 leading-snug mb-3 text-left sm:text-justify sm:hyphens-auto">
                                     {!! $material['desc'] !!}
                                 </p>
                             </div>

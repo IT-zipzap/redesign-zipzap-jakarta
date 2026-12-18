@@ -11,7 +11,7 @@
     if (str_starts_with($waNumber, '0')) {
         $waNumber = '62' . substr($waNumber, 1);
     }
-    $waDefaultMessage = urlencode('Halo PT ZIPZAP GARMENT, saya ingin konsultasi pemesanan kaos custom skala besar.');
+    $waDefaultMessage = urlencode('Halo CV Zipzap Corporation, saya ingin konsultasi pemesanan kaos custom skala besar.');
     $waUrl = 'https://wa.me/' . $waNumber . '?text=' . $waDefaultMessage;
 @endphp
 
@@ -27,9 +27,9 @@
                 'serviceType' => 'Konveksi Kaos Custom & Sablon',
                 'provider' => [
                     '@type' => 'Organization',
-                    '@id' => 'https://konveksijakarta.co.id/#organization',
-                    'name' => 'PT ZIPZAP GARMENT',
-                    'url' => 'https://konveksijakarta.co.id',
+                    '@id' => 'https://zipzap.co.id/#organization',
+                    'name' => 'CV Zipzap Corporation',
+                    'url' => 'https://zipzap.co.id',
                 ],
                 'areaServed' => [
                     '@type' => 'Country',

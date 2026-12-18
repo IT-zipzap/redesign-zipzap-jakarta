@@ -26,7 +26,7 @@
                     'url' => $currentUrl,
                     'name' => 'Karir & Lowongan Kerja - Konveksi Jakarta',
                     'description' => 'Temukan peluang karir dan daftar lowongan pekerjaan terbaru di Konveksi Jakarta.',
-                    'isPartOf' => ['@id' => 'https://konveksijakarta.co.id/#website'],
+                    'isPartOf' => ['@id' => 'https://zipzap.co.id/#website'],
                     'mainEntity' => ['@id' => $currentUrl . '#itemlist'],
                 ],
                 [

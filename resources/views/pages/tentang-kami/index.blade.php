@@ -7,10 +7,12 @@
   <meta name="title" content="{{ $settings['seo_about_title'] ?? 'Tentang Kami | Produsen Kaos & Polo Shirt Custom Profesional - ZIPZAP Garment' }}" />
   <meta name="description" content="{{ $settings['seo_about_description'] ?? 'Kenali PT ZIPZAP Garment, produsen kaos custom dan polo shirt korporat berpengalaman lebih dari 18 tahun dengan fasilitas produksi terintegrasi, QC ketat, dan pengiriman tepat waktu.' }}" />
   <link rel="canonical" href="{{ url()->current() }}" />
+  <meta property="og:image" content="{{ asset('assets/images/og/og-tentang-kami-zipzap-garment-v2.webp') }}" />
+  <meta property="twitter:image" content="{{ asset('assets/images/og/og-tentang-kami-zipzap-garment-v2.webp') }}" />
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="PT Zipzap Garment Indonesia" />
+  <meta property="og:site_name" content="CV Zipzap Corporation Indonesia" />
   <meta property="og:locale" content="id_ID" />
   <meta property="og:url" content="{{ url()->current() }}" />
   <meta property="og:title" content="{{ $settings['seo_about_title'] ?? 'Tentang Kami | Produsen Kaos & Polo Shirt Custom Profesional - ZIPZAP Garment' }}" />
@@ -18,7 +20,7 @@
   <meta property="og:image" content="{{ asset('assets/images/og/og-tentang-kami-zipzap-garment.webp') }}" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Tentang Kami - PT Zipzap Garment Indonesia" />
+  <meta property="og:image:alt" content="Tentang Kami - CV Zipzap Corporation Indonesia" />
   <meta property="og:image:type" content="image/webp" />
 
   <!-- Twitter -->
@@ -234,7 +236,7 @@
         '@' . 'type' => 'AboutPage',
         '@' . 'id' => url('/tentang-kami') . '#webpage',
         'url' => url('/tentang-kami'),
-        'name' => 'Tentang Kami — PT ZIPZAP GARMENT',
+        'name' => 'Tentang Kami — CV Zipzap Corporation',
         'isPartOf' => ['@' . 'id' => url('/') . '#website'],
         'mainEntity' => ['@' . 'id' => url('/') . '#organization']
       ]

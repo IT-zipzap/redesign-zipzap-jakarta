@@ -19,7 +19,7 @@
                         Pilihan Bahan Kaos<br>
                         <span class="text-brand-red italic">Custom Berkualitas</span>
                     </h2>
-                    <p class="text-sm sm:text-base text-gray-300 leading-relaxed font-normal max-w-sm text-justify hyphens-auto">
+                    <p class="text-sm sm:text-base text-gray-300 leading-relaxed font-normal max-w-sm text-left sm:text-justify sm:hyphens-auto">
                         Temukan bahan kaos yang tepat untuk kebutuhan Anda. Setiap material memiliki karakteristik berbeda untuk memberikan kenyamanan dan hasil produksi terbaik.
                     </p>
                 </div>

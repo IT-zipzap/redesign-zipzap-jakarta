@@ -24,7 +24,7 @@
         if (str_starts_with($waNumber, '0')) {
             $waNumber = '62' . substr($waNumber, 1);
         }
-        $waUrl = 'https://wa.me/' . $waNumber . '?text=' . urlencode('Halo PT ZIPZAP GARMENT, saya ingin konsultasi ukuran kaos/polo/kemeja.');
+        $waUrl = 'https://wa.me/' . $waNumber . '?text=' . urlencode('Halo CV Zipzap Corporation, saya ingin konsultasi ukuran kaos/polo/kemeja.');
 
         $measureSteps = [
             ['title' => 'Tinggi Badan', 'desc' => 'Ukur dari ujung bahu hingga ujung bawah pakaian.'],

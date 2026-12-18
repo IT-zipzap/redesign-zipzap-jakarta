@@ -34,7 +34,7 @@
               <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5 group-hover:text-brand-red transition-colors">
                 <span class="text-brand-red">I</span>ntegrity
               </h3>
-              <p class="text-xs sm:text-sm text-gray-600 leading-relaxed text-justify hyphens-auto">
+              <p class="text-xs sm:text-sm text-gray-600 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
                 Menjunjung tinggi kejujuran, transparansi spesifikasi bahan, dan komitmen penuh di setiap kerjasama bisnis.
               </p>
             </div>
@@ -56,7 +56,7 @@
               <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5 group-hover:text-brand-red transition-colors">
                 <span class="text-brand-red">M</span>arket &amp; Customer Focus
               </h3>
-              <p class="text-xs sm:text-sm text-gray-600 leading-relaxed text-justify hyphens-auto">
+              <p class="text-xs sm:text-sm text-gray-600 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
                 Memprioritaskan kepuasan klien serta menghadirkan solusi desain dan garmen sesuai kebutuhan instansi Anda.
               </p>
             </div>
@@ -78,7 +78,7 @@
               <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5 group-hover:text-brand-red transition-colors">
                 <span class="text-brand-red">P</span>rofessional Excellence
               </h3>
-              <p class="text-xs sm:text-sm text-gray-600 leading-relaxed text-justify hyphens-auto">
+              <p class="text-xs sm:text-sm text-gray-600 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
                 Bekerja dengan etika dan standar profesionalisme tinggi di setiap lini produksi maupun layanan B2B.
               </p>
             </div>
@@ -100,7 +100,7 @@
               <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5 group-hover:text-brand-red transition-colors">
                 <span class="text-brand-red">A</span>ttention to Details
               </h3>
-              <p class="text-xs sm:text-sm text-gray-600 leading-relaxed text-justify hyphens-auto">
+              <p class="text-xs sm:text-sm text-gray-600 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
                 Ketelitian ekstra pada setiap pola potongan, kerapatan jahitan, presisi bordir komputer, dan hasil sablon.
               </p>
             </div>
@@ -122,7 +122,7 @@
               <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5 group-hover:text-brand-red transition-colors">
                 <span class="text-brand-red">C</span>onsistency, Speed, Accuracy
               </h3>
-              <p class="text-xs sm:text-sm text-gray-600 leading-relaxed text-justify hyphens-auto">
+              <p class="text-xs sm:text-sm text-gray-600 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
                 Menjaga konsistensi mutu ribuan pcs, kecepatan proses produksi, dan ketepatan waktu pengiriman.
               </p>
             </div>
@@ -144,7 +144,7 @@
               <h3 class="text-lg sm:text-xl font-extrabold text-brand-dark leading-snug mb-2.5 group-hover:text-brand-red transition-colors">
                 <span class="text-brand-red">T</span>ransformative Growth
               </h3>
-              <p class="text-xs sm:text-sm text-gray-600 leading-relaxed text-justify hyphens-auto">
+              <p class="text-xs sm:text-sm text-gray-600 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
                 Terus berinovasi dalam teknologi mesin, material kain, dan layanan untuk bertumbuh bersama mitra.
               </p>
             </div>

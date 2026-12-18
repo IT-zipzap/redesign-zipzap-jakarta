@@ -101,7 +101,7 @@
                         <h3 class="mt-1.5 text-xl sm:text-2xl font-extrabold leading-snug">
                             Masih Ada Pertanyaan Lain?
                         </h3>
-                        <p class="mt-2.5 text-xs sm:text-sm text-gray-300 leading-relaxed text-justify hyphens-auto">
+                        <p class="mt-2.5 text-xs sm:text-sm text-gray-300 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
                             {{ $consultDesc }}
                         </p>
 
@@ -166,7 +166,7 @@
 
                             <div data-faq-panel class="{{ $isOpen ? '' : 'hidden' }}">
                                 <div class="px-5 pb-5 sm:px-6 sm:pb-5 pt-0">
-                                    <div class="pl-0 sm:pl-[54px] pt-3 border-t border-gray-100 text-xs sm:text-sm text-gray-600 leading-relaxed text-justify hyphens-auto">
+                                    <div class="pl-0 sm:pl-[54px] pt-3 border-t border-gray-100 text-xs sm:text-sm text-gray-600 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
                                         {{ $faq['answer'] }}
                                     </div>
                                 </div>

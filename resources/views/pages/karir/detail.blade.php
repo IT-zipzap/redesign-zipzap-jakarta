@@ -51,7 +51,7 @@
         'datePosted' => isset($career->created_at) ? $career->created_at->toDateString() : now()->toDateString(),
         'validThrough' => isset($career->created_at) ? $career->created_at->addMonths(3)->toIso8601String() : now()->addMonths(3)->toIso8601String(),
         'employmentType' => $career->employment_type ?? 'FULL_TIME',
-        'hiringOrganization' => [ '@id' => 'https://konveksijakarta.co.id/#organization' ],
+        'hiringOrganization' => [ '@id' => 'https://zipzap.co.id/#organization' ],
         'jobLocation' => [[ '@type' => 'Place', 'address' => [ '@type' => 'PostalAddress', 'addressLocality' => 'Jakarta Selatan', 'addressRegion' => 'DKI Jakarta', 'addressCountry' => 'ID' ] ]]
     ];
     $schemaCareerDetail = json_encode(['@context' => 'https://schema.org', '@graph' => [$jobSchema]], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT);

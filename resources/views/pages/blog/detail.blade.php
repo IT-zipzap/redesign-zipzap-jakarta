@@ -26,13 +26,13 @@
                             '@type' => 'ListItem',
                             'position' => 1,
                             'name' => 'Home',
-                            'item' => 'https://konveksijakarta.co.id/'
+                            'item' => 'https://zipzap.co.id/'
                         ],
                         [
                             '@type' => 'ListItem',
                             'position' => 2,
                             'name' => 'Blog',
-                            'item' => 'https://konveksijakarta.co.id/blog'
+                            'item' => 'https://zipzap.co.id/blog'
                         ],
                         [
                             '@type' => 'ListItem',
@@ -53,10 +53,10 @@
                         'name' => $blog->author->name ?? 'Admin'
                     ],
                     'publisher' => [
-                        '@id' => 'https://konveksijakarta.co.id/#organization'
+                        '@id' => 'https://zipzap.co.id/#organization'
                     ],
                     'isPartOf' => [
-                        '@id' => 'https://konveksijakarta.co.id/#website'
+                        '@id' => 'https://zipzap.co.id/#website'
                     ],
                     'description' => strip_tags($blog->meta_description ?? ($blog->excerpt ?? Str::limit(strip_tags($blog->content), 160)))
                 ]

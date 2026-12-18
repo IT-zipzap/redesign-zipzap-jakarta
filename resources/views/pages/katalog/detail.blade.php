@@ -18,7 +18,7 @@
                 'category' => $product['kategori_label'] ?? 'Konveksi',
                 'brand' => [
                     '@type' => 'Brand',
-                    'name' => 'PT ZIPZAP GARMENT',
+                    'name' => 'CV Zipzap Corporation',
                 ],
                 'url' => url()->current(),
             ],

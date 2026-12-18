@@ -37,11 +37,11 @@
                  }, 3500);
              }
          }"
-         class="hero-standard relative w-full overflow-hidden bg-white pt-24 pb-10 sm:pt-28 sm:pb-14 lg:min-h-[88vh] lg:flex lg:items-center">
-    <div class="w-full mx-auto flex max-w-7xl flex-col gap-12 px-4 sm:px-6 lg:px-8">
+         class="hero-standard relative w-full overflow-hidden bg-white pt-20 pb-8 sm:pt-28 sm:pb-14 lg:min-h-[88vh] lg:flex lg:items-center">
+    <div class="w-full mx-auto flex max-w-7xl flex-col gap-6 sm:gap-10 lg:gap-12 px-4 sm:px-6 lg:px-8">
 
         <!-- Top Row: Copy + Main Image -->
-        <div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-5">
+        <div class="grid grid-cols-1 items-center gap-6 sm:gap-10 lg:grid-cols-5">
             <div class="flex flex-col justify-center gap-5 lg:col-span-3 text-left items-start">
                 <span class="eyebrow-std">
                     <span class="dot"></span>
@@ -67,7 +67,7 @@
                 </div>
 
                 <!-- 4 Stats with Dividers -->
-                <div class="mt-8 pt-6 border-t border-gray-200/80 grid grid-cols-2 sm:grid-cols-4 gap-4 w-full max-w-2xl">
+                <div class="mt-4 pt-4 sm:mt-8 sm:pt-6 border-t border-gray-200/80 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 w-full max-w-2xl">
                     <div>
                         <p class="text-xl sm:text-2xl font-black text-gray-900 leading-none">1.020+</p>
                         <p class="mt-1.5 text-xs text-gray-500">Ulasan Google</p>
@@ -100,14 +100,14 @@
         </div>
 
         <!-- Bottom Row: Thumbnails + Synced Testimonial -->
-        <div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-5">
+        <div class="grid grid-cols-1 items-center gap-5 sm:gap-8 lg:gap-10 lg:grid-cols-5">
             <!-- Thumbnail Selector -->
-            <div class="lg:col-span-3 grid grid-cols-2 sm:grid-cols-4 gap-4">
+            <div class="lg:col-span-3 grid grid-cols-4 gap-2.5 sm:gap-4">
                 @foreach ($poloSlides as $index => $slide)
                     <button type="button"
                             @click="active = {{ $index }}"
-                            class="relative flex h-24 items-center justify-center rounded-2xl p-2 transition-all focus:outline-none">
-                        <div class="absolute bottom-0 inset-x-0 flex justify-center pointer-events-none"
+                            class="relative flex h-16 sm:h-24 items-center justify-center rounded-xl sm:rounded-2xl p-1 sm:p-2 transition-all focus:outline-none">
+                        <div class="hidden sm:flex absolute bottom-0 inset-x-0 justify-center pointer-events-none"
                              :class="active === {{ $index }} ? 'text-brand-red' : 'text-gray-200'">
                             <svg width="150" height="84" viewBox="0 0 161 92" fill="none" aria-hidden="true">
                                 <path d="M0.682517 80.6118L0.501193 39.6946C0.480127 34.9409 3.80852 30.8294 8.46241 29.8603L148.426 0.713985C154.636 -0.579105 160.465 4.16121 160.465 10.504V80.7397C160.465 86.2674 155.98 90.7465 150.453 90.7397L10.6701 90.5674C5.16936 90.5607 0.706893 86.1125 0.682517 80.6118Z" stroke="currentColor" stroke-width="1.5"/>
@@ -116,7 +116,8 @@
                         <img loading="eager" src="{{ $slide['img'] }}"
                              alt="{{ $slide['alt'] }}" fetchpriority="high"
                              decoding="async"
-                             class="relative z-10 h-20 w-20 rounded-xl object-cover shadow-sm">
+                             :class="active === {{ $index }} ? 'ring-2 ring-brand-red sm:ring-0' : 'opacity-75 sm:opacity-100'"
+                             class="relative z-10 h-14 w-14 sm:h-20 sm:w-20 rounded-xl object-cover shadow-sm transition-all">
                     </button>
                 @endforeach
             </div>

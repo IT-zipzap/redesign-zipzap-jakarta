@@ -14,7 +14,7 @@
             <h2 class="text-xl sm:text-2xl lg:text-[28px] font-extrabold leading-tight tracking-tight">
               {{ $settings['consultation_title'] ?? 'Wujudkan Kebutuhan Konveksi Perusahaan Anda Bersama ZIPZAP' }}
             </h2>
-            <p class="mt-3 text-xs sm:text-sm text-red-100/95 leading-relaxed text-justify hyphens-auto">
+            <p class="mt-3 text-xs sm:text-sm text-red-100/95 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
               {{ $settings['consultation_desc'] ?? 'Konsultasikan kebutuhan seragam dan apparel perusahaan Anda bersama tim ZIPZAP. Dapatkan rekomendasi bahan, estimasi biaya, dan solusi produksi yang sesuai dengan kebutuhan bisnis Anda.' }}
             </p>
 

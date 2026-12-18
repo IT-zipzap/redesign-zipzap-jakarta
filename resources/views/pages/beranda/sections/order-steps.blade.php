@@ -22,7 +22,7 @@
             <span class="text-3xl font-black text-gray-200 select-none">01</span>
           </div>
           <h3 class="text-lg font-extrabold text-brand-dark">Konsultasi & Desain</h3>
-          <p class="mt-2 text-xs sm:text-sm text-gray-600 leading-relaxed text-justify hyphens-auto">
+          <p class="mt-2 text-xs sm:text-sm text-gray-600 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
             Diskusikan kebutuhan model, jumlah, dan logo. Tim desainer kami siap membantu membuatkan mockup 3D gratis.
           </p>
         </div>
@@ -36,7 +36,7 @@
             <span class="text-3xl font-black text-gray-200 select-none">02</span>
           </div>
           <h3 class="text-lg font-extrabold text-brand-dark">Pilih Bahan & Penawaran</h3>
-          <p class="mt-2 text-xs sm:text-sm text-gray-600 leading-relaxed text-justify hyphens-auto">
+          <p class="mt-2 text-xs sm:text-sm text-gray-600 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
             Tentukan katalog kain & warna terbaik. Kami terbitkan surat penawaran resmi (quotation) beserta sampel fisik bila perlu.
           </p>
         </div>
@@ -50,7 +50,7 @@
             <span class="text-3xl font-black text-gray-200 select-none">03</span>
           </div>
           <h3 class="text-lg font-extrabold text-brand-dark">Proses Produksi & QC</h3>
-          <p class="mt-2 text-xs sm:text-sm text-gray-600 leading-relaxed text-justify hyphens-auto">
+          <p class="mt-2 text-xs sm:text-sm text-gray-600 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
             Produksi dikerjakan tenaga ahli dengan update progres berkala serta inspeksi Quality Control berlapis di setiap unit.
           </p>
         </div>
@@ -64,7 +64,7 @@
             <span class="text-3xl font-black text-gray-200 select-none">04</span>
           </div>
           <h3 class="text-lg font-extrabold text-brand-dark">Pengiriman Tepat Waktu</h3>
-          <p class="mt-2 text-xs sm:text-sm text-gray-600 leading-relaxed text-justify hyphens-auto">
+          <p class="mt-2 text-xs sm:text-sm text-gray-600 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
             Seragam dikemas rapi per ukuran dan dikirim aman ke seluruh wilayah Indonesia sesuai jadwal yang disepakati.
           </p>
         </div>

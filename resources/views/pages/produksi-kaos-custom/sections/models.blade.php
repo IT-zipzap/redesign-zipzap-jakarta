@@ -260,7 +260,7 @@
                             <h3 class="text-xl sm:text-2xl font-extrabold text-gray-900 leading-tight mb-2.5"
                                 x-text="models[activeModel].title"></h3>
 
-                            <p class="text-xs sm:text-sm text-gray-600 leading-relaxed mb-4 text-justify hyphens-auto"
+                            <p class="text-xs sm:text-sm text-gray-600 leading-relaxed mb-4 text-left sm:text-justify sm:hyphens-auto"
                                x-text="models[activeModel].desc"></p>
 
                             <!-- Tombol Pesan Langsung via WhatsApp -->

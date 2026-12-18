@@ -25,7 +25,7 @@
                     <h3 class="text-base font-bold text-gray-900 group-hover:text-brand-red transition-colors mb-1">
                         Plastisol
                     </h3>
-                    <p class="text-xs text-gray-500 leading-relaxed text-justify hyphens-auto">
+                    <p class="text-xs text-gray-500 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
                         Karakter tinta berbasis minyak, warna pekat tahan lama, detail presisi, dan daya rekat sangat kuat.
                     </p>
                 </div>
@@ -38,7 +38,7 @@
                     <h3 class="text-base font-bold text-gray-900 group-hover:text-brand-red transition-colors mb-1">
                         Rubber
                     </h3>
-                    <p class="text-xs text-gray-500 leading-relaxed text-justify hyphens-auto">
+                    <p class="text-xs text-gray-500 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
                         Tinta water-based elastis yang menyatu lembut dengan pori kain, sangat fleksibel dan nyaman dipakai.
                     </p>
                 </div>
@@ -51,7 +51,7 @@
                     <h3 class="text-base font-bold text-gray-900 group-hover:text-brand-red transition-colors mb-1">
                         DTF (Direct to Film)
                     </h3>
-                    <p class="text-xs text-gray-500 leading-relaxed text-justify hyphens-auto">
+                    <p class="text-xs text-gray-500 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
                         Teknologi digital modern untuk mencetak gradasi warna kompleks, foto, dan desain raster beresolusi tinggi.
                     </p>
                 </div>
@@ -64,7 +64,7 @@
                     <h3 class="text-base font-bold text-gray-900 group-hover:text-brand-red transition-colors mb-1">
                         Bordir Komputer
                     </h3>
-                    <p class="text-xs text-gray-500 leading-relaxed text-justify hyphens-auto">
+                    <p class="text-xs text-gray-500 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
                         Kerapatan benang tinggi dengan jarum multi-head otomatis, hasil timbul elegan dan kokoh untuk seragam korporat.
                     </p>
                 </div>
@@ -77,7 +77,7 @@
                     <h3 class="text-base font-bold text-gray-900 group-hover:text-brand-red transition-colors mb-1">
                         Discharge
                     </h3>
-                    <p class="text-xs text-gray-500 leading-relaxed text-justify hyphens-auto">
+                    <p class="text-xs text-gray-500 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
                         Teknik cabut warna kain yang menghasilkan cetakan menyatu rata tanpa tekstur sablon, terasa adem alami.
                     </p>
                 </div>

@@ -29,7 +29,7 @@
                             <span class="text-3xl sm:text-4xl font-extrabold text-white">Rp 59.000</span>
                             <span class="text-xs text-gray-400">/ pcs</span>
                         </div>
-                        <p class="text-xs text-gray-400 mb-6 text-justify hyphens-auto">Bahan PE Soft 30s, 24s. Ideal untuk kebutuhan promosi &amp; event massal.</p>
+                        <p class="text-xs text-gray-400 mb-6 text-left sm:text-justify sm:hyphens-auto">Bahan PE Soft 30s, 24s. Ideal untuk kebutuhan promosi &amp; event massal.</p>
                         
                         <div class="space-y-3.5 text-xs text-gray-300 border-t border-white/10 pt-6">
                             <div class="flex items-center gap-2.5">
@@ -76,7 +76,7 @@
                             <span class="text-3xl sm:text-4xl font-extrabold text-white">Rp 79.000</span>
                             <span class="text-xs text-red-100/80">/ pcs</span>
                         </div>
-                        <p class="text-xs text-red-50/90 mb-6 font-medium text-justify hyphens-auto">Bahan Cotton Combed 30s, 24s, 20s, 16s. Pilihan favorit untuk event perusahaan &amp; gathering.</p>
+                        <p class="text-xs text-red-50/90 mb-6 font-medium text-left sm:text-justify sm:hyphens-auto">Bahan Cotton Combed 30s, 24s, 20s, 16s. Pilihan favorit untuk event perusahaan &amp; gathering.</p>
                         
                         <div class="space-y-3.5 text-xs text-white border-t border-white/25 pt-6">
                             <div class="flex items-center gap-2.5">
@@ -115,7 +115,7 @@
                             <span class="text-3xl sm:text-4xl font-extrabold text-white">Rp 89.000</span>
                             <span class="text-xs text-gray-400">/ pcs</span>
                         </div>
-                        <p class="text-xs text-gray-400 mb-6 text-justify hyphens-auto">Bahan Cotton Bamboo 30s, 24s. Cocok untuk merchandise premium dan branding.</p>
+                        <p class="text-xs text-gray-400 mb-6 text-left sm:text-justify sm:hyphens-auto">Bahan Cotton Bamboo 30s, 24s. Cocok untuk merchandise premium dan branding.</p>
                         
                         <div class="space-y-3.5 text-xs text-gray-300 border-t border-white/10 pt-6">
                             <div class="flex items-center gap-2.5">

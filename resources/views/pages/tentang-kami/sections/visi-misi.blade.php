@@ -40,7 +40,7 @@
               </div>
             </div>
 
-            <blockquote class="text-base sm:text-lg text-red-50 leading-relaxed font-medium text-justify hyphens-auto">
+            <blockquote class="text-base sm:text-lg text-red-50 leading-relaxed font-medium text-left sm:text-justify sm:hyphens-auto">
               &ldquo;Menjadi perusahaan penyedia seragam terbaik dan terbesar di Indonesia yang berorientasi kepada kepuasan pelanggan.&rdquo;
             </blockquote>
           </div>
@@ -86,35 +86,35 @@
               <ul class="space-y-2.5">
                 <li class="group flex items-center gap-3.5 rounded-2xl bg-slate-50/85 hover:bg-brand-lightRed/55 border border-gray-100 hover:border-red-200/80 p-3.5 sm:px-4 sm:py-3.5 transition-all duration-200">
                   <span class="w-8 h-8 rounded-xl bg-gradient-to-br from-brand-red to-brand-deepRed text-white text-xs font-extrabold flex items-center justify-center shrink-0 shadow-xs group-hover:scale-105 transition-transform">01</span>
-                  <p class="text-xs sm:text-sm font-semibold text-gray-700 leading-relaxed text-justify hyphens-auto group-hover:text-brand-dark transition-colors">
+                  <p class="text-xs sm:text-sm font-semibold text-gray-700 leading-relaxed text-left sm:text-justify sm:hyphens-auto group-hover:text-brand-dark transition-colors">
                     Terus berinovasi, berorientasi pada kepuasan pelanggan.
                   </p>
                 </li>
 
                 <li class="group flex items-center gap-3.5 rounded-2xl bg-slate-50/85 hover:bg-brand-lightRed/55 border border-gray-100 hover:border-red-200/80 p-3.5 sm:px-4 sm:py-3.5 transition-all duration-200">
                   <span class="w-8 h-8 rounded-xl bg-gradient-to-br from-brand-dark to-neutral-700 text-white text-xs font-extrabold flex items-center justify-center shrink-0 shadow-xs group-hover:scale-105 transition-transform">02</span>
-                  <p class="text-xs sm:text-sm font-semibold text-gray-700 leading-relaxed text-justify hyphens-auto group-hover:text-brand-dark transition-colors">
+                  <p class="text-xs sm:text-sm font-semibold text-gray-700 leading-relaxed text-left sm:text-justify sm:hyphens-auto group-hover:text-brand-dark transition-colors">
                     Hanya menghasilkan produk kualitas terbaik seragam.
                   </p>
                 </li>
 
                 <li class="group flex items-center gap-3.5 rounded-2xl bg-slate-50/85 hover:bg-brand-lightRed/55 border border-gray-100 hover:border-red-200/80 p-3.5 sm:px-4 sm:py-3.5 transition-all duration-200">
                   <span class="w-8 h-8 rounded-xl bg-gradient-to-br from-brand-red to-brand-deepRed text-white text-xs font-extrabold flex items-center justify-center shrink-0 shadow-xs group-hover:scale-105 transition-transform">03</span>
-                  <p class="text-xs sm:text-sm font-semibold text-gray-700 leading-relaxed text-justify hyphens-auto group-hover:text-brand-dark transition-colors">
+                  <p class="text-xs sm:text-sm font-semibold text-gray-700 leading-relaxed text-left sm:text-justify sm:hyphens-auto group-hover:text-brand-dark transition-colors">
                     Terus menumbuhkan kapasitas SDM.
                   </p>
                 </li>
 
                 <li class="group flex items-center gap-3.5 rounded-2xl bg-slate-50/85 hover:bg-brand-lightRed/55 border border-gray-100 hover:border-red-200/80 p-3.5 sm:px-4 sm:py-3.5 transition-all duration-200">
                   <span class="w-8 h-8 rounded-xl bg-gradient-to-br from-brand-dark to-neutral-700 text-white text-xs font-extrabold flex items-center justify-center shrink-0 shadow-xs group-hover:scale-105 transition-transform">04</span>
-                  <p class="text-xs sm:text-sm font-semibold text-gray-700 leading-relaxed text-justify hyphens-auto group-hover:text-brand-dark transition-colors">
+                  <p class="text-xs sm:text-sm font-semibold text-gray-700 leading-relaxed text-left sm:text-justify sm:hyphens-auto group-hover:text-brand-dark transition-colors">
                     Terus mengembangkan jaringan pemasaran, distribusi, dan kemitraan.
                   </p>
                 </li>
 
                 <li class="group flex items-center gap-3.5 rounded-2xl bg-slate-50/85 hover:bg-brand-lightRed/55 border border-gray-100 hover:border-red-200/80 p-3.5 sm:px-4 sm:py-3.5 transition-all duration-200">
                   <span class="w-8 h-8 rounded-xl bg-gradient-to-br from-brand-red to-brand-deepRed text-white text-xs font-extrabold flex items-center justify-center shrink-0 shadow-xs group-hover:scale-105 transition-transform">05</span>
-                  <p class="text-xs sm:text-sm font-semibold text-gray-700 leading-relaxed text-justify hyphens-auto group-hover:text-brand-dark transition-colors">
+                  <p class="text-xs sm:text-sm font-semibold text-gray-700 leading-relaxed text-left sm:text-justify sm:hyphens-auto group-hover:text-brand-dark transition-colors">
                     Berkontribusi melalui program sosial bagi masyarakat Indonesia.
                   </p>
                 </li>

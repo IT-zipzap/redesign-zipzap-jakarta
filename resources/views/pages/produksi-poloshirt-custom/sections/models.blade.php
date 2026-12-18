@@ -105,7 +105,7 @@
                                 <h3 class="mt-1 text-base sm:text-lg font-extrabold text-gray-900 group-hover:text-brand-red transition-colors">
                                     {{ $model['title'] }}
                                 </h3>
-                                <p class="mt-1.5 text-xs text-gray-600 leading-relaxed text-justify hyphens-auto">
+                                <p class="mt-1.5 text-xs text-gray-600 leading-relaxed text-left sm:text-justify sm:hyphens-auto">
                                     {{ $model['desc'] }}
                                 </p>
                             </div>

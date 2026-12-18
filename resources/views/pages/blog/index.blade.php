@@ -29,7 +29,7 @@
                 'url' => $currentUrl,
                 'name' => 'Blog & Edukasi - Zipzap Custom Clothing',
                 'description' => 'Kumpulan artikel edukasi bahan, tips fashion, dan tren konveksi dari Zipzap Corporation.',
-                'isPartOf' => [ '@id' => 'https://konveksijakarta.co.id/#website' ],
+                'isPartOf' => [ '@id' => 'https://zipzap.co.id/#website' ],
                 'mainEntity' => [ '@id' => $currentUrl . '#itemlist' ]
             ],
             [
@@ -44,7 +44,7 @@
     if (str_starts_with($waNumber, '0')) {
         $waNumber = '62' . substr($waNumber, 1);
     }
-    $waUrl = 'https://wa.me/' . $waNumber . '?text=' . urlencode('Halo PT ZIPZAP GARMENT, saya ingin konsultasi kebutuhan seragam & konveksi.');
+    $waUrl = 'https://wa.me/' . $waNumber . '?text=' . urlencode('Halo CV Zipzap Corporation, saya ingin konsultasi kebutuhan seragam & konveksi.');
 @endphp
 <script type="application/ld+json">
 {!! $schemaBlogIndex !!}

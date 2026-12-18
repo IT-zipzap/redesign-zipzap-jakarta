@@ -29,7 +29,7 @@
             Produsen Kaos Custom Profesional <span class="text-brand-red">untuk Kebutuhan Bisnis Anda</span>
           </h1>
 
-          <p class="mt-4 text-sm sm:text-[15px] text-gray-600 leading-relaxed max-w-xl text-justify hyphens-auto">
+          <p class="mt-4 text-sm sm:text-[15px] text-gray-600 leading-relaxed max-w-xl text-left sm:text-justify sm:hyphens-auto">
             ZIPZAP merupakan produsen kaos custom dan polo shirt custom yang menghadirkan produk berkualitas untuk kebutuhan perusahaan, komunitas, dan brand dengan dukungan pengalaman serta fasilitas produksi profesional.
           </p>
 

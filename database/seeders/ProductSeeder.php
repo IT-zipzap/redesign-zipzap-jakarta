@@ -20,7 +20,7 @@ class ProductSeeder extends Seeder
                 'short_description' => 'Kaos custom perusahaan berbahan Cotton Combed premium yang adem, halus, dan nyaman dipakai seharian.',
                 'description' => '<p>Hasil produksi kaos custom perusahaan dengan bahan Cotton Combed kualitas terbaik dan sablon presisi.</p>',
                 'price' => '55.000',
-                'image' => 'produksi-kaos-custom/2.webp',
+                'image' => 'produksi-kaos-custom/kaos-custom-perusahaan-cotton-combed-zipzap.webp',
                 'specs' => ['Cotton Combed Premium', 'Jahitan Rantai', 'Overdeck 3 Jarum', 'Kualitas Distro'],
             ],
             [
@@ -29,7 +29,7 @@ class ProductSeeder extends Seeder
                 'short_description' => 'Kaos custom untuk acara event, gathering, dan komunitas dengan hasil sablon tajam dan tahan lama.',
                 'description' => '<p>Produksi kaos event dan gathering dengan sablon DTF &amp; Plastisol presisi tinggi.</p>',
                 'price' => '55.000',
-                'image' => 'produksi-kaos-custom/3.webp',
+                'image' => 'produksi-kaos-custom/kaos-custom-event-gathering-sablon-zipzap.webp',
                 'specs' => ['Sablon DTF & Plastisol', 'Cotton Combed 30s', 'Warna Tajam', 'Min. Order 24 pcs'],
             ],
             [
@@ -38,7 +38,7 @@ class ProductSeeder extends Seeder
                 'short_description' => 'Kaos seragam kantor dan tim dengan jahitan rantai rapi standar distro.',
                 'description' => '<p>Kaos seragam tim perusahaan dengan finishing jahitan rantai dan bahan katun adem.</p>',
                 'price' => '58.000',
-                'image' => 'produksi-kaos-custom/4.webp',
+                'image' => 'produksi-kaos-custom/kaos-seragam-tim-jahitan-rantai-zipzap.webp',
                 'specs' => ['Jahitan Rantai', 'Standar Distro', 'Cotton Combed 24s/30s', 'QC Ketat'],
             ],
             [
@@ -47,7 +47,7 @@ class ProductSeeder extends Seeder
                 'short_description' => 'Kaos merchandise brand dengan tekstur lembut, menyerap keringat, dan nyaman digunakan.',
                 'description' => '<p>Kaos merchandise custom untuk kebutuhan branding perusahaan maupun komunitas.</p>',
                 'price' => '60.000',
-                'image' => 'produksi-kaos-custom/5.webp',
+                'image' => 'produksi-kaos-custom/kaos-merchandise-brand-cotton-combed-zipzap.webp',
                 'specs' => ['100% Cotton Combed', 'Menyerap Keringat', 'Sablon Tahan Cuci', 'Custom Label'],
             ],
             [

@@ -26,7 +26,7 @@
                             <span class="text-3xl sm:text-4xl font-extrabold text-white">Rp 79.000</span>
                             <span class="text-xs text-gray-400">/ pcs</span>
                         </div>
-                        <p class="text-xs text-gray-400 mb-6 font-medium text-justify hyphens-auto">Untuk event &amp; promosi</p>
+                        <p class="text-xs text-gray-400 mb-6 font-medium text-left sm:text-justify sm:hyphens-auto">Untuk event &amp; promosi</p>
                         
                         <div class="space-y-3.5 text-xs text-gray-300 border-t border-white/10 pt-6">
                             <div class="flex items-center gap-2.5">
@@ -76,7 +76,7 @@
                             <span class="text-3xl sm:text-4xl font-extrabold text-white">Rp 115.000</span>
                             <span class="text-xs text-red-100/80">/ pcs</span>
                         </div>
-                        <p class="text-xs text-red-50/90 mb-6 font-medium text-justify hyphens-auto">Lacoste premium, kancing custom, bordir 2 titik</p>
+                        <p class="text-xs text-red-50/90 mb-6 font-medium text-left sm:text-justify sm:hyphens-auto">Lacoste premium, kancing custom, bordir 2 titik</p>
                         
                         <div class="space-y-3.5 text-xs text-white border-t border-white/25 pt-6">
                             <div class="flex items-center gap-2.5">
@@ -118,7 +118,7 @@
                             <span class="text-3xl sm:text-4xl font-extrabold text-white">Rp 135.000</span>
                             <span class="text-xs text-gray-400">/ pcs</span>
                         </div>
-                        <p class="text-xs text-gray-400 mb-6 font-medium text-justify hyphens-auto">Untuk kebutuhan brand &amp; korporat eksekutif</p>
+                        <p class="text-xs text-gray-400 mb-6 font-medium text-left sm:text-justify sm:hyphens-auto">Untuk kebutuhan brand &amp; korporat eksekutif</p>
                         
                         <div class="space-y-3.5 text-xs text-gray-300 border-t border-white/10 pt-6">
                             <div class="flex items-center gap-2.5">
