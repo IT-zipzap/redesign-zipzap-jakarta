@@ -2,6 +2,7 @@
 
 @section('light_hero', '1')
 @section('title', 'Hubungi Zipzap - Kontak, Alamat & Konsultasi Konveksi')
+@section('og_image', asset('assets/images/og/og-kontak-zipzap-garment-v2.webp'))
 @section('meta_description', 'Hubungi ZIPZAP untuk konsultasi konveksi, alamat office Jakarta, production center Yogyakarta, dan Zipzap Store Jakarta. Tim kami siap membantu.')
 
 @push('meta')

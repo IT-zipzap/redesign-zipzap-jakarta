@@ -8,7 +8,7 @@ class Product extends Model
 {
     protected $fillable = [
         'category_id', 'title', 'slug', 'short_description', 
-        'description', 'important_info', 'specs', 'image', 'gallery', 'is_active'
+        'description', 'important_info', 'specs', 'image', 'image_alt', 'gallery', 'is_active'
     ];
 
     protected $casts = [

@@ -2,6 +2,7 @@
 
 @section('light_hero', '1')
 @section('title', 'FAQ Konveksi Zipzap - Pertanyaan yang Sering Diajukan')
+@section('og_image', asset('assets/images/og/og-faq-zipzap-garment-v2.webp'))
 @section('meta_description', 'Jawaban atas pertanyaan umum seputar pemesanan, bahan, produksi, pengiriman, dan garansi konveksi di ZIPZAP.')
 
 @push('meta')

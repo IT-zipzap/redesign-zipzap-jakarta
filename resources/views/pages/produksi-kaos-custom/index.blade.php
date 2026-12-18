@@ -2,6 +2,7 @@
 
 @section('light_hero', '1')
 @section('title', $settings['seo_product_kaos_title'] ?? 'Kaos Custom Berkualitas untuk Bisnis & Komunitas | ZIPZAP')
+@section('og_image', asset('assets/images/og/og-layanan-produksi-kaos-custom.webp'))
 @section('meta_description', $settings['seo_product_kaos_description'] ?? 'Pesan kaos custom berkualitas di ZIPZAP. Tersedia pilihan bahan, model, dan teknik sablon untuk kebutuhan perusahaan, komunitas, dan event.')
 @section('meta_keywords', 'produksi kaos custom, konveksi kaos jakarta, vendor kaos sablon, bikin kaos partai besar, kaos event perusahaan')
 

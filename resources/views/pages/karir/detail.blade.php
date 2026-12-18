@@ -132,7 +132,7 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
             <div class="lg:col-span-7">
                 <div class="h-64 sm:h-72 overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm">
-                    <img src="{{ $heroImg }}" alt="{{ $career->title }}" class="w-full h-full object-cover">
+                    <img loading="lazy" src="{{ $heroImg }}" alt="{{ $career->title }}" class="w-full h-full object-cover">
                 </div>
             </div>
 
@@ -284,7 +284,7 @@
                 <div class="bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-lg transition-all duration-300 group flex flex-col">
                     {{-- Card Image --}}
                     <div class="relative h-44 overflow-hidden bg-slate-100">
-                        <img src="{{ $cardImg }}"
+                        <img loading="lazy" src="{{ $cardImg }}"
                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                             alt="{{ $oCareer->title }}" loading="lazy">
                         {{-- Status badge --}}

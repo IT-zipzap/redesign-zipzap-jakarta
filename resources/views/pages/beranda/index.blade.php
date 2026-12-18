@@ -84,6 +84,27 @@
   <meta name="description" content="ZIPZAP menyediakan layanan konveksi profesional untuk kaos, polo shirt, seragam perusahaan, dan apparel custom dengan standar kualitas korporat." />
   <meta name="keywords" content="konveksi kaos jakarta, konveksi polo shirt, vendor seragam kerja, kaos gathering combed, polo pique, pt zipzap garment" />
   <link rel="canonical" href="{{ url()->current() }}" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PT Zipzap Garment Indonesia" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:url" content="{{ url()->current() }}" />
+  <meta property="og:title" content="Konveksi Profesional untuk Seragam &amp; Apparel | ZIPZAP" />
+  <meta property="og:description" content="ZIPZAP menyediakan layanan konveksi profesional untuk kaos, polo shirt, seragam perusahaan, dan apparel custom dengan standar kualitas korporat." />
+  <meta property="og:image" content="{{ asset('assets/images/og/og-zipzap-konveksi-seragam-perusahaan.webp') }}" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PT Zipzap Garment Indonesia - Konveksi Kaos &amp; Polo Custom" />
+  <meta property="og:image:type" content="image/webp" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="{{ url()->current() }}" />
+  <meta property="twitter:title" content="Konveksi Profesional untuk Seragam &amp; Apparel | ZIPZAP" />
+  <meta property="twitter:description" content="ZIPZAP menyediakan layanan konveksi profesional untuk kaos, polo shirt, seragam perusahaan, dan apparel custom dengan standar kualitas korporat." />
+  <meta property="twitter:image" content="{{ asset('assets/images/og/og-zipzap-konveksi-seragam-perusahaan.webp') }}" />
+
   <link rel="icon" href="{{ asset('assets/images/logos/logo-tab-browser.webp') }}" type="image/png" />
 
   <!-- Tailwind CSS CDN -->

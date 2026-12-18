@@ -36,7 +36,7 @@
             <!-- Set 1 Logo Klien (Full Color) -->
             <div class="flex items-center gap-12 sm:gap-14 shrink-0">
               @foreach($clientList as $client)
-                <img 
+                <img alt="" loading="lazy" 
                   src="{{ Str::startsWith($client->logo, ['http://', 'https://']) ? $client->logo : asset('assets/images/' . $client->logo) }}" 
                   alt="{{ $client->name }}" 
                   class="h-8 sm:h-9 w-auto max-w-[140px] object-contain shrink-0 hover:scale-105 transition-transform duration-300 cursor-pointer" 
@@ -48,7 +48,7 @@
             <!-- Set 2 Duplikat Logo Klien untuk Infinite Loop (Full Color) -->
             <div class="flex items-center gap-12 sm:gap-14 shrink-0" aria-hidden="true">
               @foreach($clientList as $client)
-                <img 
+                <img alt="" loading="lazy" 
                   src="{{ Str::startsWith($client->logo, ['http://', 'https://']) ? $client->logo : asset('assets/images/' . $client->logo) }}" 
                   alt="{{ $client->name }}" 
                   class="h-8 sm:h-9 w-auto max-w-[140px] object-contain shrink-0 hover:scale-105 transition-transform duration-300 cursor-pointer" 
@@ -90,7 +90,7 @@
             {{-- Set 1: Logo Klien Asli dari Storage Folder Clients --}}
             <div class="flex items-center gap-10 sm:gap-14 shrink-0 pr-10 sm:pr-14">
               @foreach($clientList as $client)
-                <img 
+                <img alt="" loading="lazy" 
                   src="{{ Str::startsWith($client->logo, ['http://', 'https://']) ? $client->logo : asset('assets/images/' . $client->logo) }}" 
                   alt="{{ $client->name }}" 
                   class="h-7 sm:h-8 w-auto max-w-[130px] object-contain shrink-0 hover:scale-105 transition-all duration-300 cursor-pointer" 
@@ -102,7 +102,7 @@
             {{-- Set 2: Duplikasi Persis untuk Seamless Infinite Loop --}}
             <div class="flex items-center gap-10 sm:gap-14 shrink-0 pr-10 sm:pr-14" aria-hidden="true">
               @foreach($clientList as $client)
-                <img 
+                <img alt="" loading="lazy" 
                   src="{{ Str::startsWith($client->logo, ['http://', 'https://']) ? $client->logo : asset('assets/images/' . $client->logo) }}" 
                   alt="{{ $client->name }}" 
                   class="h-7 sm:h-8 w-auto max-w-[130px] object-contain shrink-0 hover:scale-105 transition-all duration-300 cursor-pointer" 

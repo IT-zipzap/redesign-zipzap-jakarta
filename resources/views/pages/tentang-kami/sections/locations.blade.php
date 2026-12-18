@@ -71,16 +71,13 @@
             </div>
           </div>
 
-          <!-- Embedded Google Map Iframe -->
-          <div class="relative h-64 sm:h-72 w-full bg-gray-100 border-t border-gray-100 mt-auto">
-            <iframe 
-              id="office-map-iframe"
-              class="w-full h-full border-0"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              title="Peta Office Representative PT Zipzap Garment"
-              src="https://maps.google.com/maps?q=Jl.%20Bintaro%20Tengah,%20Pesanggrahan,%20Jakarta%20Selatan&t=&z=14&ie=UTF8&iwloc=&output=embed">
-            </iframe>
+          <!-- Foto Office Representative -->
+          <div class="relative h-64 sm:h-72 w-full bg-gray-100 border-t border-gray-100 mt-auto overflow-hidden">
+            <img loading="lazy"
+              src="/assets/images/tentang-kami/office-representative.webp"
+              alt="Office Representative PT Nusa Garment Indonesia - ZIPZAP"
+              class="w-full h-full object-cover object-center"
+            />
           </div>
         </div>
 
@@ -130,15 +127,13 @@
             </div>
           </div>
 
-          <!-- Embedded Google Map Iframe Yogyakarta -->
-          <div class="relative h-64 sm:h-72 w-full bg-gray-100 border-t border-gray-100 mt-auto">
-            <iframe 
-              class="w-full h-full border-0"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              title="Peta Production Center PT Zipzap Garment Yogyakarta"
-              src="https://maps.google.com/maps?q=Jl.%20Menayu%20Lor%20No.%20112,%20Tirtonirmolo,%20Kasihan,%20Bantul,%20Yogyakarta&t=&z=14&ie=UTF8&iwloc=&output=embed">
-            </iframe>
+          <!-- Foto Production Center Yogyakarta -->
+          <div class="relative h-64 sm:h-72 w-full bg-gray-100 border-t border-gray-100 mt-auto overflow-hidden">
+            <img loading="lazy"
+              src="/assets/images/tentang-kami/production-center.webp"
+              alt="Production Center Nusa Garment Indonesia Yogyakarta"
+              class="w-full h-full object-cover object-center"
+            />
           </div>
         </div>
 

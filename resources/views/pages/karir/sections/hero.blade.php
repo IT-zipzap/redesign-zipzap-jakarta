@@ -63,10 +63,9 @@
                 </svg>
 
                 {{-- Team photo anchored to bottom edge --}}
-                <img src="{{ asset('assets/images/karir/hero-karir-tim-zipzap.webp') }}"
+                <img width="1316" height="1195" loading="eager" src="{{ asset('assets/images/karir/hero-karir-tim-zipzap.webp') }}"
                      alt="Tim ZIPZAP Garment"
-                     class="relative z-10 w-full max-w-lg lg:max-w-[94%] h-auto object-contain object-bottom"
-                     loading="eager" fetchpriority="high">
+                     class="relative z-10 w-full max-w-lg lg:max-w-[94%] h-auto object-contain object-bottom" fetchpriority="high">
             </div>
         </div>
 

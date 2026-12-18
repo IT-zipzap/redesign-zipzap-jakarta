@@ -2,6 +2,7 @@
 
 @section('light_hero', '1')
 @section('title', 'Cara Pemesanan Konveksi di ZIPZAP - Alur Produksi & Ketentuan')
+@section('og_image', asset('assets/images/og/og-cara-pemesanan-zipzap.webp'))
 @section('meta_description', 'Panduan cara pemesanan konveksi di ZIPZAP: konsultasi, sampel dan penawaran, produksi dan QC, packing, hingga pengiriman tepat waktu.')
 
 @push('meta')

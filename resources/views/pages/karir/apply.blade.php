@@ -51,15 +51,15 @@
                 <div class="lg:col-span-5">
                     <div id="karir-hero-slider" class="relative overflow-hidden rounded-2xl border border-gray-100 bg-gray-100 aspect-[16/10]">
                         <div id="karir-hero-track" class="flex h-full w-full transition-transform duration-700 ease-in-out">
-                            <img src="{{ asset('assets/images/karir/kantor-pabrik-kaos-yogyakarta.webp') }}"
+                            <img width="1600" height="900" loading="lazy" src="{{ asset('assets/images/karir/kantor-pabrik-kaos-yogyakarta.webp') }}"
                                  alt="Kantor Pabrik Kaos Yogyakarta"
                                  class="h-full w-full shrink-0 object-cover"
                                  onerror="this.style.display='none'">
-                            <img src="{{ asset('assets/images/karir/pabrik-kaos-produksi-kaos-custom.webp') }}"
+                            <img width="778" height="540" loading="lazy" src="{{ asset('assets/images/karir/pabrik-kaos-produksi-kaos-custom.webp') }}"
                                  alt="Pabrik Kaos Produksi Kaos Custom"
                                  class="h-full w-full shrink-0 object-cover"
                                  onerror="this.style.display='none'">
-                            <img src="{{ asset('assets/images/karir/pabrik-kaos-produksi-kaos-polo.webp') }}"
+                            <img width="795" height="540" loading="lazy" src="{{ asset('assets/images/karir/pabrik-kaos-produksi-kaos-polo.webp') }}"
                                  alt="Pabrik Kaos Produksi Kaos Polo"
                                  class="h-full w-full shrink-0 object-cover"
                                  onerror="this.style.display='none'">

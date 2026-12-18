@@ -61,14 +61,14 @@
 
         <!-- Logo -->
         <div class="mb-6 sm:mb-8">
-            <img src="{{ asset('assets/images/logos/logo-navbar.webp') }}" alt="Zipzap Logo"
+            <img width="1674" height="428" loading="lazy" src="{{ asset('assets/images/logos/logo-navbar.webp') }}" alt="Zipzap Logo"
                 class="h-8 sm:h-10 w-auto opacity-90 mx-auto">
         </div>
 
         <!-- 3D Illustration Container -->
         <div class="relative w-40 sm:w-56 md:w-72 mx-auto mb-6 sm:mb-8 flex-shrink-0">
             <div class="absolute inset-0 bg-zipzap-red/20 blur-[50px] rounded-full scale-90 animate-pulse-slow"></div>
-            <img src="{{ asset('assets/images/logos/404-illustration.png') }}" alt="404 Error"
+            <img width="640" height="640" loading="lazy" src="{{ asset('assets/images/logos/404-illustration.png') }}" alt="404 Error"
                 class="relative z-10 w-full h-auto animate-float drop-shadow-[0_15px_40px_rgba(224,31,38,0.3)]">
         </div>
 

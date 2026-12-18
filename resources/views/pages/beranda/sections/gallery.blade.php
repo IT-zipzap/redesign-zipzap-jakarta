@@ -39,6 +39,30 @@
                 'subtitle' => 'Kaos Event Outdoor — Cotton Combed Premium',
                 'category' => 'Outdoor Outing',
             ],
+            [
+                'image' => asset('assets/images/galleries/summarecon-outing-kaos-custom-zipzap.webp'),
+                'title' => 'Summarecon',
+                'subtitle' => 'Kaos Outing & Fun Rafting — Designated Project',
+                'category' => 'Corporate Outing',
+            ],
+            [
+                'image' => asset('assets/images/galleries/alumni-fh-undip-89-reuni-akbar-zipzap.webp'),
+                'title' => 'Alumni FH Undip 89',
+                'subtitle' => 'Kaos Reuni Akbar — Alumni FH Undip 89',
+                'category' => 'Reuni & Komunitas',
+            ],
+            [
+                'image' => asset('assets/images/galleries/persada-golf-event-polo-custom-zipzap.webp'),
+                'title' => 'Persada',
+                'subtitle' => 'Polo Shirt Custom — Persada Golf Event',
+                'category' => 'Golf & Corporate Event',
+            ],
+            [
+                'image' => asset('assets/images/galleries/mane-indonesia-seragam-kaos-custom-zipzap.webp'),
+                'title' => 'Mane Indonesia',
+                'subtitle' => 'Seragam & Kaos Custom — Mane Indonesia',
+                'category' => 'Corporate Team',
+            ],
         ];
     @endphp
     <style>
@@ -167,7 +191,7 @@
                 </button>
 
                 <div class="bg-black flex items-center justify-center max-h-[75vh] overflow-hidden">
-                    <img id="lightbox-img" src="" alt="" class="w-full max-h-[75vh] object-contain">
+                    <img loading="lazy" id="lightbox-img" src="" alt="" class="w-full max-h-[75vh] object-contain">
                 </div>
 
                 <div class="p-4 sm:p-5 bg-neutral-950 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-2">

@@ -39,7 +39,7 @@
           </div>
 
           <div class="relative flex h-full items-end justify-end overflow-hidden pt-4 lg:pt-0">
-            <img src="{{ asset('assets/images/panduan-ukuran/konsultasi-panduan-ukuran-zipzap.png') }}"
+            <img width="1774" height="887" src="{{ asset('assets/images/panduan-ukuran/konsultasi-panduan-ukuran-zipzap.webp') }}"
               alt="Koleksi polo shirt custom ZIPZAP"
               class="relative z-10 h-56 w-auto object-contain object-bottom sm:h-64 lg:h-72"
               loading="lazy" decoding="async">

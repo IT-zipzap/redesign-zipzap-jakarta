@@ -44,6 +44,7 @@ class ProductController extends Controller
             'important_info' => 'nullable|string',
             'specs' => 'nullable|array',
             'image' => 'nullable|image|mimes:jpeg,png,jpg,webp|max:5120',
+            'image_alt' => 'nullable|string|max:255',
             'gallery' => 'nullable|array',
             'gallery.*' => 'nullable|image|mimes:jpeg,png,jpg,webp|max:5120',
         ]);
@@ -56,6 +57,7 @@ class ProductController extends Controller
             $file->move(public_path('assets/images/products'), $filename);
             $data['image'] = 'products/' . $filename;
         }
+        $data['image_alt'] = $request->input('image_alt') ?: ($data['title'] . ' - Konveksi ZIPZAP');
 
         if ($request->hasFile('gallery')) {
             $gallery = [];
@@ -88,6 +90,7 @@ class ProductController extends Controller
             'important_info' => 'nullable|string',
             'specs' => 'nullable|array',
             'image' => 'nullable|image|mimes:jpeg,png,jpg,webp|max:5120',
+            'image_alt' => 'nullable|string|max:255',
             'gallery' => 'nullable|array',
             'gallery.*' => 'nullable|image|mimes:jpeg,png,jpg,webp|max:5120',
         ]);
@@ -100,6 +103,7 @@ class ProductController extends Controller
             $file->move(public_path('assets/images/products'), $filename);
             $data['image'] = 'products/' . $filename;
         }
+        $data['image_alt'] = $request->input('image_alt') ?: ($data['title'] . ' - Konveksi ZIPZAP');
 
         if ($request->hasFile('gallery')) {
             $gallery = is_array($product->gallery) ? $product->gallery : [];

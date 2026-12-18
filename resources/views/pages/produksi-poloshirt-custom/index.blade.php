@@ -2,6 +2,7 @@
 
 @section('light_hero', '1')
 @section('title', $settings['seo_product_polo_title'] ?? 'Kaos Polo Custom Berkualitas untuk Perusahaan | ZIPZAP')
+@section('og_image', asset('assets/images/og/og-layanan-produksi-polo-shirt-custom.webp'))
 @section('meta_description', $settings['seo_product_polo_description'] ??
     'Produksi kaos polo custom berkualitas di ZIPZAP. Tersedia berbagai model, pilihan bahan, bordir, dan sablon untuk kebutuhan seragam perusahaan.')
 @section('meta_keywords', 'produksi polo shirt custom, konveksi polo shirt, vendor polo shirt, bikin wangki bordir, polo shirt seragam')

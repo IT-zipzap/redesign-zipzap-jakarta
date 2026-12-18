@@ -2,6 +2,7 @@
 
 @section('light_hero', '1')
 @section('title', $settings['seo_blog_title'] ?? 'Artikel Produksi Kaos: Tips, Panduan, dan Informasi Garment | ZIPZAP')
+@section('og_image', asset('assets/images/og/og-blog-garment-zipzap.webp'))
 @section('meta_description', $settings['seo_blog_description'] ?? 'Baca artikel produksi kaos dari ZIPZAP yang membahas tips memilih bahan, proses pembuatan, teknik sablon dan bordir, serta panduan seragam untuk kebutuhan bisnis.')
 
 @push('meta')
@@ -109,7 +110,7 @@
                 @forelse($blogs as $post)
                     <article class="group bg-white rounded-2xl border border-gray-200 hover:border-red-200 hover:shadow-lg transition-all duration-300 overflow-hidden flex flex-col">
                         <a href="{{ route('blog.detail', $post->slug) }}" class="aspect-[16/10] bg-slate-100 relative overflow-hidden block">
-                            <img src="{{ $post->image ? asset('assets/images/' . $post->image) : asset('assets/images/blogs/konveksi-kaos-custom-zipzap-garment.webp') }}"
+                            <img alt="" loading="lazy" src="{{ $post->image ? asset('assets/images/' . $post->image) : asset('assets/images/blogs/konveksi-kaos-custom-zipzap-garment.webp') }}"
                                 alt="{{ $post->image_alt ?? $post->title }}"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                 loading="lazy">

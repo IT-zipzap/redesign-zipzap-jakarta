@@ -2,6 +2,7 @@
 
 @section('light_hero', '1')
 @section('title', 'Panduan Ukuran Kaos, Polo & Kemeja Zipzap - Size Chart Resmi')
+@section('og_image', asset('assets/images/og/og-panduan-ukuran-zipzap-v2.webp'))
 @section('meta_description', 'Size chart resmi ZIPZAP untuk kaos, polo shirt, dan kemeja ukuran S sampai 6XL. Lengkap dengan cara mengukur dan toleransi ukuran ±1 cm.')
 
 @push('meta')

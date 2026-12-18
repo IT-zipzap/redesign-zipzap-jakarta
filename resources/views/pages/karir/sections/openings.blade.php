@@ -36,7 +36,7 @@
                         x-show="status === 'all' || status === '{{ $career->status ?? 'open' }}'"
                         class="group overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300">
                         <div class="relative h-52 overflow-hidden bg-gray-100">
-                            <img src="{{ $image }}" alt="{{ $career->title }}"
+                            <img loading="lazy" src="{{ $image }}" alt="{{ $career->title }}"
                                 class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                                 loading="lazy">
                             <div class="absolute inset-x-0 bottom-0 flex flex-wrap gap-1.5 bg-gradient-to-t from-black/70 to-transparent p-3">

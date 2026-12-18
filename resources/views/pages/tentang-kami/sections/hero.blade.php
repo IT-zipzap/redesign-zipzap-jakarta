@@ -84,7 +84,7 @@
 
             <!-- Frame Foto Utama Tunggal -->
             <div class="relative z-10 rounded-[22px] border-2 border-[#111827] bg-white overflow-hidden shadow-xl h-[270px] sm:h-[330px] lg:h-[350px]">
-              <img
+              <img width="1600" height="900" loading="eager"
                 src="{{ asset('assets/images/karir/kantor-pabrik-kaos-yogyakarta.webp') }}"
                 alt="Kantor &amp; Pabrik Kaos PT ZIPZAP GARMENT Yogyakarta"
                 class="w-full h-full object-cover object-center"
@@ -147,7 +147,7 @@
                       ? $client->logo
                       : asset('assets/images/' . $client->logo);
                 @endphp
-                <img
+                <img loading="eager" fetchpriority="high"
                   src="{{ $logoUrl }}"
                   alt="{{ $client->name ?? 'Klien Zipzap Garment' }}"
                   class="h-6 sm:h-7 w-auto max-w-[120px] object-contain shrink-0 grayscale opacity-75 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
@@ -162,7 +162,7 @@
                       ? $client->logo
                       : asset('assets/images/' . $client->logo);
                 @endphp
-                <img
+                <img loading="eager" fetchpriority="high"
                   src="{{ $logoUrl }}"
                   alt="{{ $client->name ?? 'Klien Zipzap Garment' }}"
                   class="h-6 sm:h-7 w-auto max-w-[120px] object-contain shrink-0 grayscale opacity-75 hover:grayscale-0 hover:opacity-100 transition-all duration-300"

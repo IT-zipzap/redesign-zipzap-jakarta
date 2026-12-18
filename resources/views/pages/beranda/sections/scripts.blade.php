@@ -345,15 +345,7 @@ Mohon dibantu untuk konsultasi desain dan estimasi penawaran harganya. Terima ka
     }
 
     // 7. Carousel Gambar Tentang Kami (Slider Geser Mulus)
-    let currentAboutIndex = 0;
-    const totalAboutSlides = 3;
-    function slideAboutCarousel(direction) {
-      currentAboutIndex = (currentAboutIndex + direction + totalAboutSlides) % totalAboutSlides;
-      const track = document.getElementById('about-carousel-track');
-      if (track) {
-        track.style.transform = `translateX(-${currentAboutIndex * 87}%)`;
-      }
-    }
+    // 7. About Carousel handled inline in about-location.blade.php
 
     // 8. Filter Wilayah Lokasi Office Representative (Jakarta, Bogor, Depok)
     function switchOfficeRegion(region, btn) {

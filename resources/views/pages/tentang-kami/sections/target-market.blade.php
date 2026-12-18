@@ -29,45 +29,45 @@
       <div class="relative flex flex-col lg:flex-row items-center gap-6 lg:gap-0">
         
         <!-- Wadah Foto Kiri Lebih Tinggi (Vertical Overhang: h-[430px] lg:h-[460px] dengan Bingkai Halus) -->
-        <div class="w-full lg:w-[34%] max-w-[320px] h-[360px] lg:h-[380px] rounded-2xl overflow-hidden relative shadow-xl shrink-0 group mx-auto lg:mx-0 z-0 border border-white/10">
+        <div class="w-full lg:w-[44%] max-w-[500px] h-[340px] sm:h-[360px] lg:h-[380px] rounded-2xl overflow-hidden relative shadow-xl shrink-0 group mx-auto lg:mx-0 z-0 border border-white/10">
           
           <!-- Layer 5 Foto Dinamis dengan Crossfade Smooth -->
           <!-- 0. Perusahaan & Corporate -->
-          <img 
+          <img loading="lazy" 
             id="tm-img-0"
-            src="/assets/images/tentang-kami/target-market-team.webp" 
+            src="/assets/images/tentang-kami/klien-perusahaan-korporat-zipzap.webp" 
             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=800&q=80';"
             alt="Perusahaan & Corporate ZIPZAP GARMENT" 
             class="tm-dynamic-img absolute inset-0 w-full h-full object-cover object-center transition-all duration-700 ease-in-out opacity-100 scale-100"
           />
           <!-- 1. Instansi Pemerintah & Swasta -->
-          <img 
+          <img loading="lazy" 
             id="tm-img-1"
-            src="/assets/images/tentang-kami/poloshirt-seragam-kantor-ormat.webp" 
+            src="/assets/images/tentang-kami/klien-instansi-pemerintah-swasta-zipzap.webp" 
             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=800&q=80';"
             alt="Instansi Pemerintah & Swasta ZIPZAP GARMENT" 
             class="tm-dynamic-img absolute inset-0 w-full h-full object-cover object-center transition-all duration-700 ease-in-out opacity-0 scale-105 pointer-events-none"
           />
           <!-- 2. Event Organizer -->
-          <img 
+          <img loading="lazy" 
             id="tm-img-2"
-            src="/assets/images/tentang-kami/kaos-event-jict.webp" 
+            src="/assets/images/tentang-kami/klien-event-organizer-zipzap.webp" 
             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80';"
             alt="Event Organizer ZIPZAP GARMENT" 
             class="tm-dynamic-img absolute inset-0 w-full h-full object-cover object-center transition-all duration-700 ease-in-out opacity-0 scale-105 pointer-events-none"
           />
           <!-- 3. Yayasan & Komunitas -->
-          <img 
+          <img loading="lazy" 
             id="tm-img-3"
-            src="/assets/images/tentang-kami/kaos-gathering-labiru-tour.webp" 
+            src="/assets/images/tentang-kami/klien-yayasan-komunitas-zipzap.webp" 
             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=800&q=80';"
             alt="Yayasan & Komunitas ZIPZAP GARMENT" 
             class="tm-dynamic-img absolute inset-0 w-full h-full object-cover object-center transition-all duration-700 ease-in-out opacity-0 scale-105 pointer-events-none"
           />
           <!-- 4. Agency & Vendor Pihak Ketiga -->
-          <img 
+          <img loading="lazy" 
             id="tm-img-4"
-            src="/assets/images/tentang-kami/zipzap-produksi-kaos-custom.webp" 
+            src="/assets/images/tentang-kami/klien-agency-vendor-zipzap.webp" 
             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=800&q=80';"
             alt="Agency & Vendor ZIPZAP GARMENT" 
             class="tm-dynamic-img absolute inset-0 w-full h-full object-cover object-center transition-all duration-700 ease-in-out opacity-0 scale-105 pointer-events-none"
@@ -75,26 +75,10 @@
 
           <!-- Gradient Overlay Halus -->
           <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-black/30 pointer-events-none"></div>
-          
-          <!-- Logo ZIPZAP GARMENT di Pojok Kiri Atas Foto -->
-          <div class="hidden sm:block absolute top-5 left-5 z-20">
-            <div class="px-3.5 py-1.5 rounded-2xl bg-white/95 backdrop-blur-md shadow-md inline-flex items-center gap-2">
-              <span class="text-base font-black text-brand-red italic tracking-tight">ZIPZAP</span>
-              <span class="text-[9px] font-extrabold text-gray-900 uppercase tracking-widest border-l border-gray-300 pl-2">GARMENT</span>
-            </div>
-          </div>
-
-          <!-- Caption Lencana Dinamis di Pojok Kiri Bawah Foto -->
-          <div class="absolute bottom-5 left-5 right-5 z-20 text-white">
-            <div id="tm-caption-badge" class="px-3 py-1.5 rounded-xl bg-black/75 backdrop-blur-md border border-white/20 text-[11px] font-bold text-gray-100 shadow-md inline-flex items-center transition-all duration-500">
-              <i id="tm-badge-icon" class="fa-solid fa-building text-red-500 mr-2"></i>
-              <span id="tm-badge-text">Standar Mutu Seragam Korporat &amp; B2B</span>
-            </div>
-          </div>
         </div>
 
         <!-- Slider Kartu di Sisi Kanan (Overlapping Menumpuk Elegan ke Foto di Desktop) -->
-        <div class="w-full lg:w-[72%] lg:-ml-10 z-10 relative flex flex-col justify-center py-1 overflow-hidden">
+        <div class="w-full lg:w-[62%] lg:-ml-8 z-10 relative flex flex-col justify-center py-1 overflow-hidden">
           
           <!-- Track Wrapper (Swipe Touch di Mobile/Tablet, Smooth Transform di Desktop) -->
           <div class="w-full overflow-x-auto lg:overflow-hidden no-scrollbar snap-x snap-mandatory lg:snap-none py-4 px-1">

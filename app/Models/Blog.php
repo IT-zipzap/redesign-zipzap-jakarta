@@ -26,6 +26,7 @@ class Blog extends Model
 
     protected $fillable = [
         'title',
+        'image_alt',
         'meta_title',
         'slug',
         'category',

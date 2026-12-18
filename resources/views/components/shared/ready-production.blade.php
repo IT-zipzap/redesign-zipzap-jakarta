@@ -29,7 +29,7 @@
           </div>
 
           <div class="relative flex h-full items-end justify-end overflow-hidden pt-4 lg:pt-0">
-            <img src="{{ asset('assets/images/logos/cta.webp') }}"
+            <img width="1798" height="875" src="{{ asset('assets/images/logos/cta-konsultasi-konveksi-zipzap.webp') }}"
                 alt="Ilustrasi konsultasi seragam ZIPZAP"
                 class="relative z-10 h-48 w-auto object-contain object-bottom sm:h-56 lg:h-64"
                 loading="lazy" decoding="async">

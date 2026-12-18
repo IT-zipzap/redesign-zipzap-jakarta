@@ -6,6 +6,28 @@
   <title>{{ $settings['seo_about_title'] ?? 'Tentang Kami | Produsen Kaos & Polo Shirt Custom Profesional - ZIPZAP Garment' }}</title>
   <meta name="title" content="{{ $settings['seo_about_title'] ?? 'Tentang Kami | Produsen Kaos & Polo Shirt Custom Profesional - ZIPZAP Garment' }}" />
   <meta name="description" content="{{ $settings['seo_about_description'] ?? 'Kenali PT ZIPZAP Garment, produsen kaos custom dan polo shirt korporat berpengalaman lebih dari 18 tahun dengan fasilitas produksi terintegrasi, QC ketat, dan pengiriman tepat waktu.' }}" />
+  <link rel="canonical" href="{{ url()->current() }}" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PT Zipzap Garment Indonesia" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:url" content="{{ url()->current() }}" />
+  <meta property="og:title" content="{{ $settings['seo_about_title'] ?? 'Tentang Kami | Produsen Kaos & Polo Shirt Custom Profesional - ZIPZAP Garment' }}" />
+  <meta property="og:description" content="{{ $settings['seo_about_description'] ?? 'Kenali PT ZIPZAP Garment, produsen kaos custom dan polo shirt korporat berpengalaman lebih dari 18 tahun dengan fasilitas produksi terintegrasi, QC ketat, dan pengiriman tepat waktu.' }}" />
+  <meta property="og:image" content="{{ asset('assets/images/og/og-tentang-kami-zipzap-garment.webp') }}" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Tentang Kami - PT Zipzap Garment Indonesia" />
+  <meta property="og:image:type" content="image/webp" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="{{ url()->current() }}" />
+  <meta property="twitter:title" content="{{ $settings['seo_about_title'] ?? 'Tentang Kami | Produsen Kaos & Polo Shirt Custom Profesional - ZIPZAP Garment' }}" />
+  <meta property="twitter:description" content="{{ $settings['seo_about_description'] ?? 'Kenali PT ZIPZAP Garment, produsen kaos custom dan polo shirt korporat berpengalaman lebih dari 18 tahun dengan fasilitas produksi terintegrasi, QC ketat, dan pengiriman tepat waktu.' }}" />
+  <meta property="twitter:image" content="{{ asset('assets/images/og/og-tentang-kami-zipzap-garment.webp') }}" />
+
   <link rel="icon" href="{{ asset('assets/images/logos/logo-tab-browser.webp') }}" type="image/png" />
 
   <!-- Tailwind CSS -->

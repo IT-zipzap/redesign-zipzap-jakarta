@@ -77,7 +77,7 @@
                 <div class="sm:hidden mb-6" x-data="{ mobileSlide: 0 }">
                     <div class="relative">
                         <!-- Railing Besi Gantungan (Tetap Diam) -->
-                        <img src="{{ asset('assets/images/produksi-kaos-custom/railing-besi-gantungan.webp') }}"
+                        <img width="2172" height="191" loading="lazy" src="{{ asset('assets/images/produksi-kaos-custom/railing-besi-gantungan.webp') }}"
                              alt=""
                              aria-hidden="true"
                              class="pointer-events-none select-none w-full h-auto object-contain relative z-10">
@@ -114,7 +114,7 @@
                         
                         <!-- Gambar Utuh Rak Gantungan Besi + 5 Kaos (Visual Asli Mulus Tanpa Teks Dobel) -->
                         <div class="relative w-full select-none">
-                            <img src="{{ asset('assets/images/produksi-kaos-custom/hanger.webp') }}" 
+                            <img width="2172" height="724" src="{{ asset('assets/images/produksi-kaos-custom/hanger.webp') }}" 
                                  alt="Rak Gantungan Model Kaos PT ZIPZAP GARMENT" 
                                  class="w-full h-auto object-contain mx-auto block pointer-events-none select-none mix-blend-multiply"
                                  loading="lazy">
@@ -247,7 +247,7 @@
                     <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
                         <!-- Gambar Model Kaos dari Hanger -->
                         <div class="md:col-span-5 bg-slate-50 rounded-2xl p-4 flex items-center justify-center border border-gray-100">
-                            <img :src="models[activeModel].img" 
+                            <img loading="lazy" :src="models[activeModel].img" 
                                  :alt="models[activeModel].title" 
                                  class="max-h-[260px] w-auto object-contain drop-shadow-md">
                         </div>

@@ -125,6 +125,10 @@
                         </div>
                     </div>
                     @error('image') <p class="text-[10px] text-red-500 font-bold uppercase tracking-tight">{{ $message }}</p> @enderror
+                    <div class="pt-2">
+                        <label class="block text-xs font-black text-slate-700 uppercase tracking-wider mb-1">Alt Text Gambar</label>
+                        <input type="text" name="image_alt" value="{{ old('image_alt') }}" placeholder="Deskripsi singkat gambar produk (otomatis jika kosong)" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-red-500/20 focus:border-red-500">
+                    </div>
                 </div>
 
                 <!-- Gallery -->

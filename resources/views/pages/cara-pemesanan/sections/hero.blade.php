@@ -33,10 +33,9 @@
                 </div>
 
                 <div class="relative mx-auto w-full max-w-xl lg:max-w-none">
-                    <img src="{{ asset('assets/images/cara-pemesanan/hero-cara-pemesanan-konveksi-zipzap.webp') }}"
+                    <img width="1152" height="864" loading="eager" src="{{ asset('assets/images/cara-pemesanan/hero-cara-pemesanan-konveksi-zipzap.webp') }}"
                         alt="Alur 5 langkah cara pemesanan konveksi ZIPZAP: konsultasi, pilih produk & bahan, konfirmasi desain & detail, produksi & quality control, serta pengiriman"
-                        class="h-auto w-full object-contain mix-blend-multiply"
-                        loading="eager" fetchpriority="high">
+                        class="h-auto w-full object-contain mix-blend-multiply" fetchpriority="high">
                 </div>
             </div>
         </div>

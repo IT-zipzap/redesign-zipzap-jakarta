@@ -20,10 +20,9 @@
 
                 <div class="relative mx-auto w-full max-w-lg lg:max-w-none">
                     <div class="relative">
-                        <img src="{{ asset('assets/images/panduan-ukuran/hero-panduan-ukuran-kaos-polo-kemeja-zipzap.png') }}"
+                        <img width="1247" height="832" loading="eager" src="{{ asset('assets/images/panduan-ukuran/hero-panduan-ukuran-kaos-polo-kemeja-zipzap.png') }}"
                             alt="Koleksi polo shirt custom ZIPZAP, size chart, dan meteran"
-                            class="h-auto w-full object-contain mix-blend-multiply"
-                            loading="eager" fetchpriority="high">
+                            class="h-auto w-full object-contain mix-blend-multiply" fetchpriority="high">
                         <div class="mt-4 flex flex-wrap items-center justify-center gap-2 lg:justify-end">
                             <span class="inline-flex items-center gap-1.5 rounded-full bg-white/95 px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-[0.14em] text-brand-red shadow-sm">
                                 <i class="fa-solid fa-people-group"></i> Unisex

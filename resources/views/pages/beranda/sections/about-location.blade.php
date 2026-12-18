@@ -14,32 +14,25 @@
             <!-- Track Slides (Geser Mulus dengan Gap) -->
             <div id="about-carousel-track" class="flex gap-3 transition-transform duration-500 ease-out select-none">
               
-              <!-- Slide 1: Polo Shirts on Hanger (Brown, Red, White, Gray, Black) -->
-              <div class="w-full sm:w-[84%] shrink-0 aspect-[4/3] sm:aspect-[4/5] rounded-[24px] overflow-hidden bg-gray-100">
-                <img 
-                  src="https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?auto=format&fit=crop&w=900&q=80" 
-                  onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=900&q=80';"
-                  alt="Koleksi Polo Shirt dan Kaos Beragam Warna PT Zipzap Garment" 
-                  class="w-full h-full object-cover"
+              <!-- Slide 1: Office Representative PT Nusa Garment Indonesia -->
+              <div class="relative w-full sm:w-[84%] shrink-0 aspect-[4/3] sm:aspect-[4/5] rounded-[24px] overflow-hidden bg-white">
+                <img loading="lazy" src="/assets/images/tentang-kami/office-representative.webp" alt="" aria-hidden="true" draggable="false" class="absolute inset-0 w-full h-full object-cover blur-xl scale-110 brightness-105 opacity-55">
+                <img loading="lazy" 
+                  src="/assets/images/tentang-kami/office-representative.webp" 
+                  alt="Office Representative PT Nusa Garment Indonesia - ZIPZAP" 
+                  draggable="false"
+                  class="relative z-10 w-full h-full object-contain"
                 >
               </div>
 
-              <!-- Slide 2: Workshop & Sewing Facility (Workers Sewing Polo Garment) -->
-              <div class="w-full sm:w-[84%] shrink-0 aspect-[4/3] sm:aspect-[4/5] rounded-[24px] overflow-hidden bg-gray-100">
-                <img 
-                  src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=80" 
-                  onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1604014237800-1c9102c219da?auto=format&fit=crop&w=900&q=80';"
-                  alt="Aktivitas Produksi dan Tim Workshop Garment Zipzap" 
-                  class="w-full h-full object-cover"
-                >
-              </div>
-
-              <!-- Slide 3: Bahan Kain Lacoste CVC & Bordir Presisi -->
-              <div class="w-full sm:w-[84%] shrink-0 aspect-[4/3] sm:aspect-[4/5] rounded-[24px] overflow-hidden bg-gray-100">
-                <img 
-                  src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=900&q=80" 
-                  alt="Quality Control dan Pemilihan Bahan Kain Premium" 
-                  class="w-full h-full object-cover"
+              <!-- Slide 2: Production Center Nusa Garment Indonesia -->
+              <div class="relative w-full sm:w-[84%] shrink-0 aspect-[4/3] sm:aspect-[4/5] rounded-[24px] overflow-hidden bg-white">
+                <img loading="lazy" src="/assets/images/tentang-kami/production-center.webp" alt="" aria-hidden="true" draggable="false" class="absolute inset-0 w-full h-full object-cover blur-xl scale-110 brightness-105 opacity-55">
+                <img loading="lazy" 
+                  src="/assets/images/tentang-kami/production-center.webp" 
+                  alt="Production Center Nusa Garment Indonesia Yogyakarta" 
+                  draggable="false"
+                  class="relative z-10 w-full h-full object-contain"
                 >
               </div>
 
@@ -48,7 +41,7 @@
             <!-- Red Experience Badge Overlapping Bottom Right (Responsif Mobile) -->
             <div class="absolute bottom-2.5 right-2.5 sm:bottom-5 sm:right-5 bg-brand-red text-white rounded-2xl p-3 sm:p-5 shadow-2xl max-w-[185px] sm:max-w-[260px] z-20">
               <div class="flex items-center gap-2 sm:gap-3">
-                <span class="text-2xl sm:text-4xl font-extrabold leading-none">18+</span>
+                <span class="text-2xl sm:text-4xl font-extrabold leading-none">10+</span>
                 <span class="text-[9px] sm:text-[11px] font-extrabold uppercase tracking-wider leading-tight text-red-100">
                   TAHUN DEDIKASI<br>INDUSTRI GARMEN
                 </span>
@@ -60,7 +53,7 @@
           </div>
 
           <!-- Tombol Navigasi Carousel (< dan >) di Bawah Gambar -->
-          <div class="mt-4 flex items-center justify-center sm:justify-start gap-2.5">
+          <div class="relative z-30 mt-4 flex items-center justify-center sm:justify-start gap-2.5">
             <button 
               type="button" 
               onclick="slideAboutCarousel(-1)" 
@@ -194,3 +187,34 @@
       </div>
     </div>
   </section>
+
+  <script>
+    (function () {
+      let idx = 0;
+      const track = document.getElementById('about-carousel-track');
+      if (!track) return;
+      const total = track.children.length || 3;
+
+      window.slideAboutCarousel = function (direction) {
+        idx = (idx + direction + total) % total;
+        track.style.transform = 'translateX(-' + (idx === 0 ? 0 : 71) + '%)';
+      };
+
+      let startX = 0;
+      let isDragging = false;
+      track.addEventListener('mousedown', (e) => { startX = e.clientX; isDragging = true; });
+      window.addEventListener('mouseup', (e) => {
+        if (!isDragging) return;
+        isDragging = false;
+        const diff = e.clientX - startX;
+        if (Math.abs(diff) > 40) window.slideAboutCarousel(diff < 0 ? 1 : -1);
+      });
+      track.addEventListener('touchstart', (e) => { startX = e.touches[0].clientX; isDragging = true; }, { passive: true });
+      track.addEventListener('touchend', (e) => {
+        if (!isDragging) return;
+        isDragging = false;
+        const diff = e.changedTouches[0].clientX - startX;
+        if (Math.abs(diff) > 40) window.slideAboutCarousel(diff < 0 ? 1 : -1);
+      });
+    })();
+  </script>

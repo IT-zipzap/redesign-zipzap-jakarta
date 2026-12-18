@@ -39,7 +39,7 @@
             </div>
 
             <div class="lg:order-1">
-                <img src="{{ asset('assets/images/karir/budaya-kerja-tim-zipzap.webp') }}" alt="Budaya dan Kegiatan Tim ZIPZAP Garment"
+                <img width="1254" height="1254" loading="lazy" src="{{ asset('assets/images/karir/budaya-kerja-tim-zipzap.webp') }}" alt="Budaya dan Kegiatan Tim ZIPZAP Garment"
                     class="w-full h-auto object-contain">
             </div>
         </div>

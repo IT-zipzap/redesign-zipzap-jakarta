@@ -1,6 +1,7 @@
 @extends('components.layouts.frontend')
 
 @section('title', 'Referensi Seragam Kerja, Kantor & Perusahaan | ZIPZAP')
+@section('og_image', asset('assets/images/og/og-katalog-seragam-zipzap.webp'))
 @section('meta_description', 'Temukan referensi seragam kerja, kantor, kaos, dan polo shirt untuk perusahaan. Lihat berbagai model dan hasil produksi ZIPZAP sebagai inspirasi seragam Anda.')
 @section('light_hero', '1')
 

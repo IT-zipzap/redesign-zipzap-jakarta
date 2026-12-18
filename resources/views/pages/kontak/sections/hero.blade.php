@@ -30,11 +30,10 @@
             </div>
 
             <div class="relative mx-auto w-full max-w-xl lg:max-w-none">
-                <img
+                <img width="1536" height="1024" loading="eager"
                     src="{{ asset('assets/images/kontak/hero-section-kontak.webp') }}"
                     alt="Tim Customer Service ZIPZAP: Konsultasi Produk, Bantuan Desain, dan Info Produksi & Pengiriman"
                     class="h-auto w-full object-contain"
-                    loading="eager"
                     fetchpriority="high"
                 >
             </div>

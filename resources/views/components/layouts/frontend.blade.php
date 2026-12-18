@@ -65,18 +65,24 @@
     @stack('meta')
 
     <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="{{ url()->current() }}">
+    <meta property="og:type" content="@yield('og_type', 'website')">
+    <meta property="og:site_name" content="PT Zipzap Garment Indonesia">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:url" content="@yield('canonical', url()->current())">
     <meta property="og:title" content="@yield('title', 'Zipzap - Vendor Konveksi & Sablon Kaos Polo Custom Terbaik')">
     <meta property="og:description" content="@yield('meta_description', 'Zipzap Corporation adalah vendor konveksi premium untuk kaos, polo, kemeja, dan seragam kantor.')">
-    <meta property="og:image" content="@yield('og_image', asset('assets/images/logos/sectioncore.png'))">
+    <meta property="og:image" content="@yield('og_image', asset('assets/images/og/og-zipzap-konveksi-seragam-perusahaan.webp'))">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="@yield('og_image_alt', 'PT Zipzap Garment Indonesia - Konveksi Kaos & Polo Custom')">
+    <meta property="og:image:type" content="@yield('og_image_type', 'image/webp')">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="{{ url()->current() }}">
+    <meta property="twitter:url" content="@yield('canonical', url()->current())">
     <meta property="twitter:title" content="@yield('title', 'Zipzap - Vendor Konveksi & Sablon Kaos Polo Custom Terbaik')">
     <meta property="twitter:description" content="@yield('meta_description', 'Zipzap Corporation adalah vendor konveksi premium untuk kaos, polo, kemeja, dan seragam kantor.')">
-    <meta property="twitter:image" content="@yield('og_image', asset('assets/images/logos/sectioncore.png'))">
+    <meta property="twitter:image" content="@yield('og_image', asset('assets/images/og/og-zipzap-konveksi-seragam-perusahaan.webp'))">
 
     <!-- Favicon -->
     <link rel="icon" href="{{ asset('assets/images/logos/logo-tab-browser.png') }}?v=2" type="image/png">

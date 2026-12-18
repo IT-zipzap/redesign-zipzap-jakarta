@@ -3,7 +3,7 @@
             <div class="overflow-hidden rounded-[2rem] border border-gray-200 bg-white shadow-card">
                 <div class="grid lg:grid-cols-[0.95fr_1.05fr]">
                     <div class="relative min-h-[320px] overflow-hidden bg-brand-dark">
-                        <img src="{{ asset('assets/images/cara-pemesanan/ketentuan-pemesanan-konveksi-zipzap.webp') }}"
+                        <img width="1448" height="1086" src="{{ asset('assets/images/cara-pemesanan/ketentuan-pemesanan-konveksi-zipzap.webp') }}"
                             alt="Tumpukan polo shirt ZIPZAP merah, putih, dan hitam"
                             class="absolute inset-0 h-full w-full object-cover opacity-80"
                             loading="lazy" decoding="async">

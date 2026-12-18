@@ -2,6 +2,7 @@
 
 @section('light_hero', '1')
 @section('title', $settings['seo_career_title'] ?? 'Lowongan Pekerjaan di ZIPZAP untuk Berkembang dan Berinovasi | ZIPZAP')
+@section('og_image', asset('assets/images/og/og-karir-zipzap-garment-v2.webp'))
 @section('meta_description', $settings['seo_career_description'] ?? 'Temukan informasi lowongan pekerjaan dan kesempatan berkarir bersama ZIPZAP. Bergabunglah dengan tim kami dan kembangkan kemampuan serta pengalaman profesional Anda.')
 
 @push('meta')

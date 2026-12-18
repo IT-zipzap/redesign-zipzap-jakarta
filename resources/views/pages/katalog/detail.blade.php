@@ -73,7 +73,7 @@
                 @endphp
                 <div x-data="{ activeImage: '{{ $gallery[0] }}' }">
                     <div class="relative overflow-hidden rounded-2xl border border-gray-200 bg-gray-100 aspect-[4/3] lg:aspect-square">
-                        <img :src="activeImage"
+                        <img loading="lazy" :src="activeImage"
                             src="{{ $gallery[0] }}"
                             onerror="this.onerror=null;this.src='https://placehold.co/900x900/0a0a0a/ffffff?text=Zip+Zap';"
                             alt="{{ $product['nama'] }}"
@@ -90,7 +90,7 @@
                                     @click="activeImage = '{{ $foto }}'"
                                     :class="activeImage === '{{ $foto }}' ? 'ring-2 ring-brand-red border-brand-red opacity-100' : 'border-gray-200 opacity-75 hover:opacity-100'"
                                     class="relative overflow-hidden rounded-xl border bg-gray-100 aspect-square transition-all focus:outline-none">
-                                    <img src="{{ $foto }}"
+                                    <img loading="lazy" src="{{ $foto }}"
                                         onerror="this.onerror=null;this.src='https://placehold.co/300x300/0a0a0a/ffffff?text=Zip+Zap';"
                                         alt="{{ $product['nama'] }} - Foto {{ $idx + 1 }}"
                                         class="w-full h-full object-cover object-top">
