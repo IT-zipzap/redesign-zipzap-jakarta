@@ -114,43 +114,76 @@
 
   <link rel="icon" href="{{ asset('assets/images/logos/logo-tab-browser.webp') }}" type="image/png" />
 
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Google Fonts: Plus Jakarta Sans -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
-  <!-- Font Awesome Icons 6.5.1 -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-          },
-          colors: {
-            brand: {
-              red: '#EB1B21',
-              darkRed: '#B81217',
-              lightRed: '#FFF1F2',
-              softRed: '#FFE4E6',
-              dark: '#111827',
-              gray: '#4B5563',
-            }
-          },
-          boxShadow: {
-            'red-glow': '0 10px 35px -5px rgba(235, 27, 33, 0.28)',
-            'red-soft': '0 12px 30px -8px rgba(235, 27, 33, 0.14)',
-            'card': '0 10px 30px -10px rgba(17, 24, 39, 0.08)',
-          }
-        }
-      }
-    };
-  </script>
+  <!-- Vite Production Assets (CSS only: homepage interactions are inline vanilla JS, no Alpine/axios needed) -->
+  @if (file_exists(public_path('build/manifest.json')) || file_exists(public_path('hot')))
+    @vite(['resources/css/app.css'])
+  @endif
+  <link rel="preload" as="image" href="{{ asset('assets/images/beranda/hero-model-left-mobile.webp') }}" media="(max-width: 1023px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="{{ asset('assets/images/beranda/hero-model-right-mobile.webp') }}" media="(max-width: 1023px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="{{ asset('assets/images/beranda/hero-model-left.webp') }}" media="(min-width: 1024px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="{{ asset('assets/images/beranda/hero-model-right.webp') }}" media="(min-width: 1024px)" fetchpriority="high" />
+  <link rel="preload" href="/fonts/plus-jakarta-sans/plus-jakarta-sans-latin-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <!-- Font Awesome: self-hosted subset (only icons used on this page) -->
+  <link rel="preload" href="/fonts/fontawesome/fa-solid-subset.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/fontawesome/fa-brands-subset.woff2" as="font" type="font/woff2" crossorigin />
 
   <style>
+    /* Plus Jakarta Sans self-hosted (latin subset) */
+    @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/plus-jakarta-sans/plus-jakarta-sans-latin-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/plus-jakarta-sans/plus-jakarta-sans-latin-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/plus-jakarta-sans/plus-jakarta-sans-latin-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/plus-jakarta-sans/plus-jakarta-sans-latin-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 800; font-display: swap; src: url('/fonts/plus-jakarta-sans/plus-jakarta-sans-latin-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'Plus Jakarta Sans'; font-style: italic; font-weight: 400; font-display: swap; src: url('/fonts/plus-jakarta-sans/plus-jakarta-sans-latin-italic.woff2') format('woff2'); }
+    /* Font Awesome subset (@font-face + only the icons used on the homepage) */
+    /* Font Awesome Free 6.5.1 (icons CC BY 4.0, fonts SIL OFL 1.1) - subset of homepage icons */
+    @font-face { font-family: 'Font Awesome 6 Free'; font-style: normal; font-weight: 900; font-display: swap; src: url('/fonts/fontawesome/fa-solid-subset.woff2') format('woff2'); }
+    @font-face { font-family: 'Font Awesome 6 Brands'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/fontawesome/fa-brands-subset.woff2') format('woff2'); }
+    .fa-solid, .fa-brands { -moz-osx-font-smoothing: grayscale; -webkit-font-smoothing: antialiased; display: inline-block; font-style: normal; font-variant: normal; line-height: 1; text-rendering: auto; }
+    .fa-solid { font-family: 'Font Awesome 6 Free'; font-weight: 900; }
+    .fa-brands { font-family: 'Font Awesome 6 Brands'; font-weight: 400; }
+    .fa-address-book::before { content: "\f2b9"; }
+    .fa-arrow-right::before { content: "\f061"; }
+    .fa-arrow-up-right-from-square::before { content: "\f08e"; }
+    .fa-award::before { content: "\f559"; }
+    .fa-bars::before { content: "\f0c9"; }
+    .fa-bolt::before { content: "\f0e7"; }
+    .fa-building::before { content: "\f1ad"; }
+    .fa-check::before { content: "\f00c"; }
+    .fa-chevron-down::before { content: "\f078"; }
+    .fa-chevron-left::before { content: "\f053"; }
+    .fa-chevron-right::before { content: "\f054"; }
+    .fa-circle-check::before { content: "\f058"; }
+    .fa-circle-play::before { content: "\f144"; }
+    .fa-circle-question::before { content: "\f059"; }
+    .fa-clock::before { content: "\f017"; }
+    .fa-comments::before { content: "\f086"; }
+    .fa-expand::before { content: "\f065"; }
+    .fa-file-invoice-dollar::before { content: "\f571"; }
+    .fa-gears::before { content: "\f085"; }
+    .fa-hand-pointer::before { content: "\f25a"; }
+    .fa-headset::before { content: "\f590"; }
+    .fa-hotel::before { content: "\f594"; }
+    .fa-industry::before { content: "\f275"; }
+    .fa-list-check::before { content: "\f0ae"; }
+    .fa-location-dot::before { content: "\f3c5"; }
+    .fa-magnifying-glass::before { content: "\f002"; }
+    .fa-palette::before { content: "\f53f"; }
+    .fa-pen-ruler::before { content: "\f5ae"; }
+    .fa-play::before { content: "\f04b"; }
+    .fa-plus::before { content: "\2b"; }
+    .fa-ruler-combined::before { content: "\f546"; }
+    .fa-scroll::before { content: "\f70e"; }
+    .fa-shield-halved::before { content: "\f3ed"; }
+    .fa-shirt::before { content: "\f553"; }
+    .fa-star::before { content: "\f005"; }
+    .fa-swatchbook::before { content: "\f5c3"; }
+    .fa-truck-fast::before { content: "\f48b"; }
+    .fa-vest::before { content: "\e085"; }
+    .fa-xmark::before { content: "\f00d"; }
+    .fa-google::before { content: "\f1a0"; }
+    .fa-whatsapp::before { content: "\f232"; }
+    .fa-youtube::before { content: "\f167"; }
     /* CSS Fallback Khusus Pasti Ter-render Sempurna */
     .bg-brand-red { background-color: #EB1B21 !important; }
     .text-brand-red { color: #EB1B21 !important; }

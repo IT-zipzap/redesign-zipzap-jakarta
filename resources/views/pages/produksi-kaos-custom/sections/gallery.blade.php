@@ -1,5 +1,6 @@
 @push('css')
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+<link rel="stylesheet" href="{{ asset('css/swiper-bundle.min.css') }}" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="{{ asset('css/swiper-bundle.min.css') }}"></noscript>
 <style>
     .polo-coverflow-swiper {
         width: 100%;
@@ -58,39 +59,60 @@
 @endpush
 
 @push('js')
-<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
         const swiperEl = document.querySelector('.polo-coverflow-swiper');
         if (!swiperEl) return;
 
-        new Swiper(swiperEl, {
-            effect: 'coverflow',
-            grabCursor: true,
-            centeredSlides: true,
-            slidesPerView: 'auto',
-            loop: true,
-            autoplay: {
-                delay: 2000,
-                disableOnInteraction: false,
-                pauseOnMouseEnter: true,
-            },
-            coverflowEffect: {
-                rotate: 35,
-                stretch: 0,
-                depth: 100,
-                modifier: 1,
-                slideShadows: true,
-            },
-            pagination: {
-                el: '.polo-coverflow-swiper .swiper-pagination',
-                clickable: true,
-            },
-            navigation: {
-                nextEl: '.polo-coverflow-swiper .swiper-button-next',
-                prevEl: '.polo-coverflow-swiper .swiper-button-prev',
-            },
-        });
+        function initSwiper() {
+            new Swiper(swiperEl, {
+                effect: 'coverflow',
+                grabCursor: true,
+                centeredSlides: true,
+                slidesPerView: 'auto',
+                loop: true,
+                autoplay: {
+                    delay: 2000,
+                    disableOnInteraction: false,
+                    pauseOnMouseEnter: true,
+                },
+                coverflowEffect: {
+                    rotate: 35,
+                    stretch: 0,
+                    depth: 100,
+                    modifier: 1,
+                    slideShadows: true,
+                },
+                pagination: {
+                    el: '.polo-coverflow-swiper .swiper-pagination',
+                    clickable: true,
+                },
+                navigation: {
+                    nextEl: '.polo-coverflow-swiper .swiper-button-next',
+                    prevEl: '.polo-coverflow-swiper .swiper-button-prev',
+                },
+            });
+        }
+
+        function loadSwiper() {
+            if (window.Swiper) return initSwiper();
+            const script = document.createElement('script');
+            script.src = "{{ asset('js/swiper-bundle.min.js') }}";
+            script.onload = initSwiper;
+            document.head.appendChild(script);
+        }
+
+        if ('IntersectionObserver' in window) {
+            const observer = new IntersectionObserver(function (entries, obs) {
+                if (entries.some(function (entry) { return entry.isIntersecting; })) {
+                    obs.disconnect();
+                    loadSwiper();
+                }
+            }, { rootMargin: '400px 0px' });
+            observer.observe(swiperEl);
+        } else {
+            loadSwiper();
+        }
     });
 </script>
 @endpush

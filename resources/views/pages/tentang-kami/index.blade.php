@@ -32,44 +32,29 @@
 
   <link rel="icon" href="{{ asset('assets/images/logos/logo-tab-browser.webp') }}" type="image/png" />
 
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Google Fonts: Plus Jakarta Sans -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,800&display=swap" rel="stylesheet" />
-  <!-- Font Awesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <!-- Vite Production Assets -->
+  @if (file_exists(public_path('build/manifest.json')) || file_exists(public_path('hot')))
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
+  @endif
+  <!-- Plus Jakarta Sans & Font Awesome self-hosted subsets -->
+  <link rel="preload" href="/fonts/plus-jakarta-sans/plus-jakarta-sans-latin-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/fontawesome/fa-solid-site.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/fontawesome/fa-brands-site.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/fonts/fontawesome/fa-site.css" />
 
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-          },
-          colors: {
-            brand: {
-              red: '#EB1B21',
-              darkRed: '#B81217',
-              deepRed: '#8F0D11',
-              lightRed: '#FFF1F2',
-              softRed: '#FFE4E6',
-              dark: '#111827',
-              gray: '#4B5563',
-            }
-          },
-          boxShadow: {
-            'red-glow': '0 10px 35px -5px rgba(235, 27, 33, 0.28)',
-            'red-soft': '0 12px 30px -8px rgba(235, 27, 33, 0.14)',
-            'card': '0 10px 30px -10px rgba(17, 24, 39, 0.08)',
-          }
-        }
-      }
-    };
-  </script>
+  <link rel="preload" as="image" type="image/webp"
+    href="{{ asset('assets/images/karir/kantor-pabrik-kaos-yogyakarta-800.webp') }}"
+    imagesrcset="{{ asset('assets/images/karir/kantor-pabrik-kaos-yogyakarta-480.webp') }} 480w, {{ asset('assets/images/karir/kantor-pabrik-kaos-yogyakarta-800.webp') }} 800w, {{ asset('assets/images/karir/kantor-pabrik-kaos-yogyakarta.webp') }} 1600w"
+    imagesizes="(max-width: 639px) 92vw, 580px" fetchpriority="high" />
 
   <style>
+    /* Plus Jakarta Sans self-hosted (latin subset) */
+    @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/plus-jakarta-sans/plus-jakarta-sans-latin-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/plus-jakarta-sans/plus-jakarta-sans-latin-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/plus-jakarta-sans/plus-jakarta-sans-latin-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/plus-jakarta-sans/plus-jakarta-sans-latin-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 800; font-display: swap; src: url('/fonts/plus-jakarta-sans/plus-jakarta-sans-latin-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'Plus Jakarta Sans'; font-style: italic; font-weight: 400; font-display: swap; src: url('/fonts/plus-jakarta-sans/plus-jakarta-sans-latin-italic.woff2') format('woff2'); }
     /* Overlay gradien full-bleed hero agar teks tajam dan gambar warehouse tetap terlihat */
     .about-hero-overlay {
       background: linear-gradient(

@@ -41,7 +41,7 @@
               onerror="this.onerror=null;this.src='https://placehold.co/C8102E/FFFFFF?text=Kaos+Gathering+Combed';"
               alt="Kaos Event dan Gathering Cotton Combed 24s/30s" 
               class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
-              loading="lazy"
+              loading="lazy" fetchpriority="low"
             />
             <div class="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/20 to-transparent"></div>
           </div>
@@ -73,7 +73,7 @@
               onerror="this.onerror=null;this.src='https://placehold.co/1F2937/FFFFFF?text=Merchandise+dan+Sablon';"
               alt="Kaos Merchandise Promosi dan Sablon Custom" 
               class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
-              loading="lazy"
+              loading="lazy" fetchpriority="low"
             />
             <div class="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/20 to-transparent"></div>
           </div>
@@ -104,7 +104,7 @@
               src="{{ asset('assets/images/katalog/konveksi-kemeja-seragam-kantor-zipzap.webp') }}"
               alt="Kemeja Seragam Kantor Custom ZIPZAP"
               class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
-              loading="lazy"
+              loading="lazy" fetchpriority="low"
             />
             <div class="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/20 to-transparent"></div>
           </div>
@@ -135,7 +135,7 @@
               src="{{ asset('assets/images/katalog/polo-shirt-custom-seragam-zipzap.webp') }}"
               alt="Polo Shirt Custom Seragam ZIPZAP"
               class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
-              loading="lazy"
+              loading="lazy" fetchpriority="low"
             />
             <div class="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/20 to-transparent"></div>
           </div>
@@ -166,7 +166,7 @@
               src="{{ asset('assets/images/katalog/poloshirt-seragam-bank-bca.webp') }}"
               alt="Polo Shirt Seragam Korporat Bank BCA"
               class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
-              loading="lazy"
+              loading="lazy" fetchpriority="low"
             />
             <div class="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/20 to-transparent"></div>
           </div>
@@ -197,7 +197,7 @@
               src="{{ asset('assets/images/katalog/poloshirt-seragam-perusahaan-lintec.webp') }}"
               alt="Polo Shirt Seragam Perusahaan Lintec"
               class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
-              loading="lazy"
+              loading="lazy" fetchpriority="low"
             />
             <div class="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/20 to-transparent"></div>
           </div>
@@ -228,7 +228,7 @@
               src="{{ asset('assets/images/katalog/poloshirt-seragam-kantor-sicer.webp') }}"
               alt="Polo Shirt Seragam Kantor Sicer"
               class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
-              loading="lazy"
+              loading="lazy" fetchpriority="low"
             />
             <div class="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/20 to-transparent"></div>
           </div>

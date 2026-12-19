@@ -34,6 +34,8 @@
 
                 <div class="relative mx-auto w-full max-w-xl lg:max-w-none">
                     <img width="1152" height="864" loading="eager" src="{{ asset('assets/images/cara-pemesanan/hero-cara-pemesanan-konveksi-zipzap.webp') }}"
+                        srcset="{{ asset('assets/images/cara-pemesanan/hero-cara-pemesanan-konveksi-zipzap-480.webp') }} 480w, {{ asset('assets/images/cara-pemesanan/hero-cara-pemesanan-konveksi-zipzap-800.webp') }} 800w, {{ asset('assets/images/cara-pemesanan/hero-cara-pemesanan-konveksi-zipzap.webp') }} 1152w"
+                        sizes="(max-width: 639px) 100vw, 576px"
                         alt="Alur 5 langkah cara pemesanan konveksi ZIPZAP: konsultasi, pilih produk & bahan, konfirmasi desain & detail, produksi & quality control, serta pengiriman"
                         class="h-auto w-full object-contain mix-blend-multiply" fetchpriority="high">
                 </div>

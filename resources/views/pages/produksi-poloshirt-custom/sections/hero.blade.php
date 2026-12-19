@@ -2,30 +2,38 @@
     $poloSlides = [
         [
             'img' => asset('assets/images/katalog/konveksi-kemeja-seragam-kantor-zipzap.webp'),
+            'thumb' => asset('assets/images/katalog/konveksi-kemeja-seragam-kantor-zipzap-160.webp'),
             'alt' => 'Konveksi Kemeja Seragam Kantor ZIPZAP',
             'avatar' => asset('assets/images/produksi-poloshirt-custom/about-hero-team.webp'),
             'comment' => 'Bahan Lacoste-nya adem dan bordir logo perusahaan kami sangat rapi. Pengiriman tepat waktu!',
         ],
         [
             'img' => asset('assets/images/katalog/poloshirt-seragam-bank-bca.webp'),
+            'thumb' => asset('assets/images/katalog/poloshirt-seragam-bank-bca-160.webp'),
             'alt' => 'Polo Shirt Seragam Bank BCA ZIPZAP',
             'avatar' => asset('assets/images/produksi-poloshirt-custom/about-hero-workshop.webp'),
             'comment' => 'Sudah 3 kali repeat order seragam polo kantor di Zipzap, kualitas jahitan dan bordir selalu konsisten.',
         ],
         [
             'img' => asset('assets/images/katalog/konveksi-jersey-custom-zipzap.webp'),
+            'thumb' => asset('assets/images/katalog/konveksi-jersey-custom-zipzap-160.webp'),
             'alt' => 'Konveksi Jersey Custom ZIPZAP',
             'avatar' => asset('assets/images/produksi-poloshirt-custom/about-hero-team.webp'),
             'comment' => 'Kombinasi warna seragam sesuai brand guideline perusahaan kami. Sangat direkomendasikan!',
         ],
         [
             'img' => asset('assets/images/katalog/poloshirt-seragam-kantor-ormat.webp'),
+            'thumb' => asset('assets/images/katalog/poloshirt-seragam-kantor-ormat-160.webp'),
             'alt' => 'Polo Shirt Seragam Kantor Ormat ZIPZAP',
             'avatar' => asset('assets/images/produksi-poloshirt-custom/about-hero-workshop.webp'),
             'comment' => 'Pelayanan CS sangat responsif dari konsultasi bahan sampai barang diterima oleh tim kami.',
         ],
     ];
 @endphp
+
+@push('meta')
+<link rel="preload" as="image" type="image/webp" href="{{ $poloSlides[0]['img'] }}" fetchpriority="high">
+@endpush
 
 <section id="polo-hero"
          x-data="{
@@ -90,11 +98,11 @@
             <!-- Main Active Slide Image -->
             <div class="lg:col-span-2 flex items-center justify-center">
                 <div class="relative w-full max-w-sm aspect-square rounded-3xl overflow-hidden bg-slate-50 border border-gray-100 shadow-xl p-3">
-                    <img loading="eager" fetchpriority="high" :src="slides[active].img"
+                    <img width="800" height="800" loading="eager" fetchpriority="high" :src="slides[active].img"
                          :alt="slides[active].alt"
                          src="{{ $poloSlides[0]['img'] }}"
                          alt="{{ $poloSlides[0]['alt'] }}"
-                         class="w-full h-full object-cover rounded-2xl transition-all duration-300">
+                         class="w-full h-full object-contain rounded-2xl transition-all duration-300">
                 </div>
             </div>
         </div>
@@ -113,8 +121,8 @@
                                 <path d="M0.682517 80.6118L0.501193 39.6946C0.480127 34.9409 3.80852 30.8294 8.46241 29.8603L148.426 0.713985C154.636 -0.579105 160.465 4.16121 160.465 10.504V80.7397C160.465 86.2674 155.98 90.7465 150.453 90.7397L10.6701 90.5674C5.16936 90.5607 0.706893 86.1125 0.682517 80.6118Z" stroke="currentColor" stroke-width="1.5"/>
                             </svg>
                         </div>
-                        <img loading="eager" src="{{ $slide['img'] }}"
-                             alt="{{ $slide['alt'] }}" fetchpriority="high"
+                        <img loading="lazy" src="{{ $slide['img'] }}"
+                             alt="{{ $slide['alt'] }}"
                              decoding="async"
                              :class="active === {{ $index }} ? 'ring-2 ring-brand-red sm:ring-0' : 'opacity-75 sm:opacity-100'"
                              class="relative z-10 h-14 w-14 sm:h-20 sm:w-20 rounded-xl object-cover shadow-sm transition-all">
@@ -124,7 +132,7 @@
 
             <!-- Synced Customer Comment -->
             <div class="lg:col-span-2 flex items-center gap-4 rounded-2xl bg-slate-50/80 p-5 border border-gray-100">
-                <img loading="eager" fetchpriority="high" :src="slides[active].avatar"
+                <img loading="lazy" width="160" height="160" :src="slides[active].avatar"
                      src="{{ $poloSlides[0]['avatar'] }}"
                      alt="Klien Zipzap"
                      class="h-11 w-11 shrink-0 rounded-full object-cover border-2 border-white shadow-md">

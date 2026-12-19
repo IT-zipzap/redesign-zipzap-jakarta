@@ -289,8 +289,9 @@
                 <div class="lg:col-span-6 relative mt-10 lg:mt-0">
                     <div
                         class="relative z-20 rounded-[2.5rem] xl:rounded-[3rem] overflow-hidden shadow-2xl border-[6px] xl:border-8 border-white bg-white w-full aspect-[4/3] lg:aspect-auto lg:h-[450px] transform lg:rotate-2 hover:rotate-0 transition-all duration-700 ease-in-out group">
-                        <img alt="" loading="lazy" src="{{ $blog->image ? asset('assets/images/' . $blog->image) : asset('assets/images/blogs/konveksi-kemeja-seragam-perusahaan-zipzap.webp') }}"
+                        <img src="{{ $blog->webp_image ? asset('assets/images/' . $blog->webp_image) : asset('assets/images/blogs/konveksi-kemeja-seragam-perusahaan-zipzap.webp') }}"
                             alt="{{ $blog->title }}"
+                            loading="lazy" decoding="async"
                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000">
                         <div
                             class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
@@ -446,7 +447,7 @@
                                     <a href="{{ route('blog.detail', $r_p->slug) }}"
                                         class="flex gap-4 group cursor-pointer text-left">
                                         <div class="w-20 h-20 rounded-2xl overflow-hidden shrink-0">
-                                            <img alt="" loading="lazy" src="{{ $r_p->image ? asset('assets/images/' . $r_p->image) : asset('assets/images/blogs/konveksi-kaos-custom-zipzap-garment.webp') }}"
+                                            <img src="{{ $r_p->webp_image ? asset('assets/images/' . $r_p->webp_image) : asset('assets/images/blogs/konveksi-kaos-custom-zipzap-garment.webp') }}"
                                                 class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                                         </div>
                                         <div>
@@ -475,7 +476,7 @@
                                     <a href="{{ route('blog.detail', $l_p->slug) }}"
                                         class="flex gap-4 group cursor-pointer text-left">
                                         <div class="w-20 h-20 rounded-2xl overflow-hidden shrink-0">
-                                            <img alt="" loading="lazy" src="{{ $l_p->image ? asset('assets/images/' . $l_p->image) : asset('assets/images/blogs/konveksi-kaos-custom-zipzap-garment.webp') }}"
+                                            <img src="{{ $l_p->webp_image ? asset('assets/images/' . $l_p->webp_image) : asset('assets/images/blogs/konveksi-kaos-custom-zipzap-garment.webp') }}"
                                                 class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                                         </div>
                                         <div>

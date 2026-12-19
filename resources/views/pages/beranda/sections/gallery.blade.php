@@ -4,37 +4,37 @@
     @php
         $clientGalleries = [
             [
-                'image' => asset('assets/images/galleries/akunls7kpz80O2YnGVGtF0ZDLsDAlg8GxX29FxJT.jpg'),
+                'image' => asset('assets/images/galleries/hijrah-food-group-kaos-gathering-zipzap.webp'),
                 'title' => 'Hijrah Food Group',
                 'subtitle' => 'Kaos Employee Gathering — Talaga Cikeas, Bogor',
                 'category' => 'Employee Gathering',
             ],
             [
-                'image' => asset('assets/images/galleries/eUQkngigrS9qtDg0ux4oxMEg3CajOmyhcMieaXlJ.jpg'),
+                'image' => asset('assets/images/galleries/zeodda-indonesia-corporate-gathering-zipzap.webp'),
                 'title' => 'Zeodda Indonesia',
                 'subtitle' => 'Kaos Corporate Gathering 2025 — Carita Anyer',
                 'category' => 'Corporate Gathering',
             ],
             [
-                'image' => asset('assets/images/galleries/sjnIXqBwQEer2w91aC3fCIlENfkWEYknvkoqGjqB.jpg'),
+                'image' => asset('assets/images/galleries/biro-perekonomian-setda-diy-kaos-custom-zipzap.webp'),
                 'title' => 'Biro Perekonomian & SDA Setda DIY',
                 'subtitle' => 'Kaos Kombinasi Custom — 13th Anniversary',
                 'category' => 'Anniversary Event',
             ],
             [
-                'image' => asset('assets/images/galleries/8o9sV4gCzTRxAN4wCK2mBgRCIVMQ9kO4B9tarbkJ.jpg'),
+                'image' => asset('assets/images/galleries/wijaya-karya-seragam-operasional-zipzap.webp'),
                 'title' => 'PT Wijaya Karya (Persero) Tbk',
                 'subtitle' => 'Seragam Tim Operasional — Dirgahayu ke-64',
                 'category' => 'BUMN / Korporat',
             ],
             [
-                'image' => asset('assets/images/galleries/5fRriBxusM6uZ770d8EHBTSkE8BWyGYNvYaHHZnh.jpg'),
+                'image' => asset('assets/images/galleries/iapmo-group-indonesia-seragam-kerja-zipzap.webp'),
                 'title' => 'PT IAPMO Group Indonesia',
                 'subtitle' => 'Seragam Kerja Tim Testing & Inspection',
                 'category' => 'Corporate Team',
             ],
             [
-                'image' => asset('assets/images/galleries/L2DpYOdUaowmHbBJ7eXeUAnEbV0h1BalzVXvz0l2.jpg'),
+                'image' => asset('assets/images/galleries/corporate-outing-kaos-combed-zipzap.webp'),
                 'title' => 'Corporate Outing & Community',
                 'subtitle' => 'Kaos Event Outdoor — Cotton Combed Premium',
                 'category' => 'Outdoor Outing',
@@ -133,7 +133,7 @@
                                          alt="{{ $gallery['title'] }} - {{ $gallery['subtitle'] }}"
                                          class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
                                          loading="lazy"
-                                         decoding="async">
+                                         decoding="async" fetchpriority="low">
 
                                     <!-- Badge Kategori di Kiri Atas -->
                                     <span class="absolute top-3 left-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/95 backdrop-blur-md border border-gray-200/80 text-[10px] sm:text-[11px] font-bold text-gray-800 tracking-wide shadow-xs">

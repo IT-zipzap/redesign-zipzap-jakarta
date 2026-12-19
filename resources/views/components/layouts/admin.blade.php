@@ -6,7 +6,7 @@
     <title>@yield('title') | Zipzap Admin</title>
     <link rel="icon" type="image/png" href="{{ asset('assets/images/logos/logo-tab-browser.png') }}?v=2">
     <link rel="shortcut icon" type="image/png" href="{{ asset('assets/images/logos/logo-tab-browser.png') }}?v=2">
-    @vite(['resources/css/app.css', 'resources/js/app.js'])
+    @vite(['resources/css/app.css', 'resources/js/app.js', 'resources/js/bootstrap.js'])
     <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>

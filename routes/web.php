@@ -40,6 +40,10 @@ Route::get('/karir/{slug}', [CareerController::class, 'show'])->name('career.sho
 Route::get('/cara-pemesanan', [PageController::class, 'caraPemesanan'])->name('pages.cara-pemesanan');
 Route::get('/panduan-ukuran', [PageController::class, 'panduanUkuran'])->name('pages.panduan-ukuran');
 Route::get('/faq', [PageController::class, 'faq'])->name('pages.faq');
+
+Route::get('/produk-poloshirt-1', function () {
+    return view('pages.Landingpage.produk-poloshirt-1');
+})->name('pages.produk-poloshirt-1');
 Route::get('/kontak', [PageController::class, 'kontak'])->name('pages.kontak');
 
 

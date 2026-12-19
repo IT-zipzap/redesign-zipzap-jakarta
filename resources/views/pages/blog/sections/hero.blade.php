@@ -3,7 +3,7 @@
     if ($featuredArticles->isNotEmpty()) {
         $slides = $featuredArticles->map(function ($post) {
             return (object) [
-                'image' => $post->image ? asset('assets/images/' . $post->image) : asset('assets/images/blogs/konveksi-kaos-custom-zipzap-garment.webp'),
+                'image' => $post->webp_image ? asset('assets/images/' . $post->webp_image) : asset('assets/images/blogs/konveksi-kaos-custom-zipzap-garment.webp'),
                 'alt' => $post->image_alt ?: $post->title,
                 'category' => $post->category ?: 'Blog & Edukasi Zipzap',
                 'title' => $post->title,
@@ -77,7 +77,7 @@
             {{-- BACKGROUND GAMBAR SLIDE (55% JELAS DI KANAN, 45% SAMAR DI KIRI) --}}
             <div class="absolute inset-0">
                 @foreach($slides as $i => $slide)
-                    <img alt="" loading="eager" fetchpriority="high" src="{{ $slide->image }}"
+                    <img src="{{ $slide->image }}"
                         alt="{{ $slide->alt }}"
                         class="absolute inset-0 h-full w-full object-cover object-center transition-opacity duration-[600ms] ease-in-out"
                         style="opacity: {{ $i === 0 ? 1 : 0 }}"
@@ -161,10 +161,10 @@
                         <a href="{{ route('blog.detail', $post->slug) }}"
                             class="group flex min-w-[85%] snap-start gap-3 rounded-2xl border border-gray-200 bg-white p-2.5 transition hover:border-brand-red hover:shadow-md sm:min-w-0 sm:p-3">
                             <div class="h-20 w-20 shrink-0 overflow-hidden rounded-xl bg-slate-100 xl:h-24 xl:w-24">
-                                <img alt="" loading="eager" fetchpriority="high" src="{{ $post->image ? asset('assets/images/' . $post->image) : asset('assets/images/blogs/konveksi-kaos-custom-zipzap-garment.webp') }}"
+                                <img src="{{ $post->webp_image ? asset('assets/images/' . $post->webp_image) : asset('assets/images/blogs/konveksi-kaos-custom-zipzap-garment.webp') }}"
                                     alt="{{ $post->image_alt ?: $post->title }}"
                                     class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                                    loading="lazy">
+                                    loading="lazy" decoding="async">
                             </div>
                             <div class="flex min-w-0 flex-1 flex-col">
                                 <span class="text-[10px] font-extrabold uppercase tracking-wide text-brand-red">{{ $post->category }}</span>

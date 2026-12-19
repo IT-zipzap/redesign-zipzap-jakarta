@@ -1,3 +1,10 @@
+@push('meta')
+<link rel="preload" as="image" type="image/webp"
+    href="{{ asset('assets/images/produksi-kaos-custom/produksi-kaos-640.webp') }}"
+    imagesrcset="{{ asset('assets/images/produksi-kaos-custom/produksi-kaos-640.webp') }} 640w, {{ asset('assets/images/produksi-kaos-custom/produksi-kaos-800.webp') }} 800w, {{ asset('assets/images/produksi-kaos-custom/produksi-kaos-1400.webp') }} 1400w, {{ asset('assets/images/produksi-kaos-custom/produksi-kaos.webp') }} 2332w"
+    imagesizes="(max-width: 639px) 360px, (max-width: 1023px) 430px, 460px" fetchpriority="high">
+@endpush
+
 <section id="kaos-hero" class="hero-standard relative w-full overflow-hidden bg-white pt-24 pb-8 sm:pt-28 sm:pb-10 lg:pt-28 lg:pb-12">
     <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-8">
@@ -56,9 +63,11 @@
                     <div class="absolute w-80 h-80 sm:w-96 sm:h-96 rounded-full border border-brand-red/30"></div>
 
                     <!-- Main Cutout Image -->
-                    <img width="2332" height="2282" loading="eager" fetchpriority="high" src="{{ asset('assets/images/produksi-kaos-custom/produksi-kaos.webp') }}"
-                         alt="Produk kaos custom Zip Zap"
-                         class="relative z-10 max-h-[360px] sm:max-h-[410px] w-auto object-contain drop-shadow-2xl">
+                     <img loading="eager" fetchpriority="high" src="{{ asset('assets/images/produksi-kaos-custom/produksi-kaos.webp') }}"
+                          srcset="{{ asset('assets/images/produksi-kaos-custom/produksi-kaos-800.webp') }} 800w, {{ asset('assets/images/produksi-kaos-custom/produksi-kaos-1400.webp') }} 1400w, {{ asset('assets/images/produksi-kaos-custom/produksi-kaos.webp') }} 2332w"
+                          sizes="(max-width: 639px) 380px, (max-width: 1023px) 430px, 460px"
+                          alt="Produk kaos custom Zip Zap"
+                          class="relative z-10 max-h-[360px] sm:max-h-[410px] w-auto object-contain drop-shadow-2xl">
 
                     <!-- Floating Badge: Top Right -->
                     <div class="hidden sm:flex absolute -top-2 -right-6 z-20 items-center gap-2 rounded-full bg-white px-3.5 py-2 shadow-lg border border-gray-100">
@@ -86,12 +95,12 @@
 
                     <!-- Fabric Swatch Bottom Left -->
                     <div class="hidden sm:block absolute bottom-4 left-6 z-20 h-16 w-16 rounded-full overflow-hidden border-4 border-white shadow-lg">
-                        <img width="1024" height="1024" loading="eager" fetchpriority="high" src="{{ asset('assets/images/produksi-kaos-custom/cotton-combed-fabric.webp') }}" alt="Bahan Cotton Combed" class="w-full h-full object-cover">
+                        <img width="256" height="256" loading="lazy" decoding="async" src="{{ asset('assets/images/produksi-kaos-custom/cotton-combed-fabric-256.webp') }}" alt="Bahan Cotton Combed" class="w-full h-full object-cover">
                     </div>
 
                     <!-- Fabric Swatch Bottom Right -->
                     <div class="hidden sm:block absolute bottom-2 right-12 z-20 h-14 w-14 rounded-full overflow-hidden border-4 border-white shadow-lg">
-                        <img width="1024" height="1024" loading="eager" fetchpriority="high" src="{{ asset('assets/images/produksi-kaos-custom/pe-soft-fabric.webp') }}" alt="Bahan Kain" class="w-full h-full object-cover">
+                        <img width="256" height="256" loading="lazy" decoding="async" src="{{ asset('assets/images/produksi-kaos-custom/pe-soft-fabric-256.webp') }}" alt="Bahan Kain" class="w-full h-full object-cover">
                     </div>
                 </div>
             </div>

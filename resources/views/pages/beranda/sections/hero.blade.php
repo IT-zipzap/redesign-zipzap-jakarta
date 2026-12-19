@@ -35,11 +35,10 @@
 
             <!-- Foto Cutout Model Kiri (Terpotong Rapi di Bawah Lingkaran) -->
             <div class="relative z-10 flex h-[395px] w-full items-end justify-center overflow-hidden rounded-b-full">
-              <img width="1122" height="1402" loading="eager"
+              <img width="1122" height="1402" loading="lazy"
                 src="{{ asset('assets/images/beranda/hero-model-left.webp') }}"
                 alt="Model Kaos Merah PT ZIPZAP GARMENT"
                 class="h-[385px] w-auto object-contain object-bottom drop-shadow-[0_14px_24px_rgba(0,0,0,0.18)]"
-                fetchpriority="high"
                 decoding="async"
               />
             </div>
@@ -134,8 +133,8 @@
           <div class="mt-7 grid grid-cols-2 gap-3 max-w-md mx-auto lg:hidden">
             <div class="relative h-44 sm:h-52 rounded-2xl bg-gradient-to-br from-red-50 to-white border border-gray-200/80 overflow-hidden flex items-end justify-center pt-3 shadow-sm">
               <div class="absolute bottom-2 h-24 w-24 sm:h-28 sm:w-28 rounded-full bg-gradient-to-br from-[#f87171] via-[#ef4444]/85 to-[#b91c1c]"></div>
-              <img width="1122" height="1402" loading="eager" fetchpriority="high"
-                src="{{ asset('assets/images/beranda/hero-model-left.webp') }}"
+              <img width="400" height="500" loading="eager" fetchpriority="high"
+                src="{{ asset('assets/images/beranda/hero-model-left-mobile.webp') }}"
                 alt="Model Kaos Merah PT ZIPZAP GARMENT"
                 class="relative z-10 h-40 sm:h-48 w-auto object-contain object-bottom"
               />
@@ -145,8 +144,8 @@
             </div>
 
             <div class="relative h-44 sm:h-52 rounded-2xl bg-gradient-to-br from-neutral-900 via-[#1c0709] to-[#b91c1c] overflow-hidden flex items-end justify-center pt-3 shadow-sm">
-              <img width="1048" height="1501" loading="eager" fetchpriority="high"
-                src="{{ asset('assets/images/beranda/hero-model-right.webp') }}"
+              <img width="400" height="573" loading="eager" fetchpriority="high"
+                src="{{ asset('assets/images/beranda/hero-model-right-mobile.webp') }}"
                 alt="Konsultan Polo Shirt Hitam PT ZIPZAP GARMENT"
                 class="relative z-10 h-40 sm:h-48 w-auto object-contain object-bottom"
               />
@@ -172,11 +171,12 @@
                           ? $client->logo
                           : asset('assets/images/' . $client->logo);
                     @endphp
-                    <img loading="eager" fetchpriority="high"
+                    <img
                       src="{{ $logoUrl }}"
                       alt="{{ $client->name ?? 'Klien Zipzap Garment' }}"
                       class="h-5 sm:h-6 w-auto max-w-[105px] object-contain shrink-0 grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
                       loading="lazy"
+                      decoding="async"
                     />
                   @endforeach
                 </div>
@@ -189,11 +189,12 @@
                           ? $client->logo
                           : asset('assets/images/' . $client->logo);
                     @endphp
-                    <img loading="eager" fetchpriority="high"
+                    <img
                       src="{{ $logoUrl }}"
                       alt="{{ $client->name ?? 'Klien Zipzap Garment' }}"
                       class="h-5 sm:h-6 w-auto max-w-[105px] object-contain shrink-0 grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
                       loading="lazy"
+                      decoding="async"
                     />
                   @endforeach
                 </div>
@@ -225,11 +226,10 @@
             </div>
 
             <!-- Foto Cutout Model Kanan -->
-            <img width="1048" height="1501" loading="eager"
+            <img width="1048" height="1501" loading="lazy"
               src="{{ asset('assets/images/beranda/hero-model-right.webp') }}"
               alt="Konsultan Polo Shirt Hitam PT ZIPZAP GARMENT"
               class="relative z-10 h-[395px] w-auto object-contain object-bottom drop-shadow-[0_16px_26px_rgba(0,0,0,0.22)]"
-              fetchpriority="high"
               decoding="async"
             />
           </div>

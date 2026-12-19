@@ -31,11 +31,13 @@
           >
             <!-- Thumbnail Image -->
             <img 
-              src="https://img.youtube.com/vi/4Lm81oi4kK4/maxresdefault.jpg" 
-              onerror="this.onerror=null;this.src='https://img.youtube.com/vi/4Lm81oi4kK4/hqdefault.jpg';" 
+              src="{{ asset('assets/images/beranda/testimoni-merchandise-custom-zipzap.webp') }}" 
               alt="Testimoni Merchandise Custom Zipzap Garment" 
+              width="640"
+              height="480"
               class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-              loading="lazy"
+              loading="lazy" fetchpriority="low"
+              decoding="async"
             >
             <!-- Dark Gradient Overlay -->
             <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/30 group-hover:from-black/75 group-hover:via-black/25 transition-all duration-300"></div>
@@ -97,11 +99,13 @@
           >
             <!-- Thumbnail Image -->
             <img 
-              src="https://img.youtube.com/vi/R0W3BIJ97qw/maxresdefault.jpg" 
-              onerror="this.onerror=null;this.src='https://img.youtube.com/vi/R0W3BIJ97qw/hqdefault.jpg';" 
+              src="{{ asset('assets/images/beranda/testimoni-pelayanan-produksi-zipzap.webp') }}" 
               alt="Testimoni Seragam Kerja Polo Zipzap Garment" 
+              width="640"
+              height="480"
               class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-              loading="lazy"
+              loading="lazy" fetchpriority="low"
+              decoding="async"
             >
             <!-- Dark Gradient Overlay -->
             <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/30 group-hover:from-black/75 group-hover:via-black/25 transition-all duration-300"></div>
@@ -163,11 +167,13 @@
           >
             <!-- Thumbnail Image -->
             <img 
-              src="https://img.youtube.com/vi/RFXqzlEFxpY/maxresdefault.jpg" 
-              onerror="this.onerror=null;this.src='https://img.youtube.com/vi/RFXqzlEFxpY/hqdefault.jpg';" 
+              src="{{ asset('assets/images/beranda/testimoni-kualitas-kaos-poloshirt-zipzap.webp') }}" 
               alt="Testimoni Kaos Event Gathering Zipzap Garment" 
+              width="640"
+              height="480"
               class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-              loading="lazy"
+              loading="lazy" fetchpriority="low"
+              decoding="async"
             >
             <!-- Dark Gradient Overlay -->
             <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/30 group-hover:from-black/75 group-hover:via-black/25 transition-all duration-300"></div>

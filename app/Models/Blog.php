@@ -57,6 +57,19 @@ class Blog extends Model
         ];
     }
 
+    public function getWebpImageAttribute(): ?string
+    {
+        if (!$this->image) {
+            return null;
+        }
+
+        $webp = preg_replace('/\.[^.]+$/', '.webp', $this->image);
+
+        return $webp !== $this->image && file_exists(public_path('assets/images/' . $webp))
+            ? $webp
+            : $this->image;
+    }
+
     public function author()
     {
         return $this->belongsTo(User::class, 'author_id');
